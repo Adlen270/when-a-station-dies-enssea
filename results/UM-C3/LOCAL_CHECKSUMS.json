@@ -1,0 +1,3572 @@
+[
+  {
+    "path": "results/UM-C3/DRIVE_ARTIFACTS.json",
+    "size": 19481,
+    "sha": "efd25f00ad96c093c5b61e582285ef13e9829fd4",
+    "sha256": "42f7ac5da2a5485f109ab61ec2914fe090fe28175610bf1ba1175e83b6861a6a"
+  },
+  {
+    "path": "results/UM-C3/ledger.json",
+    "size": 21422,
+    "sha": "6ce0d1d9782bb542140fb52c3fffc3e3b051a2e0",
+    "sha256": "ed50f6345a3f4596ef8b5bae92bb809e604460f2dd277190653b6cd1fbad7754"
+  },
+  {
+    "path": "results/UM-C3/PILOT_REPORT.md",
+    "size": 9747,
+    "sha": "223d7460f99712cfc2c3698ea47b63c78ee84ea1",
+    "sha256": "1abcf836637ce9e6c590f4455febfc3ecfd6bfdbcb3552a919e87b530055066c"
+  },
+  {
+    "path": "results/UM-C3/README.md",
+    "size": 2196,
+    "sha": "939aaf66b020e4f4023c96aca0fb213b0a76be52",
+    "sha256": "2381551031bd435d2b81724abf3e00eb655c1976c62fca747a80be4786e550ff"
+  },
+  {
+    "path": "results/UM-C3/config/autotune.json",
+    "size": 13351,
+    "sha": "aad33f95f070c90416fba9cdf1bd43c76d06d7b9",
+    "sha256": "b51f8b6bef0f6c142a2f2246d35fa93055470f80508f3d8c85ccc0bf4c4a5f22"
+  },
+  {
+    "path": "results/UM-C3/config/compute_units.json",
+    "size": 335,
+    "sha": "8a664f93aede7b7fb9aad198e242d40933dfa006",
+    "sha256": "e2120b5a3ce3d5938dc9a96ba56093bb88015156e933529cb6129787e9711298"
+  },
+  {
+    "path": "results/UM-C3/config/session_2026-12-25T011209Z_pilot.json",
+    "size": 1203,
+    "sha": "fcaf7fea589eeff56fd3d17f638c1e0d00b0e991",
+    "sha256": "11a2964224ce26fc0e9d92b0c1afa0970f60760768291488f9004613b3eae0e8"
+  },
+  {
+    "path": "results/UM-C3/config/session_2026-12-25T014015Z_full.json",
+    "size": 1306,
+    "sha": "61877480204b6d7a4699f0490a43b33d30e943fc",
+    "sha256": "9b11a5180aa505e82e2e84244ee22be70baf6fa5b6596faaaac1d0cbe8352e67"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_01_baselines_by_task_horizon.pdf",
+    "size": 46085,
+    "sha": "0824d3c949353c9d022d3f6b4ec5e434879aabc8",
+    "sha256": "7cb166af5d208e935cb8017bfc11c3de1a150756dd18fc06e1240f3cf98de5e4"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_01_baselines_by_task_horizon.png",
+    "size": 187059,
+    "sha": "0ced1246e7f93e28d6eb71fd081e60f0c2b66922",
+    "sha256": "42ffe94188e49650d85768617b89aa21c268f7d25128bd9d5fc740453965fb43"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_02_learning_curves.pdf",
+    "size": 28683,
+    "sha": "e7c838046d241beecf57380347fcf679713620ee",
+    "sha256": "f2ae13d4a999bd2ed8117cc8bac786df7de37553e9b77349e95adbecbac12a59"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_02_learning_curves.png",
+    "size": 214466,
+    "sha": "52fb00ae973288bf9e1049622cb276ce0c781f29",
+    "sha256": "07e01fcc92a4c0f2c2e7a6bd64928ac536bf71232f1810344d3e3a1ae3b23350"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_03_fold_stability_vs_B05.pdf",
+    "size": 54706,
+    "sha": "ce1e834f11b966a120d651a6a115ffbcc30d5a51",
+    "sha256": "42c31978bb7787c17c0202ba29a95ae75de349b8599331421855e7495d9dfe9a"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_03_fold_stability_vs_B05.png",
+    "size": 356981,
+    "sha": "0b7c27bf75c399f631df346028298d8754d9ce16",
+    "sha256": "8d19433d79a033ab09c2f79d1b3cafbfc4d8de458a080dc07e6d6f59ffc8a230"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_04_station_error_distribution.pdf",
+    "size": 33050,
+    "sha": "f606d5fd417e82192c86bbe2764d0a60503804fe",
+    "sha256": "cb78b51f32e367b92b5ec2413b107597c60c326b0b28ed7d14f440b892b158c8"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_04_station_error_distribution.png",
+    "size": 138140,
+    "sha": "59016050e1f8ca4ba76bbf5220d0d528e1f607e6",
+    "sha256": "08ff08ff4f89f451130e0b33b2a9226145b282112abfcef07b4d492a982644e2"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_05_status_confusion_60min.pdf",
+    "size": 32298,
+    "sha": "a72797ca31b26c23701b5c251fa18c4e2b32573a",
+    "sha256": "fda4011d41dd6ece74b0d9ac6e95d9b442197e289f9f38d8aa40f0c40ee609a6"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_05_status_confusion_60min.png",
+    "size": 135984,
+    "sha": "421a79edc0b9f2b4f05ddc9e3b76afc29064c1d6",
+    "sha256": "d60d7393a421060442f5d8744eab1f524dbb0ebaa0767b1298314973d53e4eaf"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_06_status_calibration_pr.pdf",
+    "size": 40329,
+    "sha": "49d206d27858ba814d43264d66de871f2803557f",
+    "sha256": "006d745375826d23106333454cdafe67ef286c49ad5e3c5d58dd993f349d7244"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_06_status_calibration_pr.png",
+    "size": 447006,
+    "sha": "a3a1f1514d1d021cf2b247094b465482812408d3",
+    "sha256": "58a0cb26f089ce4a6f2d04d1ac5a7603e41be69a70d46e855f5c962ae8c8df73"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_07_disruption_activity_subgroups.pdf",
+    "size": 45357,
+    "sha": "48966f64af33c1cd92fd270dff3c93cdef5c5534",
+    "sha256": "a002288b7026b0f66ad5825cd64e5157e1b2c439bfdde069b1c4f4e7030231ed"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_07_disruption_activity_subgroups.png",
+    "size": 588637,
+    "sha": "189cd476184518dde6a75df5986eef3a80c685a1",
+    "sha256": "69f256e3599488fcb31fd4138157ce6d55fe3372e858efb5ce9dd0c295a34daa"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_08_accuracy_cost.pdf",
+    "size": 28804,
+    "sha": "c94d3e574021a91aa5b72055563fb45581eceea6",
+    "sha256": "60eb06642ff40b0ea87426f4573b8b629cbae56a991c81a3f0f2b39266a7e3d7"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_08_accuracy_cost.png",
+    "size": 157365,
+    "sha": "f5c1a0f5b80b98df17c40b0aaa5f816def698258",
+    "sha256": "cdbfa25ea87d37e90736a432f86e2f29b33a389ed5d7f9b7a7bbcf907a2fd703"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_09_status_transitions.pdf",
+    "size": 31738,
+    "sha": "06a1c670240f03bb69ced4711f762800a6610a37",
+    "sha256": "c5cb430fb17896ea3686f99241a6125e3a9ab4416020fff072d34910caeaa884"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_09_status_transitions.png",
+    "size": 105626,
+    "sha": "089e8f2652b71abb7cda84de58e9cf40c8549950",
+    "sha256": "54cf5aee7dd554f6dce41ee648aaa109597131a42ea3035d241538a4e78540b2"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_10_convergence.pdf",
+    "size": 34361,
+    "sha": "6b9960ce9e6496451b22af554faab51e58299ec3",
+    "sha256": "d5548d542c839962c5f3b099b9b2b8b98f9232b43cc8c9cb3be822a81803a33a"
+  },
+  {
+    "path": "results/UM-C3/figures/c3_10_convergence.png",
+    "size": 211255,
+    "sha": "a389821348bb485aafed2a16f8815f2fb0dcf32b",
+    "sha256": "5911ad9dcc47b762f8d1e8e28f495f4af07e1985457c18fc5128265cda8d90e1"
+  },
+  {
+    "path": "results/UM-C3/logs/numerical_warnings.csv",
+    "size": 2340,
+    "sha": "796d208eb27db58447d9528d98e78cd9d1a6824f",
+    "sha256": "2aa7b4913080448512afc29e06e608a6fe0ecc5fe1f830a4511e02f0eaa85501"
+  },
+  {
+    "path": "results/UM-C3/logs/run_log.txt",
+    "size": 47753,
+    "sha": "b8db446c7b0d4bb1987610776d5738fcdcd36186",
+    "sha256": "c86df97bd347c1c829e5d7635845d08076e03bd86fee167dc51a2cb88016ec4f"
+  },
+  {
+    "path": "results/UM-C3/pilot/accumulation_check.csv",
+    "size": 1066,
+    "sha": "f7ffb2bb668d63c0ab021c2218f1281a3cb00cab",
+    "sha256": "1880c3a9f06bd16856856a76c1e74062c1fb3f95a113d289b068f0f842a5855e"
+  },
+  {
+    "path": "results/UM-C3/pilot/cost_all_screening_jobs.csv",
+    "size": 704,
+    "sha": "05000006e6f6aad314bbbf59401a23d15927f8d6",
+    "sha256": "dff92ef3bc8573b38c3c916f7c9b9faae9eb97ac4db0a2bedf7ced0e6730f725"
+  },
+  {
+    "path": "results/UM-C3/pilot/cost_confirmation_3_seeds.csv",
+    "size": 464,
+    "sha": "1e914319a69d3b175376c9f787e8cde1b0a08b07",
+    "sha256": "902cf688ebb1bbc0d1df8bcba118c932d9dc47e646a98d2969efa3437ed2eaae"
+  },
+  {
+    "path": "results/UM-C3/pilot/cost_estimate.csv",
+    "size": 8597,
+    "sha": "19f6cfba7bbb1e1e297d20c2f408847c84f458e1",
+    "sha256": "21e5a2e7a126ffab765f98dd8f2e898ea71f0b4bd3e39e9787b245118f9931f1"
+  },
+  {
+    "path": "results/UM-C3/pilot/cost_summary.csv",
+    "size": 631,
+    "sha": "a568d98577eac0f67a35f1449d9e18dcab7e3417",
+    "sha256": "c64c56480c40b8a0a21f1619a78b43fa18043d7da884d6ae44d6b7d13724d255"
+  },
+  {
+    "path": "results/UM-C3/pilot/neural_timing.csv",
+    "size": 2345,
+    "sha": "562babb27a0a6d686a3664b73acada3e345ebef0",
+    "sha256": "8337a8699b4cfe06fbcd2600bfd922517c447f7a765c03a47816927f7cdae3a1"
+  },
+  {
+    "path": "results/UM-C3/pilot/pilot.json",
+    "size": 13270,
+    "sha": "21d6fb6e1999a539b93e90baf134d2ce2b47e2ba",
+    "sha256": "7d2c94844097cdb9d4d822349fe1889b6da5833902409f311a223da8d6025b14"
+  },
+  {
+    "path": "results/UM-C3/pilot/quant_audit_per_job.csv",
+    "size": 20283,
+    "sha": "e2d82f88e4ff5f584d8fd6adf448fbdfb7d945da",
+    "sha256": "7341adde1b072de7be9e6268be6f37cf654b4d93cc870a96eb251c48c145ecd6"
+  },
+  {
+    "path": "results/UM-C3/pilot/quant_comparisons.csv",
+    "size": 53388,
+    "sha": "009e5a1d8e0037d28ddc2e0ce4a6e6079db6effd",
+    "sha256": "0d207a787c10fb3ac362f971774ae515f0b7ba2d003b2811662d7cabbf0c73be"
+  },
+  {
+    "path": "results/UM-C3/pilot/quant_rankings.csv",
+    "size": 2175,
+    "sha": "458af2bee75967b3fd1ece7629653d1d2ac79b44",
+    "sha256": "5564147c0668b8e6c364bb4eb50821cb28fd68db3688711798abfe228978bd0e"
+  },
+  {
+    "path": "results/UM-C3/pilot/quant_residual_corr.csv",
+    "size": 14002,
+    "sha": "35de299931ded70678b0012bfe7d1a558e6011dd",
+    "sha256": "32273910ff2c14d86bc9fbbf80ac17376ac802a57f86d0b979bf9a29b773091c"
+  },
+  {
+    "path": "results/UM-C3/pilot/quant_storage.csv",
+    "size": 777,
+    "sha": "18acd5c6bff36aa061b574cc60be375f0009d825",
+    "sha256": "c8192eb1aaca7ef7fcb65f18859054ea97212dac354ccab474507e4a352a53fe"
+  },
+  {
+    "path": "results/UM-C3/pilot/storage_estimate.csv",
+    "size": 8073,
+    "sha": "833911d27ba8378679e764072247843cc71e3f15",
+    "sha256": "68cdc8ad44e2eb20094167898d173f22f03a78d2c1a61bc79f0aab7972f7cf74"
+  },
+  {
+    "path": "results/UM-C3/pilot/storage_summary.json",
+    "size": 300,
+    "sha": "3c145ab6bc8ece13d9062fbc2be5bec103a33d52",
+    "sha256": "e4ce72825eed738b78e8dc4085bcacde1a01142672529a19ec605ebbcff64faa"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/C3_HANDOFF.md",
+    "size": 10886,
+    "sha": "653fe5fd7a63375ac1b09ea40ba9a79a2720c3af",
+    "sha256": "086d6c021f18440db64cfffe52a2d44f193c4d4751a8a2b2ade1d33baed34d52"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/dashboard.md",
+    "size": 2725,
+    "sha": "f00baa3681ba084d5b07bffbc5ccc3864cf9d1a5",
+    "sha256": "f0fd5855a30115ce7dd7949290cee78ac6870748846c3da0f595307782d7b225"
+  },
+  {
+    "path": "results/UM-C3/predictions/MANIFEST.csv",
+    "size": 13918,
+    "sha": "5e23a8d6471da7786c1fd2cb8d74a4b508b398b0",
+    "sha256": "e150df2f2af7da9a81a34ef85e0a1b8a0a531bfd9ad4477494e687d312a5c007"
+  },
+  {
+    "path": "results/UM-C3/preflight/boundary_checks.csv",
+    "size": 11149,
+    "sha": "b2cd0b24e3b2567bb0b004ab789b284e71d97edc",
+    "sha256": "084b8e91b6ef2eedcff92d2a6eaa14f93b0a7f7f46fc1f59115b7b17e1e7ae23"
+  },
+  {
+    "path": "results/UM-C3/preflight/boundary_checks.json",
+    "size": 172,
+    "sha": "f22a0128769d6bd500001168a5ed114fd79b50b8",
+    "sha256": "5014ff0458ae2c60d031cd18b1b799290dbc255f07c4c0fc587b362511c5a081"
+  },
+  {
+    "path": "results/UM-C3/preflight/contract_checks.json",
+    "size": 3318,
+    "sha": "0be269c93f4ab849de55a38e260b6855bf6b03dc",
+    "sha256": "4f0bf7f37ffbbe0f2436f6fbc8856a4d1b624ceb8821cf175b10c765c01f9447"
+  },
+  {
+    "path": "results/UM-C3/preflight/preflight_2026-12-25T011209Z.json",
+    "size": 1085,
+    "sha": "78a6f2f607d5dad0ae2504d5632aaa28fa423ca2",
+    "sha256": "f731cba96b78537bfdf86c26510591b7a01ed0d7bda6c0127c88344f78873d1d"
+  },
+  {
+    "path": "results/UM-C3/preflight/preflight_2026-12-25T014015Z.json",
+    "size": 1191,
+    "sha": "cc4f9ddcf67ad0bee22d320df371b66566ed93d5",
+    "sha256": "1ce9c3a2cbfd0ef488f0dbad96f828bfcda0b49d7ba7ce38fc7d603e73db9b02"
+  },
+  {
+    "path": "results/UM-C3/tables/bootstrap_blocks.csv",
+    "size": 755,
+    "sha": "49d4ffaead3bc097fc478c4c32d2e5fe9323e9f9",
+    "sha256": "81cc65cf2a345cca9bce98eafbe910945c5f1867d0ccbf170bb97e659215a510"
+  },
+  {
+    "path": "results/UM-C3/tables/comparisons.csv",
+    "size": 129591,
+    "sha": "115550e376a404f543ade701cb81973e75911355",
+    "sha256": "d555c8b2e73aab0f9f0a571b21160c6de94a6306f86bdf1c3a844807e4e460d3"
+  },
+  {
+    "path": "results/UM-C3/tables/convergence.csv",
+    "size": 4870,
+    "sha": "6794ab6cf6db0ce8dc99ab55c3761557e8fd929b",
+    "sha256": "cacbe2d8583e51a8b28189529e38490e16633899d5d6e46a558570c3b43e225b"
+  },
+  {
+    "path": "results/UM-C3/tables/costs_by_job.csv",
+    "size": 11369,
+    "sha": "d5493bef2b3eea51a9638071375d7a9ba1707a7f",
+    "sha256": "ebb25bcf8a41527783de268507b021bbc4949df977b254ce1f965f14b5bfb9e5"
+  },
+  {
+    "path": "results/UM-C3/tables/coverage_reconciliation.csv",
+    "size": 389,
+    "sha": "f7c377325a7001c12603bf2ac7e697ef0f9ace1e",
+    "sha256": "735ca5d3b085764f8dd73ede6a085a2ceadc99fc6776edcbc4da74702d983c6c"
+  },
+  {
+    "path": "results/UM-C3/tables/effective_samples.csv",
+    "size": 19571,
+    "sha": "be3b4f88efae94d0cad0d0fdd7c9408cc500156e",
+    "sha256": "555e2a4519f769bb7869ebdab92c75752a99666df8661aff03abd17ba47e5748"
+  },
+  {
+    "path": "results/UM-C3/tables/failed_or_stopped.csv",
+    "size": 2,
+    "sha": "d3f5a12faa99758192ecc4ed3fc22c9249232e86",
+    "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+  },
+  {
+    "path": "results/UM-C3/tables/headline_full_mean_over_folds.csv",
+    "size": 13692,
+    "sha": "5d2bec8a9633893f064e09e9ef3474345e99b22c",
+    "sha256": "01e0e86e80426427f5aba656bc2726dc37c0381d66bc0ac0df5e3ba89503476e"
+  },
+  {
+    "path": "results/UM-C3/tables/metrics_long.csv.gz",
+    "size": 964631,
+    "sha": "c8e9e4a8619941d48d64449832a0f2f16255e068",
+    "sha256": "bceaf4a023eb39129dcfa2646f428feacaec32a9b1465ca5895e6ba69dedd9c2"
+  },
+  {
+    "path": "results/UM-C3/tables/numerical_warnings.csv",
+    "size": 2025,
+    "sha": "3b0778b21eb1d1df16a2717a251b1e4048083be0",
+    "sha256": "19a04c005bae6f04619e7cf26ad6ce305425cd0068311bb9f31062d04a4806f4"
+  },
+  {
+    "path": "results/UM-C3/tables/quant_audit_jobs.csv",
+    "size": 6070,
+    "sha": "7495d1798d7a8b135c98451534142cfd03e36145",
+    "sha256": "ed46f7b160eae3b1f80f24037ef535cdc632934dce6e8157850cc91649ab9d81"
+  },
+  {
+    "path": "results/UM-C3/tables/summary_by_fold.csv",
+    "size": 781121,
+    "sha": "7756860705177f9df28fc3a3d93f3697b0192e68",
+    "sha256": "30f32e25a9f7bfd0e90709119ef884adecb25696ddc03210210d7eb27d1aea04"
+  },
+  {
+    "path": "results/UM-C3/tables/trainable_params.csv",
+    "size": 89,
+    "sha": "a958c7e3d30d2f9807d2add8b04aeda299f5f5b6",
+    "sha256": "e1a6dedcb4e7fb8e1acaa0d5241aac3e5145cf85dd195cef7349c1105fb938b4"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F1_arrivals.json",
+    "size": 693,
+    "sha": "d610ff5be032d6a8c57ebb1cd0b781c8ff485f36",
+    "sha256": "84b26c905868ef4fdcd9e4dabc9a7ad3ccdd6d5b2c9de501ac95f7669901259d"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F1_departures.json",
+    "size": 695,
+    "sha": "0844be00b7fb6e2512a26813132d99eb2fe4f1e5",
+    "sha256": "70e90b3c14784842e6fb8bea9856ae72ffc4a3d47c302284b92450c0d9fcef15"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F1_status.json",
+    "size": 691,
+    "sha": "13b610500eded0e304576167d974742648c99024",
+    "sha256": "9389d06d04d1b55fa5e97095d6895499b13db8a981070d988bfdb4f7e52b2b86"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F2_arrivals.json",
+    "size": 693,
+    "sha": "c59d32238ac371b534f5c67bac5f17334785dffb",
+    "sha256": "6df7903b67bc39f8a60aea286dd1957c7f321f716834c88c70d073a3c046e007"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F2_departures.json",
+    "size": 695,
+    "sha": "4f225278b6058ad87b679f1db58141208e2542fd",
+    "sha256": "ab295c3d7333ab0138a9747a4e1d274742c4f3ea61a46d7c552e98430fac928f"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F2_status.json",
+    "size": 691,
+    "sha": "20b3a967fb5c6dfaa97449dc8836604f28483f5e",
+    "sha256": "b6c4739361792eb15cdd32314a43adca6d24f14cc55b1ddced42d4711fcaaab4"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F3_arrivals.json",
+    "size": 693,
+    "sha": "c40c97dde2f90d68bcf432e3be214baec1e49448",
+    "sha256": "afe1ee3513beaad930efc6d0ce8cbc2672e440155e6e4eaf087927476f2859f0"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F3_departures.json",
+    "size": 695,
+    "sha": "9cc18fe63b42897086d6faa2bc63f02b9b7d2adf",
+    "sha256": "75a4a7f90e50ac2649a5c0c27c6c0e7eb9bc6e831477d8df9d19a6b832b00926"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F3_status.json",
+    "size": 691,
+    "sha": "b8eb5d58fe18fba2626092cacd53ffa9611d152a",
+    "sha256": "2343589bb4d251d8ca54887ecf1d0dce892b330d10960a05918cb1568506a0d8"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F4_arrivals.json",
+    "size": 693,
+    "sha": "75deaca64a5a2294479f640f9f70c2d5eff8628e",
+    "sha256": "59debbc2ce916058fa15000c2a1c35a4b43e2672b62d5a96c08cc53b5b082cc8"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F4_departures.json",
+    "size": 695,
+    "sha": "3e53ed1f9cc0c9be8308e02b85d404634525fbdf",
+    "sha256": "f68d44fb0bc04daacb2c44ed35bee5bec2b758739adfc20fcc6aad2d2950779c"
+  },
+  {
+    "path": "results/UM-C3/config/samples/F4_status.json",
+    "size": 691,
+    "sha": "32a319d3a9c2ea86d408ba21136bd155b61e7722",
+    "sha256": "676a96775fee06ae94d5711c45788df9f4a814c0db98fa7039085b045373840a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F1_s0/config.json",
+    "size": 387,
+    "sha": "8e471d44554298383b013f44d80976341ec6c3c6",
+    "sha256": "0a95a0885f45fcafb5349a46b00166c967f82e5a53375c20935280a5538c840d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F1_s0/done.json",
+    "size": 1491,
+    "sha": "7a92fc810df5859e7b0303e0d1e65b0b309632bd",
+    "sha256": "2a82c8b96f4d7a6ad9c84645bda183eebc3072ce4a8a4bebd167f4cae901a43c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F1_s0/eval_extras.npz",
+    "size": 48642,
+    "sha": "f0a28a3af04f339e9df11a9bde4366e99f01d039",
+    "sha256": "54b3ac86493d37dfe998d237bba6f249aa43bcf560fd9c147ccece52595e7cd1"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F1_s0/metrics.csv",
+    "size": 60324,
+    "sha": "7e361ecea88544dcda672301276e6cba9935e98e",
+    "sha256": "0ca21724dc2374f9a8d731c1a68e8c34a68525a31d9ceaee26ce1c4313f31bba"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F1_s0/quant_audit.csv",
+    "size": 911,
+    "sha": "ac693190dc87dbfd02b4a55164ff85b054b4d4b2",
+    "sha256": "7e1c18999a7bc0f465e6030f12dc0ab0046e2c7660634d6f91f6ec4661a6ab58"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F2_s0/config.json",
+    "size": 387,
+    "sha": "af70bd13c573bdca84927d47f694eddbb6426ef4",
+    "sha256": "9b0cad64bfb6f4b3c9fca7605ccb660d8089c1f51fdf9708b3bf336a5910d0a8"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F2_s0/done.json",
+    "size": 1492,
+    "sha": "8a29c62f423ca003a53e03d34c9f6555ff3c630f",
+    "sha256": "fc8eee0bc2755045b12ae09dc05e5f01a15599d7872802ffecac2cacb7095b36"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F2_s0/eval_extras.npz",
+    "size": 48509,
+    "sha": "70f49eeb574e44b8ac5559b2d83edada3a241073",
+    "sha256": "141c2a7d894b05581e70e8c05a9f6d67bc20288b48602396e197f2e9d6ae243b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F2_s0/metrics.csv",
+    "size": 59140,
+    "sha": "df213c7d19b9ddaaafd3593f9a8e9ad0ef2ce751",
+    "sha256": "c166c96ad072bb13d188a32319ef82b98656b81cc932c1f62be7fa385bb869ab"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F2_s0/quant_audit.csv",
+    "size": 911,
+    "sha": "26eb830238bcceefbc2ac8b1c3849b766141223d",
+    "sha256": "77dd0afa421b543af331f12f9f60d7e76ccd904cd977fc2752dd31a50e1a8984"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F3_s0/config.json",
+    "size": 387,
+    "sha": "50d3efa780c4130fde62a6b0f4fb03000f672a3e",
+    "sha256": "a992272a7ffc36e5ae47e07daf80369e98d7f63ab81e06b8017424c0123988d4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F3_s0/done.json",
+    "size": 1491,
+    "sha": "08fdc3d590f47c0f5ece7ac15b44ef14eb035109",
+    "sha256": "d386d34bc1f169758f7ece9b150aa6f2766d3f3bf4d6f01777ce7350c11d1932"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F3_s0/eval_extras.npz",
+    "size": 48885,
+    "sha": "2d7d9e24dbc76760f26a87f68bc7a3fe823cd383",
+    "sha256": "4aba1b1f0957c7158b1a35710b9332f78f6970df1f2063955896be48c2561a7a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F3_s0/metrics.csv",
+    "size": 59196,
+    "sha": "308cc7b2f46cdeeefb3f7300cfdb87a483ed27ae",
+    "sha256": "7257dd01982c9d64d9d142b230eecacde6025b3345c3c8dc454ed3017f5377f2"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F3_s0/quant_audit.csv",
+    "size": 913,
+    "sha": "d49f04b0169947cdf6c90bb72f4f3aebe9f024d1",
+    "sha256": "04d22f373c0bb38ff95a8a8e04c9f76e182289b61e6ee9cf4a1972dd04494293"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F4_s0/config.json",
+    "size": 387,
+    "sha": "e861221af76f191404552fa3e4c78ac014ed8770",
+    "sha256": "23d11fd6f516821d5e98f7e1f129dc7ae8232217cd74eaa713d5637ec67f4fb4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F4_s0/done.json",
+    "size": 1491,
+    "sha": "7d2d4a56e13da0fe26353ddc26747b7b52e5ec5d",
+    "sha256": "3c48094e0f5e9abf04627b851121c677cfc12669a1281fdecc67ebad4f2daec8"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F4_s0/eval_extras.npz",
+    "size": 48984,
+    "sha": "af15b86180de887ec5c635b39627cd55581b87a5",
+    "sha256": "cc8af2355e93c60e2556f154f6f8e5d2222ab46e519d08c63ceeae355cc0c761"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F4_s0/metrics.csv",
+    "size": 59162,
+    "sha": "4f1e1caedfc23adfbf848d67450a08160793f883",
+    "sha256": "743f28bb612b2333f6a1906938bf73f37ec25f9f4aa458b400167f553961382d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/arrivals/F4_s0/quant_audit.csv",
+    "size": 911,
+    "sha": "f87ded3afb4976bc8470aefcd136fa5d0ac759b8",
+    "sha256": "fef896bf152340538e34869d76684955e3c501ea50422c9dd28ee5b0a811020d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F1_s0/config.json",
+    "size": 391,
+    "sha": "99456202697668d348c29cc949c8d86ead07e620",
+    "sha256": "595f4ceef15ba3deb048667da929c5b138119df062d86e794c7b88b629083b54"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F1_s0/done.json",
+    "size": 1500,
+    "sha": "70c7e8b136e6fc57cbafa046fe2e82423b041a8b",
+    "sha256": "832c5adc3e884a79de8e0e3b223bb15a809c9cd2374a64199ff3a0344cbf75fe"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F1_s0/eval_extras.npz",
+    "size": 48531,
+    "sha": "e1af3b3f0d2e49cb7d1630aebbd0ca278e42bedf",
+    "sha256": "a4a16ac02421ea96733377d303cad624b1b046eee0b95cb42758bc0ec507e970"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F1_s0/metrics.csv",
+    "size": 61993,
+    "sha": "6cc8844fe9733b99ea3af84bbcbe99bdfb529ccb",
+    "sha256": "3db1ddd261bbd0ee04cf4f7da256ca055a2c56951fea746de43cd7e556ea3f4f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F1_s0/quant_audit.csv",
+    "size": 909,
+    "sha": "fb19bec84c7f4a733e474255d47b815a279941b7",
+    "sha256": "4d1acebc198172cc1f5343d6f98dcaaa835b86af8b3cece700e520f53f55fbc2"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F2_s0/config.json",
+    "size": 391,
+    "sha": "99a0246fd9ab4015c466b2bd8bdb952944f63981",
+    "sha256": "b19c24d1ffa481b1905eeb8ceaf8d7a5ddd35f766cefe40470ce490936690da9"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F2_s0/done.json",
+    "size": 1500,
+    "sha": "8d9c1f69e289470b5f2405ec63fdf7466368c93d",
+    "sha256": "7de31cca657ec6c43ce59124b9d9fc5c922c084d1be980f6d002bdb11b3db980"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F2_s0/eval_extras.npz",
+    "size": 48536,
+    "sha": "146c4d70593f94f84e963f62b0d03205c1533d19",
+    "sha256": "b961448a0fb1bc3e755c431cc9ac3f304f35e1b75298755e4aeab0616eb5c6af"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F2_s0/metrics.csv",
+    "size": 61047,
+    "sha": "4f2a710bcfd2fd71884907f356f790d4182f3846",
+    "sha256": "25e4044337b9c1c92402b732f4a0ed01f77be70840a621069b731fec2dc8e01c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F2_s0/quant_audit.csv",
+    "size": 907,
+    "sha": "4bed1f431d22892b76f355065759ee1ee4957248",
+    "sha256": "d5d928b1739fd8a2728fd9e19d914bcfb3cff6efee05067ae971b4d9c84bcad1"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F3_s0/config.json",
+    "size": 391,
+    "sha": "1fa9402fe676e058f7b5b51106b760977b957e6b",
+    "sha256": "2bf1dfab851702946586b4e23dbf33edfbcc47b9db5f3ffac03c7e10ce8f88e9"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F3_s0/done.json",
+    "size": 1499,
+    "sha": "4220c3f80ad284e5d62e0dd61a0e9b9ea5c6d1c4",
+    "sha256": "541014c8d329c54c15355286c88fec41043a5a8c13e39aac82d112829004f337"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F3_s0/eval_extras.npz",
+    "size": 48824,
+    "sha": "081ce3be839478cc38fc1d6e62aed5bdeaef42b4",
+    "sha256": "886862e5157e18ece9e15bca46061ef3a2567c07f6c3d2fa6aa0d398d5840b31"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F3_s0/metrics.csv",
+    "size": 61080,
+    "sha": "6b3ed9582eb606ab3c245b23840d6b4e924fe42d",
+    "sha256": "49802b9924f4bac6b47ac81625cc799fc9afe4a1d3cc443e911b7200aa3251ac"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F3_s0/quant_audit.csv",
+    "size": 901,
+    "sha": "55a1aec8630b6d3a7022d9123de15d4b4ff49b79",
+    "sha256": "73375d2125bd351178f9757172f03f3f80cd5767b0a0edc4e7e6136beaea03cd"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F4_s0/config.json",
+    "size": 391,
+    "sha": "7fd38361ad2f774881f01a4ae92d604f7d37bc53",
+    "sha256": "e5a7ff5508213c49a6983af8e6dbb492a8683caba2778128b205146b5c613a8a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F4_s0/done.json",
+    "size": 1499,
+    "sha": "104bad037c6c4f900d9aa949d5d29444a59debfa",
+    "sha256": "90976bc1556b195becf8bb336e9afe7053da60d35de70303042da45c21b10061"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F4_s0/eval_extras.npz",
+    "size": 48990,
+    "sha": "1b202480783b998dd4b087cbf2b29539bbd7e727",
+    "sha256": "2db4ee8c0856da7ffc1ec57e3f03281fd588b19e02335f6427ec2a753ae507fa"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F4_s0/metrics.csv",
+    "size": 60815,
+    "sha": "5f76e2b717ed76f0bcac4897a1bd229b85cc270c",
+    "sha256": "6bcd96192ab952a0570443b2fbd4d47b78d639b2bdf5e5a9e5b9d626faa90a20"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/departures/F4_s0/quant_audit.csv",
+    "size": 913,
+    "sha": "ce6f0367d75fc6bd6fc291f7e8021789d1365976",
+    "sha256": "35ee96832f31ed4073dbe95c5f0de6b2995e1c10611544ea5dbbe0ad8b5ebe00"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F1_s0/config.json",
+    "size": 383,
+    "sha": "390d974e87e3f0aaa92e9f2125bf3430b4f2958e",
+    "sha256": "9edfdb4e54885c672e5585e8629a187abd296c457c5a98436fc0aa7178c9a2b9"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F1_s0/done.json",
+    "size": 1450,
+    "sha": "5ce8a83c08d9a286f96738d47d5dc9b01aa90322",
+    "sha256": "8d71a37b648433c223bb16a81c23366335ddeb592aa68b95396bb6032d107f16"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F1_s0/eval_extras.npz",
+    "size": 62622,
+    "sha": "403679f976dfbb4a66a6ed13e9e0203785335a2f",
+    "sha256": "eaae34183659339cb6259bae934b122f97e4037b6dba89800ddfd076f98e0267"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F1_s0/metrics.csv",
+    "size": 86190,
+    "sha": "a76681f9e2c6092dfaecd50820bfa05d9a11c8de",
+    "sha256": "368ff99faf2984421990e687a3cf6abbb67d1c7d4decdd9089ea9d78aba84c36"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F1_s0/quant_audit.csv",
+    "size": 1200,
+    "sha": "7ff2395583cdae9f52d9223d13f8b19e91e76b40",
+    "sha256": "2714a0ef67e87210c86e4d136e62682904ef681cd7e2d4b6828f422498d198e1"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F2_s0/config.json",
+    "size": 383,
+    "sha": "df36b03f3ac17d95b0ac51db3cd890100483ebdf",
+    "sha256": "eea83fa4d947133e826cbadf7c19bd2813d74344c7f0017f248e71b24c1bbc5f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F2_s0/done.json",
+    "size": 1451,
+    "sha": "8778aacec68b1815a15b763d0f3c6a960bb5b118",
+    "sha256": "b7fbe2e54208b828c540c9a7d753b50677f805babad3e20daf883cc78c00be4d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F2_s0/eval_extras.npz",
+    "size": 62567,
+    "sha": "f7d90a8ee207902f2562775a347ec5b4bfe1e8e0",
+    "sha256": "b6f7423bf8ee3df358c3584c5b5beba1cd8efe11407d3e2f4f7a27b883cdf306"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F2_s0/metrics.csv",
+    "size": 85073,
+    "sha": "8eb44e2ca77b03309aacbe8909ec5f70ba4edce6",
+    "sha256": "0e96ebc47fc9b0bc9d0707272d7ddd88db27b1526d80c2b7a454586b58ce22ed"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F2_s0/quant_audit.csv",
+    "size": 1188,
+    "sha": "6ff071e13908b1977ceeca039a3592a566ef0212",
+    "sha256": "4df1cdbed09091e3fc41f509ad8501d1f05c00762431d0140e164b806bb85f68"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F3_s0/config.json",
+    "size": 383,
+    "sha": "1510033f2d4d9a538b9ab2cf1b5673e1e2d90c39",
+    "sha256": "1e885232b86128080c09a1d63ffe556b2eec3ea5d3a62e0b00a66c4edbd642fa"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F3_s0/done.json",
+    "size": 1448,
+    "sha": "1008a2b3484f6f65d5c60ee670b4de8bdd32cac3",
+    "sha256": "78b6db07a3ec7a0110c4219b6b535f813bf62d0993052b3599c4d94975d2e7d8"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F3_s0/eval_extras.npz",
+    "size": 62222,
+    "sha": "5beb06720f0633de645892bd1b21166d9dd57aef",
+    "sha256": "a552ddb579d36db53e253cf1abad613329cc304378f67ada31dc60e488a00148"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F3_s0/metrics.csv",
+    "size": 85051,
+    "sha": "b1d1fe1825130bb8328fefc0082485177449df96",
+    "sha256": "854e2415bac565756a7ab7310c71ad18b3d583e3f8175ac56bbe4b77d9f1bd0a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F3_s0/quant_audit.csv",
+    "size": 1192,
+    "sha": "8da7238e1829a02a18ecd1bf6f646c5f16f11917",
+    "sha256": "9aaf4421922729e16c9528942480a6e717f5338621c43c6049c34ae0949e3f21"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F4_s0/config.json",
+    "size": 383,
+    "sha": "4e1c3b13364a9ee157dd7b0a9809c67c5927a984",
+    "sha256": "3114e6a148590074c3fa4c2965015beb705f9688a00eaaf622e73ae8fda3f7d4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F4_s0/done.json",
+    "size": 1449,
+    "sha": "89e6e1957a9e7b15e7912be9e371f9585a572067",
+    "sha256": "1d1c1448f9c6d233f2fffca9e60bd038b99ae8072189d1d3b1f34bc5ad9fd817"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F4_s0/eval_extras.npz",
+    "size": 62010,
+    "sha": "eac9b6ef0f273da95b4056e42c18e7931a71afbb",
+    "sha256": "895a59be28432ac70dde631ef49775c716412ea72b34527430c3f50709d962cf"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F4_s0/metrics.csv",
+    "size": 85025,
+    "sha": "2665a568a91db5f841dc66829a3c104a37bfcc07",
+    "sha256": "f7d9d5984277f3c2af2350f7095a75ee75442f87bcf1c3f7db68b918c4b11f0f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B01/status/F4_s0/quant_audit.csv",
+    "size": 1187,
+    "sha": "f603ba2cba2cda7fcf6c6df252a23fe12fdba6e5",
+    "sha256": "6ffebe2cb76801c7f5783d50c66c36cbb3aa7faf684b3cee8eb7aa75368c6179"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F1_s0/config.json",
+    "size": 409,
+    "sha": "3ec8da30de43025c1ebf338a95399e9e153dcb22",
+    "sha256": "bb737c1e8b604718045914615b883b3dba434d368bf69edb5d821049bf473a37"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F1_s0/done.json",
+    "size": 1491,
+    "sha": "1b17480a39485e35666e2b25e1c214c63d193359",
+    "sha256": "c407f7b46241c0db9e0162d40e0f87d2e721879c626ae0390a121ee4186bc0fc"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F1_s0/eval_extras.npz",
+    "size": 61392,
+    "sha": "45bf39fde1baef8bfe374c9d51e40d2cca374112",
+    "sha256": "fd4cd4090b682f6840a127592fac9e4b0793573f84ec01017daa7e30ba2a7f87"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F1_s0/metrics.csv",
+    "size": 63139,
+    "sha": "b66f809bf051cc614788a28b7e57f79853edb4f5",
+    "sha256": "1b7b263c57248f5f215175b728a581cafd4434d9459db162f27d6b1e0d92f4bf"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F1_s0/quant_audit.csv",
+    "size": 1027,
+    "sha": "2cc8ec091160d07c875b826fa39c328d10162c1d",
+    "sha256": "65bfa8053756a3b3038ae48b9aaa190540680b21483446def00bf67ff77c891b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F2_s0/config.json",
+    "size": 409,
+    "sha": "1ceb596a24e5ca459016f435693d8f4675214e3b",
+    "sha256": "f5a471687359285eb94963e00e3e4f3b2b0aab357c14f754ddaa74635a085349"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F2_s0/done.json",
+    "size": 1491,
+    "sha": "486f48d954e69871e9280f6f5ae448e9c097340c",
+    "sha256": "20809188e7f542ace1a9d1f92fa90b46af08fcfcd96bf2f63011b4ac91c0aac3"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F2_s0/eval_extras.npz",
+    "size": 61217,
+    "sha": "ecb5590209558b20d551441b2cb20a1c7d7f47f6",
+    "sha256": "ddbac3237f0c8207822cc9989611d397f48bbef68395dc9526b0f64ddd313002"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F2_s0/metrics.csv",
+    "size": 61957,
+    "sha": "010e71ea31b6bd67a8e00723887f5f3cb681b1b4",
+    "sha256": "c3bbf19661261eb632340135fc6c8c0159bedba42f078e6acf7305ecf9c52408"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F2_s0/quant_audit.csv",
+    "size": 1023,
+    "sha": "8ac3edb3e1b933108acc9987e42a58ef23ab1bc7",
+    "sha256": "2c693668a7a359f5c670868622406ce3e55f795a10d8a54bd8d85a8769d74f86"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F3_s0/config.json",
+    "size": 409,
+    "sha": "ce828e1033066ca52082be2ee0b42740f632dd3d",
+    "sha256": "72415fa507e24085c233adfe1062e44fa674e1347c3c584ea103c4e308060591"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F3_s0/done.json",
+    "size": 1489,
+    "sha": "4b7dbbff4aea4b7c9bc0515fa453211fed73720f",
+    "sha256": "2d7f86d17e6733ca8aabf7bbcc2fe105f9f7b447f6e0c5b5de3bd77e27c10635"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F3_s0/eval_extras.npz",
+    "size": 61771,
+    "sha": "4b6f655d39b7b6d61e08f353da202cba94acc5f3",
+    "sha256": "183dbbd8326b773a0401e6e5cd38ea7c05c4bdb2158f2c71ec3ab472e8eef98f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F3_s0/metrics.csv",
+    "size": 62036,
+    "sha": "f9c49581282db9710691813eb03722aee7084708",
+    "sha256": "e04656c0c83580e59c10e2705ac01f268f4ed3cf99912323b10740eba3af4ed3"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F3_s0/quant_audit.csv",
+    "size": 1029,
+    "sha": "c1837bbe568d4b26028a58ba6942f12bad5be4c0",
+    "sha256": "993b0170a6215b24f5aaf627066e24ffd7b3cf8736998515601e684ce5c12e1e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F4_s0/config.json",
+    "size": 409,
+    "sha": "bcfb1b360eaaef427f6a7b3dfca59412175c9249",
+    "sha256": "0b203c0ef3de670c41d28c9e5288a13b603148fd8df48e0ef2b7fa3f49206bb5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F4_s0/done.json",
+    "size": 1491,
+    "sha": "6ba6b3708ec1401e0b44ca070d421f8966e30bd2",
+    "sha256": "e8e52e20b0f062fd93cbd2c0019a0586db38af1d82341512bf8d8f8798624827"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F4_s0/eval_extras.npz",
+    "size": 61757,
+    "sha": "351a490d391bec688971fe05b646cbfb83bc0332",
+    "sha256": "e81c143a22b02de5819afff70ecb92a42c1cd08f32bc9c29c19dad034b26eda5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F4_s0/metrics.csv",
+    "size": 62009,
+    "sha": "9bc881e3b85a8f00607027ff36ff2febd2603b14",
+    "sha256": "2edb9254c4becad02e7027973e52fa7c87f9a9c69f386bb026a743531b8961ae"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/arrivals/F4_s0/quant_audit.csv",
+    "size": 1031,
+    "sha": "1985dabf17a587027d35cc657c674c9636099a25",
+    "sha256": "73edb827caee27fd6bb06371b182a9186da88c2036bfbf8f5454bfe7a90d9c65"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F1_s0/config.json",
+    "size": 413,
+    "sha": "83fe951fdd77f692662703cb7ca441fa4fd17577",
+    "sha256": "624689f06fe8efe03cfc8961cf3fd768b85500b40e9d2e07297de158e6e914e0"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F1_s0/done.json",
+    "size": 1499,
+    "sha": "86d29837730cc25ebd05f2f167e9c6f043cd2dbd",
+    "sha256": "fd6cf8093bca0350daaad1821fe3b4ba7b43d236500a3c11ee4da03155c389f4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F1_s0/eval_extras.npz",
+    "size": 61404,
+    "sha": "5719a02ebe0bd55f3aa9ff1c1bc0775c663f4ce8",
+    "sha256": "fcdd53bef382ac4e13e3f6ef50858d5ba41894f1f6566c96508789dd7bfb04f7"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F1_s0/metrics.csv",
+    "size": 65003,
+    "sha": "55bdd0054aaca4636d8b0a3e0477517f9e7a720f",
+    "sha256": "549d76f48961f82eacd046c5affb726a5cd7c0e12d65fe70225b45f810f509c7"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F1_s0/quant_audit.csv",
+    "size": 1031,
+    "sha": "7fcefd42312d73f4cae008c0245a4ce528efc9ac",
+    "sha256": "8b3e87cd3090c9689d6d72f9908684ef65051b25379ef649a2295aa03a05df8d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F2_s0/config.json",
+    "size": 413,
+    "sha": "bc0f7ba59e286969ff205c84f9b4969bff523eb7",
+    "sha256": "5ab937cef72f4c1d6a461d3b41398bdb428a4c28820e3d9ae5bde70c2fb1d20c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F2_s0/done.json",
+    "size": 1499,
+    "sha": "8fba4ad053b318ddbedfbeddefeadb3000288c4d",
+    "sha256": "4ce421343a22873025abedd21e02363a286c28b1e6edb54a4d4c92a9581cf203"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F2_s0/eval_extras.npz",
+    "size": 61267,
+    "sha": "643a3b12341a303ae710109ed6b68e2fa9b29147",
+    "sha256": "ff9e79b154fbb1a07bd0928359b8284fe3d5317fe4f319411635da36190ccf14"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F2_s0/metrics.csv",
+    "size": 63850,
+    "sha": "7e790aebe485498e64d54e695549bbf1b146b3b3",
+    "sha256": "021f678eeb0725dfe3daa4e895c3d21e3863d1062f7062ab820b1a3bd1ea3ad3"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F2_s0/quant_audit.csv",
+    "size": 1027,
+    "sha": "844ad95411ebb86e7a6d84ab4264135ac296aedc",
+    "sha256": "55c7125f5ee2d4e2be5b37637bea14140d82a7d1c60e4e13e5d891d2a787cb44"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F3_s0/config.json",
+    "size": 413,
+    "sha": "4572551287bb8316eeccf5183da0c86a926d2a9c",
+    "sha256": "0313cd602c1c845b0cf26a243bbf9e850dc37bc7044fe64f19c8a157dfd0f70c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F3_s0/done.json",
+    "size": 1498,
+    "sha": "3f6fa6e0f9d09628d47c5ad0351645f7a9f4eee8",
+    "sha256": "7cf916f9f71ea3ada9282c3ff9f1f4964c27007efcc71462f7198ca554902a36"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F3_s0/eval_extras.npz",
+    "size": 61696,
+    "sha": "ecec6f4a2ab7d4977c1f143753c9592d24395cf3",
+    "sha256": "f21b92f3315a9505f245d8c1ff6428f822a2e2ba3c657603b6cf01d0032eb408"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F3_s0/metrics.csv",
+    "size": 63960,
+    "sha": "9c951e1699d7430ca7fd16e5f2c94f15c78a8c25",
+    "sha256": "1a1419ca34d588ed86aab39fdd699a248d94053b8329c584b2391bae8da64023"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F3_s0/quant_audit.csv",
+    "size": 1029,
+    "sha": "3b436cedf8db455d9f60c9e522365a82c064c2f3",
+    "sha256": "8314dc249384f9d7b0c08923a4a433cd32d45deb82235dead7b49b3d0c0f19b8"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F4_s0/config.json",
+    "size": 413,
+    "sha": "2b7607c21e6493f43c2956c4e6f2f6cb0ba1bd90",
+    "sha256": "25d8b63fe4a64ada95950b947fa06e225d711581673f8c6db40276f31c652bd2"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F4_s0/done.json",
+    "size": 1498,
+    "sha": "43a585cd814ad751d430057cfb51555b585b2994",
+    "sha256": "4b67668f1ec09b2c113520a73f7fde085bc74b6f04d1487f9b79971c3725f499"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F4_s0/eval_extras.npz",
+    "size": 61816,
+    "sha": "484979ac9fb792ebe2d3289f120dff61c5882539",
+    "sha256": "bf1479987b94c132e57006a30ce15b6121a296814cbb2d816af638cfe426c110"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F4_s0/metrics.csv",
+    "size": 63684,
+    "sha": "eb067f3ee84b170fa3646718b6d782977727b6b5",
+    "sha256": "c411b203022969d7604e4b6b6d88448bf4bcae14ae1fe67e88dde3a3f8685b9e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/departures/F4_s0/quant_audit.csv",
+    "size": 1029,
+    "sha": "b6a7828b0e3c5224dd5989ef0a9ee52b52da4cf9",
+    "sha256": "eec02f74a208b0090afdc2806be4d481131fc182e632eab241bb38248fd0fbf3"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F1_s0/config.json",
+    "size": 405,
+    "sha": "d8992b4dda40382ff7148e65bc2de0fbd8ddbf36",
+    "sha256": "81f9b482f0179ec442428ad10e6c5898b04fd91bab75492c836d920d2adcaa5a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F1_s0/done.json",
+    "size": 1486,
+    "sha": "8ce4edbb7ca40e21f8936e6a1d2329d9bfe83bf9",
+    "sha256": "9df537e7b1d44d84644e3c94d85733b4a8ca0d7c3a61ab8c97c3db589951fcb3"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F1_s0/eval_extras.npz",
+    "size": 74746,
+    "sha": "d120102413af586ad6c12967896ee25d5328a7fa",
+    "sha256": "3aaacc12ca6e7863b26c46004094c85641b2cffc0b136a141ecc06d128d8f2e1"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F1_s0/metrics.csv",
+    "size": 88419,
+    "sha": "ed6d2795249514ecd72d3341828bd23b803e0ccb",
+    "sha256": "397730777553aa3721d370451e9730490bb47b1b905fb84e4793164c3da07fed"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F1_s0/quant_audit.csv",
+    "size": 1190,
+    "sha": "132f0a689da892a01872c8d1cea9d34ca88067ad",
+    "sha256": "59368f855816f570993556fb6ad39d928e60d94579880ed135ccc740a1b4b0cb"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F2_s0/config.json",
+    "size": 405,
+    "sha": "059b4451f2abf9e704aae59ef7b0301c5b6ac86a",
+    "sha256": "da66f39afdda4ec5b2af10dbc43012e1ea559844167a8605b32de44bce6902da"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F2_s0/done.json",
+    "size": 1487,
+    "sha": "4bd7ee789e30f8b986b79049893280058a9e6a11",
+    "sha256": "72428d99b4a0a8769f4559f7407509b7b7d86c8a669904f4d46ee193bb7c8ba0"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F2_s0/eval_extras.npz",
+    "size": 73868,
+    "sha": "008149ea9f13294e0279e3a20eb4561953962479",
+    "sha256": "5a6739171b93f8cf32ba6592621bdf120f3f02649cf355fa822838ee6f6a76ed"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F2_s0/metrics.csv",
+    "size": 87582,
+    "sha": "f517eff7fb5b6738c2c11bdc2f24c9714f520249",
+    "sha256": "b889c4bf493bf24067c16585de9d01703d9bee4ee6a0301430782fcec5783a6a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F2_s0/quant_audit.csv",
+    "size": 1188,
+    "sha": "ae44b48f64e397bace29001230987df28f918c3a",
+    "sha256": "83e915e498148e122f7f2d8391c4d2cb3d4381adb7dd0694bf1e40b333e1f9c2"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F3_s0/config.json",
+    "size": 405,
+    "sha": "f892fccecae92066ae75fc9cf8365f76a209dc6e",
+    "sha256": "7bccc1411adbe10a872ebbae915289f210f94caac6b7950bfe9947095fec5b0b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F3_s0/done.json",
+    "size": 1487,
+    "sha": "e800e5a25b3ceb47d89ea8c1a7d4ac15bd08b425",
+    "sha256": "fab24c168874ff6d26202a56b109d6f7426dc9608c92d0f3b85297dd41554414"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F3_s0/eval_extras.npz",
+    "size": 73842,
+    "sha": "b9bf62b544a73454a7c94567264074f1d462daa3",
+    "sha256": "a08f278aa62a66ebe313c692796658ddc43108ac00277d9d90ae07a976bf4669"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F3_s0/metrics.csv",
+    "size": 87642,
+    "sha": "b26bcfd6c3ae9289a64035335e3336023176f88b",
+    "sha256": "775f3ddde37b2567ad79ce0f18d5be0c3500344def93538c9e09bd612ff4236c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F3_s0/quant_audit.csv",
+    "size": 1194,
+    "sha": "10034bed6ba6560a54fe1b5c9dec0e7016141adc",
+    "sha256": "e77e470aaa0d45aa3f215a04d6a13ee7ebe4a806f4c05c6bd0a5d2842ce77115"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F4_s0/config.json",
+    "size": 405,
+    "sha": "c08f16adaecf929a2dc653ced514cf9b9ffeb55d",
+    "sha256": "907cf2b5c2ddf221c6df75f916532e10cff21a0f034f48f34b571b3ca2ddc790"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F4_s0/done.json",
+    "size": 1485,
+    "sha": "cc59091760a0ab5fd384e938afbf0d7a15abbe7d",
+    "sha256": "af51121f902df5cae4759438a814bdc5f9aceb942485aa13c450da18393561e7"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F4_s0/eval_extras.npz",
+    "size": 72590,
+    "sha": "d736f258c28a330c228cc1069d83d677f92b8882",
+    "sha256": "f8977adb98242ea25bbff38de1d91a180b9d8e2b94306a7113108950c2a87f21"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F4_s0/metrics.csv",
+    "size": 87616,
+    "sha": "38672fb97459df3acfa7f1fbaa11e6a8be808139",
+    "sha256": "af01388a2888608480842d2f78f2416f4ea45032e53658c9c877ea7da18a5ab3"
+  },
+  {
+    "path": "results/UM-C3/jobs/B02/status/F4_s0/quant_audit.csv",
+    "size": 1185,
+    "sha": "a8c28b507e5f888f629ac875bf95a3b3b801f0e0",
+    "sha256": "795c48112566886e81e15b3578c14765344428579dcc38b57b9c00f2596d8447"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F1_s0/config.json",
+    "size": 418,
+    "sha": "4e2654bf80fde2bbf1382d727f2474cd0fcd6e51",
+    "sha256": "dbfebf61f2c8a823706f9827e8a2069bf48a8c68cf75ce24415b25e326b3117d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F1_s0/done.json",
+    "size": 1491,
+    "sha": "13cec10d7a1e3ebd4fbd037c7babcff5c36cc12f",
+    "sha256": "b4527d7d791b7a242e0424f6ccde21df561db34e3f6734631847cb34ee67c4e3"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F1_s0/eval_extras.npz",
+    "size": 61791,
+    "sha": "01fceca8c267f99a0099412fd26895c430f67689",
+    "sha256": "de76a9ff9066ec7deb516d6ade2cc390b31b8384c63080c27c5c4e0a2b1cb731"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F1_s0/metrics.csv",
+    "size": 63029,
+    "sha": "e66aaddf8e7a33027992edd1199a5828572ffc00",
+    "sha256": "60a1c5cd696206a1bb11297314d0cc00ec44db51fc7b4167feb812a8bc3e550d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F1_s0/quant_audit.csv",
+    "size": 1025,
+    "sha": "486c8533f824a88f48d9e7e177b50a2626508019",
+    "sha256": "296e014511602dfb7d5095fffcbf0d7b4394c639ce180804fdc7ea34b0888730"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F2_s0/config.json",
+    "size": 418,
+    "sha": "3291d47f7ba4e9493da75f87b4d159917c6226a3",
+    "sha256": "5e01fa4c29b4b3804134f34df499253532747645ea4d7adad1afb5e397fc02fc"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F2_s0/done.json",
+    "size": 1491,
+    "sha": "95d684303cc84a55cc2bc2b2ef497995096319d3",
+    "sha256": "b344fcc13dcecc88400093f379db789bf5bb90597a3870228a63ccb9e591a311"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F2_s0/eval_extras.npz",
+    "size": 61468,
+    "sha": "bf5b8459bc0c1d749e25d04567386d2edb2b0dd1",
+    "sha256": "a8fbc2305228bb5c78572ebc9c11086c2cca3284f5291c1496e56e77490fe1c5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F2_s0/metrics.csv",
+    "size": 61886,
+    "sha": "8f0296004497fa875afbac05af6b26293622cc3d",
+    "sha256": "ec3c3c58dad728a1b129c938bfce863d5bd5513b500932433c7811c777878ad5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F2_s0/quant_audit.csv",
+    "size": 1027,
+    "sha": "cbc45c07061a2faf5708ffb0294edf434ca6d148",
+    "sha256": "ee34c2361caad49e8ef402746652e5212ec971c30a1d3003cffac7aa236bc957"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F3_s0/config.json",
+    "size": 418,
+    "sha": "e79f281bb275b824d7e05391466d8d1ddeb86d3a",
+    "sha256": "5094060b16f6dce87d0bb2d6f30dee5b247b4d5996650b645984bc2b4c9fcb17"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F3_s0/done.json",
+    "size": 1490,
+    "sha": "c83c933fae6107adb9a802b14491a1c37cddef0c",
+    "sha256": "767a33ac4a837da7bde9456ba67848537a97f6a21407a9d76e59fcecef1d4894"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F3_s0/eval_extras.npz",
+    "size": 61800,
+    "sha": "1222b7b6ffd1be4c9f262766e769c633a1946934",
+    "sha256": "8d26fe1365041c2eba9e5fabbeec4a7a2681b560a3d7df0c4b0c80393cd88a30"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F3_s0/metrics.csv",
+    "size": 61830,
+    "sha": "7e695d7ee14aeac7c4116d331bb7599cd758dcbd",
+    "sha256": "e607da9bc67b21413a1516b02bd2666e13abbdfe22423eb2bf47e606bafb3b6b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F3_s0/quant_audit.csv",
+    "size": 1025,
+    "sha": "868721642f890c76a3cad9089f83383df1c5bf66",
+    "sha256": "c0a28f814b93f8e4fb6257b6991dc9d8c4d1793b23f7fa72fad69709e1b47c8e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F4_s0/config.json",
+    "size": 418,
+    "sha": "2fda2efea156a8821b93cb7fbd5f00bcf9f4f398",
+    "sha256": "567a94cad4c4a3120065d8c57c076a80da9d7031279b7ef8ad1dfb3b9270e73c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F4_s0/done.json",
+    "size": 1490,
+    "sha": "9a1921bc1f02939ea536b427c553b0060e61e174",
+    "sha256": "04c3c3ec16b3b3ac836425fbc3fca5ed30b610f80c925fbb6354d6420d155b91"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F4_s0/eval_extras.npz",
+    "size": 62097,
+    "sha": "2e94322895a37fd239eb6d1a7de6a7eefe64b785",
+    "sha256": "4a1e1e04dcf2f40eaa420bccd176ccf8a46243fedd9f25f3322360eccea56b17"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F4_s0/metrics.csv",
+    "size": 61842,
+    "sha": "e247b0c5a05d4320a3f2b83982fc100d614ee25d",
+    "sha256": "2b0913b79163061f9b6855e996e529d8fb231f76398b505d348b987196fe8fe4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/arrivals/F4_s0/quant_audit.csv",
+    "size": 1031,
+    "sha": "e884d83a160f179a51dc12f748e25a79ba8747e2",
+    "sha256": "d6e34321a72469e738de1da52784039fa83facf0b0bcd3f03eeab956d9c1e587"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F1_s0/config.json",
+    "size": 422,
+    "sha": "a5e0e5a7e50d7a7657e7801435c7d1c5266f7335",
+    "sha256": "4b2421a9c56475571e430a9c318bca9ae8fad8a14164bde9f7ee26b596ab3498"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F1_s0/done.json",
+    "size": 1498,
+    "sha": "8a8c351c7c1ce4fdfe0274497bd075f451a6f940",
+    "sha256": "9dfc9dbe1f54055ec7c1b9ed347df4712bb10e5627d898995668c71c2692cd36"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F1_s0/eval_extras.npz",
+    "size": 61707,
+    "sha": "2b1b887653a0432eeec723bc62e4dcbf9c68447a",
+    "sha256": "860679a0337e7d6b9a04aa9c27a59c4d1058cdcb85b0eeca42dddb738ae5fe9e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F1_s0/metrics.csv",
+    "size": 64813,
+    "sha": "bb5c886d8f57cea6cca5e9901ea2071beb371c34",
+    "sha256": "df007ca9dc6b8dfa1b1e3ab322102caccccdf9dc7d702c317d879b0e7139a9a7"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F1_s0/quant_audit.csv",
+    "size": 1021,
+    "sha": "3fabde4cf982c1ce90236436ee3bde06c82118e5",
+    "sha256": "63a2f8b2187b490c36e37c4ab80a2f8fcb0a0831d72c4db85c91a9fc7073eaff"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F2_s0/config.json",
+    "size": 422,
+    "sha": "8982d47b567a05ea21db6d07e8abe17975faae4c",
+    "sha256": "d0bf983a8b44300681faf8ae30b44bf62610b9c07a8b284e30fc245c98cff92d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F2_s0/done.json",
+    "size": 1499,
+    "sha": "f62c92dc2fed686685767d738349c3ebc3a389a2",
+    "sha256": "0ed594b0853711fc4b0f9954ab31125cd691ded137ffeb58bec18b8baeb0caa9"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F2_s0/eval_extras.npz",
+    "size": 61512,
+    "sha": "a751217df36f14152337736165758ee27295b6c5",
+    "sha256": "0cecb6006c9de61496ccb824c2212a435d3fe444bb1f46e01714643724c52fe2"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F2_s0/metrics.csv",
+    "size": 63715,
+    "sha": "28105289d3b4adfdcfc5af899a8f62488632f3dd",
+    "sha256": "04f4dabbb0c58f629c5624c57ecad3c60a41be72e938ade28e7297c16fdcaa35"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F2_s0/quant_audit.csv",
+    "size": 1021,
+    "sha": "967a43197633c84e85cd4960026df2f368ed0aab",
+    "sha256": "81b3d300ad1e881f12d1f262d0d868bc93277bd36065923df934ae39642fca2f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F3_s0/config.json",
+    "size": 422,
+    "sha": "2c04e48bf8093a9de2365e1509ed9c358ff7f86e",
+    "sha256": "16a4bb1f47983e40ce13155d060f27b80f461529339d83ff620c07164b1a0658"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F3_s0/done.json",
+    "size": 1497,
+    "sha": "7704171dc749c289550d5fbaa41175c8da633789",
+    "sha256": "16a4d68d2bc5ada6b5c32873629b94c6b9c03f075afaafd7aec2d8f1ba666011"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F3_s0/eval_extras.npz",
+    "size": 61870,
+    "sha": "3503f9e0625c7b75bebed5b738668ca57857e6d3",
+    "sha256": "6a51fbb0832875cdb259a529f45a97c4faaf88d59882a283c7b7fd0a63520037"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F3_s0/metrics.csv",
+    "size": 63673,
+    "sha": "fda0577c298b04909afede17dcd7b85726e901dc",
+    "sha256": "bbe62012893a8273ec719729b6f469bb4c8eb0318b7233ecc10c888fe646f1bf"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F3_s0/quant_audit.csv",
+    "size": 1033,
+    "sha": "33f8a5f552c52929e7a551a53b34d71ec356bae5",
+    "sha256": "af537f62b7bf341a111afa3e896265acff75fded479849ba1255afe626b44230"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F4_s0/config.json",
+    "size": 422,
+    "sha": "ce6991a7ba094a518d3d4be6bac55e8fd5df97c1",
+    "sha256": "2cab4eb74eaef7e9e804cc1986b49cae02de6bbe28165d6cacbcb758b52781c1"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F4_s0/done.json",
+    "size": 1499,
+    "sha": "9ab819d3eeeb0a1979de46e3d43863ca2fdb7194",
+    "sha256": "4848bd1ec5084c16633b2d2e0ed97e889b4edc04eb936cf791c5a810b29ce09d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F4_s0/eval_extras.npz",
+    "size": 62163,
+    "sha": "87204f5c8b01b9fb4fa270e8e909160875c53d20",
+    "sha256": "89af554afb30b4acf26534152e7d199a380e205f531c16decbe5e3854a96e6ef"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F4_s0/metrics.csv",
+    "size": 63719,
+    "sha": "e50453413751f8921716e91069a97cc3a042543c",
+    "sha256": "da48688663bca306b3ef4ef8588863e3d5818b7538fe55be4bf8bbc4f942d8fc"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/departures/F4_s0/quant_audit.csv",
+    "size": 1029,
+    "sha": "b509e64ce96de7932633b0993d60586c51dc1066",
+    "sha256": "fda2dcbc6269c9957a89e21a33e0b384f87d60a4936511f01084edea2c60beb6"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F1_s0/config.json",
+    "size": 414,
+    "sha": "98a97747717b95cd3c628fd863354ddbdc86cba6",
+    "sha256": "a86dd502b6a659a20802763eab3c3eeb3d4ba0f99158342855c4362059d45edb"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F1_s0/done.json",
+    "size": 1488,
+    "sha": "dc1aac9e34714dd16dea1302b10406ead84a53ab",
+    "sha256": "77ec4092293cb7172b88a0020eeeec52f621f5636f21a30175c3684c1778a4ca"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F1_s0/eval_extras.npz",
+    "size": 79914,
+    "sha": "33498b32aa0ef5bff1037aa1055f6ed13e6997d4",
+    "sha256": "f3d4f3cfc4566eabad81b41e5aaefc78a7e115aea87e5ddb628cb2aff712582a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F1_s0/metrics.csv",
+    "size": 89665,
+    "sha": "26ff5806b2a727cc4bae9d75a581c38d956cb382",
+    "sha256": "ec63933535c72aab1f174bdf56e6915ae7196c9eda1def4c4f85b5cd22b15d9b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F1_s0/quant_audit.csv",
+    "size": 1186,
+    "sha": "da891334a3ef2725ea2bcfba9026cb1f883d1e87",
+    "sha256": "24e9dc556f164490c778a66e0feb00c71d8e90b98951c058052b349c04eb571d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F2_s0/config.json",
+    "size": 414,
+    "sha": "b1c9f7cd64796080bc72885821944cec807fb2c8",
+    "sha256": "cb009033f890059cc8de03e2501798978b6c5922463afed58b39e923140071a1"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F2_s0/done.json",
+    "size": 1487,
+    "sha": "a4b5a518914759656b0a978d5ff5e2e3889b0687",
+    "sha256": "3258c1eac7e9d72bdfdf58d051ab09ec356a6294f8d2972b5138737e5c78a9bf"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F2_s0/eval_extras.npz",
+    "size": 79352,
+    "sha": "518f50ab45d843cb2843c227fc5a4a85d7d1ecea",
+    "sha256": "45d0c1630f4e99a6401f542e1f5ecd017fd14cbf57f06afacd1f92e07d28117a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F2_s0/metrics.csv",
+    "size": 88231,
+    "sha": "6f67fc63438bf8a55cdb6893a7b056450e5826b7",
+    "sha256": "441a22fc7ad31fdb32d2a07abaa180a21c25323848cd6c8563080bc7382d84b8"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F2_s0/quant_audit.csv",
+    "size": 1188,
+    "sha": "097b1e8139881868915a512b54d43c8e23f65a28",
+    "sha256": "5edeb81fcec08f643bc0dd9f4605d29717ad7d610f7060b0dd13d8cc52921cd3"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F3_s0/config.json",
+    "size": 414,
+    "sha": "2dd52e3d29388de2433cb7e5868f2a0e67e51c30",
+    "sha256": "b28b5b5d233cbeab71f387796d36f781af45a002cb4343877e6f85fb26961adf"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F3_s0/done.json",
+    "size": 1487,
+    "sha": "9c7f5699eb04227be8f5ecf31e23cdb4cce086af",
+    "sha256": "a4055728bb5a714af3e99ab76eafe85f24b42128fa7f57bd2fdd055a9f4d8f2f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F3_s0/eval_extras.npz",
+    "size": 78764,
+    "sha": "f504048ce0099dcf663bf8552a925a2a8063d0d2",
+    "sha256": "62ff5aa5b8eaefaebb82c7c93556c8ab5f2712e857d1df6de2eb2a681ed44458"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F3_s0/metrics.csv",
+    "size": 88491,
+    "sha": "53857bd728e0574771473daec3792598e91515ea",
+    "sha256": "dba9d54e969c173265aa744900dd2aecc2bb95004a4075c4b78ac3dc9adec607"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F3_s0/quant_audit.csv",
+    "size": 1181,
+    "sha": "baf1e6cda5010ebd9f93a69dbe9b145ac7d746ee",
+    "sha256": "f5acfdf314e38adf9e4561895339dc1194120115d05c34aec6c8d014718e45a9"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F4_s0/config.json",
+    "size": 414,
+    "sha": "1ef1227043de3a99db2855fb95bfa4af1fa05666",
+    "sha256": "87fd2deead2794b62b463d0924398a1787522a5d63dc4cf74cfbc33627bcdc32"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F4_s0/done.json",
+    "size": 1485,
+    "sha": "8846b3c8a202ee850cb8c92a4adc34f0066d6655",
+    "sha256": "3d7b5b7de7564b148e6a27755d7ffbc49026223ef136fcabd5947c951b43133f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F4_s0/eval_extras.npz",
+    "size": 78192,
+    "sha": "ab2c6b5c23df72a5cf28000656f93791f140170d",
+    "sha256": "98e5d6cd532c954663c3b77c2b754fb6c90b0fa1a972669829638e0a05307e6e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F4_s0/metrics.csv",
+    "size": 88619,
+    "sha": "9f453eeed70a308b487142ab70d3dbd8fecbf910",
+    "sha256": "bb00627b9edfa1b2a14128149c7d50ef5f0906c9e32345bb929dacbac0d104de"
+  },
+  {
+    "path": "results/UM-C3/jobs/B03/status/F4_s0/quant_audit.csv",
+    "size": 1192,
+    "sha": "b52c3b647871f2d4ddd89a025ab1d3d0263e0fce",
+    "sha256": "d3c6dcf56a358150c20d87c70a5e398a538e4458d23cc4729812231bc27e1bc3"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F1_s0/config.json",
+    "size": 421,
+    "sha": "d6614e23cdb3e56f1b1f431682853de35825ee42",
+    "sha256": "12846c23f5a105a0702db7de806612e746ed5e7be7c50e690dccd1f38600f0d2"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F1_s0/done.json",
+    "size": 1490,
+    "sha": "01c18b601069354eda39a864db1d6d17b531a3a3",
+    "sha256": "564dcb4e0d1d291949861505df8a6064c836405bd1091bfb4f2f9fc55350999c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F1_s0/eval_extras.npz",
+    "size": 61727,
+    "sha": "4ae1fbc7a6cd2e512da55e0167b6fd163fe7e1bf",
+    "sha256": "09a4d36abbc6642f9c09ea56580dcc1d5d5b10c28162a3577c551abb7512bd9b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F1_s0/metrics.csv",
+    "size": 63035,
+    "sha": "297b7b97ff8b45107c73a047e01051b0cebe1e3e",
+    "sha256": "d32bb89f86ca7563eed9cc827aeae489c4c8b2c8a8f372a51c64925bd9a2060f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F1_s0/quant_audit.csv",
+    "size": 1019,
+    "sha": "e6f0416dd0643efaaaaded81f99023df41573497",
+    "sha256": "a06100de5a0b3642602b9c5e668d0ab2f4316de5a85b43056e6ef498505eec86"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F2_s0/config.json",
+    "size": 421,
+    "sha": "4e5d4a2d94b80545282ec1606eb722457898b1a0",
+    "sha256": "6e914f72f9102f43f4dd256128a83a8afc731c5ad2c7d0e44a82d2f5c802a916"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F2_s0/done.json",
+    "size": 1491,
+    "sha": "8d5cfb91d0a5fa2b05e46488cb549f53f6e27986",
+    "sha256": "9068b503f6b06cfe3a8e819ba50d89df8e116a52ff5e3b4828c2845869c240fa"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F2_s0/eval_extras.npz",
+    "size": 61280,
+    "sha": "81c92c00fc3d608fcd27ee1bb6072770a58a2d45",
+    "sha256": "1432c3ed87468b28f25e352527b94ef38a9bfec7bee6b249daf91a5c63b09b8c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F2_s0/metrics.csv",
+    "size": 61803,
+    "sha": "39508acdc67fd24e2f1c61fb034c0665df5f5109",
+    "sha256": "78ef34e2652cf49d2da6ef25a094822fcfe1ed2c61b28435dfb5b61f3a059700"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F2_s0/quant_audit.csv",
+    "size": 1023,
+    "sha": "a26a530e1f637de8041f498267fe4ffc063cfddd",
+    "sha256": "532538a2b9c4e0631313077bb95db48a1544fe5d91fbe8f170f1e5667ea10cba"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F3_s0/config.json",
+    "size": 421,
+    "sha": "9d66550d4d55e9511fd39a34a316a2cde1c6e1c3",
+    "sha256": "fb58e82bdc17b4696af275885a1b48e8d019e59774be6de59324869630f7a296"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F3_s0/done.json",
+    "size": 1489,
+    "sha": "4524536f3b5aab40006dda68095c685514eb6c31",
+    "sha256": "e1418871a27014aaff2c2640e6c7d83b7fc9bfd4087c605d272b1cfc0d49e2bf"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F3_s0/eval_extras.npz",
+    "size": 61725,
+    "sha": "3514249f1fa47a97a27407a2045d195da90188f3",
+    "sha256": "5390b09eebac304addf312fbe833f76d99de30782f40dfd681027b05bf5d4177"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F3_s0/metrics.csv",
+    "size": 61892,
+    "sha": "0b4e6435555ef8d22921548c6613591fb2a006a6",
+    "sha256": "19a86a4de4de5265aba78a6761e0c4f4b8c25fe9f765c46152a44146d83f6492"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F3_s0/quant_audit.csv",
+    "size": 1031,
+    "sha": "0ccafbecb5c75146f2b104ed2f929ab31bcc6cf9",
+    "sha256": "b20c4c3da7090c8aa25d71628de3f155a0286539adab593f8ec8dc894e6f3eb5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F4_s0/config.json",
+    "size": 421,
+    "sha": "79d8ae4f944f018b6958363462c7907fb9a6d4d4",
+    "sha256": "cab740b56a7a9f305147438504a429dfeac7c4c00880a3df99291ec28dd9850e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F4_s0/done.json",
+    "size": 1491,
+    "sha": "4a22f4f9d1521bce2496ac77704d85b75ccba042",
+    "sha256": "8b5e98fb683ae67b0193a233f20555818d54b033be14ba5eb2f413c86c5385e0"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F4_s0/eval_extras.npz",
+    "size": 61677,
+    "sha": "54b9923ceae1316f01af29e43cc72458251d4b15",
+    "sha256": "163c73871816942b463d97fe917ba4bd1c9a6ad867df28e10cee69cce6517d31"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F4_s0/metrics.csv",
+    "size": 61844,
+    "sha": "f2e7d10e0ac9237827a2188b4f6e42a09cede804",
+    "sha256": "a4c09a024c8f8905f7fe8800ce4701445425f33c0991abb0cf2917c3e76f170e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/arrivals/F4_s0/quant_audit.csv",
+    "size": 1023,
+    "sha": "8b3971eb48fd60cf8df9f29fd027385248e9f5e3",
+    "sha256": "de1332429e78ddcae47753b7d5e075e21c7d65e8e60f72df94db0e23e9e3c80e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F1_s0/config.json",
+    "size": 425,
+    "sha": "c47d431568353a4150d7951e133dabede2895dcf",
+    "sha256": "57469966198f914285b8b3570cc3f5468617257bc8153e386f44a2da2e48d06e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F1_s0/done.json",
+    "size": 1498,
+    "sha": "fead59e12437156948bce63eef01eb93b86e1201",
+    "sha256": "76891579b721c34faac61dce894dbd3c170809280b8686d710ed7f73841aa51a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F1_s0/eval_extras.npz",
+    "size": 61765,
+    "sha": "b959f67e5f723ed0b58be94ce7c00de10eb3713e",
+    "sha256": "f0a4df8e517738977cb7c8a1153b84c84ae97c6eb9809453d5b2df7477a01007"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F1_s0/metrics.csv",
+    "size": 64961,
+    "sha": "d5a6f9f4e71f2bb09ae4e14e2c219fa5ea37c9c1",
+    "sha256": "850edb49780789c1bebe021077c08cba03c988c7bc9d9ea3948659be4913ed7e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F1_s0/quant_audit.csv",
+    "size": 1031,
+    "sha": "d5401326c30a363479c72abae0c33dafad7aed31",
+    "sha256": "fd9ff1ffcc90c2cf1699120499ac7e872cdd222265b2fbfd276adb5e5dcaa63a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F2_s0/config.json",
+    "size": 425,
+    "sha": "a41e1059cce313238cd730aa5e91d1d5ad57371d",
+    "sha256": "0a7c22543e1b7b659cf933866c1bf7aa9954897706f58490787dd4b13a72171a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F2_s0/done.json",
+    "size": 1498,
+    "sha": "ffafc295b2e0fae73c01c0e8a5f79199b81fa7c8",
+    "sha256": "e57ced9b21208cddfdf8cb96bff51b3f773639baf07031e3a3869c642daca195"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F2_s0/eval_extras.npz",
+    "size": 61370,
+    "sha": "4d5a3a01dc44a4bfc8c9dfe10bfca0633a8becbc",
+    "sha256": "229c66afbf348a17f77f17d07916d1642d1dcafcbc0c5036fcb51d4ababa1827"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F2_s0/metrics.csv",
+    "size": 63722,
+    "sha": "e6327d3f977b19bbe8464f380a9ca8a1e8c1ad41",
+    "sha256": "7b566b4f216ab6150ef983e1cb0736009e619e994b9ec0d64eef7904f989dcdb"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F2_s0/quant_audit.csv",
+    "size": 1027,
+    "sha": "bd3464fe9433835810cf712d4f3a1ad4573e51e9",
+    "sha256": "f78603ffb9fbb77c04d578316685bc37cbdba610bd5226a599ca30bc151459d8"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F3_s0/config.json",
+    "size": 425,
+    "sha": "a62198c982a5fdc9eca2e69c7128685d49fdf723",
+    "sha256": "a1b5d64eb61fb9a75be5e0436ceef14ea023de6458c17d2337fdf6434e5dfd49"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F3_s0/done.json",
+    "size": 1498,
+    "sha": "5804bd4b633341d34ebcd5dfb8ca7903e6211ad8",
+    "sha256": "97d8a522fd674974eaf360c13dd18a1c8d4c3dd11c1ffc9fb69ce18d94ce47a4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F3_s0/eval_extras.npz",
+    "size": 61649,
+    "sha": "aabf5072f6fa49a0a7ade4d65060e1fa44a54d6e",
+    "sha256": "b08e5f8f0df5e34405f83883926c2c2a52dd29ab20401ce80440840aabf718a1"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F3_s0/metrics.csv",
+    "size": 63788,
+    "sha": "408ce814f83a2555857825e361274de8e734a8d5",
+    "sha256": "1b64bd00be5ef1029d7c661f92ee62d9a6661fdbf7d2588aa97700f0ad991c97"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F3_s0/quant_audit.csv",
+    "size": 1031,
+    "sha": "c9326a1c97c90c99d8bd93d1a8d1977271e63ccd",
+    "sha256": "f73e5cdd41826104d27d994527839244b52a582d2ae41e2cfb7cadd2429fb552"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F4_s0/config.json",
+    "size": 425,
+    "sha": "58ea3821acfb7f56ede878e0978fa2e21d0faf84",
+    "sha256": "bc5231d29f7c6234ad3a33cf52be7f1c2bf5ee80732e8bb70727cd7e92bbcb67"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F4_s0/done.json",
+    "size": 1499,
+    "sha": "ab6d55251d1b231cf497212e8d73a9f423abc963",
+    "sha256": "a6a3d918479e77112a719574fa264761f5aba3ce7135579bc8b7d167442ad768"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F4_s0/eval_extras.npz",
+    "size": 61866,
+    "sha": "a4f6727532a474f7fa0aecb9f37002579d69bbd5",
+    "sha256": "83fa8fbee37d71badc3d8d5ca232cef085e56f78a2d686aafef08b380c87c20d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F4_s0/metrics.csv",
+    "size": 63627,
+    "sha": "0385cb11d6802714afc7c2f05cfc685e1c26bbf4",
+    "sha256": "c6b7d159c24e8e6b1d0c5a3f1816d0c999ef1d6cbacfd73edbc81a52fe34af20"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/departures/F4_s0/quant_audit.csv",
+    "size": 1031,
+    "sha": "606e5cb4137ff1a23bb85c7aae54f4db2a621fa4",
+    "sha256": "fedebe56c9ab264ca4f20580109bc7f5164e1ebff78f3e60605d20411e47a312"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F1_s0/config.json",
+    "size": 417,
+    "sha": "3a9ee9472fbf09d8d839c0c058542d254c350ecb",
+    "sha256": "9f99e0341d05f92f7ae620360815a20d23db93553058ee13194f8f0fc2797654"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F1_s0/done.json",
+    "size": 1487,
+    "sha": "88b6a0d22775af7a3bbeb0689fe79c7f6a45fd30",
+    "sha256": "94d5ce91b04e7fc08a8e06a0d934960fa301a6ff0f163e8b21e8080003821b37"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F1_s0/eval_extras.npz",
+    "size": 80073,
+    "sha": "0d266b226364cbfac5b5836c8d54d2d14869b102",
+    "sha256": "b9126d3915b80ddb5e31b81eebb7efdbbbb3b0b050653337354aff15bd0d62b5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F1_s0/metrics.csv",
+    "size": 89557,
+    "sha": "c8d3e09885f43b8b6341b7829f253d85a42aa8d7",
+    "sha256": "917fd77d54b2091f0e61b5e81bb9352ee9037ed39d7fd5b7f3b6696a9a9f5915"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F1_s0/quant_audit.csv",
+    "size": 1190,
+    "sha": "3528f360823fdd5dd3cdd2849b60a7d5128d76db",
+    "sha256": "12edd49ece13ddda768278f7333a1f4b856c6b27fb16ee88ac7caa6e7bfe8217"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F2_s0/config.json",
+    "size": 417,
+    "sha": "f264dddb7de7e4ea7f024ae8178a8715071b1235",
+    "sha256": "0b0b0b4e19ab529ce2d25f2e078e3ccf1be4c825fbf4ad3b9379ca006933544c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F2_s0/done.json",
+    "size": 1485,
+    "sha": "3094de827c43cb655e88fa08a90103101da34000",
+    "sha256": "a848b016549090a86e44470ddfd8b308074ba01a0eb31654b2f2da3cdea16861"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F2_s0/eval_extras.npz",
+    "size": 79829,
+    "sha": "80c7ea0de5b19f66fa1a6940c42286da97a7538e",
+    "sha256": "fdc772a0bd70dd0851cf9e419e2baa80fcc922b18a6ecead74fb0152c1b256f0"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F2_s0/metrics.csv",
+    "size": 88408,
+    "sha": "6b8ed74b699c60916fc1823e5b3e9754b844d7f3",
+    "sha256": "b3616930a5c8758f3bdc848a78cde1f31a12ab84436faa691a52ac248ee36bfb"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F2_s0/quant_audit.csv",
+    "size": 1185,
+    "sha": "af359c1d5365e2b6cc033c17a11898d44b75cb6c",
+    "sha256": "dde52a02cff34bd5aa6111c0f7074c8c438c6e6d38bd637b16ec5e8782af22f1"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F3_s0/config.json",
+    "size": 417,
+    "sha": "afc11e355e72bc71f452a1a1b782fed7a55f2125",
+    "sha256": "14bb7644fe926f0d28cc010a25ccb26ee0605f0fd4c0ceb4914f44a555bb8a10"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F3_s0/done.json",
+    "size": 1485,
+    "sha": "230a5ee70742008d145cab5889d7f1748246abf9",
+    "sha256": "5e74b558ae199ec7d47d0ff31ec1e0567d1eb034ac4a4d205e9b4a1b56ddd743"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F3_s0/eval_extras.npz",
+    "size": 79623,
+    "sha": "921375c2730af7a0f79f4e51a44fc362b0cfd579",
+    "sha256": "e06cbbd1ae5a664fc6c761815c50fe18783c9e90c7f9f278b2c828e5c84e0ddf"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F3_s0/metrics.csv",
+    "size": 88697,
+    "sha": "575d8123f47cc69917f7fb54478042a73eded1c0",
+    "sha256": "57b93376b1db2e69af1f4ae553337c4b113f17726aafcc974d9ac1fd11bfd01f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F3_s0/quant_audit.csv",
+    "size": 1188,
+    "sha": "5c070b90a6b02ab499bc9a67a8549bf131cd9782",
+    "sha256": "4c9c02798a05ed4e89bd8cd56bb7c7a3ba9c39be6c9e7dca4460cc1ca381b512"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F4_s0/config.json",
+    "size": 417,
+    "sha": "363a5018895c2982a6b8dfe52d6fe6937f91a5e7",
+    "sha256": "0ddcb0975688718fb21e6c1ca89b22583a693781244aa9e53850492687ccc0c2"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F4_s0/done.json",
+    "size": 1486,
+    "sha": "abb3961027ba0b64fca6c68bd029b6766c5502e0",
+    "sha256": "f86ddfafad2415e8db32aa96cfb94d18d8632c93e6e9c27dc5b973096cf56b32"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F4_s0/eval_extras.npz",
+    "size": 78834,
+    "sha": "4fb7ddd58add4ca52897286f920ff5c0506731ad",
+    "sha256": "27c8624392d881a9110ee136939478be8622221f20cac4969dc2cc1ac0067c14"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F4_s0/metrics.csv",
+    "size": 88637,
+    "sha": "e4c7f1602ed89f88eebbac2f614ce22ca94bf834",
+    "sha256": "8cae25177636ce3437aad3abcef3ec3724c230986d9af21a382c7b9cd6f2ff2c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B04/status/F4_s0/quant_audit.csv",
+    "size": 1183,
+    "sha": "c467a11aad9c25f000a67c3714d941979fcb1ecb",
+    "sha256": "4ef9110870675e2d6349799c535e72bbd340c17eb651d0eda1a483f7f0bf3157"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F1_s0/config.json",
+    "size": 402,
+    "sha": "57cc6d47150d39c8372b8df9ef67d80cabf486a3",
+    "sha256": "5241938b67063b8e0309d41e2f7ae87db982081a462a7c9428ba331b11715c19"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F1_s0/done.json",
+    "size": 1532,
+    "sha": "77a1de7978bee8a7897f8d9221323406dff55461",
+    "sha256": "f2e60c69d6fc86d24a870173f5938266ba73e8ebf852dee8748c1943e61a995d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F1_s0/eval_extras.npz",
+    "size": 84785,
+    "sha": "408bdea87e9a5a04b37156517f350172f1c59ad9",
+    "sha256": "c30e8cef849a94770871aab9d9a1e279016b1f75787413740ced8cb422a520d3"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F1_s0/metrics.csv",
+    "size": 63322,
+    "sha": "fcd74e0ef70d42fb3d3dd5765c0ef2f9e2ff5a0f",
+    "sha256": "db65b47ae52ac2f09bd47c7e611d43aa7efb75fb8b04c4683e8e5df1a7cb4cf7"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F1_s0/quant_audit.csv",
+    "size": 1752,
+    "sha": "3e28c4388e741c3d551df07cdb3e77aea785f7fc",
+    "sha256": "c708a700e4788e60e45f3688582c8ef379b74414fa3f9c721e73b3183a0834dc"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F2_s0/config.json",
+    "size": 402,
+    "sha": "3cdee0c5fa28f5f0c64a25f306aed010d72b5035",
+    "sha256": "85210440b0737c106f04102b38f52caff756820815f7fc6046ace92ce48f67a1"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F2_s0/done.json",
+    "size": 1531,
+    "sha": "a5f19f71494538766c138b1ad60ac37a5e08a5e9",
+    "sha256": "bbab495e717fe20d9e0e7d35582ba9c72ae119d5373a9babd2fb3e04246dc32b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F2_s0/eval_extras.npz",
+    "size": 84536,
+    "sha": "76c0dba4719b83a88c2a8c8593fd3f02cfdb3e12",
+    "sha256": "353653f684278e21b0ab221a69f80c54637e03cc2887637558d3b252016c6035"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F2_s0/metrics.csv",
+    "size": 61989,
+    "sha": "221417a53233bdd26adf8cb4c58e38e4d480a291",
+    "sha256": "13bd7ec41996d0265ca501bc4b22377b07e1b0b90b606f5fb2aeadbfa43f188a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F2_s0/quant_audit.csv",
+    "size": 1773,
+    "sha": "3a8c28de81cd13f5bb4d6b81894dc067cbd8d8ef",
+    "sha256": "5350ff4e89da2458e66fbfd6f3b9b566f2af69f80d47cca7921d5be78d4b2407"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F3_s0/config.json",
+    "size": 402,
+    "sha": "2279ecf629b31420456fbd5138d2c2c38344dc57",
+    "sha256": "ae441eff0f140fd67b7d1d771f73b8a828b85feff36810ba04aa9e78da4b7d38"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F3_s0/done.json",
+    "size": 1530,
+    "sha": "4ea3f701c8b9fc60477a8f4ff2722b53f622eed9",
+    "sha256": "a78077845fa4bb9d0f90649e6afc6aee56dc090a4d73ed3dc1ec97e81cca7952"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F3_s0/eval_extras.npz",
+    "size": 84779,
+    "sha": "c3aea281665877184fe1ef02e980bca29f622e17",
+    "sha256": "01ab835702d6ce8ce0cc414f47a0e30f3fa41f70a6c60261f32bfbf9b88f610e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F3_s0/metrics.csv",
+    "size": 62076,
+    "sha": "4d24afdb575423cab65269d24492222aa83890ef",
+    "sha256": "e8fce412efb47e4a2ad040a9f39c452c3a407f598198b1c6d6834451d092ddcd"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F3_s0/quant_audit.csv",
+    "size": 1597,
+    "sha": "407cf16ce1e0c5ed60d5ebc8a4d80aa341b8106f",
+    "sha256": "485da5da93debe8121a156fadecc9c809ecff58d4edca1e80248935c9bac732c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F4_s0/config.json",
+    "size": 402,
+    "sha": "4b0bcd8ffd53529f5692dbbe2ce09581f0e132cf",
+    "sha256": "0993a4da04ae5e7d77c13236ecd4b2e458be7666655d6ad8910effaeccb1c8b7"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F4_s0/done.json",
+    "size": 1532,
+    "sha": "ada5973142303a8dd9de2ed51ba675cb92c00fb0",
+    "sha256": "cdd76f5947a0a753cbf1dab1027876cf6a1874abfda44f598c2af60373f22a09"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F4_s0/eval_extras.npz",
+    "size": 85057,
+    "sha": "9e7d31ed016c44c63fe964f35fa936d0484197e6",
+    "sha256": "3fae667c61ff9f4df5b5cd0059d2866735cc0a71641a7c2ae7066cfa23f86735"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F4_s0/metrics.csv",
+    "size": 62050,
+    "sha": "5e401f03accbf89a80cd83dee092baafd0d16360",
+    "sha256": "51db4e281ecaa046fd46e3fa4c3355406f602ca59f509c1e111f69f5133fd9c8"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/arrivals/F4_s0/quant_audit.csv",
+    "size": 1754,
+    "sha": "2278dc5c1018b261884e0c70eaf1584e6389fc0f",
+    "sha256": "62c44ff8bc17b014cc95f24645183ba6c54d96df3ea977cf5849813bccc0318b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F1_s0/config.json",
+    "size": 406,
+    "sha": "8e99d20c4225ba6d668b9de7fa0801b314999859",
+    "sha256": "2a0d4fbd3b5e7c9358ecc24407c6f9439a122cfeb84a4165fba00625455eef94"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F1_s0/done.json",
+    "size": 1542,
+    "sha": "250099f2d7e1c5075176f382aa82187023d92c7b",
+    "sha256": "c34c20e14caf824c31878ede47670a137d1effac2ec71e1ba6163c076f5a9cdb"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F1_s0/eval_extras.npz",
+    "size": 84776,
+    "sha": "7b2413a63fc07267c8c766fa1349dbb3d026ecdc",
+    "sha256": "44faf6a734fd228031f9132dbdefc7dd4bc1bf484729cd316a8bd46321e155d2"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F1_s0/metrics.csv",
+    "size": 65119,
+    "sha": "e774ae018b2783af6727450b66a90f49336e54e4",
+    "sha256": "edfa086898972ee0a8e9a5b8ee79ac019a490935fc421e1fdc7cb9f5b969d33d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F1_s0/quant_audit.csv",
+    "size": 1688,
+    "sha": "df515ed73d4766d72a42911fac054b42ecc2a123",
+    "sha256": "f03d45903751a8fcddda142e366c22bb1f4f079571f6b9f5b16f4b48bd8048e0"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F2_s0/config.json",
+    "size": 406,
+    "sha": "c310cdc38c74dae996e21610281d9a13183c1109",
+    "sha256": "0c63eafca92635e5cd1e288a8585cd674f4b1efd3a3a1254447a3af01419f3a1"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F2_s0/done.json",
+    "size": 1541,
+    "sha": "57ec6bcf90b3c43c64f26b559d59fa7500595182",
+    "sha256": "8ce50084ee945180c65b01cbd8b312cedad8b63e655239b80d910af4b768a42c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F2_s0/eval_extras.npz",
+    "size": 84515,
+    "sha": "825f2794a1ce2b7ec61a8cda49b5712e00b08fc2",
+    "sha256": "a54b7fe8b93369db0315c3bffdd6f679d1c3c07da2dca430e87c153d4a38dc3f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F2_s0/metrics.csv",
+    "size": 63920,
+    "sha": "2ceb359999992ebc65b065f423935b103c7141cc",
+    "sha256": "c46b5f73699b2715e61a741a80e96c2688a5f38bec5be14be75b81269ccd744e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F2_s0/quant_audit.csv",
+    "size": 1777,
+    "sha": "a4c87209fbb0edf6a8f8daa5188d45cbd9179ad1",
+    "sha256": "a90b2c3ef916a013bfd9ebbdde938b710132361a52cd731b1dcc316b413d0751"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F3_s0/config.json",
+    "size": 406,
+    "sha": "129a47858c4391670b5f153cc7de569a93fe6231",
+    "sha256": "9ad9c4f80001f0acc0e6aa6e4c349e7a8a0575c170807fb7b156d25d58ac4d77"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F3_s0/done.json",
+    "size": 1541,
+    "sha": "ac87ecbcc7f9bece578f2deb8cba97346b12be0b",
+    "sha256": "a6e06e88f0cfe7a8b6753e835a72fbaf381ada154d39a46749f1feeb75a6b259"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F3_s0/eval_extras.npz",
+    "size": 84774,
+    "sha": "06cf53ec55f8f9da9bdbc26cb44b29a1f7c14db7",
+    "sha256": "12ca7538a0110c6743a5c2c3688e48ee5a28570c0210fa323763f63b5e3abe46"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F3_s0/metrics.csv",
+    "size": 63949,
+    "sha": "0939dd400fe00e981b7642bf1370a8b6b1e6dd04",
+    "sha256": "398a7eb40be569d14d0d13e8a91f6a03ea6dc1840a6112368550ff6b115753af"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F3_s0/quant_audit.csv",
+    "size": 1750,
+    "sha": "af24e161f1f9a91eda8bd4a02636d0bade83b9e6",
+    "sha256": "6b565e0ca3c52106759641c36bd82ef8458da88bbd42845c2aa228f361900199"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F4_s0/config.json",
+    "size": 406,
+    "sha": "8f790373e6df14f6d8189c8b6c84f28e4948ee34",
+    "sha256": "6a013ed491834c8a9b5a0e653da7b3bbb926d86d095800bd3d6613657d043bb6"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F4_s0/done.json",
+    "size": 1539,
+    "sha": "18dd0b7c6c17b90836e3764c01bc26e8c8fc322e",
+    "sha256": "9f68549f3fddd8b503d9c5f28bc923d191fe6f48bf3ebb4307d96eefa2f0d35c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F4_s0/eval_extras.npz",
+    "size": 85112,
+    "sha": "d2d3a0a1edcc2730b2bc6f6c0f3fe681238a3a00",
+    "sha256": "b8711cd8a6df43e1ca1405e58f3a9a8e8dd326132a656e0331b829555905a11b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F4_s0/metrics.csv",
+    "size": 63817,
+    "sha": "93568ab1e804fd9a34faf2f68ee680731c57cc13",
+    "sha256": "f1b6127ada5d1fe18cd0a6aa1bc777167377e6ae12b7531dec660f5aa5813aa8"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/departures/F4_s0/quant_audit.csv",
+    "size": 1771,
+    "sha": "9c8db3890b308ee3610224dd1878c62b8f82d2bd",
+    "sha256": "d6412cde2b29bbb9e7bfc3e8c7defe48de51bd30912e7a5196483fad16b31f99"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F1_s0/config.json",
+    "size": 398,
+    "sha": "0977963f04bf1d3a57f3346ba2a4efd46c27220a",
+    "sha256": "63c33d0ba73e77eaf3bfddd515ba673a6289b3689f82e9328914822eab31f747"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F1_s0/done.json",
+    "size": 1473,
+    "sha": "2dbef7c27b9152acd7915f3f246b0b706ace3681",
+    "sha256": "4956dffc5bd4ba027f0bf676640a2c7c857afbf29ccc44fbb45a696582c650a4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F1_s0/eval_extras.npz",
+    "size": 83864,
+    "sha": "82e759d41dd3e848dbeea756565ad7b9e99ea719",
+    "sha256": "3eb9b752927ddfe150b378df1b39d2ec18d8d700a33601c1311ed38d984cac9a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F1_s0/metrics.csv",
+    "size": 89324,
+    "sha": "5470861320c059a002e0213ea49ce8ef329ca690",
+    "sha256": "167960241a7d0f5ee0397e31f7b2022ac2f6f0a389450eba500ef0e71b7c7926"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F1_s0/quant_audit.csv",
+    "size": 1219,
+    "sha": "ff1429e5ba89f384f0ba622774947d7b6e7acbc4",
+    "sha256": "7af6ef4655da7a5fe527ea7ae420ccba814adb49c473da4f39bbd11b83203be0"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F2_s0/config.json",
+    "size": 398,
+    "sha": "f35131100cd27f98969e73e3ea25468dece7e887",
+    "sha256": "3de809c54b7e7468c13bcfa44c1212a6d51f40ac6448874e6b1c2b9b9711e65d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F2_s0/done.json",
+    "size": 1470,
+    "sha": "8c074f694b9873add0cd5c9364641c16d5df209c",
+    "sha256": "d3c7d06035fa69c7e2832b7c43e49915b282e1d5e7b4c04ac73edf7021cececb"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F2_s0/eval_extras.npz",
+    "size": 83719,
+    "sha": "a553b5cc877066d12245f2a2de097ee5638117d5",
+    "sha256": "471c31bb76423737285e56428b960b6bcb9bd785033d34b86a7d2e0f521b03e8"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F2_s0/metrics.csv",
+    "size": 88297,
+    "sha": "54dcfaa6794b4663de3643aefd3e855158e73045",
+    "sha256": "1395a560701869d1e233e95d82889f57fcb0a3bb81f8220a5055c041fa238e6f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F2_s0/quant_audit.csv",
+    "size": 1212,
+    "sha": "58725404cb5b0475cbe85b53d03d41cafedb2450",
+    "sha256": "dcafa25a320e23e741d7c7704a0f49690de2a7a3e56e7376dafdcf91cc360796"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F3_s0/config.json",
+    "size": 398,
+    "sha": "1d6e8819e7217930caa0a9dde700f3b9b617d594",
+    "sha256": "cd33220bf8462bae5755191d22af522c5367d8523ddbdf98050efd33d4fa729c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F3_s0/done.json",
+    "size": 1470,
+    "sha": "86dd55641fc4271d1a75c4a0b0c031e933a1ac61",
+    "sha256": "77bac380146175a919245a88382d030d9d6650066f8831a4a420d4a7df0f23cf"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F3_s0/eval_extras.npz",
+    "size": 83409,
+    "sha": "a33664bb4ed7f0ef37a1016f6a53a28abd37664c",
+    "sha256": "45c18ff2f5f167f73c58c83aee39de3c0302fef37abe6060104c6614253a05aa"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F3_s0/metrics.csv",
+    "size": 87946,
+    "sha": "2208b01a2b7867d438c49c0302f0eb61358dd25d",
+    "sha256": "73b59499beb5aed5974086bc2b95879ab3019de8de2ce4d906eb1c29afe5c815"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F3_s0/quant_audit.csv",
+    "size": 1213,
+    "sha": "5c4ef0257a462d3eadc44477d45ba322d486dc64",
+    "sha256": "ba6402a715963754a44859bf6785365d1fd6a1780f08b1e77b4f0a4f3703ed66"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F4_s0/config.json",
+    "size": 398,
+    "sha": "880275b0fb586315a18095a6cbc025332b322dff",
+    "sha256": "fce97d8626d36c45c2313d7e53c66986bd860c9d344ebec69204fe089370379e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F4_s0/done.json",
+    "size": 1469,
+    "sha": "820fd5510dc93148f573273bb0f95f52dafb5f1f",
+    "sha256": "2f3f0b023ca9a2fc5ca0f3f7f81c0827fe49f8fa95f9dfca99f4140713214e4e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F4_s0/eval_extras.npz",
+    "size": 82776,
+    "sha": "e9bf340f7b626a9d528f92cd2f1792c4842e4dde",
+    "sha256": "45eae9b1090dddc33c98bc1d94595a0f7ab50eb63b9925907d4246f533a8615e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F4_s0/metrics.csv",
+    "size": 88543,
+    "sha": "01b3800e2682318a19dc0f4b83669db45e85c2e4",
+    "sha256": "b2ac0375dda58403584410a0942e1eb6df54d641250f3a8b20948452bd835176"
+  },
+  {
+    "path": "results/UM-C3/jobs/B05/status/F4_s0/quant_audit.csv",
+    "size": 1205,
+    "sha": "a1710e8b5be82e57aca1435387c29c37ed1a2cd5",
+    "sha256": "c8847df21efb237ff1101b208b91f2bcf6ddeaf4fff5c2e2b246a50e83460f98"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F1_s0/config.json",
+    "size": 440,
+    "sha": "6ff6b520d4ab6c90c86e503f504b9d0c2c71ddb5",
+    "sha256": "dac9a223d13e894bee48bcdcb5371204c44ab86b4038e899668c7ce936cc13c6"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F1_s0/done.json",
+    "size": 1909,
+    "sha": "53772a5593db37e05f8c5ed29ca7a148a018ecc6",
+    "sha256": "a54534aac1e35d8f7f56bf831a2f3fecd66c93f3061c4d9e420c342a33d7d00a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F1_s0/eval_extras.npz",
+    "size": 84869,
+    "sha": "819be87787cce8a263a854d4a3f4679a25e8775b",
+    "sha256": "728d0e895de83480b7a22174edfa3f7ade9cf4e18f3e141d1a92997c8b7730f4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F1_s0/glm_fit.json",
+    "size": 671,
+    "sha": "14403150f42cc46459cefae42f51c31080f35eeb",
+    "sha256": "deb2d9047ae671a91dae21575ec610794ec39fbd1101df80a559a3eb1b3d5b4c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F1_s0/glm_model.pt",
+    "size": 7971,
+    "sha": "6fdc3898295ab5b520ea3891a2211305edd4602e",
+    "sha256": "64b407a2cd0fa911631208914071d245dfd5d4c3ee030749977d321ac5e44977"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F1_s0/metrics.csv",
+    "size": 63387,
+    "sha": "8c6d3be29e3476a7ed2d6766c203235d61c1f7bc",
+    "sha256": "30d1b0063e7a0d7f7179e9300903ce8a3231611f2a0932913cba39a34a0d35a6"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F1_s0/quant_audit.csv",
+    "size": 1751,
+    "sha": "5b5c6b416c0d9688584bf9f383a1a5516aa6a4ca",
+    "sha256": "d82535261c39e1be7182e6f912612ba6eff9cf0a6c8678b368dccffd1a7dcf7f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F2_s0/config.json",
+    "size": 440,
+    "sha": "e5f786cb21ffcc8efd0546617314ac6a5dda818e",
+    "sha256": "1ed471004cacf09a206ee9b903f1726100c5f2f8e9a44a620df905334e990862"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F2_s0/done.json",
+    "size": 1916,
+    "sha": "8c384f337d9beaccfcfdf79fa47d66dd7d57a788",
+    "sha256": "26349d948b0494007879481f46f17d7ed64f67fdfa9c1a209da39cba2a4fa7ea"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F2_s0/eval_extras.npz",
+    "size": 84373,
+    "sha": "bd336a1d8c3aa4ac40b8fe510f96ce949abaa5f7",
+    "sha256": "5daccf3e48d87b1d13e12e09bb94cfa2010d0c3dd97031be7d5170882b05132a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F2_s0/glm_fit.json",
+    "size": 678,
+    "sha": "432fdb02f19636152feda6556cdc128afa6d17d7",
+    "sha256": "384477f3f39b11d22ebfb8bddaf340eecb0743977f085f030a3bd43359e601c6"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F2_s0/glm_model.pt",
+    "size": 8035,
+    "sha": "fb96fab6a2918f99f138cd4da622a43664c9a984",
+    "sha256": "8f5cbb5e452bb2537992c906a1cc7bff17d157a14d12a5bd2f1666cf62079a1a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F2_s0/metrics.csv",
+    "size": 62134,
+    "sha": "3f1e548adaf1b636637838dd62c4472850cc1c75",
+    "sha256": "e3df94db50546b25edd3678cdc35e42bc92557ee61cae3c57d41aeb01b731916"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F2_s0/quant_audit.csv",
+    "size": 1542,
+    "sha": "2871ed9efd544e79f75afc1e47b1c33e01bc6c74",
+    "sha256": "af63540ed1db8eee822dd9958a08fb1746d13af87cfbbad25a2dcf376766fbd9"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F3_s0/config.json",
+    "size": 440,
+    "sha": "7cd2b2c039b50575d1a28769db27ab962f47b3d7",
+    "sha256": "ffd5a058e3b24cd07981a77870d2f2dc457fce3306db91e4388191275aac4c8c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F3_s0/done.json",
+    "size": 1917,
+    "sha": "0c3372135dbea38bdf0a6313f4ad27b71f48d723",
+    "sha256": "40d1e7720c52c01a8332f8130e72e6ab51c17195f82d0a30b0b0c115312800d0"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F3_s0/eval_extras.npz",
+    "size": 84726,
+    "sha": "25707901f961aaee4817ede9493bf3f9a5834eec",
+    "sha256": "a127a82c717e958e276cd4252819b67c3faa6345b5c9192cba16155e7ccc0eeb"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F3_s0/glm_fit.json",
+    "size": 680,
+    "sha": "3631f5b88c933abf9bc2796fb94d12518e2b48ce",
+    "sha256": "d36d6eec9fd65cb8d6ce90790000be264fb73c0499119bdf07ba2e89b8e8346a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F3_s0/glm_model.pt",
+    "size": 8035,
+    "sha": "940e0262255153444e9459718e6843550cfc886c",
+    "sha256": "8ff03b894547fe6a0a7401016349c3fc925b304a0d8bac4de5cdf8292d65224e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F3_s0/metrics.csv",
+    "size": 62156,
+    "sha": "3867df89fe7daeaf6de72a9e418ed048b280b0b1",
+    "sha256": "f51bf27e3be5923a7254d1479443d7c7fa349d446aa1f4b18c50ba49a8a21fac"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F3_s0/quant_audit.csv",
+    "size": 1755,
+    "sha": "650c631e0b611e2713f9f52439f81950f6a220eb",
+    "sha256": "88662cdd51a367398cba231abd5fc4fd10f2f227faf6297e728b9ee01c874531"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F4_s0/config.json",
+    "size": 440,
+    "sha": "f443f924d98499ae76e012c50642e12cdc1f63c5",
+    "sha256": "999ac6b9d8587b70ea798e70f06713270d73d5582238d4de863601a7db49b831"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F4_s0/done.json",
+    "size": 1917,
+    "sha": "e140585aa25c287247390650731770f42166334f",
+    "sha256": "28692a72764ea962f630e0040e76b90a2e8201537e43fc118578cb4e1778ab46"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F4_s0/eval_extras.npz",
+    "size": 84756,
+    "sha": "4b9c9bf4a9e2dbed3a33762b532fd548380f20c0",
+    "sha256": "b0a2082a2211db929feb383d024afbb4dbfb6ed596f9a20ea357367d02294c64"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F4_s0/glm_fit.json",
+    "size": 679,
+    "sha": "2ae5094349878639836d88633a77c1ee21bec3dc",
+    "sha256": "34da9fddbe253592b18eaadb24d57854989f5c836cfc77baa246271b2842c3ef"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F4_s0/glm_model.pt",
+    "size": 8035,
+    "sha": "223d9f848f945beff83bf02c5152f7a937932592",
+    "sha256": "688d6bcb9b343fd6a82572c790ddae61021c4f498e017ec0fcaa6be68f4be708"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F4_s0/metrics.csv",
+    "size": 62174,
+    "sha": "158be69dd4eece0a5ceb72dc5760953c7ee3b46b",
+    "sha256": "a8304beebeadcbdaf18c960129b6578f00832f3c85469ee01dba27c5246ed8b5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/arrivals/F4_s0/quant_audit.csv",
+    "size": 1690,
+    "sha": "b1252e7267d5f99c5e6b82d651c00764a53d5ac0",
+    "sha256": "34508ca823fd3dca1274399068ddc63c9447751f1f57a03c916de0abd0b88131"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F1_s0/config.json",
+    "size": 444,
+    "sha": "7cfb83f5d15e794f31b05a6885cad6c6351c2f0e",
+    "sha256": "0f36eac701025ef33ca5ed7d2b8bbc4417e536071b0261bd5c13ed250437795e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F1_s0/done.json",
+    "size": 1920,
+    "sha": "becdee0da4b5bac53473b57dfc90d20f6c77e485",
+    "sha256": "066c0b29ce40417440a7888deda882383496bfdde3f094f043fb18fa1c2352af"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F1_s0/eval_extras.npz",
+    "size": 84845,
+    "sha": "827ce385310397c5980b4fb7953b61a290085b58",
+    "sha256": "6edc959790306db6961eb71c42daaf362fe2c2d5c73d4983ae4997ea0d45f97f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F1_s0/glm_fit.json",
+    "size": 673,
+    "sha": "db08f35ad1ad6ba47c8c6c6bdf0316757a9a92f4",
+    "sha256": "5715d96f75c3381c439998ffdc910349b0a7f00077695a60090115a280ed3966"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F1_s0/glm_model.pt",
+    "size": 8035,
+    "sha": "1e6a6af3697f794cb79be9e76e1d7fe1b1ed654a",
+    "sha256": "f214c1a2c6e66ba76af2d5c816e23ea2270f816339df88a93c4fa17f70141921"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F1_s0/metrics.csv",
+    "size": 65219,
+    "sha": "133cb882d82a59f5a10d3856d2016f90a1d40e84",
+    "sha256": "b767ba05a72ce6885028edef92500be3490d576d0df6b51c6fa14e72bb5c234b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F1_s0/quant_audit.csv",
+    "size": 1755,
+    "sha": "69a42aad3943038046a15f0baa4dc8b32514bb5d",
+    "sha256": "5e223dd3e29d1511214b70998c5edc09c026bdeaaeee4ba9615f43d36faa65b4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F2_s0/config.json",
+    "size": 444,
+    "sha": "61c497c74e3815746562baa00f32c00976b5f4d1",
+    "sha256": "b17f281bb89c8012e28bd3a0fdeeeb4508ba4bfdfa9d62b009f65940cbfc2179"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F2_s0/done.json",
+    "size": 1921,
+    "sha": "34580f08db9da4ff8fdf4eadcc66afd88418e89e",
+    "sha256": "c1eb89ce2751ab11783ec7fba453a828ada4edbdee6fd17a1be136e9a42d8b28"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F2_s0/eval_extras.npz",
+    "size": 84325,
+    "sha": "f2f258e6516dda312ce41b3744c164ed359b24ac",
+    "sha256": "7df0ea3e50d2efbbcd9a1cd18b5ac4454a624c3a18cad07b895ce0f77ebd4053"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F2_s0/glm_fit.json",
+    "size": 675,
+    "sha": "ef943c14059511bada63fa297738e1b8328e96f3",
+    "sha256": "7b7b1d8542f36db114f232755877730995ecc8660288fa394056e46b9099a9e6"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F2_s0/glm_model.pt",
+    "size": 8035,
+    "sha": "e795ffc04af743632d9a2f40a24f75f27d836981",
+    "sha256": "c183ffe485b2a6da4c60b4c6999431fb9ff032322affa4f54c52b0a4f49ba22a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F2_s0/metrics.csv",
+    "size": 64039,
+    "sha": "073c62b278d99fb3c60893f7ac41739c9ac8097c",
+    "sha256": "a18aa98bd954bd17bbaa09072ceb97dcca8421336dff2c9082941c08a9145565"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F2_s0/quant_audit.csv",
+    "size": 1617,
+    "sha": "33a79d6d63186d4ea96ee10d1b3e3943bed95d35",
+    "sha256": "9cc8bb7a235d8d9d66a578f2bc21384548c319f02c6e5a3ca5278ed124134198"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F3_s0/config.json",
+    "size": 444,
+    "sha": "487a3a2096edf0b29e0c8efacf92d8b5c83c637d",
+    "sha256": "2aadc5dca1b2a7563c4cda48acc2de02dc93d715b4f79831fd1b8a466cbe36cf"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F3_s0/done.json",
+    "size": 1927,
+    "sha": "c6514f664720b8921caa671cdc2e71470e1d7501",
+    "sha256": "0af47141f0fa62152240c55d6e01dcbbc3ad9dbea25baff594fc9ef35ef421cf"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F3_s0/eval_extras.npz",
+    "size": 84662,
+    "sha": "33c6d165f235d7100d174c499799003ae8733fcc",
+    "sha256": "5b310fa471115118338031b190d4acc6472c75306c31d69579769069154a274e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F3_s0/glm_fit.json",
+    "size": 680,
+    "sha": "2e6c399955536f0a3782923a6d390ad091e15f57",
+    "sha256": "b6e34f6e6fe372004e2db66e532418a6a69e630e67e6878f49ed09f308c47247"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F3_s0/glm_model.pt",
+    "size": 8035,
+    "sha": "d1a93bb978dc65c939767b7400a1df34cb8f675d",
+    "sha256": "4e9894c261b78188643222884f374ec89e084bfe872b266369d913b4ff5808b4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F3_s0/metrics.csv",
+    "size": 64099,
+    "sha": "fc70f8672651da00fe241635d798036dc3ef2c1a",
+    "sha256": "cf988b19ce57ed755fec8ba8632d859c5ea7c6e79f12445f3ddcfa5849cf9879"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F3_s0/quant_audit.csv",
+    "size": 1686,
+    "sha": "891074bc0aaf05f4228244312157f332faefd456",
+    "sha256": "2455050032f053d356c03af0427b4e88e008505d835a0680c68faee0976e6c9a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F4_s0/config.json",
+    "size": 444,
+    "sha": "e05481fae009d0be5fd080ca1f586bb473467c80",
+    "sha256": "fa76ec479116c07d7f296213b3dd7d5eb63c9a812b26f6ec4e16a362b1aba703"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F4_s0/done.json",
+    "size": 1926,
+    "sha": "fd653f89cb0257d989728ba1de632778ba660616",
+    "sha256": "8eb2d85cfbc3808534232ee62c10738ced86085ef90ee6a5786a49664dac36c7"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F4_s0/eval_extras.npz",
+    "size": 84925,
+    "sha": "1af5a86ed51d4995d928a4a5308b708fde2782af",
+    "sha256": "67118f5d2fbe598151a52618536aac8e16305b0285b04eb4e077b1ac2f8d015d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F4_s0/glm_fit.json",
+    "size": 679,
+    "sha": "6392a7f4898fc7d23e8bbf54caaa9ad2177fbbb5",
+    "sha256": "2a893f3181f5c2afabfc03dc12b259386dd068e3861ec2e0e75fb54e149a087b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F4_s0/glm_model.pt",
+    "size": 8035,
+    "sha": "85f2dd67aaa2ec67b2ca079228c05cdd2492f8b9",
+    "sha256": "bae3ab7aea22dea029bcb190d90bf9f441e921527f2465140fda61b3ca47e413"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F4_s0/metrics.csv",
+    "size": 63956,
+    "sha": "d46c802e7b644600d53cb5e55639dcf08f61c636",
+    "sha256": "6c1d513612db3a272b834f3b450813ec1ad79ca0d7c3f34a0867527a2fbccc3a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/departures/F4_s0/quant_audit.csv",
+    "size": 1577,
+    "sha": "df49d8e2280fe239fa5c3aa2ae5b7061c1619518",
+    "sha256": "cc3671b76625d15687fa3ce7615560199d400f891f68cfcdca7b4db169531b9c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F1_s0/config.json",
+    "size": 436,
+    "sha": "eca85701ad2754090f69c2d7f942c3a9deed2cc3",
+    "sha256": "d0498fd4493e0cfb1338bb003e19483ce9bb91d26b7ef9b56607723c0fba0b48"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F1_s0/done.json",
+    "size": 1865,
+    "sha": "8fcc272b7d47bbf67f3aeaf3737f50cbe6965955",
+    "sha256": "7dec1a4d8a14bd75e9f2f79d924fef9c032623246bea2faf5b63d536d9a3fc87"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F1_s0/eval_extras.npz",
+    "size": 87876,
+    "sha": "0f5650765d543fb04e7fdaad75fcf15d126d662c",
+    "sha256": "d590c41fcf49209c4b05e2326106e3f177ba3e5083bfd7b68facaeda410db690"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F1_s0/glm_fit.json",
+    "size": 678,
+    "sha": "222131e10ddc27cc656dbf448902990bb0e0acf6",
+    "sha256": "36473b782b447a595d9e3a56da00d1ed2d73a0e16ea41ef916e42593d592c328"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F1_s0/glm_model.pt",
+    "size": 9123,
+    "sha": "f2542a33d343803970da2e8a1aaa9f74f38da49c",
+    "sha256": "6a9285b1f15b4370780919a827312789b0feb30cb71b97d7fd93cfdf8aa268d5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F1_s0/metrics.csv",
+    "size": 89530,
+    "sha": "4fde3d8e035b1fa9ba8ba9fc28997f77ffb3dc64",
+    "sha256": "8524477458114d1fc32336a5bbd208339140263402bd93d213933255fb601977"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F1_s0/quant_audit.csv",
+    "size": 1432,
+    "sha": "950e4eea55b2010f054eeaf2bbcc5561aed15652",
+    "sha256": "8a90530b5814d35102bbe87c2e63bd99da73debbb172cfeb17de22ffc83ea568"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F2_s0/config.json",
+    "size": 436,
+    "sha": "119375a01ba5a8da8cb8afcdfbf231076c34f1f0",
+    "sha256": "a7e6c3771d0fa7d179565041f71b6e674cf8f8663106b16e337a1a274bc25698"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F2_s0/done.json",
+    "size": 1862,
+    "sha": "bffcb060d3f380d575c6edcf5bbbd3b0803ea377",
+    "sha256": "8f340c556ebb3cc84c43700cbb8bbfd051159e017766cc4b33fb6933ee750c7d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F2_s0/eval_extras.npz",
+    "size": 87532,
+    "sha": "c664f8a8523e30180008f9da722048ee758039cc",
+    "sha256": "6c6966e2174a19e41bd9ced063d0fe044f08272e4a90ad658daa799b6fab1a91"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F2_s0/glm_fit.json",
+    "size": 677,
+    "sha": "f8087bd41ea75480112313c8765f376219ec996d",
+    "sha256": "f12d85113bc52f34ba0676621c28749526ca9f7841e8eeb51fa699e867877b0c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F2_s0/glm_model.pt",
+    "size": 9123,
+    "sha": "ee5a88e976607976aea49287eac3512d9eee0499",
+    "sha256": "1b7364438351dec6198686df0835ccc13e019380ac1cb8edb8f41a8171e358c7"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F2_s0/metrics.csv",
+    "size": 88509,
+    "sha": "49f27b1a357a732e0707407b316705744c77892b",
+    "sha256": "5c88277793d527c20a8aa7a6c9bdb3b02d6a7c09c459e3d8782f07843285b077"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F2_s0/quant_audit.csv",
+    "size": 1432,
+    "sha": "ea66a986298a00a098cabcbc9d35cf6ab7cd60bc",
+    "sha256": "bc798bb120c12e6ad075bb4ed6697c98dcb1e2945c130a9232be9561d680bf40"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F3_s0/config.json",
+    "size": 436,
+    "sha": "a055e010c337ce0da47925cd451a26da9c7d1cbd",
+    "sha256": "a2295da718bd22ccf5ad74da8740f4c460ff5d63715b33c892b4840393cf8049"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F3_s0/done.json",
+    "size": 1864,
+    "sha": "f34ee31b6d5f9021af19dd9ff749587060cf52a3",
+    "sha256": "c072ef393b3449d5c28b2c6bcec0b6a43971a917e64c91eef2e681b24161f535"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F3_s0/eval_extras.npz",
+    "size": 87357,
+    "sha": "6ff693e12a30baa623261368f5b9c98fc334d3e3",
+    "sha256": "5a6fac400508114c5778fcf0e945ba29c2acebdd7ff4ff97f22fca822236bd24"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F3_s0/glm_fit.json",
+    "size": 678,
+    "sha": "591446183724299df347ffda115a8f42e66a3d64",
+    "sha256": "d4658aadc9c8b3f1b1536822e336477d8feeaf45f7273f559357d96ccb27c4e0"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F3_s0/glm_model.pt",
+    "size": 9123,
+    "sha": "73ca9e52f5795b1091e6601e0311030f8e8f4398",
+    "sha256": "3c9946c874045c54bdd400c42d533bc174fca5b9d9aeef488d85abf89ce87be6"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F3_s0/metrics.csv",
+    "size": 88727,
+    "sha": "9c1fb678eb5c783dfc73c8023ce113800b4ee307",
+    "sha256": "4a8f04f492757c34ecdef029225ed3913ae93197d6b361b87a825d3726743e58"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F3_s0/quant_audit.csv",
+    "size": 1403,
+    "sha": "44043d2fdca6f3dc0bba6ed2bec523fab26891b1",
+    "sha256": "9d1b560ef8dc579c8504f9c699feba604a3ec0d90e584d51f45ed058cea0cef4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F4_s0/config.json",
+    "size": 436,
+    "sha": "e7f234d71c4c547d655256b4f9ee6caab903ec73",
+    "sha256": "f87df3b427117f54547317428c18ab6381c5d3c5bc7f57a63a23047825a9edfd"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F4_s0/done.json",
+    "size": 1863,
+    "sha": "3fd76c6b4602cbc2be15484c8aaf80ba60fdfa09",
+    "sha256": "df6f0b83f9cfda3d4d1cbd79b516febb07e2a95e03d276f68349681e99114294"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F4_s0/eval_extras.npz",
+    "size": 87102,
+    "sha": "40a84b63a614cb41929be29af12e3a64c476bd9b",
+    "sha256": "0278f8b84edcacc2a283db9bf5726a94e496e8e75d0780d46b3d695f66c3b006"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F4_s0/glm_fit.json",
+    "size": 678,
+    "sha": "d218fab7c681eb0aa6463830f57ed1be8122db40",
+    "sha256": "7b4f17a71d82598f0613d2bd3d30d13c58ec070bf00d49363a609b5168a828ba"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F4_s0/glm_model.pt",
+    "size": 9123,
+    "sha": "7936b6b31baf25d22c4ac85e81dec03502841595",
+    "sha256": "f723b63f1a5dc169d0c68f88f4a5f47959fd2203034172ef1cb433e6650d9292"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F4_s0/metrics.csv",
+    "size": 88746,
+    "sha": "64020d0a50dd57a4dd9d0a62b7f72cde48b73155",
+    "sha256": "23933be37312a85f99685a6113392cacbec4a7d6b05187a7bed6ea0a5faaf974"
+  },
+  {
+    "path": "results/UM-C3/jobs/B06/status/F4_s0/quant_audit.csv",
+    "size": 1440,
+    "sha": "6cb0346a32a91dc1522cad02d884d560337e252a",
+    "sha256": "4ee663ac7c666848ad66720624f435791b7f56d04246d88090ff898f8dc937f4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B08/departures/F1_s0/config.json",
+    "size": 666,
+    "sha": "fb3107adf1e75e5d3f9383667ff6c63f49f5416e",
+    "sha256": "31517d98637167306a66c011a714e224ca6388a33be6ff32a1d6c5ce4435ba1a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F1_s0/config.json",
+    "size": 661,
+    "sha": "357b36b8147cc90999ff5ca4fd573ef46a12e23d",
+    "sha256": "ccc4d1dd867b8995ee5317bde32244be97c69bef60b1c0360b866332053546e5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F1_s0/curves.csv",
+    "size": 1946,
+    "sha": "3b26fba311fa4c7075761f80d626e82defa135e5",
+    "sha256": "45e9a5c3b1a388af522c9e88e573aee708b86bc92c4a60af68bbedbb527c1702"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F1_s0/done.json",
+    "size": 2061,
+    "sha": "84e4a224dc3d5b11b202b9143e988097d5b6c080",
+    "sha256": "835e4eec8b8fa7c5a9443c906c62da9b92b3ab85ee27471099940bcc719d0d0b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F1_s0/eval_extras.npz",
+    "size": 84824,
+    "sha": "ec63518a12f34170798b66e3138b6851c9cb6483",
+    "sha256": "6bf5089c460fd5e63c501be4d76a97628c0c58a39ab141606aed8712b2f65d82"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F1_s0/final_model.pt",
+    "size": 136325,
+    "sha": "de8d27d0725faf3dbc45bffefda16a7682defdc3",
+    "sha256": "819f406ec411f621564f4d6f522d6cdd6570d5b6f17f8363b3ec43ba36c1d38b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F1_s0/metrics.csv",
+    "size": 63417,
+    "sha": "e712b2dfe738ecc879fde247d34733b137af77ac",
+    "sha256": "1381c9126e7e69dc445ed85072215a4cee2fefe1faad0cd15906a2f3ca06e29c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F1_s0/model_summary.txt",
+    "size": 643,
+    "sha": "ddd7465d1892bb5d5101af34cf7c29d1ef59b505",
+    "sha256": "6983c7a78802336dc15c95b89c13e040cc3ea978ca58ca5347f2494310c26fee"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F1_s0/quant_audit.csv",
+    "size": 1774,
+    "sha": "f5d18f8c606f6782109ca8541d2b07dd9c181c4d",
+    "sha256": "7ae8326fca0da8872f948b0cb3e573f4a6fb084842199ea4915317f7656686db"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F2_s0/config.json",
+    "size": 661,
+    "sha": "11fe4c9a5bed4e9c460537f605071ad6f5c29a81",
+    "sha256": "f45579423b1474b4e278f38e9102e511fc2750c2d2e00903cc9ddb317c813452"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F2_s0/curves.csv",
+    "size": 1678,
+    "sha": "c4466ad14880deb0c764dabed1c183bdaba0c09d",
+    "sha256": "d9318a5c1fe700b7e6e1a453968df3fb0a88409629f78bbded5ef60cb5b3b854"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F2_s0/done.json",
+    "size": 2057,
+    "sha": "66f393f1bc9300e548943ccd0c3ffd8e081e9939",
+    "sha256": "27963a2b351620be14b45d8d4178ff71e24f82bb0b32999ecdcf8f572a1edcc7"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F2_s0/eval_extras.npz",
+    "size": 84300,
+    "sha": "a8a1831bb3c1a5deb46f69f78c5f80c0f6f71081",
+    "sha256": "0f4efbbf7431a05322a7a2f29ac11d947e80b65d1e67d8eed6ebfc05d5c748fd"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F2_s0/final_model.pt",
+    "size": 136325,
+    "sha": "99c73d8836f74bc3999d3da0896b12da005cdeac",
+    "sha256": "8b7deed3d0d93c4beb2939e4f59d9bb57b2bf6bea6d50730d3629303d43cf9e8"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F2_s0/metrics.csv",
+    "size": 62114,
+    "sha": "43e054434112737006ab587abec57c5541ccdd1d",
+    "sha256": "e063ecf09b7fc7db430d76e55b06341d809da06126a1121e1db923ee3e09a5fc"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F2_s0/model_summary.txt",
+    "size": 643,
+    "sha": "ddd7465d1892bb5d5101af34cf7c29d1ef59b505",
+    "sha256": "6983c7a78802336dc15c95b89c13e040cc3ea978ca58ca5347f2494310c26fee"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F2_s0/quant_audit.csv",
+    "size": 1756,
+    "sha": "39647ad798ef363731f05bf23d4353aed5faf7c6",
+    "sha256": "d585c337d978139fc08e2fcb3fed2cb4a4f47b37d396f71253b81268539f2e9a"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F3_s0/config.json",
+    "size": 661,
+    "sha": "3196b9345440f8463ed261585a149d920bda2f02",
+    "sha256": "551e39730d291ee5719dffadfeb3c0655cef6a44f2dd2d79b41c477cb45a7f1f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F3_s0/curves.csv",
+    "size": 2245,
+    "sha": "8a02b69c01fde090e8f7b61f1f82b4fead43861a",
+    "sha256": "e04fbe354a1b9c3985d6c54506dadd7b3b325b6633413a93eb15be6cc69e19b9"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F3_s0/done.json",
+    "size": 2205,
+    "sha": "9c816c7a2a1c2d7a14740857f816d78b2953de7b",
+    "sha256": "8fc8223bf8a8d878b186e32f9f55ae2079b7a4eda95b5c28164d298da9e55d5f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F3_s0/eval_extras.npz",
+    "size": 84678,
+    "sha": "5285720367a9b8e9f2df5b2e29926a073c7614a9",
+    "sha256": "8cbeecc0be49ec2fc688beea2ff78036647f8a16bb2ccd1d72942adae25cc9d5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F3_s0/final_model.pt",
+    "size": 136325,
+    "sha": "87fc2f7a47c10169ddde3f591499d714fc7ae558",
+    "sha256": "4d358757e5554a1de3071ef8a9555fa2a74246eae8830c4180412e458c26f315"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F3_s0/metrics.csv",
+    "size": 62179,
+    "sha": "3ac9f2fa831e1239ac979e869af967bfa2169089",
+    "sha256": "4fdff6daf06162082be4f0eb15710c7107a68b7207ade8397a30d84f7200e72d"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F3_s0/model_summary.txt",
+    "size": 643,
+    "sha": "ddd7465d1892bb5d5101af34cf7c29d1ef59b505",
+    "sha256": "6983c7a78802336dc15c95b89c13e040cc3ea978ca58ca5347f2494310c26fee"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F3_s0/quant_audit.csv",
+    "size": 1764,
+    "sha": "956e2cf08707304e800b8e01f09b70d6d3c8ad27",
+    "sha256": "479a0e8837c9fe054c7adeaddcc3ab23a832f588fb3d6035e9763bfe0dbcc516"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F4_s0/config.json",
+    "size": 661,
+    "sha": "615de2c9273e359f521e0bac77dd21d7325c052e",
+    "sha256": "47f57650e1f78b322649a8da16187b94f67f60d7cbd4aa7c6cfa634b1dbc9025"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F4_s0/curves.csv",
+    "size": 2511,
+    "sha": "2e535469f08865febfde1dfde0713db044d3160e",
+    "sha256": "b19b88f4dcbfba17f1477acf2b0d51ddc55ed91eae7f538f0b697717e21a9c89"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F4_s0/done.json",
+    "size": 2619,
+    "sha": "f40e7ff046da9e0e9a0311c7fc0da78bd7f56b5d",
+    "sha256": "9a97148d76752b855d943cb37b93c7f0b73cedebd4a2b10c4b93e42b9178ded0"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F4_s0/eval_extras.npz",
+    "size": 84816,
+    "sha": "a20b8901502f4e08d5ea609104a4cf0ee2a666be",
+    "sha256": "4b0308cdf9652abe83ee5fc8ade15bbc2ffcb8b6b02636824b9c1273d31c48c8"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F4_s0/final_model.pt",
+    "size": 136325,
+    "sha": "513b9855d091075b836d2889a3b0fd8d97784ea5",
+    "sha256": "c5608e4f31a731aebd1d65b47650c039b7e6aedc8a955fb08e905a713dc6086c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F4_s0/metrics.csv",
+    "size": 62178,
+    "sha": "a382e9f9baf0fdcc91dbdba1326714ea7d762352",
+    "sha256": "4b3cf5dd598d3ef198ace2c24432c986e86382c36a0cb56e53055f7be5edbdc6"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F4_s0/model_summary.txt",
+    "size": 643,
+    "sha": "ddd7465d1892bb5d5101af34cf7c29d1ef59b505",
+    "sha256": "6983c7a78802336dc15c95b89c13e040cc3ea978ca58ca5347f2494310c26fee"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/arrivals/F4_s0/quant_audit.csv",
+    "size": 1733,
+    "sha": "bbdb8197851ec4c88d6b922cc8e06a58a3f4cebc",
+    "sha256": "9a7f2c46c969f966a1ccf91be7e063745ae8357f91624cc492f0cd5f8fe98254"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F1_s0/config.json",
+    "size": 665,
+    "sha": "0725843102a2d29bee30bdb84d96fed97f7dfc4a",
+    "sha256": "e4cde583deeef59d705be3d69744e837e66dce806d594884fcae98834efea9b5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F1_s0/curves.csv",
+    "size": 1947,
+    "sha": "6f63865fbd2f5e953670cb7f66575e145c5fcc0f",
+    "sha256": "4cc28c484c9dcf8006703be9b9118f5554c36b1c72871786fcf92e11e056e851"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F1_s0/done.json",
+    "size": 2066,
+    "sha": "7156b3424b19845dc7536c2d21faa1a3215a8770",
+    "sha256": "a9d98c661a5051a25037092af3e725f03dea5301fafc82db42c81b5cb17bd817"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F1_s0/eval_extras.npz",
+    "size": 84770,
+    "sha": "4262bbcd3f4052ec70c8eaadee71f125fb71c20b",
+    "sha256": "1d48e2ef138733b3f2de5baa23c4b30482f8c2743089aa4324e63b66543bb081"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F1_s0/final_model.pt",
+    "size": 136325,
+    "sha": "802cb3ca95084801ba7c6df036f39a3ae669122a",
+    "sha256": "4b155acea3272698cab2fe5c5df5fa040f087bb1be4614925a9dc423fc6c7575"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F1_s0/metrics.csv",
+    "size": 65253,
+    "sha": "e5f7497436b033cf54da294723a39782d51b69aa",
+    "sha256": "8757b15078405dc11958cda373d693b67f717fd3893da283b5d421c4b35af9d4"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F1_s0/model_summary.txt",
+    "size": 643,
+    "sha": "ddd7465d1892bb5d5101af34cf7c29d1ef59b505",
+    "sha256": "6983c7a78802336dc15c95b89c13e040cc3ea978ca58ca5347f2494310c26fee"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F1_s0/quant_audit.csv",
+    "size": 1766,
+    "sha": "3d36025a25671f2bcca10a7e69a2defd88dbc2e0",
+    "sha256": "0c079113a4eb442454cdc6caa6cd2ec8630477a01a6840f192e2655730017080"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F2_s0/config.json",
+    "size": 665,
+    "sha": "6742af312a8289a9166b63e5738e3272fdf9ef7a",
+    "sha256": "35dc56e217c3882c7464c7488c78a142d6c1161cb0ff47143314c7763e9d1bb5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F2_s0/curves.csv",
+    "size": 1671,
+    "sha": "fedd535dfb3a97d7b6eaa71c6bf53d88f5e60d0c",
+    "sha256": "5ee9bf2035ad26be1220df41b1a2e5214d6d6a4049dc900d8c6cfd63a184a8f9"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F2_s0/done.json",
+    "size": 2063,
+    "sha": "9dd168458f89840eba8478553e845f4fcd02dee5",
+    "sha256": "dc54cd88035feb136c7b678df7847465a4c8497b056a2f7d51729bc7339bb05b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F2_s0/eval_extras.npz",
+    "size": 84294,
+    "sha": "40f3fa8cceab6a2ec480577046ce0708056347fa",
+    "sha256": "11440e05e634ad562422828848d1a5ba03d9199d9b204a42ff8f4043d5dd1706"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F2_s0/final_model.pt",
+    "size": 136325,
+    "sha": "e8db96483652e203bc38e0097ec701c20225cc9a",
+    "sha256": "2cc7a173b1d2cfc6506036edb70c5d8049a9c5e27ace37659e1f54afceccb521"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F2_s0/metrics.csv",
+    "size": 64036,
+    "sha": "33bb6a25d6260831c8c634b7cf560172fa520215",
+    "sha256": "e6bf3935d1299085f34b51281c3945007f27bc7568f668a7c2dbdc18cefe5213"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F2_s0/model_summary.txt",
+    "size": 643,
+    "sha": "ddd7465d1892bb5d5101af34cf7c29d1ef59b505",
+    "sha256": "6983c7a78802336dc15c95b89c13e040cc3ea978ca58ca5347f2494310c26fee"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F2_s0/quant_audit.csv",
+    "size": 1612,
+    "sha": "deb5431496c753d88830493b2dbb6f6fa2f21341",
+    "sha256": "bdf5f136f0e45f72b166d223a4baad2618335f43134c8ee1ca3d275b2db1fa0f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F3_s0/config.json",
+    "size": 665,
+    "sha": "20a138aacc63fdb43688b72b1aceebb2aa7a3b53",
+    "sha256": "6d7f3307d67ecf3e2ec05643c8ca10c7188b1210b323cdf62f969b2928fbfb88"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F3_s0/curves.csv",
+    "size": 2247,
+    "sha": "e9d9c305a67d5e236ddb478341076c7357286a28",
+    "sha256": "a6e674bb6190237539f78b9cee049783d908b2a5a6969a9245f8f50b2d0579e9"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F3_s0/done.json",
+    "size": 2209,
+    "sha": "f68bba79bcf5aaec753563ac1570e04ea5a184d9",
+    "sha256": "117c0d6913be4cbf3ee47fe155ac919a29effbb38518973165595ba6ee2475ad"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F3_s0/eval_extras.npz",
+    "size": 84617,
+    "sha": "d0d5511f2680b4727846ed68376f8a352578e566",
+    "sha256": "f0b2e3ddabe60ca5891fbb9d413789f034d04b9a2b18ca26ae043368d98068c3"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F3_s0/final_model.pt",
+    "size": 136325,
+    "sha": "b74c19332ddfc600e132a6700baba83a73d2ef20",
+    "sha256": "76fc91d4b9be0ded68a79cf981b09e36489b9763be30dfcc0aebcbc59a801a5c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F3_s0/metrics.csv",
+    "size": 64093,
+    "sha": "8ca3fd4dc6de374a41607a0edf8295931c5cdbae",
+    "sha256": "dadc85b279b4a62e21dbd6374df8be20e5f0a7dd74a67533f5e55f54585961be"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F3_s0/model_summary.txt",
+    "size": 643,
+    "sha": "ddd7465d1892bb5d5101af34cf7c29d1ef59b505",
+    "sha256": "6983c7a78802336dc15c95b89c13e040cc3ea978ca58ca5347f2494310c26fee"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F3_s0/quant_audit.csv",
+    "size": 1764,
+    "sha": "190fecd8e96f0a66a022a086c2ad0f8e6da42c0c",
+    "sha256": "c3094a2df7207fa1c0c901fff28f6f7c2c391fa7c04aec7f848b4b1fb0ba5a8c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F4_s0/config.json",
+    "size": 665,
+    "sha": "1505edb159b626ff7cd25ececdb41400fd19b852",
+    "sha256": "d283a04252923595fd0278755b33ace63b1e854949c8a949393a30b19d06da8c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F4_s0/curves.csv",
+    "size": 2384,
+    "sha": "6ecc17d0a0d7b21e046d3f88d537ee626aadbd77",
+    "sha256": "bda9431de551bc04aa20c5bcfd5a4c9a5d851f361978a80a2f3be90a936d16f1"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F4_s0/done.json",
+    "size": 2477,
+    "sha": "7330c62a1dc426c2ab8015a6a799eed798af86b9",
+    "sha256": "8783ba3e3113e56a8877455798f5f06ac075b4c983918418b806ff3298f5c4ea"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F4_s0/eval_extras.npz",
+    "size": 84839,
+    "sha": "a5fb861536c7612e62786b53881d77fe883113dd",
+    "sha256": "cdad7885ed9c6a2c249e60260559a98eb1016395c463547feff20c9af98e392b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F4_s0/final_model.pt",
+    "size": 136325,
+    "sha": "d9826f2da962fc608df1c11d806dbe23f18de7ca",
+    "sha256": "097df6a42293685a5adfe0d651ba0715273e8c10005f3007959588bcb9685aa9"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F4_s0/metrics.csv",
+    "size": 63962,
+    "sha": "e20904d0e5d9ccb5ffe27eda5ee8517a6670b045",
+    "sha256": "b8f36b772581f8b66f8b79c2a9da19a3a4a2ee50803a065bc7659d884a5999f0"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F4_s0/model_summary.txt",
+    "size": 643,
+    "sha": "ddd7465d1892bb5d5101af34cf7c29d1ef59b505",
+    "sha256": "6983c7a78802336dc15c95b89c13e040cc3ea978ca58ca5347f2494310c26fee"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/departures/F4_s0/quant_audit.csv",
+    "size": 1756,
+    "sha": "996ec13dab8a0524981d700839342ac491cd4cc7",
+    "sha256": "20e9940be6079ee64b717fbfcef14a305e97d9c3292fa897a3d4978658b6d699"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F1_s0/config.json",
+    "size": 657,
+    "sha": "849d25de1bc2e72e83f653b97f33c2602a01de32",
+    "sha256": "1e93800c9570580128f12686a90b36613fe1749f43c9667923851e6e41d87407"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F1_s0/curves.csv",
+    "size": 2503,
+    "sha": "c7ab53c4fa0d8c8af53058672694f147d7acc9ff",
+    "sha256": "9fbc9f9685efdf004e21710081b348cadc1b24a3ac2c38739963e3447af0e1b5"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F1_s0/done.json",
+    "size": 2005,
+    "sha": "8a410fd795caf2527ef87668987410d67f5e2cd9",
+    "sha256": "c3c272f073b46e53cdf59c8442602d92de2fc175b15b3607c7200e51a3f7ac9b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F1_s0/eval_extras.npz",
+    "size": 87362,
+    "sha": "1e6c62a64e0a3e5fde1e4ec893091cf88e242812",
+    "sha256": "251b7b0bd57107e9f64056bd70c03d141691b1ac95ddbb2da81d19be78405bfb"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F1_s0/final_model.pt",
+    "size": 140421,
+    "sha": "3b870e9de30602b15e9c71150e3d989c0e0260cb",
+    "sha256": "55ea379ca54a2e99876e57f4ccfb75ff03eb085eca71fdacb3611189e87a3d2b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F1_s0/metrics.csv",
+    "size": 89502,
+    "sha": "c37f93f8356e9f97519180dc41263f9aeafdff6b",
+    "sha256": "fcdd0e2aada7a86b69d2dd59361fc19a60b0373e82eaefba7a4114a8a088de47"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F1_s0/model_summary.txt",
+    "size": 644,
+    "sha": "dd82e6410af67f1b2387e21a65a599dc454897d4",
+    "sha256": "5eeb3cf400fc1ac082632ad26ed74a95612bb2ebec6f5230d263cda37633195e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F1_s0/quant_audit.csv",
+    "size": 1267,
+    "sha": "935046adfceac194a05b49be78b10e4e4d599b76",
+    "sha256": "875d82dc9b08f88bc20bd95c922fdbdf919fcef4a609c4091965df5b731fc708"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F2_s0/config.json",
+    "size": 657,
+    "sha": "3231c10b54418a6e1949a6eec71e3a7484906ac3",
+    "sha256": "668f42e58d3bcf395e526debde86dd14eb0442aee94f2e8106605f47a1493d81"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F2_s0/curves.csv",
+    "size": 2386,
+    "sha": "37aa391d890a9d96f4eb90caf28864099d0235ef",
+    "sha256": "852c527626c958df08600dcded066b1cb4ff2485e79e8cf69d8f8bca43ee7e7e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F2_s0/done.json",
+    "size": 1991,
+    "sha": "8bf5b346aa45179c67b11fb4535c2e3b98677ce9",
+    "sha256": "93ac79b49e8230ff05601095942efe61a4a64f153b4825eb4f00964c5d8d5c8b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F2_s0/eval_extras.npz",
+    "size": 87059,
+    "sha": "dab7d73e943399b059fc1e570a7eb9f353ae8dc7",
+    "sha256": "4c406115b13964fe9d8c5d126d6743f0409773df0875a20cfdb3d1c1ed322f08"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F2_s0/final_model.pt",
+    "size": 140421,
+    "sha": "ebe42ba3554cf785d056b7bdf90d005e3eb9a61a",
+    "sha256": "c02e94575980eaac6f4bfbe7d83b57e37390defb6291b7e24d23f30ff1d304e7"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F2_s0/metrics.csv",
+    "size": 88529,
+    "sha": "e39e823cb6fa30445ae81f6a5a0d7dd1a3121b1d",
+    "sha256": "11b70299d0e506e8ef6d9cbbd6920732d0a78108b17e556bdb43ad07f0049eae"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F2_s0/model_summary.txt",
+    "size": 644,
+    "sha": "dd82e6410af67f1b2387e21a65a599dc454897d4",
+    "sha256": "5eeb3cf400fc1ac082632ad26ed74a95612bb2ebec6f5230d263cda37633195e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F2_s0/quant_audit.csv",
+    "size": 1283,
+    "sha": "68cc937642bd6772a5a6da6578065c3c7e383522",
+    "sha256": "28eca2cb72a997c1a9e9eff7e22a5d2e1218ea07ac46ec33f62d63353a872fa9"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F3_s0/config.json",
+    "size": 657,
+    "sha": "af1a7c63a6af31c216cf0b40a1dc1e5708f9d8e5",
+    "sha256": "88c811d0047c8847a27bd9f4f58a003935d096f9f8139431c24222fae6d3e127"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F3_s0/curves.csv",
+    "size": 2516,
+    "sha": "cf39bf96a086cc47802a553e22c4a6554da64d64",
+    "sha256": "175e24d4936bd3b36cb52e59514394f0aa2856cadc6193234ab6cdaadd54776b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F3_s0/done.json",
+    "size": 2007,
+    "sha": "f3d19947d25b864cb3721ee8d91a3d13311805d3",
+    "sha256": "e5e2357f63d975956cd48ef344a963e8ff39093d751ff116db7be48cbee3b14f"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F3_s0/eval_extras.npz",
+    "size": 86614,
+    "sha": "351622e61a4ab4841b4a322de779eb49254a7f41",
+    "sha256": "1aa4043ca2b52718065dd4b03fa4507950e5b4f16facb29b115d6c52015f9723"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F3_s0/final_model.pt",
+    "size": 140421,
+    "sha": "4e697c0c68a16620b47065ac2a2c48ff078cd200",
+    "sha256": "7f2eb46a420c5ca8dc81ff7454048958b56f8aa6f8aad7364b582f158a8ee900"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F3_s0/metrics.csv",
+    "size": 88738,
+    "sha": "d0fb9f6d1106e6724696c4206e52ed95708c5d4f",
+    "sha256": "4e1b4f349de55afb4c1d3b2cd83d38b9dab165b06f90dfe17082ef6ac77cb0a6"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F3_s0/model_summary.txt",
+    "size": 644,
+    "sha": "dd82e6410af67f1b2387e21a65a599dc454897d4",
+    "sha256": "5eeb3cf400fc1ac082632ad26ed74a95612bb2ebec6f5230d263cda37633195e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F3_s0/quant_audit.csv",
+    "size": 1207,
+    "sha": "397c8605956623926ff2eac094e066fcc1a10cd8",
+    "sha256": "74344f35f41a09c5145fd803a980d6d65fb599570c364c8d22970729192a8132"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F4_s0/config.json",
+    "size": 657,
+    "sha": "2d9894fd6b22882faf0b96bf07e623cd5bba5dee",
+    "sha256": "e746f69b41472b7348560a040bf14638241062a88b69aefc28c684518650754c"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F4_s0/curves.csv",
+    "size": 2515,
+    "sha": "6d90cb1f126fd17a7a419e1bb26b4c5f9fc3bee5",
+    "sha256": "b9fc5d9c040c147d7fa7bdbe0ee62b4f4c2350db48ee9acd32e2e742c0fd3690"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F4_s0/done.json",
+    "size": 2284,
+    "sha": "1ddcac26b8b575ea55d3b238e872fa33fb80a9a8",
+    "sha256": "6f12152d047d1b55b1bf900f7bde0fd7db88da315a3461b9639a0bb63db7cdb7"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F4_s0/eval_extras.npz",
+    "size": 86648,
+    "sha": "9706b7ab9ad8dc06ab204b16f8da74a6745d1e6c",
+    "sha256": "ce4f336d4a3318527b536badc4ce77055fec0ef45025f9cd8c36283aaac4b448"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F4_s0/final_model.pt",
+    "size": 140421,
+    "sha": "c3e1c807877649550b0f1b14ca35d6c11243443f",
+    "sha256": "d8412f42c3c58d02caccfe9e54289c9f40a926028e43c22c0901548fd6ff7a1b"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F4_s0/metrics.csv",
+    "size": 88657,
+    "sha": "3cb9507e4e4b8e12e5473800034e5d22363a4788",
+    "sha256": "37676de5103d52338bc4dfd46f623872d45c6b113a2390895188b38c6825e418"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F4_s0/model_summary.txt",
+    "size": 644,
+    "sha": "dd82e6410af67f1b2387e21a65a599dc454897d4",
+    "sha256": "5eeb3cf400fc1ac082632ad26ed74a95612bb2ebec6f5230d263cda37633195e"
+  },
+  {
+    "path": "results/UM-C3/jobs/B09/status/F4_s0/quant_audit.csv",
+    "size": 1231,
+    "sha": "15551cb5271c208b6dd223d9920efb0e4030c500",
+    "sha256": "33e756cff88c25438dd9080bb07d15c85ce57504994bb08198ae3b0520720d84"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_01_baselines_by_task_horizon.pdf",
+    "size": 40479,
+    "sha": "ac8a34b01ef671626da08a0f9c1bd6f9afa7399c",
+    "sha256": "92c8c5028e4001d2ffd20eb478867c038729721a3fba3b72fe040368b1808b74"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_01_baselines_by_task_horizon.png",
+    "size": 196147,
+    "sha": "1920190cc85e4318e2b80815963892ce265632ef",
+    "sha256": "ac823d46bffb0254141d4e88c1bf96974e8237ee8a66f42833860512f71b1431"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_03_fold_stability_vs_B05.pdf",
+    "size": 36027,
+    "sha": "5f36c3a2acfe41158d90cb9a08568b8b2d4155d9",
+    "sha256": "e5790d5d47c9245b1741335342a023504a5886a609453c93c4788de50047e569"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_03_fold_stability_vs_B05.png",
+    "size": 235115,
+    "sha": "a4fc4e91c11a29e94cf54e33130069992613ab3a",
+    "sha256": "99bc84dde79793ccaee1925aa3f7e3f9c450f73057de656fd607fbfc41b16b7a"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_04_station_error_distribution.pdf",
+    "size": 30153,
+    "sha": "9eb0f3b34ffc333ee8b855bee9a7aa8053eaddb7",
+    "sha256": "7acfcf9c66ea958533d54208a45ad93f406db9a8c6c10c9e470e1cf004782de4"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_04_station_error_distribution.png",
+    "size": 138417,
+    "sha": "6283b5ec30ebf40650af8178327c8ff3d75d0a8e",
+    "sha256": "1407462dd788e76d586e15f8ad12f44949dcd80146ee147500ce8f9b908927f3"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_05_status_confusion_60min.pdf",
+    "size": 26621,
+    "sha": "33abfbffb3504d9d93f971e94a28285762acc579",
+    "sha256": "1e22d3e5cd23c54d75761793ffe9c902b91e7962aa53f6ad739cdbfa707b68f7"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_05_status_confusion_60min.png",
+    "size": 92167,
+    "sha": "7f8172fac12ebc95adfc7ff53b6ce7df745310bf",
+    "sha256": "6aa0d865ba39478524df98f4ce294232d7c75e14e185ad7d4b91c86568f89816"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_06_status_calibration_pr.pdf",
+    "size": 33305,
+    "sha": "158cca4feee203d651c9a27c7701e4fccec404a5",
+    "sha256": "801a8a665d8693fb2885dc2aa2f221605cbb11b42d768a98c9e75b085e5caea8"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_06_status_calibration_pr.png",
+    "size": 333427,
+    "sha": "e1d4e006c36fb47baea36b5ef26ae28f84ab7241",
+    "sha256": "5287a7aca6265e66a966d02fe89ea00ae50926cb3189f395c624810354398775"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_07_disruption_activity_subgroups.pdf",
+    "size": 35775,
+    "sha": "de6e1268b522218e1b73fc5df359aae29b1d859d",
+    "sha256": "60094ca705586837c1c71e2a0785ae70d516a301c8feb0bfc6f4b28053caafb1"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_07_disruption_activity_subgroups.png",
+    "size": 445217,
+    "sha": "049f04dcd1fa090343607e6e4fad1ccf6b5460c3",
+    "sha256": "6976345d938871ceb57c2a448c04a97fc93c7031c2075a7d14ef51402120a5c4"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_08_accuracy_cost.pdf",
+    "size": 26151,
+    "sha": "0f5ddde2802bf6bfd0f71c49f340055502cd4d58",
+    "sha256": "7b70ff26b464fb90f9a1f94a8e1b3662dc5fb5abad459c24b3efc85dffd86472"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_08_accuracy_cost.png",
+    "size": 181680,
+    "sha": "3a6790548a009ed320d3de608cc45cc78121e372",
+    "sha256": "e578b8ced9c3e83949fb1cae0ea5504d0a9e8834da452d813c38f1a796d54014"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_09_status_transitions.pdf",
+    "size": 29103,
+    "sha": "16f662c625906bf5a6380d352dc4830bdf8b9554",
+    "sha256": "7a484483758816fa7c6a87e75328b3451b534fd9414ac20b9b93ba84ea9bb674"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/figures/c3_09_status_transitions.png",
+    "size": 105860,
+    "sha": "322d1db19ba5d2596d7d0d2a836925f43c250cde",
+    "sha256": "4ec6cf167f68d748d2f4e6c1019800d3e936da2fe9fe2d4ca78c922e03beb6e8"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/bootstrap_blocks.csv",
+    "size": 739,
+    "sha": "efa6588b7cac53b2a6cc95adc5102965449833e5",
+    "sha256": "b5b5d566c99e166878def0bd12082b10b6f1f5cb37e665458d352830a38db9b3"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/comparisons.csv",
+    "size": 2548,
+    "sha": "bf72f824c21594fdcfbb76aca7c8073f5517bdda",
+    "sha256": "4ec6304467b76a07e682ac808e046cf724f929dd66b33044afb0337ac51eab52"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/convergence.csv",
+    "size": 1,
+    "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/costs_by_job.csv",
+    "size": 2154,
+    "sha": "cb078e183c83707835d82608523be65bc8dbf129",
+    "sha256": "bcb6140a3ffcfe3aa3638133779a2361c4df842727b4ceb2269fc6de880ff245"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/coverage_reconciliation.csv",
+    "size": 124,
+    "sha": "ef0eedfb712a7125f182cec88d17e20bfe0078ce",
+    "sha256": "be08f1408d773c67edda8695f46b23d99270a5d8d758dfda7f06e6b52e72b38c"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/effective_samples.csv",
+    "size": 3129,
+    "sha": "e0440540e72a73a6979ce84263dabfa71fe17669",
+    "sha256": "42b7a58b0fdad8fa47cd4fbc01854267e5190ee646bf9a857968bad07d7e312a"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/failed_or_stopped.csv",
+    "size": 1,
+    "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/headline_full_mean_over_folds.csv",
+    "size": 9486,
+    "sha": "722f9b63e69a04410f2bcaa01af71e1c7ba40c76",
+    "sha256": "a5466b09ca7df18033431ef9a9a742a22b84c86d7557a09cab04df6459e3809f"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/metrics_long.csv.gz",
+    "size": 166274,
+    "sha": "f820322e55e1d81602c733cbcec7ccb12315d027",
+    "sha256": "4e963636efbb3c21ce23c29be4ab4e64e759a940020d7694144ef1f7c7dd6ade"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/numerical_warnings.csv",
+    "size": 1,
+    "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/quant_audit_jobs.csv",
+    "size": 1110,
+    "sha": "11788f7e828ef1b8a4dbf170234d52a30354ab87",
+    "sha256": "0424af0d1716b19d4c4941e3186fe14bd36403bbc2c4584aa1261f812ea57afd"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/quant_comparisons_full.csv",
+    "size": 21781,
+    "sha": "1bf9451e131f8e4b2c2b67d00e92880809ecd928",
+    "sha256": "712d9eee1061e80322870ddf57ac87278eda59e546abf2766a8e712be7cddba0"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/quant_full_summary.json",
+    "size": 152,
+    "sha": "e199a512734898effd67dee77ad1d647073378eb",
+    "sha256": "13bfdc058cb966051b3d6616e40053b60572ac3fbf917c8535b89da07101553f"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/quant_rankings_full.csv",
+    "size": 1680,
+    "sha": "0bda48e12eca1e0b8d4e3a8785c210e23a7361f0",
+    "sha256": "482e847f2e416162d84f771d5486730553f158537cf3cddd8182256a55d7b01d"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/quant_residual_corr_full.csv",
+    "size": 5572,
+    "sha": "cb103346b5adf49280a1f648737700242e3d3757",
+    "sha256": "ee845c9e8952513da8c06fa1e1284c4efd7adeff9f592faff61d0b6f6b4d6fd7"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/summary_by_fold.csv",
+    "size": 372761,
+    "sha": "39ba4d6020dfbd0eb7b70bd5adab922e50aea560",
+    "sha256": "6c0cca13094506ca09c6894c71a343085d4d475665de0d68857e7af8a9bb369c"
+  },
+  {
+    "path": "results/UM-C3/pilot_snapshot/tables/trainable_params.csv",
+    "size": 1,
+    "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "README.md",
+    "size": 2375,
+    "sha": "e4e78175c2e376da721f07791274db4511ae4df2",
+    "sha256": "782d34689f7713cae4a27b331cbd2e2ff4290bab7dd293c737dd9190d32572f1"
+  },
+  {
+    "path": "results/README.md",
+    "size": 1679,
+    "sha": "3e085626d8f704a8aff629aadc3ee30741cb2a8e",
+    "sha256": "b788662c320404b1a5020a15b3a480494e1df8180983661dba02247d26d688ea"
+  },
+  {
+    "path": "experiments/UM-C3/restore_saved_report.py",
+    "size": 3670,
+    "sha": "cc924019ff9ee6e74d0de741f003f2e4d3475fff",
+    "sha256": "0c1a5507d2781d92ea12f838767ea639ae3df8e62c7a115db526ab4715bd8aab"
+  },
+  {
+    "path": "notebooks/UM-C3_Baselines_executed.ipynb",
+    "size": 53878,
+    "sha": "bfc9776e3f0faebb41852ed38bf8a90a976de489",
+    "sha256": "48b338c3acad8591a0db9ce5be57a813edd2a88e3cd5870fd7f00e383ebb2716"
+  }
+]

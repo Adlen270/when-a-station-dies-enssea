@@ -1,0 +1,25 @@
+{
+ "promoted": [
+  "R1",
+  "R3",
+  "R7"
+ ],
+ "hybrid": null,
+ "rel_to_control": {
+  "R1": 0.006558195669430555,
+  "R2": 0.028841949514406218,
+  "R2N": 0.0908319814057672,
+  "R3": 0.01673519982217464,
+  "R4": 0.06833467466200571,
+  "R5": 0.06672104238780996,
+  "R6": 0.03459539054781302,
+  "R7": 0.019704630999552997,
+  "R8": 0.03540688967520611
+ },
+ "magnitude_test": {
+  "R2_minus_R2N": -0.061990031891360986
+ },
+ "rule": "<= 3 lowest NLL relative to matched control, none worse than +2%; R2N diagnostic only; hybrid if best <= 0",
+ "screen_holdout": "F1 inner holdout",
+ "interpretation": "F1-F4 comparisons of promoted representations are selection-conditioned (promotion used development data); they are not independent confirmation"
+}

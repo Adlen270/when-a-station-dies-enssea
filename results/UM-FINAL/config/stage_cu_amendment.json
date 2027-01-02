@@ -1,0 +1,17 @@
+{
+ "utc": "2026-12-27T03:38:07Z",
+ "tag": "correction_1_20261227T033137Z",
+ "stage_cu": {
+  "C5G": 4.0,
+  "C5R": 9.0,
+  "C6": 9.0,
+  "C7": 6.0
+ },
+ "reason": "correction 1: warm graph profile; C5G + C5R one promoted alternative on 4 folds",
+ "previous": {
+  "C5G": 6.0,
+  "C5R": 6.0,
+  "C6": 10.0,
+  "C7": 6.0
+ }
+}

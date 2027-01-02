@@ -1,0 +1,435 @@
+{
+ "version": "UM-FINAL-campaign-v2",
+ "campaign_code_hash": "3e6ea48b5c472bea",
+ "c5_code_hash": "6316f82526e35134",
+ "c3_code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "split_hash": "c831b1ae5345fe16",
+ "train_window": [
+  0,
+  26208
+ ],
+ "fold_state": "F4",
+ "contenders": [
+  {
+   "model": "A1",
+   "tasks": [
+    "departures",
+    "arrivals",
+    "status"
+   ],
+   "source": "C5"
+  },
+  {
+   "model": "A2",
+   "tasks": [
+    "departures",
+    "arrivals",
+    "status"
+   ],
+   "source": "C5"
+  },
+  {
+   "model": "A3",
+   "tasks": [
+    "departures",
+    "arrivals",
+    "status"
+   ],
+   "source": "C5"
+  }
+ ],
+ "entries": [
+  {
+   "model": "A1",
+   "task": "departures",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A1/departures/F4_s0/final_model.pt",
+   "sha256": "b55aea6e25eadc9c4825ca1f1104db71360c4e22b368b07d37632004ac9d89d3",
+   "job_key": "5eefa36a58e6c5be",
+   "best_epoch": 4,
+   "train_seconds": 1217.69,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   }
+  },
+  {
+   "model": "A1",
+   "task": "arrivals",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A1/arrivals/F4_s0/final_model.pt",
+   "sha256": "3fb5bd04ecac7bf56716b1f01261027c223b01110ceea72f0fa638934c39adb3",
+   "job_key": "a20a688d925c3837",
+   "best_epoch": 4,
+   "train_seconds": 1215.62,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   }
+  },
+  {
+   "model": "A1",
+   "task": "status",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A1/status/F4_s0/final_model.pt",
+   "sha256": "fb0060f4877c286a096f67094897e261aaac4d4816b7760d56cd84335f5a1965",
+   "job_key": "b33cc2d81ead468b",
+   "best_epoch": 3,
+   "train_seconds": 1137.41,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   }
+  },
+  {
+   "model": "A2",
+   "task": "departures",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A2/departures/F4_s0/final_model.pt",
+   "sha256": "55919b4a6f8cb0c76da8a8ca5dbffc05959ba4128ee2db64c9894fec875d78b5",
+   "job_key": "754be8e6c6858d18",
+   "best_epoch": 4,
+   "train_seconds": 1247.85,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   }
+  },
+  {
+   "model": "A2",
+   "task": "arrivals",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A2/arrivals/F4_s0/final_model.pt",
+   "sha256": "1cc42b37bc7b86b4f4b99ed2dbe92768a05f57b1fffabc8af1951f2440f18ebd",
+   "job_key": "5e3907ffdfeb952e",
+   "best_epoch": 4,
+   "train_seconds": 1248.72,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   }
+  },
+  {
+   "model": "A2",
+   "task": "status",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A2/status/F4_s0/final_model.pt",
+   "sha256": "42e581280d9e20b6ef5b33c797f9b4dd4bf07af6bcc0b1ebb7ee25bb8dd67951",
+   "job_key": "244b55a2900e1e81",
+   "best_epoch": 3,
+   "train_seconds": 1156.57,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   }
+  },
+  {
+   "model": "A3",
+   "task": "departures",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A3/departures/F4_s0/final_model.pt",
+   "sha256": "cfbad6632c66373562078e6498c087d6797cf51c804b889692c80210993bafe0",
+   "job_key": "b39a62b40f4df97a",
+   "best_epoch": 4,
+   "train_seconds": 694.75,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   }
+  },
+  {
+   "model": "A3",
+   "task": "arrivals",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A3/arrivals/F4_s0/final_model.pt",
+   "sha256": "dc243e1fb9fb23d4b2bf05c773d1c469df8b19db5f5dd86231241a3d9dee79b4",
+   "job_key": "1601c9602a97e6c0",
+   "best_epoch": 4,
+   "train_seconds": 696.81,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   }
+  },
+  {
+   "model": "A3",
+   "task": "status",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A3/status/F4_s0/final_model.pt",
+   "sha256": "efbd4cbe260d2f5acadfaabe91cbe64fc815093ce73721db550d9fae900e79d5",
+   "job_key": "182e5f3fb0878b4d",
+   "best_epoch": 4,
+   "train_seconds": 763.62,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   }
+  }
+ ],
+ "comparators": {
+  "departures": [
+   "B02",
+   "B05",
+   "B09",
+   "BLEND"
+  ],
+  "arrivals": [
+   "B02",
+   "B05",
+   "B09",
+   "BLEND"
+  ],
+  "status": [
+   "B02",
+   "B05",
+   "B09"
+  ]
+ },
+ "comparator_checkpoints": [
+  {
+   "model": "B09",
+   "task": "departures",
+   "checkpoint": "/content/drive/MyDrive/UM-C1-001/UM-C3/jobs/B09/departures/F4_s0/final_model.pt",
+   "sha256": "097df6a42293685a5adfe0d651ba0715273e8c10005f3007959588bcb9685aa9"
+  },
+  {
+   "model": "B09",
+   "task": "arrivals",
+   "checkpoint": "/content/drive/MyDrive/UM-C1-001/UM-C3/jobs/B09/arrivals/F4_s0/final_model.pt",
+   "sha256": "c5608e4f31a731aebd1d65b47650c039b7e6aedc8a955fb08e905a713dc6086c"
+  },
+  {
+   "model": "B09",
+   "task": "status",
+   "checkpoint": "/content/drive/MyDrive/UM-C1-001/UM-C3/jobs/B09/status/F4_s0/final_model.pt",
+   "sha256": "d8412f42c3c58d02caccfe9e54289c9f40a926028e43c22c0901548fd6ff7a1b"
+  }
+ ],
+ "contender_cap": 6,
+ "operational_candidates": {
+  "departures": [
+   "B02",
+   "B05",
+   "B09",
+   "BLEND"
+  ],
+  "arrivals": [
+   "B02",
+   "B05",
+   "B09",
+   "BLEND"
+  ],
+  "status": [
+   "B02",
+   "B05",
+   "B09"
+  ]
+ },
+ "selection_rule": "flows: min mean_h (MAE/MAE_B05 + RMSE/RMSE_B05)/2; status: max mean_h macro-F1; tie < 0.25% -> lower C5 training time (baselines: tie -> simpler model). research arm: custom contenders only; operational arm: contenders + B02/B05/B09/BLEND",
+ "confirmation_rule": "C2: paired day-block bootstrap (7 flows / 3 status days, B=1000), 1% minimum, MAE and RMSE agreement, Bonferroni over horizons",
+ "metrics": [
+  "mae",
+  "rmse",
+  "wape",
+  "station_macro_nmae",
+  "poisson_deviance",
+  "macro_f1",
+  "per-class precision/recall",
+  "balanced_accuracy",
+  "log_loss",
+  "brier",
+  "ece",
+  "ap_empty",
+  "ap_full",
+  "transition/no_transition",
+  "reported-disruption populations"
+ ],
+ "refit": {
+  "arm": "secondary",
+  "window": [
+   0,
+   35040
+  ],
+  "epochs": "F4 selected epoch",
+  "models": "principal C5 architectures only",
+  "label": "secondary unequal-data deployment experiment (predeclared; never the primary comparison)"
+ },
+ "decisions": {
+  "c5g_decision": {
+   "departures": {
+    "graph_necessity": "practically_equivalent",
+    "beneficial_graphs": [],
+    "vs_self": {
+     "geo": "practically_equivalent",
+     "od": "practically_equivalent",
+     "func": "practically_equivalent",
+     "random_deg": "practically_equivalent",
+     "random_dist": "practically_equivalent",
+     "network": "practically_equivalent",
+     "adaptive": "practically_equivalent",
+     "core": "practically_equivalent"
+    },
+    "subgroup_only_benefits": [],
+    "controls": {
+     "geo": {
+      "self": "practically_equivalent",
+      "random_deg": "practically_equivalent",
+      "random_dist": "practically_equivalent",
+      "network": "practically_equivalent"
+     },
+     "od": {
+      "self": "practically_equivalent",
+      "random_deg": "practically_equivalent",
+      "random_dist": "practically_equivalent",
+      "network": "practically_equivalent"
+     },
+     "func": {
+      "self": "practically_equivalent",
+      "random_deg": "practically_equivalent",
+      "random_dist": "practically_equivalent",
+      "network": "practically_equivalent"
+     },
+     "adaptive": {
+      "self": "practically_equivalent",
+      "random_deg": "practically_equivalent",
+      "random_dist": "practically_equivalent",
+      "network": "practically_equivalent"
+     }
+    },
+    "missing_controls": [],
+    "rule": "beneficial only if a graph-specific branch beats the own-history branch AND both matched random controls AND network pooling (MAE and RMSE / macro-F1); a missing control comparison -> inconclusive; equivalence only by the equivalence criterion",
+    "scope": "frozen RASP-Net core + residual branch, this network and period; not a universal claim about spatial dependence"
+   },
+   "arrivals": {
+    "graph_necessity": "practically_equivalent",
+    "beneficial_graphs": [],
+    "vs_self": {
+     "geo": "practically_equivalent",
+     "od": "practically_equivalent",
+     "func": "practically_equivalent",
+     "random_deg": "practically_equivalent",
+     "random_dist": "practically_equivalent",
+     "network": "practically_equivalent",
+     "adaptive": "practically_equivalent",
+     "core": "practically_equivalent"
+    },
+    "subgroup_only_benefits": [],
+    "controls": {
+     "geo": {
+      "self": "practically_equivalent",
+      "random_deg": "practically_equivalent",
+      "random_dist": "practically_equivalent",
+      "network": "practically_equivalent"
+     },
+     "od": {
+      "self": "practically_equivalent",
+      "random_deg": "practically_equivalent",
+      "random_dist": "practically_equivalent",
+      "network": "practically_equivalent"
+     },
+     "func": {
+      "self": "practically_equivalent",
+      "random_deg": "practically_equivalent",
+      "random_dist": "practically_equivalent",
+      "network": "practically_equivalent"
+     },
+     "adaptive": {
+      "self": "practically_equivalent",
+      "random_deg": "practically_equivalent",
+      "random_dist": "practically_equivalent",
+      "network": "practically_equivalent"
+     }
+    },
+    "missing_controls": [],
+    "rule": "beneficial only if a graph-specific branch beats the own-history branch AND both matched random controls AND network pooling (MAE and RMSE / macro-F1); a missing control comparison -> inconclusive; equivalence only by the equivalence criterion",
+    "scope": "frozen RASP-Net core + residual branch, this network and period; not a universal claim about spatial dependence"
+   },
+   "status": {
+    "graph_necessity": "practically_equivalent",
+    "beneficial_graphs": [],
+    "vs_self": {
+     "geo": "practically_equivalent",
+     "od": "practically_equivalent",
+     "random_deg": "practically_equivalent",
+     "random_dist": "practically_equivalent",
+     "network": "practically_equivalent",
+     "core": "practically_equivalent"
+    },
+    "subgroup_only_benefits": [
+     "geo|activity_high"
+    ],
+    "controls": {
+     "geo": {
+      "self": "practically_equivalent",
+      "random_deg": "practically_equivalent",
+      "random_dist": "practically_equivalent",
+      "network": "practically_equivalent"
+     },
+     "od": {
+      "self": "practically_equivalent",
+      "random_deg": "practically_equivalent",
+      "random_dist": "practically_equivalent",
+      "network": "practically_equivalent"
+     }
+    },
+    "missing_controls": [],
+    "rule": "beneficial only if a graph-specific branch beats the own-history branch AND both matched random controls AND network pooling (MAE and RMSE / macro-F1); a missing control comparison -> inconclusive; equivalence only by the equivalence criterion",
+    "scope": "frozen RASP-Net core + residual branch, this network and period; not a universal claim about spatial dependence"
+   }
+  },
+  "c5r_decision": {
+   "departures": {
+    "R0L": "practically_equivalent",
+    "R1": "not_evaluated (0/4 folds)",
+    "R3": "not_evaluated (0/4 folds)",
+    "R7": "not_evaluated (0/4 folds)",
+    "incremental": "not_evaluated (0/4 folds)"
+   },
+   "arrivals": {
+    "R0L": "practically_equivalent",
+    "R1": "not_evaluated (0/4 folds)",
+    "R3": "not_evaluated (0/4 folds)",
+    "R7": "not_evaluated (0/4 folds)",
+    "incremental": "not_evaluated (0/4 folds)"
+   },
+   "supported_representations": [],
+   "interpretation": "promotion used the F1 inner holdout; F1-F4 comparisons of promoted representations are selection-conditioned / exploratory, not independent confirmation (controls R0/R0L are registered)",
+   "incremental_supported": false
+  },
+  "c6_decision": {
+   "acceptance": {
+    "A3S": {
+     "accepted": false,
+     "beneficial": 0,
+     "harmful": 0,
+     "evaluated": 8,
+     "runtime_ratio": 0.7067628224835959,
+     "tasks": [
+      "departures",
+      "arrivals"
+     ],
+     "rule": ">= 4 beneficial task-horizon comparisons vs C5 RASP-Net, none harmful, runtime <= 2x"
+    },
+    "A3T": {
+     "accepted": false,
+     "beneficial": 0,
+     "harmful": 0,
+     "evaluated": 4,
+     "runtime_ratio": 0.9409365966773607,
+     "tasks": [
+      "status"
+     ],
+     "rule": ">= 2 beneficial task-horizon comparisons vs C5 RASP-Net, none harmful, runtime <= 2x"
+    }
+   },
+   "robustness_rows": 81,
+   "seed_rows": 0
+  },
+  "c6a_component": {
+   "mid": null,
+   "reason": "no graph or representation component met the pre-registered C5G/C5R support rule"
+  }
+ },
+ "frozen_utc": "2026-12-27T07:54:53Z"
+}

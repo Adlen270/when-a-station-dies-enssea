@@ -1,0 +1,71 @@
+{
+ "name": "RASP-Net selective departure/arrival sharing",
+ "arch": "rasp_shared",
+ "width": 48,
+ "local": 48,
+ "anchor": "profile",
+ "attenuation": true,
+ "graph": "none",
+ "id": "A3S",
+ "version": "UM-FINAL-campaign-v2",
+ "lookback": 96,
+ "family": "campaign",
+ "capacity": "reduced",
+ "train": {
+  "effective_batch": 16,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0,
+  "max_epochs": 4,
+  "patience": 2,
+  "amp": "fp16",
+  "micro_batches": [
+   1,
+   2,
+   4,
+   8,
+   16
+  ],
+  "mem_fraction": 0.8,
+  "optimizer": "Adam"
+ },
+ "job": "A3S/departures/F2/s0",
+ "key": "347f9c6fad848f8c",
+ "model": "A3S",
+ "task": "departures",
+ "fold": "F2",
+ "seed": 0,
+ "utc": "2026-12-27T06:42:19Z",
+ "numerics": {
+  "cells": 13824000,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 0,
+  "negative": 0,
+  "zero_forecasts_in_mask": 0,
+  "rate_model": true,
+  "min_rate": 9.084042176255025e-06,
+  "max_rate": 32.27874755859375,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "key_identity": {
+  "verified": true,
+  "c3_targets_sha256": "093eeb114e85661c5928cc592674019ba63011e20b470495e50458f013603542",
+  "n_cells": 13806000
+ },
+ "prediction_file": "predictions/A3S/F2_departures_s0.npz",
+ "n_eval_cells": 13806000,
+ "best_epoch": 4,
+ "epochs_inner": 4,
+ "epochs_refit": 4,
+ "n_params": 47956,
+ "train_seconds_both_tasks": 769.3,
+ "grad_cosine_mean": 0.6911267093755304,
+ "loss_weights": [
+  0.5,
+  0.5
+ ],
+ "seconds": 384.7,
+ "note": "one training run serves both flow tasks; seconds = half of the shared wall clock"
+}

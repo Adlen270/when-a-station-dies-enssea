@@ -1,0 +1,7 @@
+model,comparison,jaccard_top10
+B14,arrivals: best vs last epoch,1.0
+B14,departures: best vs last epoch,1.0
+B15,arrivals: best vs last epoch,1.0
+B15,departures: best vs last epoch,1.0
+B14,departures vs arrivals model,0.32311593803407024
+B15,departures vs arrivals model,0.45463361415843384

@@ -1,0 +1,12 @@
+{
+ "uid": "g2/network/departures/F2",
+ "key": "7beb985160758c46",
+ "stage": "C5G",
+ "seconds": 7.87,
+ "estimate_s": 11.5,
+ "utc": "2026-12-27T03:46:49Z",
+ "kind": "network",
+ "n_params": 2641,
+ "epochs": 2,
+ "final_train_loss": 0.3736257477540453
+}

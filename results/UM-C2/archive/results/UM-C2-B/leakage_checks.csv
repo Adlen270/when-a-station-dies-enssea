@@ -1,0 +1,32 @@
+check,passed,critical,detail
+isolation_train_F1_L96,True,True,changed keys: []
+isolation_train_F1_L672,True,True,changed keys: []
+isolation_train_F2_L96,True,True,changed keys: []
+isolation_train_F2_L672,True,True,changed keys: []
+isolation_train_F3_L96,True,True,changed keys: []
+isolation_train_F3_L672,True,True,changed keys: []
+isolation_train_F4_L96,True,True,changed keys: []
+isolation_train_F4_L672,True,True,changed keys: []
+isolation_train_official_L96,True,True,changed keys: []
+isolation_train_official_L672,True,True,changed keys: []
+isolation_official_validation_vs_test,True,True,changed keys: []
+target_boundary_F1_train,True,True,"{'departures': 0, 'arrivals': 0, 'status': 0}"
+target_boundary_F1_validation,True,True,"{'departures': 0, 'arrivals': 0, 'status': 0}"
+target_boundary_F2_train,True,True,"{'departures': 0, 'arrivals': 0, 'status': 0}"
+target_boundary_F2_validation,True,True,"{'departures': 0, 'arrivals': 0, 'status': 0}"
+target_boundary_F3_train,True,True,"{'departures': 0, 'arrivals': 0, 'status': 0}"
+target_boundary_F3_validation,True,True,"{'departures': 0, 'arrivals': 0, 'status': 0}"
+target_boundary_F4_train,True,True,"{'departures': 0, 'arrivals': 0, 'status': 0}"
+target_boundary_F4_validation,True,True,"{'departures': 0, 'arrivals': 0, 'status': 0}"
+planted_boundary_error_detected,True,True,"keys flagged: ['y_departures', 'm_departures', 'y_arrivals', 'm_arrivals', 'y_status', 'm_status']"
+invalid_split_rejected_17400,True,True,"{'train': (0, 17400), 'validation': (17376, 20352)}"
+invalid_split_rejected_29184,True,True,"{'train': (0, 29184), 'validation': (29184, 29500)}"
+causal_probe_loader_inputs,True,True,origins with future dependence: []
+planted_future_feature_detected,True,True,"flagged [17056, 12393]"
+fold_local_preprocessing_isolated_F1,True,True,changed: []
+planted_full_data_normalisation_detected,True,True,"flagged: ['flow_mean', 'flow_std', 'static']"
+seasonal_reference_isolated_F1,True,True,changed: []
+fold_od_rebuild_reproduces_processed_training_od,True,True,"{""final_equals_processed"": true, ""final_sum"": 24307206, ""processed_sum"": 24307206, ""cells_differ"": 0}"
+cache_od_adjacency_is_full_training_only,True,False,static/adjacency_od.npy uses OD_training_counts (Nov-Aug): permitted only for the confirmation protocol (official validation); internal folds must use fold_od.npz via FoldState (loader raises PermissionError when no fold OD is supplied)
+no_retrospective_input_keys,True,True,[]
+cpu_gpu_equivalence_fold_F1_fold_local_stats,True,True,max abs diff 9.54e-07 on cuda

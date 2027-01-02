@@ -1,0 +1,34 @@
+{
+ "uid": "rep/R0/arrivals/F1",
+ "key": "fce2ac1f67fd72d4",
+ "stage": "C5R",
+ "seconds": 76.35,
+ "estimate_s": 88.2,
+ "utc": "2026-12-27T05:13:23Z",
+ "rep": "R0",
+ "components": [
+  "raw"
+ ],
+ "n_params": 22497,
+ "results": {
+  "clean": {
+   "mae": 0.7110803327444664,
+   "rmse": 1.2337866402596878,
+   "wape": 0.7591765750578299,
+   "poisson_deviance": 1.0194006246721734
+  },
+  "station_missing20_3h": {
+   "mae": 0.7133221276761478,
+   "rmse": 1.2427354612960777,
+   "wape": 0.7615700011165246,
+   "poisson_deviance": 1.0281128440046599
+  },
+  "network_gap_1h": {
+   "mae": 0.7268215444736256,
+   "rmse": 1.2704077619685905,
+   "wape": 0.7759824950889463,
+   "poisson_deviance": 1.0560285950359454
+  }
+ },
+ "thresholds_state": "thresholds_E17376.npz"
+}

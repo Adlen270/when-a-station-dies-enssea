@@ -1,0 +1,29 @@
+{
+ "model": "B02",
+ "task": "status",
+ "seconds": 0.4,
+ "tag": "official_validation",
+ "period": "VAL",
+ "period_rows": [
+  29184,
+  35040
+ ],
+ "utc": "2026-12-27T08:12:09Z",
+ "numerics": {
+  "cells": 28108800,
+  "nan": 0,
+  "inf": 0,
+  "prob_out_of_range": 0,
+  "max_row_sum_dev": 1.1920928955078125e-07,
+  "min_prob": 5.8532196867133734e-09,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "n_cells": 27247698,
+ "eval_key": "8b43d0e0be246eb9cdc06f49ecbac1b5223a96660202d60e5e40d96edce84811",
+ "files": {
+  "metrics.csv": "a65ad167013631ad99753ae8d4f0bc3d03989275d62b98ed1d62bebb9149a916",
+  "eval_extras.npz": "a500c0b0d3c7188c627bd5f593984f48904d84cff7a1beb439c961f17d5214fb",
+  "pred.npz": "fd7bc98943528b2e63f890ffbaf446e1b29bac41cbad19e11d62a60821cc0079"
+ }
+}

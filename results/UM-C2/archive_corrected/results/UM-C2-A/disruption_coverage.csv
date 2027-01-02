@@ -1,0 +1,11 @@
+period,reported_episodes,reported_episodes_ge_1h,reported_episodes_ge_24h,stations_with_episode,reported_closed_station_steps,validated_intervals_confirmed,validated_intervals_contradicted,validated_intervals_unverifiable,validated_intervals_candidate_only
+F1_train,7344,1103,123,1176,87604,30,27,22,5
+F1_validation,1168,130,38,407,14748,1,13,6,1
+F2_train,8512,1233,161,1182,102352,31,40,28,6
+F2_validation,1326,190,48,355,19880,3,13,5,1
+F3_train,9838,1423,209,1184,122232,34,53,33,7
+F3_validation,1189,174,25,400,14711,13,9,5,0
+F4_train,11027,1597,234,1185,136943,47,62,38,7
+F4_validation,810,114,30,284,14078,4,10,5,0
+official_train,11837,1711,264,1185,151021,51,72,43,7
+official_validation,2186,683,100,667,57061,28,32,19,11

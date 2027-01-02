@@ -1,0 +1,24 @@
+{
+ "experiment_id": "UM-C1-E",
+ "question": "What changes around reported station closures, unreliable observations and reopenings?",
+ "hypotheses": {
+  "H-E1": "during a reported closure, nearby stations' flows rise relative to matched normal periods",
+  "H-E2": "OD-coupled neighbours respond differently from geographic neighbours",
+  "H-E3": "responses depend on duration, distance, activity and time of day (decay with distance)",
+  "H-E4": "stale observations, feed problems and reported closures are different mechanisms (own-trip O/E differs)"
+ },
+ "variables": "reliability bits at instant t (input-visible), 15-min flows, discovery seasonal reference, distances, training OD",
+ "population": "reported-closure episodes >= 2 h fully inside training with a clean 24 h pre-period and operational 2 h pre-period; neighbours: geo = 5 nearest within 1 km (pre-registered), OD = top-5 by symmetric training OD, rings to 2 km",
+ "measurements": "difference-in-differences: neighbour residual flow minus the mean of up to 8 same-slot placebo windows (+-1..4 weeks) with no closure at the closed station; relative effect = sum DiD / sum expected flow during the closure (<= 24 h)",
+ "controls": "matched placebo periods; placebo event times (+3 days, no closure); far (3-8 km) activity-decile-matched stations at the same event times; pre-event trend; overlapping-closure exclusion",
+ "minimum_effects": {
+  "H-E1": "relative neighbour effect >= 2% with cluster-bootstrap CI excluding 0, pre-trend CI including 0, same sign in discovery and confirmation, placebo-time CI including 0",
+  "H-E2": "OD minus geo relative effect CI excludes 0 (joint bootstrap)",
+  "H-E3": "effect at <= 0.5 km minus effect at 1-2 km CI excludes 0",
+  "H-E4": "own-station trip O/E during reported closure and during stale-only periods differ with non-overlapping CIs"
+ },
+ "uncertainty": "cluster bootstrap over closed stations (1,000 resamples)",
+ "acceptance": "candidate only when all listed criteria hold; otherwise inconclusive or rejected; confirmed tiers never decide status",
+ "budget": "< 8 min L4",
+ "registered_utc": "2026-12-24T15:41:09Z"
+}

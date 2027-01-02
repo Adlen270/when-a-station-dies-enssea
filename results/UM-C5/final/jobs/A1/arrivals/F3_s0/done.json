@@ -1,0 +1,104 @@
+{
+ "job": "A1/arrivals/F3/s0",
+ "key": "641d172e355e56aa",
+ "model": "A1",
+ "family": "c5",
+ "task": "arrivals",
+ "fold": "F3",
+ "seed": 0,
+ "seconds": 1080.27,
+ "train_seconds": 1059.63,
+ "eval_seconds": 20.64,
+ "utc": "2026-12-26T17:43:29Z",
+ "device": "cuda",
+ "prediction_file": "predictions/A1/F3_arrivals_s0.npz",
+ "targets_file": "targets/F3_arrivals.npz",
+ "n_eval_cells": 14266800,
+ "samples": {
+  "eval": {
+   "h1": 3571200,
+   "h2": 3570000,
+   "h4": 3567600,
+   "h12": 3558000
+  },
+  "inner": {
+   "h1": 26256000,
+   "h2": 26254800,
+   "h4": 26252400,
+   "h12": 26242800,
+   "origins": 21888
+  },
+  "holdout": {
+   "h1": 1612800,
+   "h2": 1611600,
+   "h4": 1609200,
+   "h12": 1599600,
+   "origins": 1344
+  },
+  "refit": {
+   "h1": 27868800,
+   "h2": 27867600,
+   "h4": 27865200,
+   "h12": 27855600,
+   "origins": 23232
+  }
+ },
+ "numerics": {
+  "cells": 14284800,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 0,
+  "negative": 0,
+  "zero_forecasts_in_mask": 0,
+  "rate_model": true,
+  "min_rate": 0.000481412629596889,
+  "max_rate": 23.796876907348633,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "numerical_warnings": [
+  "inner epoch 4: 1 optimizer steps skipped by the fp16 GradScaler (overflow)",
+  "inner epoch 4: 1 steps with non-finite gradient norm"
+ ],
+ "quant_audit": {
+  "dtype": "float16",
+  "max_metric_reldiff": 1.4560875305393713e-06,
+  "worst_metric": [
+   "rmse_reldiff",
+   1
+  ],
+  "argmax_changed": 0
+ },
+ "host_rss_peak_gb": 6.869,
+ "device_used_peak_gb": 12.627,
+ "host_available_min_gb": 45.579,
+ "peak_alloc_gb": 7.379745006561279,
+ "peak_reserved_gb": 12.376953125,
+ "stop_reason": "epoch_cap_still_improving",
+ "epoch_cap": 4,
+ "patience": 2,
+ "best_holdout_loss": 0.2368391064372034,
+ "cap_reached_still_improving": true,
+ "best_epoch": 4,
+ "epochs_inner": 4,
+ "epochs_refit": 4,
+ "micro_batch": 16,
+ "effective_batch": 16,
+ "optimizer_updates": 11280,
+ "n_params": 36241,
+ "capacity": "reduced",
+ "oom_retries": [],
+ "inner_seconds": 518.5,
+ "refit_seconds": 532.3,
+ "predict_seconds": 8.4,
+ "amp_skipped_steps": 1,
+ "fold_state_inner": "06f4bce40ac5d910",
+ "fold_state": "1ec2e9468c26d214",
+ "c5_code_hash": "6316f82526e35134",
+ "perf_hash": "84585afbeaf8bceb",
+ "key_identity": {
+  "verified": true,
+  "c3_targets_sha256": "6f0fdf2c969648d91e6e3e8f8f636a2ade995bab2fc022954ee04486f52acd14",
+  "n_cells": 14266800
+ }
+}

@@ -1,0 +1,4 @@
+model,name,params,lookback,graph_macs,conv_macs
+B13,"STGCN (fixed geographic graph, Chebyshev K=3)",1247940,96,33914880000,5382144000
+B14,Graph WaveNet (fixed transition + adaptive adjacency),131236,96,84049920000,5047910400
+B15,"AGCRN (node-adaptive parameters, adaptive graph, 1 layer)",146212,96,13271040000,1415577600

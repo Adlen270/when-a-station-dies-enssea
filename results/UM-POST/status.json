@@ -1,0 +1,30 @@
+{
+ "POST-01": {
+  "state": "done",
+  "note": "departures/F1; departures/F2; departures/F3; departures/F4; arrivals/F1; arrivals/F2; arrivals/F3; arrivals/F4",
+  "hours": 0.248
+ },
+ "POST-02": {
+  "state": "done",
+  "note": "F1:done; F2:done; F3:done; F4:done",
+  "hours": 0.531
+ },
+ "POST-03": {
+  "state": "done",
+  "note": "F1:done; F2:done; F3:done; F4:done",
+  "hours": 0.576
+ },
+ "POST-04": {
+  "state": "done",
+  "note": "F1:done; F4:done",
+  "hours": 0.859
+ },
+ "POST-05": {
+  "state": "done",
+  "note": "F1:done",
+  "hours": 0.615
+ },
+ "POST-06": {
+  "state": "omitted (plan did not fit on upper estimates; POST-06 dropped first)"
+ }
+}

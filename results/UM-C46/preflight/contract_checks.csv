@@ -1,0 +1,53 @@
+fold,task,check,ok
+F1,-,"train [0,17376) then outer month [17376,20352) inside development rows < 29184",True
+F1,departures,stored targets equal cache targets h=1,True
+F1,departures,stored targets equal cache targets h=2,True
+F1,departures,stored targets equal cache targets h=4,True
+F1,departures,stored targets equal cache targets h=12,True
+F1,arrivals,stored targets equal cache targets h=1,True
+F1,arrivals,stored targets equal cache targets h=2,True
+F1,arrivals,stored targets equal cache targets h=4,True
+F1,arrivals,stored targets equal cache targets h=12,True
+F1,status,stored targets equal cache targets h=1,True
+F1,status,stored targets equal cache targets h=2,True
+F1,status,stored targets equal cache targets h=4,True
+F1,status,stored targets equal cache targets h=12,True
+F2,-,"train [0,20352) then outer month [20352,23232) inside development rows < 29184",True
+F2,departures,stored targets equal cache targets h=1,True
+F2,departures,stored targets equal cache targets h=2,True
+F2,departures,stored targets equal cache targets h=4,True
+F2,departures,stored targets equal cache targets h=12,True
+F2,arrivals,stored targets equal cache targets h=1,True
+F2,arrivals,stored targets equal cache targets h=2,True
+F2,arrivals,stored targets equal cache targets h=4,True
+F2,arrivals,stored targets equal cache targets h=12,True
+F2,status,stored targets equal cache targets h=1,True
+F2,status,stored targets equal cache targets h=2,True
+F2,status,stored targets equal cache targets h=4,True
+F2,status,stored targets equal cache targets h=12,True
+F3,-,"train [0,23232) then outer month [23232,26208) inside development rows < 29184",True
+F3,departures,stored targets equal cache targets h=1,True
+F3,departures,stored targets equal cache targets h=2,True
+F3,departures,stored targets equal cache targets h=4,True
+F3,departures,stored targets equal cache targets h=12,True
+F3,arrivals,stored targets equal cache targets h=1,True
+F3,arrivals,stored targets equal cache targets h=2,True
+F3,arrivals,stored targets equal cache targets h=4,True
+F3,arrivals,stored targets equal cache targets h=12,True
+F3,status,stored targets equal cache targets h=1,True
+F3,status,stored targets equal cache targets h=2,True
+F3,status,stored targets equal cache targets h=4,True
+F3,status,stored targets equal cache targets h=12,True
+F4,-,"train [0,26208) then outer month [26208,29184) inside development rows < 29184",True
+F4,departures,stored targets equal cache targets h=1,True
+F4,departures,stored targets equal cache targets h=2,True
+F4,departures,stored targets equal cache targets h=4,True
+F4,departures,stored targets equal cache targets h=12,True
+F4,arrivals,stored targets equal cache targets h=1,True
+F4,arrivals,stored targets equal cache targets h=2,True
+F4,arrivals,stored targets equal cache targets h=4,True
+F4,arrivals,stored targets equal cache targets h=12,True
+F4,status,stored targets equal cache targets h=1,True
+F4,status,stored targets equal cache targets h=2,True
+F4,status,stored targets equal cache targets h=4,True
+F4,status,stored targets equal cache targets h=12,True

@@ -1,0 +1,114 @@
+{
+ "experiment_id": "UM-C2-P",
+ "fix": "OOM-safe micro-batching + fp16 + accumulation; per-config isolation",
+ "gpu": "NVIDIA L4",
+ "vram_total_gb": 22.0343017578125,
+ "stations": 1200,
+ "n_rows": 36,
+ "ok": 36,
+ "oom": 0,
+ "errors": 0,
+ "configs_without_success": [],
+ "best_micro_batch": {
+  "gru_L96_G0_heads3": 16,
+  "gru_L96_G1_heads3": 16,
+  "gru_L96_G0_head1": 8,
+  "gru_L96_G4_heads3": 8,
+  "patch16_L672_G0_heads3": 2,
+  "patch16_L672_G4_heads3": 4,
+  "gru_L192_G0_heads3": 8
+ },
+ "train_ms_per_origin": {
+  "gru_L96_G0_heads3": 4.46,
+  "gru_L96_G1_heads3": 4.47,
+  "gru_L96_G0_head1": 4.5,
+  "gru_L96_G4_heads3": 4.72,
+  "patch16_L672_G0_heads3": 5.69,
+  "patch16_L672_G4_heads3": 6.05,
+  "gru_L192_G0_heads3": 8.67
+ },
+ "peak_alloc_gb": {
+  "gru_L96_G0_heads3": 7.42,
+  "gru_L96_G1_heads3": 7.42,
+  "gru_L96_G0_head1": 4.33,
+  "gru_L96_G4_heads3": 4.33,
+  "patch16_L672_G0_heads3": 1.71,
+  "patch16_L672_G4_heads3": 2.18,
+  "gru_L192_G0_heads3": 7.41
+ },
+ "epoch_minutes_F4": {
+  "gru_L96_G0_heads3": 1.896409559249878,
+  "gru_L96_G1_heads3": 1.9032429933547974,
+  "gru_L96_G0_head1": 1.9154956102371217,
+  "gru_L96_G4_heads3": 2.0085349559783934,
+  "patch16_L672_G0_heads3": 2.423186469078064,
+  "patch16_L672_G4_heads3": 2.575605344772339,
+  "gru_L192_G0_heads3": 3.6913354873657225
+ },
+ "total_gpu_hours_C3_C6": {
+  "upper": 86.60885989546776,
+  "typical": 46.284379537304225,
+  "subsampled_1_8": 5.9598991791407245
+ },
+ "units_per_hour": null,
+ "total_units_C3_C6": {
+  "upper": null,
+  "typical": null,
+  "subsampled_1_8": null
+ },
+ "units_before": null,
+ "assumptions": {
+  "effective_batch": 16,
+  "epochs_upper": 15,
+  "epochs_typical": 8,
+  "overhead": 1.15,
+  "every_origin_each_epoch": true,
+  "synthetic_loss": true,
+  "hidden": 64
+ },
+ "cost_hours": [
+  {
+   "config": "gru_L96_G0_heads3",
+   "lookback": 96,
+   "micro_batch": 16,
+   "h_per_epoch_F4": 0.03160682598749796
+  },
+  {
+   "config": "gru_L96_G1_heads3",
+   "lookback": 96,
+   "micro_batch": 16,
+   "h_per_epoch_F4": 0.03172071655591329
+  },
+  {
+   "config": "gru_L96_G0_head1",
+   "lookback": 96,
+   "micro_batch": 8,
+   "h_per_epoch_F4": 0.03192492683728536
+  },
+  {
+   "config": "gru_L96_G4_heads3",
+   "lookback": 96,
+   "micro_batch": 8,
+   "h_per_epoch_F4": 0.03347558259963989
+  },
+  {
+   "config": "patch16_L672_G0_heads3",
+   "lookback": 672,
+   "micro_batch": 2,
+   "h_per_epoch_F4": 0.040386441151301064
+  },
+  {
+   "config": "patch16_L672_G4_heads3",
+   "lookback": 672,
+   "micro_batch": 4,
+   "h_per_epoch_F4": 0.04292675574620565
+  },
+  {
+   "config": "gru_L192_G0_heads3",
+   "lookback": 192,
+   "micro_batch": 8,
+   "h_per_epoch_F4": 0.06152225812276205
+  }
+ ],
+ "elapsed_s": 23.1
+}

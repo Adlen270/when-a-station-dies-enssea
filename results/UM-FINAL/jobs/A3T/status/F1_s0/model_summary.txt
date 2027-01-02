@@ -1,0 +1,30 @@
+{'name': 'RASP-Net status with persistence-aware transition anchor', 'arch': 'rasp', 'width': 48, 'local': 48, 'anchor': 'profile', 'attenuation': True, 'graph': 'none', 'id': 'A3T', 'version': 'UM-FINAL-campaign-v2', 'lookback': 96, 'family': 'campaign', 'capacity': 'reduced', 'train': {'effective_batch': 16, 'lr': 0.001, 'weight_decay': 0.0, 'grad_clip': 1.0, 'max_epochs': 4, 'patience': 2, 'amp': 'fp16', 'micro_batches': (1, 2, 4, 8, 16), 'mem_fraction': 0.8, 'optimizer': 'Adam'}, 'status_anchor': 'transition'}
+
+RASPStatus(
+  (emb): Embed(
+    (emb): Embedding(1200, 8)
+  )
+  (season): Sequential(
+    (0): Linear(in_features=141, out_features=48, bias=True)
+    (1): GELU(approximate='none')
+    (2): ResMLP(
+      (ln): LayerNorm((48,), eps=1e-05, elementwise_affine=True, bias=True)
+      (f1): Linear(in_features=48, out_features=48, bias=True)
+      (f2): Linear(in_features=48, out_features=48, bias=True)
+    )
+  )
+  (season_out): Linear(in_features=48, out_features=3, bias=True)
+  (local): Sequential(
+    (0): Linear(in_features=157, out_features=48, bias=True)
+    (1): GELU(approximate='none')
+    (2): Linear(in_features=48, out_features=48, bias=True)
+    (3): GELU(approximate='none')
+  )
+  (local_h): Sequential(
+    (0): Linear(in_features=52, out_features=48, bias=True)
+    (1): GELU(approximate='none')
+  )
+  (local_out): Linear(in_features=48, out_features=3, bias=True)
+)
+
+parameters: 33990

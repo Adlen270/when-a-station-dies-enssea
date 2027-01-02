@@ -1,0 +1,24 @@
+{
+ "UM-C2-B": {
+  "state": "done",
+  "elapsed_s": 152.0
+ },
+ "UM-C2-A": {
+  "state": "done",
+  "elapsed_s": 44.1
+ },
+ "UM-C2-E": {
+  "state": "done",
+  "elapsed_s": 126.2
+ },
+ "UM-C2-D": {
+  "state": "done",
+  "elapsed_s": 148.1
+ },
+ "UM-C2-P": {
+  "state": "done",
+  "elapsed_s": 23.1,
+  "fixed_utc": "2026-12-24T17:05:52Z",
+  "note": "corrected OOM-safe profiling (profile_c2.py); previous failed output in UM-C2-P_failed_backup_20261224_170528"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "experiment_id": "UM-C1-F",
+ "question": "Which representations preserve potentially relevant temporal and spatial information efficiently?",
+ "hypotheses": {
+  "H-F1": "a compact multi-resolution representation retains most linear information of a 7-day raw window",
+  "H-F2": "low-order Fourier truncation loses short-horizon information",
+  "H-F3": "event-based status features (time in state, time since closure, staleness) add information beyond class and fill",
+  "H-F4": "a missing last hour removes a large share of short-horizon information",
+  "H-F5": "station behavioural profiles are stable enough to serve as station embeddings"
+ },
+ "variables": "discovery-referenced residual flows; status class, fill, reliability bits; seasonal profiles; static/graph descriptors",
+ "population": "linear information: 240 activity-stratified stations x 2 channels; status: all station-origins (fit discovery, score confirmation)",
+ "measurements": "out-of-block skill vs seasonal reference; dimension and memory cost; plug-in conditional cross-entropy; PCA re-identification",
+ "controls": "identical sample, masks and target for every representation; raw-window family as reference",
+ "minimum_effects": {
+  "H-F1": "multires_42 skill >= 95% of raw_672 at every horizon",
+  "H-F2": "fourier96_8 skill < 80% of raw_96 at h=1",
+  "H-F3": ">= 0.005 bits gain with CI > 0",
+  "H-F4": ">= 30% relative skill loss at h=1",
+  "H-F5": "re-identification >= 0.8"
+ },
+ "uncertainty": "station bootstrap; joint station-cluster bootstrap for cross-entropy gains",
+ "acceptance": "representations are shortlisted, not selected; any choice requires C5 model-based confirmation",
+ "budget": "< 4 min L4",
+ "registered_utc": "2026-12-24T15:41:34Z"
+}

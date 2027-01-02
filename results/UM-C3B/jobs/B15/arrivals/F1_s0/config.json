@@ -1,0 +1,55 @@
+{
+ "name": "AGCRN (node-adaptive parameters, adaptive graph, 1 layer)",
+ "arch": "agcrn",
+ "lookback": 96,
+ "hidden": 32,
+ "emb": 10,
+ "cheb_k": 2,
+ "id": "B15",
+ "version": "UM-C3B-stgnn-v1",
+ "family": "stgnn",
+ "train": {
+  "effective_batch": 16,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0,
+  "max_epochs": 3,
+  "patience": 2,
+  "amp": "fp16",
+  "micro_batches": [
+   1,
+   2,
+   4,
+   8,
+   16
+  ],
+  "mem_fraction": 0.8,
+  "optimizer": "Adam"
+ },
+ "job": "B15/arrivals/F1/s0",
+ "key": "26df7be885791cac",
+ "task": "arrivals",
+ "fold": "F1",
+ "seed": 0,
+ "code_hash": "61b29299a4ca0988",
+ "c3_code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "split_hash": "c831b1ae5345fe16",
+ "protocol": "inner training, inner-holdout checkpoint selection, no refit, outer-month evaluation",
+ "reference": {
+  "paper": "Bai, Yao, Li, Wang, Wang (2020). Adaptive Graph Convolutional Recurrent Network for Traffic Forecasting. NeurIPS 2020. arXiv:2007.02842",
+  "code": "https://github.com/LeiBAI/AGCRN (official PyTorch)"
+ },
+ "deviations": [
+  "Input window 96 steps (24 h) and 32 C3 input channels for all three models, identical to the B09 GRU comparator (papers: 12 steps of speed/flow).",
+  "Direct four-horizon output through the C3 head (MLP on the final representation + static and target-calendar context), identical to B09; the papers use a 1x1 convolution / fully connected output over 12 consecutive horizons.",
+  "Masked Poisson NLL on counts (C3 loss contract); the papers use MAE / L1 or L2 on normalised speeds.",
+  "Effective batch 16 origins x 1,200 stations, Adam 1e-3, no weight decay, gradient clip 1.0, fp16 autocast: the C3 settings, not the paper settings (batch 50/64, lr schedules).",
+  "No dropout (C3 portfolio has none; keeps gradient accumulation exactly equivalent across micro-batch sizes).",
+  "Diagnostic protocol: at most 5 inner epochs, patience 2, no refit, checkpoint selected on the inner holdout only.",
+  "One AGCRN layer, hidden 32, embedding 10, Chebyshev order 2 (supports I and softmax(relu(E E^T))) (paper: 2 layers, hidden 64, embedding 10 for PEMS04).",
+  "Node-specific weights and the adaptive support are generated once per forward pass and reused at every recurrent step (mathematically identical to recomputing them per step; never cached across optimizer updates).",
+  "Output from the last hidden state through the C3 head (paper: 1x1 convolution over the last hidden state)."
+ ],
+ "created_utc": "2026-12-25T21:18:36Z"
+}

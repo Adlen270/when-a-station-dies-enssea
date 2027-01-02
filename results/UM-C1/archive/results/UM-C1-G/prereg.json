@@ -1,0 +1,26 @@
+{
+ "experiment_id": "UM-C1-G",
+ "question": "Which targets, stations, conditions and horizons appear easier or harder to predict?",
+ "hypotheses": {
+  "H-G1": "15-min station flows are dominated by Poisson-like sampling noise around the calendar reference",
+  "H-G2": "counts are overdispersed relative to Poisson within calendar cells",
+  "H-G3": "status persistence is high at short horizons and decays with horizon",
+  "H-G4": "stale/unreliable origins carry less status information",
+  "H-G5": "stations form stable difficulty groups"
+ },
+ "variables": "flows, discovery reference, status class with cls_valid, reliability bits",
+ "population": "all stations; training; discovery fit, confirmation scoring where a fit is involved",
+ "measurements": "zero fraction vs Poisson-expected; dispersion index; Poisson share of residual variance (difficulty proxy); persistence curves; plug-in conditional cross-entropy; onset rates; k-means difficulty groups",
+ "controls": "Poisson expectation from the same reference; fresh-origin comparison for stale origins; identical label masks",
+ "minimum_effects": {
+  "H-G1": "median Poisson share >= 0.7",
+  "H-G2": "median dispersion >= 1.2",
+  "H-G3": "P(same class) h=1 >= 0.9 and decreasing",
+  "H-G4": "stale-origin CE minus fresh-origin CE >= 0.05 bits with CI > 0",
+  "H-G5": "D-centroid consistency on confirmation >= 0.7"
+ },
+ "uncertainty": "station bootstrap",
+ "acceptance": "difficulty proxies are descriptive; no claim of intrinsic unpredictability",
+ "budget": "< 3 min L4",
+ "registered_utc": "2026-12-24T15:42:47Z"
+}

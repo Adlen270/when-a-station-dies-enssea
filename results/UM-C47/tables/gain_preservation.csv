@@ -1,0 +1,241 @@
+stratum,measure,condition,k,n,value,wilson_lo,wilson_hi,cluster_lo,cluster_hi,n_clusters,family_weighted,uncertainty
+all,P(F2 improves),F1 improves (all primary > 0),422.0,466,0.9055793991416309,0.8756151430307118,0.9289113186533962,0.7628000907584894,0.9906200136767722,18.0,0.8483881013501746,cluster bootstrap
+all,P(F3 improves),F1 improves (all primary > 0),457.0,466,0.98068669527897,0.96370613405202,0.9898067094254414,0.9546823766364553,0.9939400036583135,18.0,0.9389491848217058,cluster bootstrap
+all,P(F4 improves),F1 improves (all primary > 0),454.0,466,0.9742489270386266,0.9555333488180303,0.9852092333628578,0.9483856260417688,0.9904766431287344,18.0,0.9397647146957103,cluster bootstrap
+all,P(all three improve),F1 improves (all primary > 0),411.0,466,0.8819742489270386,0.8495103427197024,0.9081918275436371,0.7331725909703504,0.9704442586297785,18.0,0.8020417049347738,cluster bootstrap
+all,P(>= 2 of 3 improve),F1 improves (all primary > 0),458.0,466,0.9828326180257511,0.9664935735891326,0.991276023653853,0.956647203032724,0.9962441705529647,18.0,0.9395019764192735,cluster bootstrap
+all,P(pooled F2-F4 positive),F1 improves (all primary > 0),458.0,466,0.9828326180257511,0.9664935735891326,0.991276023653853,0.9643488319420177,0.9938293516640372,18.0,0.9523751107476317,cluster bootstrap
+all,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),312.0,466,0.6695278969957081,0.6255855998609742,0.7106979476154519,0.40416064577208627,0.829715113020736,18.0,0.5049448344275578,cluster bootstrap
+all,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),8.0,466,0.017167381974248927,0.00872397634614687,0.03350642641086741,0.006170648335962738,0.03565116805798223,18.0,0.047624889252368297,cluster bootstrap
+all,P(F2 improves),F1 meaningful (registered or >= 1%),273.0,313,0.8722044728434505,0.8306534185292659,0.9047298139755567,0.6622441520467836,0.9966814322628276,14.0,0.8428571428571427,cluster bootstrap
+all,P(F3 improves),F1 meaningful (registered or >= 1%),312.0,313,0.9968051118210862,0.982127211577234,0.9994358155000184,0.9889188981224992,1.0,14.0,0.9964285714285713,cluster bootstrap
+all,P(F4 improves),F1 meaningful (registered or >= 1%),313.0,313,1.0,0.9878753295021867,1.0,1.0,1.0,14.0,1.0,cluster bootstrap
+all,P(all three improve),F1 meaningful (registered or >= 1%),273.0,313,0.8722044728434505,0.8306534185292659,0.9047298139755567,0.6622441520467836,0.9966814322628276,14.0,0.8428571428571427,cluster bootstrap
+all,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),312.0,313,0.9968051118210862,0.982127211577234,0.9994358155000184,0.9889188981224992,1.0,14.0,0.9964285714285713,cluster bootstrap
+all,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),312.0,313,0.9968051118210862,0.982127211577234,0.9994358155000184,0.9888475836431226,1.0,14.0,0.9964285714285713,cluster bootstrap
+all,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),266.0,313,0.8498402555910544,0.8060354060537009,0.8851617094765831,0.6529997723132969,0.9666721854304635,14.0,0.6875583566760037,cluster bootstrap
+all,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),1.0,313,0.003194888178913738,0.0005641844999816053,0.017872788422765913,0.0,0.011152416356877323,14.0,0.0035714285714285718,cluster bootstrap
+all,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,466,0.9552746846490098,0.577123974723865,1.215085965388408,,,,,interquartile range
+all,worst subsequent-fold effect (min over units and folds),F1 improves,,466,-0.016183645124343615,,,,,,,
+all,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,564,0.9334308330878004,,,,,,,
+all,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,564,0.9933343034678411,,,,,,,
+task=departures,P(F2 improves),F1 improves (all primary > 0),176.0,198,0.8888888888888888,0.8375036153275812,0.9254709151953635,0.5785714285714286,0.993867802498337,8.0,0.8413194444444445,limited (< 10 clusters)
+task=departures,P(F3 improves),F1 improves (all primary > 0),195.0,198,0.9848484848484849,0.9564069085075595,0.994834064611956,0.9742245822964806,0.9950992290119931,8.0,0.9896302552552553,limited (< 10 clusters)
+task=departures,P(F4 improves),F1 improves (all primary > 0),193.0,198,0.9747474747474747,0.9422568193468797,0.9891666334993126,0.9342105263157895,1.0,8.0,0.9796626984126984,limited (< 10 clusters)
+task=departures,P(all three improve),F1 improves (all primary > 0),170.0,198,0.8585858585858586,0.8032072794178597,0.9003146902851151,0.565194099378882,0.9712258855336112,8.0,0.8192929536679536,limited (< 10 clusters)
+task=departures,P(>= 2 of 3 improve),F1 improves (all primary > 0),196.0,198,0.98989898989899,0.9639241212907879,0.9972256119653893,0.9743589743589743,1.0,8.0,0.9913194444444444,limited (< 10 clusters)
+task=departures,P(pooled F2-F4 positive),F1 improves (all primary > 0),195.0,198,0.9848484848484849,0.9564069085075595,0.994834064611956,0.9732118855606758,1.0,8.0,0.9885885885885886,limited (< 10 clusters)
+task=departures,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),131.0,198,0.6616161616161617,0.5931909680892282,0.7238893562839437,0.23976032273374465,0.9,8.0,0.539283033033033,limited (< 10 clusters)
+task=departures,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),3.0,198,0.015151515151515152,0.0051659353880439615,0.04359309149244053,0.0,0.026788114439324103,8.0,0.011411411411411412,limited (< 10 clusters)
+task=departures,P(F2 improves),F1 meaningful (registered or >= 1%),112.0,133,0.8421052631578947,0.7706548048050484,0.8943476505886329,0.43564356435643564,0.9951690821256038,6.0,0.7916666666666666,limited (< 10 clusters)
+task=departures,P(F3 improves),F1 meaningful (registered or >= 1%),132.0,133,0.9924812030075187,0.9586396804106847,0.9986715465846145,0.9722222222222222,1.0,6.0,0.9916666666666667,limited (< 10 clusters)
+task=departures,P(F4 improves),F1 meaningful (registered or >= 1%),133.0,133,1.0,0.9719266655753804,0.9999999999999998,1.0,1.0,6.0,1.0,limited (< 10 clusters)
+task=departures,P(all three improve),F1 meaningful (registered or >= 1%),112.0,133,0.8421052631578947,0.7706548048050484,0.8943476505886329,0.43564356435643564,0.9951690821256038,6.0,0.7916666666666666,limited (< 10 clusters)
+task=departures,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),132.0,133,0.9924812030075187,0.9586396804106847,0.9986715465846145,0.9722222222222222,1.0,6.0,0.9916666666666667,limited (< 10 clusters)
+task=departures,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),132.0,133,0.9924812030075187,0.9586396804106847,0.9986715465846145,0.970580955154339,1.0,6.0,0.9916666666666667,limited (< 10 clusters)
+task=departures,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),109.0,133,0.8195488721804511,0.745522715501838,0.8756334241516006,0.42574257425742573,0.9850746268656716,6.0,0.7683333333333332,limited (< 10 clusters)
+task=departures,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),1.0,133,0.007518796992481203,0.0013284534153853028,0.04136031958931502,0.0,0.029419044845660998,6.0,0.008333333333333333,limited (< 10 clusters)
+task=departures,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,198,0.9101946528235274,0.5485312208021865,1.227237995016242,,,,,interquartile range
+task=departures,worst subsequent-fold effect (min over units and folds),F1 improves,,198,-0.016183645124343615,,,,,,,
+task=departures,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,232,0.8860104672595421,,,,,,,
+task=departures,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,232,0.9541988586918693,,,,,,,
+task=arrivals,P(F2 improves),F1 improves (all primary > 0),177.0,198,0.8939393939393939,0.84330529976524,0.9295779908943663,0.5832890070921987,1.0,8.0,0.81875,limited (< 10 clusters)
+task=arrivals,P(F3 improves),F1 improves (all primary > 0),193.0,198,0.9747474747474747,0.9422568193468797,0.9891666334993126,0.8947368421052632,1.0,8.0,0.8732876712328768,limited (< 10 clusters)
+task=arrivals,P(F4 improves),F1 improves (all primary > 0),193.0,198,0.9747474747474747,0.9422568193468797,0.9891666334993126,0.9145061728395062,1.0,8.0,0.9011592928544984,limited (< 10 clusters)
+task=arrivals,P(all three improve),F1 improves (all primary > 0),173.0,198,0.8737373737373737,0.820252818802687,0.9129954313102728,0.5601437832446808,0.990990990990991,8.0,0.7511592928544983,limited (< 10 clusters)
+task=arrivals,P(>= 2 of 3 improve),F1 improves (all primary > 0),193.0,198,0.9747474747474747,0.9422568193468797,0.9891666334993126,0.8947368421052632,1.0,8.0,0.8732876712328768,limited (< 10 clusters)
+task=arrivals,P(pooled F2-F4 positive),F1 improves (all primary > 0),194.0,198,0.9797979797979798,0.9492156201692783,0.9921165928135756,0.9203539823008849,1.0,8.0,0.9045376712328768,limited (< 10 clusters)
+task=arrivals,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),139.0,198,0.702020202020202,0.6349596737516556,0.7613907317148092,0.3088235294117647,0.9257471580491383,8.0,0.610843977539183,limited (< 10 clusters)
+task=arrivals,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),4.0,198,0.020202020202020204,0.007883407186424475,0.05078437983072165,0.0,0.07964601769911504,8.0,0.0954623287671233,limited (< 10 clusters)
+task=arrivals,P(F2 improves),F1 meaningful (registered or >= 1%),118.0,137,0.8613138686131386,0.7935336257407957,0.9093836941419662,0.4862509298289115,1.0,7.0,0.8642857142857142,limited (< 10 clusters)
+task=arrivals,P(F3 improves),F1 meaningful (registered or >= 1%),137.0,137,1.0,0.9727239679185695,1.0,1.0,1.0,7.0,1.0,limited (< 10 clusters)
+task=arrivals,P(F4 improves),F1 meaningful (registered or >= 1%),137.0,137,1.0,0.9727239679185695,1.0,1.0,1.0,7.0,1.0,limited (< 10 clusters)
+task=arrivals,P(all three improve),F1 meaningful (registered or >= 1%),118.0,137,0.8613138686131386,0.7935336257407957,0.9093836941419662,0.4862509298289115,1.0,7.0,0.8642857142857142,limited (< 10 clusters)
+task=arrivals,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),137.0,137,1.0,0.9727239679185695,1.0,1.0,1.0,7.0,1.0,limited (< 10 clusters)
+task=arrivals,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),137.0,137,1.0,0.9727239679185695,1.0,1.0,1.0,7.0,1.0,limited (< 10 clusters)
+task=arrivals,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),115.0,137,0.8394160583941606,0.7688194904299815,0.891496779762916,0.5179776247848537,0.9809568733153639,7.0,0.7187192118226601,limited (< 10 clusters)
+task=arrivals,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),0.0,137,0.0,0.0,0.027276032081430486,0.0,0.0,7.0,0.0,limited (< 10 clusters)
+task=arrivals,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,198,0.8945488665410517,0.5522412737195699,1.2331850102533988,,,,,interquartile range
+task=arrivals,worst subsequent-fold effect (min over units and folds),F1 improves,,198,-0.01604287604355179,,,,,,,
+task=arrivals,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,232,0.9064318100132809,,,,,,,
+task=arrivals,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,232,0.9510702471578864,,,,,,,
+task=status,P(F2 improves),F1 improves (all primary > 0),69.0,70,0.9857142857142858,0.9234163029607309,0.997473818596765,0.9814814814814815,1.0,2.0,0.9907407407407407,limited (< 10 clusters)
+task=status,P(F3 improves),F1 improves (all primary > 0),69.0,70,0.9857142857142858,0.9234163029607309,0.997473818596765,0.9814814814814815,1.0,2.0,0.9907407407407407,limited (< 10 clusters)
+task=status,P(F4 improves),F1 improves (all primary > 0),68.0,70,0.9714285714285714,0.9016755648760818,0.9921295531061937,0.9375,0.9814814814814815,2.0,0.9594907407407407,limited (< 10 clusters)
+task=status,P(all three improve),F1 improves (all primary > 0),68.0,70,0.9714285714285714,0.9016755648760818,0.9921295531061937,0.9375,0.9814814814814815,2.0,0.9594907407407407,limited (< 10 clusters)
+task=status,P(>= 2 of 3 improve),F1 improves (all primary > 0),69.0,70,0.9857142857142858,0.9234163029607309,0.997473818596765,0.9814814814814815,1.0,2.0,0.9907407407407407,limited (< 10 clusters)
+task=status,P(pooled F2-F4 positive),F1 improves (all primary > 0),69.0,70,0.9857142857142858,0.9234163029607309,0.997473818596765,0.9814814814814815,1.0,2.0,0.9907407407407407,limited (< 10 clusters)
+task=status,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),42.0,70,0.6,0.48293583076211255,0.7066591942644307,0.0,0.7777777777777778,2.0,0.3888888888888889,limited (< 10 clusters)
+task=status,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),1.0,70,0.014285714285714285,0.0025261814032348645,0.07658369703926908,0.0,0.018518518518518517,2.0,0.009259259259259259,limited (< 10 clusters)
+task=status,P(F2 improves),F1 meaningful (registered or >= 1%),43.0,43,1.0,0.9179874299767729,1.0,,,1.0,1.0,limited (< 10 clusters)
+task=status,P(F3 improves),F1 meaningful (registered or >= 1%),43.0,43,1.0,0.9179874299767729,1.0,,,1.0,1.0,limited (< 10 clusters)
+task=status,P(F4 improves),F1 meaningful (registered or >= 1%),43.0,43,1.0,0.9179874299767729,1.0,,,1.0,1.0,limited (< 10 clusters)
+task=status,P(all three improve),F1 meaningful (registered or >= 1%),43.0,43,1.0,0.9179874299767729,1.0,,,1.0,1.0,limited (< 10 clusters)
+task=status,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),43.0,43,1.0,0.9179874299767729,1.0,,,1.0,1.0,limited (< 10 clusters)
+task=status,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),43.0,43,1.0,0.9179874299767729,1.0,,,1.0,1.0,limited (< 10 clusters)
+task=status,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),42.0,43,0.9767441860465116,0.8794073213878312,0.9958830188225801,,,1.0,0.9767441860465116,limited (< 10 clusters)
+task=status,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),0.0,43,0.0,0.0,0.08201257002322722,,,1.0,0.0,limited (< 10 clusters)
+task=status,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,70,0.9790186734118288,0.9513197178285517,1.0215314201580705,,,,,interquartile range
+task=status,worst subsequent-fold effect (min over units and folds),F1 improves,,70,-0.007002452592877028,,,,,,,
+task=status,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,100,0.9973477347734772,,,,,,,
+task=status,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,100,0.9994048427072718,,,,,,,
+class=baseline_ranking,P(F2 improves),F1 improves (all primary > 0),200.0,201,0.9950248756218906,0.9723611046689566,0.9991212504776543,0.9814814814814815,1.0,3.0,0.9950248756218906,limited (< 10 clusters)
+class=baseline_ranking,P(F3 improves),F1 improves (all primary > 0),198.0,201,0.9850746268656716,0.9570437091797073,0.9949113624463686,0.9814814814814815,0.9864864864864865,3.0,0.9850746268656716,limited (< 10 clusters)
+class=baseline_ranking,P(F4 improves),F1 improves (all primary > 0),199.0,201,0.9900497512437811,0.9644516279680263,0.9972670854183171,0.9814814814814815,1.0,3.0,0.9900497512437811,limited (< 10 clusters)
+class=baseline_ranking,P(all three improve),F1 improves (all primary > 0),198.0,201,0.9850746268656716,0.9570437091797073,0.9949113624463686,0.9814814814814815,0.9864864864864865,3.0,0.9850746268656716,limited (< 10 clusters)
+class=baseline_ranking,P(>= 2 of 3 improve),F1 improves (all primary > 0),199.0,201,0.9900497512437811,0.9644516279680263,0.9972670854183171,0.9814814814814815,1.0,3.0,0.9900497512437811,limited (< 10 clusters)
+class=baseline_ranking,P(pooled F2-F4 positive),F1 improves (all primary > 0),198.0,201,0.9850746268656716,0.9570437091797073,0.9949113624463686,0.9814814814814815,0.9864864864864865,3.0,0.9850746268656716,limited (< 10 clusters)
+class=baseline_ranking,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),187.0,201,0.9303482587064676,0.886494779805217,0.958060232457917,0.7777777777777778,0.9864864864864865,3.0,0.9303482587064676,limited (< 10 clusters)
+class=baseline_ranking,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),3.0,201,0.014925373134328358,0.005088637553631405,0.042956290820292634,0.013513513513513514,0.018518518518518517,3.0,0.014925373134328358,limited (< 10 clusters)
+class=baseline_ranking,P(F2 improves),F1 meaningful (registered or >= 1%),153.0,153,1.0,0.9755064982759676,1.0,1.0,1.0,3.0,1.0,limited (< 10 clusters)
+class=baseline_ranking,P(F3 improves),F1 meaningful (registered or >= 1%),153.0,153,1.0,0.9755064982759676,1.0,1.0,1.0,3.0,1.0,limited (< 10 clusters)
+class=baseline_ranking,P(F4 improves),F1 meaningful (registered or >= 1%),153.0,153,1.0,0.9755064982759676,1.0,1.0,1.0,3.0,1.0,limited (< 10 clusters)
+class=baseline_ranking,P(all three improve),F1 meaningful (registered or >= 1%),153.0,153,1.0,0.9755064982759676,1.0,1.0,1.0,3.0,1.0,limited (< 10 clusters)
+class=baseline_ranking,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),153.0,153,1.0,0.9755064982759676,1.0,1.0,1.0,3.0,1.0,limited (< 10 clusters)
+class=baseline_ranking,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),153.0,153,1.0,0.9755064982759676,1.0,1.0,1.0,3.0,1.0,limited (< 10 clusters)
+class=baseline_ranking,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),152.0,153,0.9934640522875817,0.9639094381226986,0.9988453412215571,0.9767441860465116,1.0,3.0,0.9934640522875817,limited (< 10 clusters)
+class=baseline_ranking,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),0.0,153,0.0,0.0,0.0244935017240324,0.0,0.0,3.0,0.0,limited (< 10 clusters)
+class=baseline_ranking,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,201,1.0754042408274374,0.9549108174892388,1.2385641447710793,,,,,interquartile range
+class=baseline_ranking,worst subsequent-fold effect (min over units and folds),F1 improves,,201,-0.016183645124343615,,,,,,,
+class=baseline_ranking,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,252,0.983235137747523,,,,,,,
+class=baseline_ranking,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,252,0.9954509528859955,,,,,,,
+class=proxy_probe,P(F2 improves),F1 improves (all primary > 0),143.0,185,0.772972972972973,0.7074137315084242,0.8274260495567648,0.4513758429672447,0.980696836946837,9.0,0.753093607305936,limited (< 10 clusters)
+class=proxy_probe,P(F3 improves),F1 improves (all primary > 0),179.0,185,0.9675675675675676,0.9310586876955511,0.9850530165052183,0.8958165322580646,0.9964416058394155,9.0,0.893093607305936,limited (< 10 clusters)
+class=proxy_probe,P(F4 improves),F1 improves (all primary > 0),178.0,185,0.9621621621621622,0.9239680123391618,0.9815528051078415,0.9090909090909091,0.991685606060606,9.0,0.9042808219178081,limited (< 10 clusters)
+class=proxy_probe,P(all three improve),F1 improves (all primary > 0),137.0,185,0.7405405405405405,0.6729363954231381,0.7983580651194543,0.4276315789473684,0.9479787553486975,9.0,0.6823744292237442,limited (< 10 clusters)
+class=proxy_probe,P(>= 2 of 3 improve),F1 improves (all primary > 0),179.0,185,0.9675675675675676,0.9310586876955511,0.9850530165052183,0.8958165322580646,0.9964416058394155,9.0,0.893093607305936,limited (< 10 clusters)
+class=proxy_probe,P(pooled F2-F4 positive),F1 improves (all primary > 0),180.0,185,0.972972972972973,0.9383008047264065,0.9884017862281291,0.9166666666666666,1.0,9.0,0.9172602739726028,limited (< 10 clusters)
+class=proxy_probe,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),102.0,185,0.5513513513513514,0.4793617231655522,0.6212517009952259,0.24782106350587213,0.7386964541914326,9.0,0.3478310502283105,limited (< 10 clusters)
+class=proxy_probe,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),5.0,185,0.02702702702702703,0.011598213771870952,0.061699195273593604,0.0,0.08333333333333333,9.0,0.08273972602739726,limited (< 10 clusters)
+class=proxy_probe,P(F2 improves),F1 meaningful (registered or >= 1%),95.0,134,0.7089552238805971,0.6270759582910377,0.7791874629112701,0.35833333333333334,0.9932432432432432,6.0,0.6749999999999999,limited (< 10 clusters)
+class=proxy_probe,P(F3 improves),F1 meaningful (registered or >= 1%),133.0,134,0.9925373134328358,0.9589394518225883,0.9986814695828513,0.976,1.0,6.0,0.9916666666666667,limited (< 10 clusters)
+class=proxy_probe,P(F4 improves),F1 meaningful (registered or >= 1%),134.0,134,1.0,0.9721303293055217,1.0,1.0,1.0,6.0,1.0,limited (< 10 clusters)
+class=proxy_probe,P(all three improve),F1 meaningful (registered or >= 1%),95.0,134,0.7089552238805971,0.6270759582910377,0.7791874629112701,0.35833333333333334,0.9932432432432432,6.0,0.6749999999999999,limited (< 10 clusters)
+class=proxy_probe,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),133.0,134,0.9925373134328358,0.9589394518225883,0.9986814695828513,0.976,1.0,6.0,0.9916666666666667,limited (< 10 clusters)
+class=proxy_probe,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),133.0,134,0.9925373134328358,0.9589394518225883,0.9986814695828513,0.976,1.0,6.0,0.9916666666666667,limited (< 10 clusters)
+class=proxy_probe,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),91.0,134,0.6791044776119403,0.5960211619429842,0.7522046276589937,0.375,0.923662725225225,6.0,0.6481481481481481,limited (< 10 clusters)
+class=proxy_probe,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),1.0,134,0.007462686567164179,0.0013185304171489005,0.04106054817741181,0.0,0.024,6.0,0.008333333333333333,limited (< 10 clusters)
+class=proxy_probe,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,185,0.771469671463734,0.4694463710609453,1.3406613992644565,,,,,interquartile range
+class=proxy_probe,worst subsequent-fold effect (min over units and folds),F1 improves,,185,-0.015101770014088703,,,,,,,
+class=proxy_probe,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,232,0.8223948613174599,,,,,,,
+class=proxy_probe,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,232,0.92925541584085,,,,,,,
+class=stacking,P(F2 improves),F1 improves (all primary > 0),23.0,24,0.9583333333333334,0.7975777375115778,0.992606734645195,0.85,1.0,4.0,0.9375,limited (< 10 clusters)
+class=stacking,P(F3 improves),F1 improves (all primary > 0),24.0,24,1.0,0.8620194241710247,1.0,1.0,1.0,4.0,1.0,limited (< 10 clusters)
+class=stacking,P(F4 improves),F1 improves (all primary > 0),24.0,24,1.0,0.8620194241710247,1.0,1.0,1.0,4.0,1.0,limited (< 10 clusters)
+class=stacking,P(all three improve),F1 improves (all primary > 0),23.0,24,0.9583333333333334,0.7975777375115778,0.992606734645195,0.85,1.0,4.0,0.9375,limited (< 10 clusters)
+class=stacking,P(>= 2 of 3 improve),F1 improves (all primary > 0),24.0,24,1.0,0.8620194241710247,1.0,1.0,1.0,4.0,1.0,limited (< 10 clusters)
+class=stacking,P(pooled F2-F4 positive),F1 improves (all primary > 0),24.0,24,1.0,0.8620194241710247,1.0,1.0,1.0,4.0,1.0,limited (< 10 clusters)
+class=stacking,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),23.0,24,0.9583333333333334,0.7975777375115778,0.992606734645195,0.85,1.0,4.0,0.9375,limited (< 10 clusters)
+class=stacking,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),0.0,24,0.0,0.0,0.13798057582897535,0.0,0.0,4.0,0.0,limited (< 10 clusters)
+class=stacking,P(F2 improves),F1 meaningful (registered or >= 1%),23.0,24,0.9583333333333334,0.7975777375115778,0.992606734645195,0.85,1.0,4.0,0.9375,limited (< 10 clusters)
+class=stacking,P(F3 improves),F1 meaningful (registered or >= 1%),24.0,24,1.0,0.8620194241710247,1.0,1.0,1.0,4.0,1.0,limited (< 10 clusters)
+class=stacking,P(F4 improves),F1 meaningful (registered or >= 1%),24.0,24,1.0,0.8620194241710247,1.0,1.0,1.0,4.0,1.0,limited (< 10 clusters)
+class=stacking,P(all three improve),F1 meaningful (registered or >= 1%),23.0,24,0.9583333333333334,0.7975777375115778,0.992606734645195,0.85,1.0,4.0,0.9375,limited (< 10 clusters)
+class=stacking,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),24.0,24,1.0,0.8620194241710247,1.0,1.0,1.0,4.0,1.0,limited (< 10 clusters)
+class=stacking,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),24.0,24,1.0,0.8620194241710247,1.0,1.0,1.0,4.0,1.0,limited (< 10 clusters)
+class=stacking,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),23.0,24,0.9583333333333334,0.7975777375115778,0.992606734645195,0.85,1.0,4.0,0.9375,limited (< 10 clusters)
+class=stacking,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),0.0,24,0.0,0.0,0.13798057582897535,0.0,0.0,4.0,0.0,limited (< 10 clusters)
+class=stacking,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,24,0.6442071697365571,0.6120086215097984,0.6831925480553537,,,,,interquartile range
+class=stacking,worst subsequent-fold effect (min over units and folds),F1 improves,,24,-0.0019233572231254496,,,,,,,
+class=stacking,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,24,0.8191304347826085,,,,,,,
+class=stacking,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,24,0.8776680379972073,,,,,,,
+class=architectural_ablation,P(F2 improves),F1 improves (all primary > 0),56.0,56,1.0,0.9358038555118846,1.0,1.0,1.0,2.0,1.0,limited (< 10 clusters)
+class=architectural_ablation,P(F3 improves),F1 improves (all primary > 0),56.0,56,1.0,0.9358038555118846,1.0,1.0,1.0,2.0,1.0,limited (< 10 clusters)
+class=architectural_ablation,P(F4 improves),F1 improves (all primary > 0),53.0,56,0.9464285714285714,0.8539246046357077,0.9816145520713321,0.8928571428571429,1.0,2.0,0.9464285714285714,limited (< 10 clusters)
+class=architectural_ablation,P(all three improve),F1 improves (all primary > 0),53.0,56,0.9464285714285714,0.8539246046357077,0.9816145520713321,0.8928571428571429,1.0,2.0,0.9464285714285714,limited (< 10 clusters)
+class=architectural_ablation,P(>= 2 of 3 improve),F1 improves (all primary > 0),56.0,56,1.0,0.9358038555118846,1.0,1.0,1.0,2.0,1.0,limited (< 10 clusters)
+class=architectural_ablation,P(pooled F2-F4 positive),F1 improves (all primary > 0),56.0,56,1.0,0.9358038555118846,1.0,1.0,1.0,2.0,1.0,limited (< 10 clusters)
+class=architectural_ablation,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),0.0,56,0.0,0.0,0.06419614448811528,0.0,0.0,2.0,0.0,limited (< 10 clusters)
+class=architectural_ablation,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),0.0,56,0.0,0.0,0.06419614448811528,0.0,0.0,2.0,0.0,limited (< 10 clusters)
+class=architectural_ablation,P(F2 improves),F1 meaningful (registered or >= 1%),2.0,2,1.0,0.34237195288961925,1.0,,,1.0,1.0,limited (< 10 clusters)
+class=architectural_ablation,P(F3 improves),F1 meaningful (registered or >= 1%),2.0,2,1.0,0.34237195288961925,1.0,,,1.0,1.0,limited (< 10 clusters)
+class=architectural_ablation,P(F4 improves),F1 meaningful (registered or >= 1%),2.0,2,1.0,0.34237195288961925,1.0,,,1.0,1.0,limited (< 10 clusters)
+class=architectural_ablation,P(all three improve),F1 meaningful (registered or >= 1%),2.0,2,1.0,0.34237195288961925,1.0,,,1.0,1.0,limited (< 10 clusters)
+class=architectural_ablation,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),2.0,2,1.0,0.34237195288961925,1.0,,,1.0,1.0,limited (< 10 clusters)
+class=architectural_ablation,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),2.0,2,1.0,0.34237195288961925,1.0,,,1.0,1.0,limited (< 10 clusters)
+class=architectural_ablation,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),0.0,2,0.0,0.0,0.6576280471103807,,,1.0,0.0,limited (< 10 clusters)
+class=architectural_ablation,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),0.0,2,0.0,0.0,0.6576280471103807,,,1.0,0.0,limited (< 10 clusters)
+class=architectural_ablation,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,56,0.5203290179702469,0.38426552384946056,0.5682826435618635,,,,,interquartile range
+class=architectural_ablation,worst subsequent-fold effect (min over units and folds),F1 improves,,56,-0.0008601036395900304,,,,,,,
+class=architectural_ablation,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,56,0.9055365686944635,,,,,,,
+class=architectural_ablation,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,56,0.8992961248894475,,,,,,,
+horizon=1,P(F2 improves),F1 improves (all primary > 0),105.0,118,0.8898305084745762,0.8206010282641124,0.9344776969003633,0.7346598639455783,0.9859154929577465,18.0,0.8250237416904084,cluster bootstrap
+horizon=1,P(F3 improves),F1 improves (all primary > 0),115.0,118,0.9745762711864406,0.9279096312107024,0.9913166429025725,0.9423037190082645,1.0,18.0,0.9361348528015196,cluster bootstrap
+horizon=1,P(F4 improves),F1 improves (all primary > 0),114.0,118,0.9661016949152542,0.9160711383359593,0.9867403808824357,0.9316176470588236,0.9923076923076923,18.0,0.9299620132953466,cluster bootstrap
+horizon=1,P(all three improve),F1 improves (all primary > 0),102.0,118,0.864406779661017,0.79105039468061,0.9147840657992261,0.7058668730650155,0.9636461739699149,18.0,0.7571225071225071,cluster bootstrap
+horizon=1,P(>= 2 of 3 improve),F1 improves (all primary > 0),115.0,118,0.9745762711864406,0.9279096312107024,0.9913166429025725,0.9423037190082645,1.0,18.0,0.9361348528015196,cluster bootstrap
+horizon=1,P(pooled F2-F4 positive),F1 improves (all primary > 0),116.0,118,0.9830508474576272,0.9403013738539171,0.9953396551542378,0.959991935483871,1.0,18.0,0.9916904083570751,cluster bootstrap
+horizon=1,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),78.0,118,0.6610169491525424,0.5717339263474424,0.740146416655276,0.3938470066518847,0.8285753749013418,18.0,0.45840455840455835,cluster bootstrap
+horizon=1,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),2.0,118,0.01694915254237288,0.004660344845762193,0.059698626146082956,0.0,0.04000806451612899,18.0,0.008309591642924975,cluster bootstrap
+horizon=1,P(F2 improves),F1 meaningful (registered or >= 1%),68.0,79,0.8607594936708861,0.7676246947656393,0.920435410302346,0.6296031746031746,1.0,14.0,0.7857142857142857,cluster bootstrap
+horizon=1,P(F3 improves),F1 meaningful (registered or >= 1%),79.0,79,1.0,0.9536271631644004,1.0,1.0,1.0,14.0,1.0,cluster bootstrap
+horizon=1,P(F4 improves),F1 meaningful (registered or >= 1%),79.0,79,1.0,0.9536271631644004,1.0,1.0,1.0,14.0,1.0,cluster bootstrap
+horizon=1,P(all three improve),F1 meaningful (registered or >= 1%),68.0,79,0.8607594936708861,0.7676246947656393,0.920435410302346,0.6296031746031746,1.0,14.0,0.7857142857142857,cluster bootstrap
+horizon=1,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),79.0,79,1.0,0.9536271631644004,1.0,1.0,1.0,14.0,1.0,cluster bootstrap
+horizon=1,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),79.0,79,1.0,0.9536271631644004,1.0,1.0,1.0,14.0,1.0,cluster bootstrap
+horizon=1,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),68.0,79,0.8607594936708861,0.7676246947656393,0.920435410302346,0.639948275862069,0.9870290203623536,14.0,0.6571428571428571,cluster bootstrap
+horizon=1,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),0.0,79,0.0,0.0,0.04637283683559951,0.0,0.0,14.0,0.0,cluster bootstrap
+horizon=1,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,118,0.9305914584587628,0.5916720541606293,1.1707113721957847,,,,,interquartile range
+horizon=1,worst subsequent-fold effect (min over units and folds),F1 improves,,118,-0.015101770014088703,,,,,,,
+horizon=1,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,141,0.9236183055781496,,,,,,,
+horizon=1,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,141,0.9962342819177257,,,,,,,
+horizon=2,P(F2 improves),F1 improves (all primary > 0),107.0,117,0.9145299145299145,0.8497906795795463,0.952913025104933,0.7646920088790232,1.0,18.0,0.8888888888888888,cluster bootstrap
+horizon=2,P(F3 improves),F1 improves (all primary > 0),114.0,117,0.9743589743589743,0.9273157446740541,0.991242102954577,0.9473684210526315,1.0,18.0,0.9400871459694989,cluster bootstrap
+horizon=2,P(F4 improves),F1 improves (all primary > 0),114.0,117,0.9743589743589743,0.9273157446740541,0.991242102954577,0.9438162683968983,1.0,18.0,0.9360929557007989,cluster bootstrap
+horizon=2,P(all three improve),F1 improves (all primary > 0),103.0,117,0.8803418803418803,0.8091321655042302,0.9273691717835911,0.7319290245836637,0.9736899313501144,18.0,0.822803195352215,cluster bootstrap
+horizon=2,P(>= 2 of 3 improve),F1 improves (all primary > 0),115.0,117,0.9829059829059829,0.9398087235860804,0.9952997158917152,0.9555430711610488,1.0,18.0,0.9422657952069717,cluster bootstrap
+horizon=2,P(pooled F2-F4 positive),F1 improves (all primary > 0),114.0,117,0.9743589743589743,0.9273157446740541,0.991242102954577,0.9473684210526315,1.0,18.0,0.9400871459694989,cluster bootstrap
+horizon=2,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),78.0,117,0.6666666666666666,0.5771506881328541,0.7455858529258541,0.4078536184210526,0.8188514929282346,18.0,0.5218228031953522,cluster bootstrap
+horizon=2,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),3.0,117,0.02564102564102564,0.008757897045422923,0.07268425532594588,0.0,0.05263157894736842,18.0,0.05991285403050109,cluster bootstrap
+horizon=2,P(F2 improves),F1 meaningful (registered or >= 1%),64.0,74,0.8648648648648649,0.768806149375471,0.9249103209951277,0.6376482213438734,1.0,14.0,0.8571428571428571,cluster bootstrap
+horizon=2,P(F3 improves),F1 meaningful (registered or >= 1%),74.0,74,1.0,0.9506484964337834,0.9999999999999998,1.0,1.0,14.0,1.0,cluster bootstrap
+horizon=2,P(F4 improves),F1 meaningful (registered or >= 1%),74.0,74,1.0,0.9506484964337834,0.9999999999999998,1.0,1.0,14.0,1.0,cluster bootstrap
+horizon=2,P(all three improve),F1 meaningful (registered or >= 1%),64.0,74,0.8648648648648649,0.768806149375471,0.9249103209951277,0.6376482213438734,1.0,14.0,0.8571428571428571,cluster bootstrap
+horizon=2,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),74.0,74,1.0,0.9506484964337834,0.9999999999999998,1.0,1.0,14.0,1.0,cluster bootstrap
+horizon=2,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),74.0,74,1.0,0.9506484964337834,0.9999999999999998,1.0,1.0,14.0,1.0,cluster bootstrap
+horizon=2,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),64.0,74,0.8648648648648649,0.768806149375471,0.9249103209951277,0.6520732689210951,1.0,14.0,0.7285714285714285,cluster bootstrap
+horizon=2,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),0.0,74,0.0,0.0,0.049351503566216516,0.0,0.0,14.0,0.0,cluster bootstrap
+horizon=2,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,117,0.9498082673438346,0.5994867131769092,1.2073028812089683,,,,,interquartile range
+horizon=2,worst subsequent-fold effect (min over units and folds),F1 improves,,117,-0.016183645124343615,,,,,,,
+horizon=2,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,141,0.9227150134851663,,,,,,,
+horizon=2,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,141,0.9950609966977954,,,,,,,
+horizon=4,P(F2 improves),F1 improves (all primary > 0),105.0,116,0.9051724137931034,0.8381455089440608,0.9462231910732954,0.7528059683460191,1.0,18.0,0.8333333333333334,cluster bootstrap
+horizon=4,P(F3 improves),F1 improves (all primary > 0),115.0,116,0.9913793103448276,0.9527790060325537,0.9984766514353037,0.9651060191518468,1.0,18.0,0.9444444444444444,cluster bootstrap
+horizon=4,P(F4 improves),F1 improves (all primary > 0),115.0,116,0.9913793103448276,0.9527790060325537,0.9984766514353037,0.9651060191518468,1.0,18.0,0.9444444444444444,cluster bootstrap
+horizon=4,P(all three improve),F1 improves (all primary > 0),105.0,116,0.9051724137931034,0.8381455089440608,0.9462231910732954,0.7528059683460191,1.0,18.0,0.8333333333333334,cluster bootstrap
+horizon=4,P(>= 2 of 3 improve),F1 improves (all primary > 0),115.0,116,0.9913793103448276,0.9527790060325537,0.9984766514353037,0.9651060191518468,1.0,18.0,0.9444444444444444,cluster bootstrap
+horizon=4,P(pooled F2-F4 positive),F1 improves (all primary > 0),114.0,116,0.9827586206896551,0.9393078755773211,0.9952590861454863,0.95,1.0,18.0,0.9333333333333333,cluster bootstrap
+horizon=4,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),81.0,116,0.6982758620689655,0.6094937015836649,0.7743463005524881,0.4320806100217865,0.8603351955307262,18.0,0.5387397064088792,cluster bootstrap
+horizon=4,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),2.0,116,0.017241379310344827,0.004740913854513688,0.06069212442267886,0.0,0.05,18.0,0.06666666666666667,cluster bootstrap
+horizon=4,P(F2 improves),F1 meaningful (registered or >= 1%),68.0,78,0.8717948717948718,0.7798385083935379,0.9288475388000653,0.6428571428571429,1.0,13.0,0.8333333333333334,cluster bootstrap
+horizon=4,P(F3 improves),F1 meaningful (registered or >= 1%),78.0,78,1.0,0.9530605462258804,1.0,1.0,1.0,13.0,1.0,cluster bootstrap
+horizon=4,P(F4 improves),F1 meaningful (registered or >= 1%),78.0,78,1.0,0.9530605462258804,1.0,1.0,1.0,13.0,1.0,cluster bootstrap
+horizon=4,P(all three improve),F1 meaningful (registered or >= 1%),68.0,78,0.8717948717948718,0.7798385083935379,0.9288475388000653,0.6428571428571429,1.0,13.0,0.8333333333333334,cluster bootstrap
+horizon=4,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),78.0,78,1.0,0.9530605462258804,1.0,1.0,1.0,13.0,1.0,cluster bootstrap
+horizon=4,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),77.0,78,0.9871794871794872,0.9308897697115066,0.9977333266111463,0.9552069199457259,1.0,13.0,0.9833333333333334,cluster bootstrap
+horizon=4,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),68.0,78,0.8717948717948718,0.7798385083935379,0.9288475388000653,0.6666666666666666,1.0,13.0,0.8380952380952381,cluster bootstrap
+horizon=4,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),1.0,78,0.01282051282051282,0.0022666733888537863,0.06911023028849367,0.0,0.04479308005427399,13.0,0.016666666666666666,cluster bootstrap
+horizon=4,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,116,0.9611823692839756,0.5851917479757481,1.2622401465919038,,,,,interquartile range
+horizon=4,worst subsequent-fold effect (min over units and folds),F1 improves,,116,-0.013431599011172015,,,,,,,
+horizon=4,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,141,0.9158696862023202,,,,,,,
+horizon=4,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,141,0.9922210852979052,,,,,,,
+horizon=12,P(F2 improves),F1 improves (all primary > 0),105.0,115,0.9130434782608695,0.8473013610685256,0.952082019835131,0.7881447963800905,0.9914529914529915,18.0,0.8462962962962963,cluster bootstrap
+horizon=12,P(F3 improves),F1 improves (all primary > 0),113.0,115,0.9826086956521739,0.9387986235183484,0.9952177478532923,0.9484435667425358,1.0,18.0,0.9351851851851851,cluster bootstrap
+horizon=12,P(F4 improves),F1 improves (all primary > 0),111.0,115,0.9652173913043478,0.9139657463817712,0.9863923773728736,0.8947368421052632,1.0,18.0,0.9484126984126983,cluster bootstrap
+horizon=12,P(all three improve),F1 improves (all primary > 0),101.0,115,0.8782608695652174,0.8059859770289615,0.9260809086407031,0.729985294117647,0.96875,18.0,0.7947089947089947,cluster bootstrap
+horizon=12,P(>= 2 of 3 improve),F1 improves (all primary > 0),113.0,115,0.9826086956521739,0.9387986235183484,0.9952177478532923,0.9484435667425358,1.0,18.0,0.9351851851851851,cluster bootstrap
+horizon=12,P(pooled F2-F4 positive),F1 improves (all primary > 0),114.0,115,0.991304347826087,0.952382104532502,0.9984633906476368,0.9650955149501662,1.0,18.0,0.9444444444444444,cluster bootstrap
+horizon=12,"P(pooled F2-F4 favourable, registered criterion)",F1 improves (all primary > 0),75.0,115,0.6521739130434783,0.5614819530608828,0.7330277135878329,0.38383544749823817,0.8269691780821915,18.0,0.500806248425296,cluster bootstrap
+horizon=12,P(sign reversal: pooled F2-F4 <= 0),F1 improves (all primary > 0),1.0,115,0.008695652173913044,0.0015366093523631642,0.047617895467497895,0.0,0.034904485049833775,18.0,0.05555555555555555,cluster bootstrap
+horizon=12,P(F2 improves),F1 meaningful (registered or >= 1%),73.0,82,0.8902439024390244,0.8043857417083992,0.94117352093349,0.7142857142857143,1.0,13.0,0.8500000000000001,cluster bootstrap
+horizon=12,P(F3 improves),F1 meaningful (registered or >= 1%),81.0,82,0.9878048780487805,0.9341050148733268,0.9978440634290349,0.9550434116445352,1.0,13.0,0.9833333333333334,cluster bootstrap
+horizon=12,P(F4 improves),F1 meaningful (registered or >= 1%),82.0,82,1.0,0.9552478052599207,1.0,1.0,1.0,13.0,1.0,cluster bootstrap
+horizon=12,P(all three improve),F1 meaningful (registered or >= 1%),73.0,82,0.8902439024390244,0.8043857417083992,0.94117352093349,0.7142857142857143,1.0,13.0,0.8500000000000001,cluster bootstrap
+horizon=12,P(>= 2 of 3 improve),F1 meaningful (registered or >= 1%),81.0,82,0.9878048780487805,0.9341050148733268,0.9978440634290349,0.9550434116445352,1.0,13.0,0.9833333333333334,cluster bootstrap
+horizon=12,P(pooled F2-F4 positive),F1 meaningful (registered or >= 1%),82.0,82,1.0,0.9552478052599207,1.0,1.0,1.0,13.0,1.0,cluster bootstrap
+horizon=12,"P(pooled F2-F4 favourable, registered criterion)",F1 meaningful (registered or >= 1%),66.0,82,0.8048780487804879,0.7062960982698093,0.8761720756691668,0.6202397931895168,0.9347870272180983,13.0,0.7604288499025341,cluster bootstrap
+horizon=12,P(sign reversal: pooled F2-F4 <= 0),F1 meaningful (registered or >= 1%),0.0,82,0.0,0.0,0.044752194740079396,0.0,0.0,13.0,0.0,cluster bootstrap
+horizon=12,"attenuation ratio pooled F2-F4 / F1 (median, primary metric)",F1 improves,,115,0.9905228896063322,0.45860559847534266,1.335439735841957,,,,,interquartile range
+horizon=12,worst subsequent-fold effect (min over units and folds),F1 improves,,115,-0.006818919813291112,,,,,,,
+horizon=12,"Spearman(F1 gain, pooled F2-F4 gain)",all units,,141,0.9569159638683161,,,,,,,
+horizon=12,"Pearson(F1 gain, pooled F2-F4 gain)",all units,,141,0.9792220584373605,,,,,,,

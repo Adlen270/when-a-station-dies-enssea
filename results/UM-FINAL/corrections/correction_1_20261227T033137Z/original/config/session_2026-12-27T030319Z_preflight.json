@@ -1,0 +1,68 @@
+{
+ "utc": "2026-12-27T03:03:32Z",
+ "mode": "preflight",
+ "settings": {
+  "stages": [
+   "C5G",
+   "C5R",
+   "C6",
+   "C7"
+  ],
+  "folds": [
+   "F1",
+   "F2",
+   "F3",
+   "F4"
+  ],
+  "tasks": [
+   "departures",
+   "arrivals",
+   "status"
+  ],
+  "units_per_hour": 2.73,
+  "units_before": 35.39,
+  "stage_cu": {
+   "C5G": 6.0,
+   "C5R": 6.0,
+   "C6": 10.0,
+   "C7": 6.0
+  },
+  "reserve_cu": 7.39,
+  "margin": 1.25,
+  "approved_campaign": false,
+  "approved_final_test": false,
+  "frozen_manifest_sha256": null,
+  "c3_dir": null,
+  "c5_dir": null,
+  "boot": 1000,
+  "profile_steps": 8,
+  "oof_dtype": "float16",
+  "require_c5_checkpoints": true,
+  "refit": true,
+  "extra_seed": true,
+  "storage_extra_gb": 3.0,
+  "balance_at_approval": 35.39,
+  "evidence_dir": "/content/finalproj"
+ },
+ "gpu": "NVIDIA L4",
+ "cache_verification": {
+  "outputs_compared": 22,
+  "manifest_mismatches": [],
+  "recomputed_mismatches": [],
+  "checks_equal": true,
+  "platform_normalisation": {
+   "retro/outage_intervals.csv": "identical",
+   "static/norm_stats.json": "identical",
+   "static/static_features.npy": "identical"
+  },
+  "root_extra": {
+   "selected_stations_1200.csv": "d230505f6002a097",
+   "processed_flows/OD_training_counts.npy": "3e3e7d9c9f906c30"
+  },
+  "seconds": 44.0
+ },
+ "package_sha256": "8518b604169a042bc8a25de5433f0771e87c59bd8b6f3b8899b6c49a59f9915d",
+ "campaign_code_hash": "3e6ea48b5c472bea",
+ "data_hash": "c79e7e280bdf32ae",
+ "setup_seconds": 89.7
+}

@@ -1,0 +1,17 @@
+{
+ "version": "UM-FINAL-campaign-v2",
+ "freeze_manifest_sha256": "553f465084c7e0f8e8a2fb44120d500739629e32543ebe45430d83ad54aab011",
+ "utc": "2026-12-27T07:54:54Z",
+ "seconds": {
+  "mandatory": 2264.2,
+  "test_descriptive": 614.8,
+  "refit_secondary": 8256.4
+ },
+ "remaining_seconds_after_margin": 6098.6,
+ "included": [
+  "validation_test_primary",
+  "test_descriptive"
+ ],
+ "mandatory_ok": true,
+ "rule": "declared before any official-period access; optional arms never added later; each test arm gated again"
+}

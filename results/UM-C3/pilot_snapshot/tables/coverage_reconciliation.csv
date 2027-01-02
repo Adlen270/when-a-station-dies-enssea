@@ -1,0 +1,4 @@
+fold,task,models,n_eval_cells,identical
+F4,arrivals,5,14266800,True
+F4,departures,5,14266800,True
+F4,status,5,14084235,True

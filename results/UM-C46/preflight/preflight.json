@@ -1,0 +1,60 @@
+{
+ "utc": "2026-12-26T04:03:56Z",
+ "checks_ok": 52,
+ "checks": 52,
+ "coverage_verified": 36,
+ "coverage_rows": 36,
+ "prediction_load_seconds": 153.7,
+ "missing": [],
+ "estimate_basis": "each investigation profiles its first unit and stops itself if the projection does not fit",
+ "budget_units_used_estimate": 0.291,
+ "budget_minutes_left": 59.5,
+ "audit": {
+  "roots": {
+   "C3": "/content/drive/MyDrive/UM-C1-001/UM-C3",
+   "C3B": "/content/drive/MyDrive/UM-C3B"
+  },
+  "jobs": 93,
+  "ledger_gpu_hours": {
+   "C3": 6.765,
+   "C3B": 3.47
+  },
+  "by_source_state": {
+   "C3/done": 84,
+   "C3/interrupted": 1,
+   "C3B/done": 8
+  },
+  "c3_done_by_model": {
+   "B01": 12,
+   "B02": 12,
+   "B03": 12,
+   "B04": 12,
+   "B05": 12,
+   "B06": 12,
+   "B09": 12
+  },
+  "c3b": {
+   "done": {
+    "B09NR": 2,
+    "B13": 2,
+    "B14": 2,
+    "B15": 2
+   },
+   "folds": [
+    "F1"
+   ],
+   "tasks": [
+    "arrivals",
+    "departures"
+   ],
+   "epoch_caps": [
+    3
+   ],
+   "claim_6_graph_2_controls": true
+  },
+  "c3_code_hashes": [
+   "28ed78a8cd35b7d2"
+  ],
+  "c3_code_hash_matches_package3": true
+ }
+}

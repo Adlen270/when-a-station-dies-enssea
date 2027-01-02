@@ -1,0 +1,1011 @@
+{
+ "entries": [
+  {
+   "what": "contract_checks",
+   "seconds": 16.15,
+   "utc": "2026-12-25T01:12:26Z",
+   "session": "2026-12-25T01:12:09Z"
+  },
+  {
+   "what": "B01/departures/F4/s0",
+   "seconds": 17.5,
+   "utc": "2026-12-25T01:13:04Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "departures",
+   "fold": "F4"
+  },
+  {
+   "what": "B01/arrivals/F4/s0",
+   "seconds": 17.46,
+   "utc": "2026-12-25T01:13:22Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "arrivals",
+   "fold": "F4"
+  },
+  {
+   "what": "B01/status/F4/s0",
+   "seconds": 64.65,
+   "utc": "2026-12-25T01:14:27Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "status",
+   "fold": "F4"
+  },
+  {
+   "what": "B02/departures/F4/s0",
+   "seconds": 17.87,
+   "utc": "2026-12-25T01:14:45Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "departures",
+   "fold": "F4"
+  },
+  {
+   "what": "B02/arrivals/F4/s0",
+   "seconds": 17.91,
+   "utc": "2026-12-25T01:15:03Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "arrivals",
+   "fold": "F4"
+  },
+  {
+   "what": "B02/status/F4/s0",
+   "seconds": 65.07,
+   "utc": "2026-12-25T01:16:08Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "status",
+   "fold": "F4"
+  },
+  {
+   "what": "B03/departures/F4/s0",
+   "seconds": 18.75,
+   "utc": "2026-12-25T01:16:27Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "departures",
+   "fold": "F4"
+  },
+  {
+   "what": "B03/arrivals/F4/s0",
+   "seconds": 18.84,
+   "utc": "2026-12-25T01:16:46Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "arrivals",
+   "fold": "F4"
+  },
+  {
+   "what": "B03/status/F4/s0",
+   "seconds": 66.02,
+   "utc": "2026-12-25T01:17:52Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "status",
+   "fold": "F4"
+  },
+  {
+   "what": "B04/departures/F4/s0",
+   "seconds": 18.94,
+   "utc": "2026-12-25T01:18:12Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "departures",
+   "fold": "F4"
+  },
+  {
+   "what": "B04/arrivals/F4/s0",
+   "seconds": 18.92,
+   "utc": "2026-12-25T01:18:31Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "arrivals",
+   "fold": "F4"
+  },
+  {
+   "what": "B04/status/F4/s0",
+   "seconds": 66.26,
+   "utc": "2026-12-25T01:19:37Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "status",
+   "fold": "F4"
+  },
+  {
+   "what": "B05/departures/F4/s0",
+   "seconds": 19.9,
+   "utc": "2026-12-25T01:19:57Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "departures",
+   "fold": "F4"
+  },
+  {
+   "what": "B05/arrivals/F4/s0",
+   "seconds": 19.82,
+   "utc": "2026-12-25T01:20:17Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "arrivals",
+   "fold": "F4"
+  },
+  {
+   "what": "B05/status/F4/s0",
+   "seconds": 74.9,
+   "utc": "2026-12-25T01:21:33Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "status",
+   "fold": "F4"
+  },
+  {
+   "what": "pilot B09/departures",
+   "seconds": 8.98,
+   "utc": "2026-12-25T01:21:42Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B09/arrivals",
+   "seconds": 2.5,
+   "utc": "2026-12-25T01:21:44Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B09/status",
+   "seconds": 2.46,
+   "utc": "2026-12-25T01:21:47Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B08/departures",
+   "seconds": 0.96,
+   "utc": "2026-12-25T01:21:48Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B08/arrivals",
+   "seconds": 0.85,
+   "utc": "2026-12-25T01:21:48Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B08/status",
+   "seconds": 0.87,
+   "utc": "2026-12-25T01:21:49Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B10/departures",
+   "seconds": 6.8,
+   "utc": "2026-12-25T01:21:56Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B10/arrivals",
+   "seconds": 5.85,
+   "utc": "2026-12-25T01:22:02Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B10/status",
+   "seconds": 5.86,
+   "utc": "2026-12-25T01:22:08Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B12/departures",
+   "seconds": 2.46,
+   "utc": "2026-12-25T01:22:10Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B12/arrivals",
+   "seconds": 2.5,
+   "utc": "2026-12-25T01:22:13Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B12/status",
+   "seconds": 2.58,
+   "utc": "2026-12-25T01:22:15Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B12N/departures",
+   "seconds": 2.53,
+   "utc": "2026-12-25T01:22:18Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B12N/arrivals",
+   "seconds": 2.47,
+   "utc": "2026-12-25T01:22:21Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B12N/status",
+   "seconds": 2.55,
+   "utc": "2026-12-25T01:22:23Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B11/departures",
+   "seconds": 5.05,
+   "utc": "2026-12-25T01:22:28Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B11/arrivals",
+   "seconds": 4.94,
+   "utc": "2026-12-25T01:22:33Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B11/status",
+   "seconds": 4.94,
+   "utc": "2026-12-25T01:22:38Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot full epoch B09 departures",
+   "seconds": 140.34,
+   "utc": "2026-12-25T01:24:58Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B06",
+   "seconds": 17.89,
+   "utc": "2026-12-25T01:25:17Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot B07",
+   "seconds": 47.88,
+   "utc": "2026-12-25T01:26:04Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot accumulation check",
+   "seconds": 8.09,
+   "utc": "2026-12-25T01:26:13Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "pilot float16 audit",
+   "seconds": 335.72,
+   "utc": "2026-12-25T01:31:49Z",
+   "session": "2026-12-25T01:12:09Z",
+   "kind": "pilot"
+  },
+  {
+   "what": "B01/departures/F1/s0",
+   "seconds": 28.75,
+   "utc": "2026-12-25T01:40:44Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "B01/departures/F2/s0",
+   "seconds": 19.78,
+   "utc": "2026-12-25T01:41:04Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "departures",
+   "fold": "F2"
+  },
+  {
+   "what": "B01/departures/F3/s0",
+   "seconds": 20.83,
+   "utc": "2026-12-25T01:41:25Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "departures",
+   "fold": "F3"
+  },
+  {
+   "what": "B01/arrivals/F1/s0",
+   "seconds": 19.33,
+   "utc": "2026-12-25T01:41:45Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "arrivals",
+   "fold": "F1"
+  },
+  {
+   "what": "B01/arrivals/F2/s0",
+   "seconds": 18.98,
+   "utc": "2026-12-25T01:42:04Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "arrivals",
+   "fold": "F2"
+  },
+  {
+   "what": "B01/arrivals/F3/s0",
+   "seconds": 19.62,
+   "utc": "2026-12-25T01:42:24Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "arrivals",
+   "fold": "F3"
+  },
+  {
+   "what": "B01/status/F1/s0",
+   "seconds": 76.09,
+   "utc": "2026-12-25T01:43:40Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "status",
+   "fold": "F1"
+  },
+  {
+   "what": "B01/status/F2/s0",
+   "seconds": 63.53,
+   "utc": "2026-12-25T01:44:44Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "status",
+   "fold": "F2"
+  },
+  {
+   "what": "B01/status/F3/s0",
+   "seconds": 66.37,
+   "utc": "2026-12-25T01:45:51Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B01",
+   "task": "status",
+   "fold": "F3"
+  },
+  {
+   "what": "B02/departures/F1/s0",
+   "seconds": 19.15,
+   "utc": "2026-12-25T01:46:10Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "B02/departures/F2/s0",
+   "seconds": 18.71,
+   "utc": "2026-12-25T01:46:29Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "departures",
+   "fold": "F2"
+  },
+  {
+   "what": "B02/departures/F3/s0",
+   "seconds": 19.49,
+   "utc": "2026-12-25T01:46:49Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "departures",
+   "fold": "F3"
+  },
+  {
+   "what": "B02/arrivals/F1/s0",
+   "seconds": 19.22,
+   "utc": "2026-12-25T01:47:09Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "arrivals",
+   "fold": "F1"
+  },
+  {
+   "what": "B02/arrivals/F2/s0",
+   "seconds": 18.76,
+   "utc": "2026-12-25T01:47:28Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "arrivals",
+   "fold": "F2"
+  },
+  {
+   "what": "B02/arrivals/F3/s0",
+   "seconds": 19.38,
+   "utc": "2026-12-25T01:47:47Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "arrivals",
+   "fold": "F3"
+  },
+  {
+   "what": "B02/status/F1/s0",
+   "seconds": 62.76,
+   "utc": "2026-12-25T01:48:51Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "status",
+   "fold": "F1"
+  },
+  {
+   "what": "B02/status/F2/s0",
+   "seconds": 60.28,
+   "utc": "2026-12-25T01:49:51Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "status",
+   "fold": "F2"
+  },
+  {
+   "what": "B02/status/F3/s0",
+   "seconds": 62.14,
+   "utc": "2026-12-25T01:50:54Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B02",
+   "task": "status",
+   "fold": "F3"
+  },
+  {
+   "what": "B03/departures/F1/s0",
+   "seconds": 19.36,
+   "utc": "2026-12-25T01:51:13Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "B03/departures/F2/s0",
+   "seconds": 18.84,
+   "utc": "2026-12-25T01:51:32Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "departures",
+   "fold": "F2"
+  },
+  {
+   "what": "B03/departures/F3/s0",
+   "seconds": 19.27,
+   "utc": "2026-12-25T01:51:52Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "departures",
+   "fold": "F3"
+  },
+  {
+   "what": "B03/arrivals/F1/s0",
+   "seconds": 18.53,
+   "utc": "2026-12-25T01:52:11Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "arrivals",
+   "fold": "F1"
+  },
+  {
+   "what": "B03/arrivals/F2/s0",
+   "seconds": 18.27,
+   "utc": "2026-12-25T01:52:29Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "arrivals",
+   "fold": "F2"
+  },
+  {
+   "what": "B03/arrivals/F3/s0",
+   "seconds": 19.41,
+   "utc": "2026-12-25T01:52:49Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "arrivals",
+   "fold": "F3"
+  },
+  {
+   "what": "B03/status/F1/s0",
+   "seconds": 61.99,
+   "utc": "2026-12-25T01:53:51Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "status",
+   "fold": "F1"
+  },
+  {
+   "what": "B03/status/F2/s0",
+   "seconds": 59.83,
+   "utc": "2026-12-25T01:54:51Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "status",
+   "fold": "F2"
+  },
+  {
+   "what": "B03/status/F3/s0",
+   "seconds": 61.46,
+   "utc": "2026-12-25T01:55:53Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B03",
+   "task": "status",
+   "fold": "F3"
+  },
+  {
+   "what": "B04/departures/F1/s0",
+   "seconds": 18.29,
+   "utc": "2026-12-25T01:56:12Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "B04/departures/F2/s0",
+   "seconds": 17.76,
+   "utc": "2026-12-25T01:56:30Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "departures",
+   "fold": "F2"
+  },
+  {
+   "what": "B04/departures/F3/s0",
+   "seconds": 18.81,
+   "utc": "2026-12-25T01:56:49Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "departures",
+   "fold": "F3"
+  },
+  {
+   "what": "B04/arrivals/F1/s0",
+   "seconds": 18.6,
+   "utc": "2026-12-25T01:57:08Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "arrivals",
+   "fold": "F1"
+  },
+  {
+   "what": "B04/arrivals/F2/s0",
+   "seconds": 18.09,
+   "utc": "2026-12-25T01:57:26Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "arrivals",
+   "fold": "F2"
+  },
+  {
+   "what": "B04/arrivals/F3/s0",
+   "seconds": 18.76,
+   "utc": "2026-12-25T01:57:45Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "arrivals",
+   "fold": "F3"
+  },
+  {
+   "what": "B04/status/F1/s0",
+   "seconds": 61.89,
+   "utc": "2026-12-25T01:58:47Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "status",
+   "fold": "F1"
+  },
+  {
+   "what": "B04/status/F2/s0",
+   "seconds": 59.41,
+   "utc": "2026-12-25T01:59:47Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "status",
+   "fold": "F2"
+  },
+  {
+   "what": "B04/status/F3/s0",
+   "seconds": 61.49,
+   "utc": "2026-12-25T02:00:49Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B04",
+   "task": "status",
+   "fold": "F3"
+  },
+  {
+   "what": "B05/departures/F1/s0",
+   "seconds": 19.59,
+   "utc": "2026-12-25T02:01:09Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "B05/departures/F2/s0",
+   "seconds": 19.23,
+   "utc": "2026-12-25T02:01:28Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "departures",
+   "fold": "F2"
+  },
+  {
+   "what": "B05/departures/F3/s0",
+   "seconds": 19.59,
+   "utc": "2026-12-25T02:01:48Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "departures",
+   "fold": "F3"
+  },
+  {
+   "what": "B05/arrivals/F1/s0",
+   "seconds": 19.48,
+   "utc": "2026-12-25T02:02:08Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "arrivals",
+   "fold": "F1"
+  },
+  {
+   "what": "B05/arrivals/F2/s0",
+   "seconds": 19.21,
+   "utc": "2026-12-25T02:02:27Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "arrivals",
+   "fold": "F2"
+  },
+  {
+   "what": "B05/arrivals/F3/s0",
+   "seconds": 19.57,
+   "utc": "2026-12-25T02:02:47Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "arrivals",
+   "fold": "F3"
+  },
+  {
+   "what": "B05/status/F1/s0",
+   "seconds": 69.97,
+   "utc": "2026-12-25T02:03:57Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "status",
+   "fold": "F1"
+  },
+  {
+   "what": "B05/status/F2/s0",
+   "seconds": 67.88,
+   "utc": "2026-12-25T02:05:06Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "status",
+   "fold": "F2"
+  },
+  {
+   "what": "B05/status/F3/s0",
+   "seconds": 71.06,
+   "utc": "2026-12-25T02:06:17Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B05",
+   "task": "status",
+   "fold": "F3"
+  },
+  {
+   "what": "B06/departures/F1/s0",
+   "seconds": 67.56,
+   "utc": "2026-12-25T02:07:25Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "B06/departures/F2/s0",
+   "seconds": 79.29,
+   "utc": "2026-12-25T02:08:44Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "departures",
+   "fold": "F2"
+  },
+  {
+   "what": "B06/departures/F3/s0",
+   "seconds": 89.91,
+   "utc": "2026-12-25T02:10:15Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "departures",
+   "fold": "F3"
+  },
+  {
+   "what": "B06/departures/F4/s0",
+   "seconds": 101.18,
+   "utc": "2026-12-25T02:11:56Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "departures",
+   "fold": "F4"
+  },
+  {
+   "what": "B06/arrivals/F1/s0",
+   "seconds": 64.39,
+   "utc": "2026-12-25T02:13:01Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "arrivals",
+   "fold": "F1"
+  },
+  {
+   "what": "B06/arrivals/F2/s0",
+   "seconds": 82.25,
+   "utc": "2026-12-25T02:14:23Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "arrivals",
+   "fold": "F2"
+  },
+  {
+   "what": "B06/arrivals/F3/s0",
+   "seconds": 91.66,
+   "utc": "2026-12-25T02:15:55Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "arrivals",
+   "fold": "F3"
+  },
+  {
+   "what": "B06/arrivals/F4/s0",
+   "seconds": 97.94,
+   "utc": "2026-12-25T02:17:33Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "arrivals",
+   "fold": "F4"
+  },
+  {
+   "what": "B06/status/F1/s0",
+   "seconds": 153.48,
+   "utc": "2026-12-25T02:20:07Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "status",
+   "fold": "F1"
+  },
+  {
+   "what": "B06/status/F2/s0",
+   "seconds": 163.82,
+   "utc": "2026-12-25T02:22:51Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "status",
+   "fold": "F2"
+  },
+  {
+   "what": "B06/status/F3/s0",
+   "seconds": 180.92,
+   "utc": "2026-12-25T02:25:53Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "status",
+   "fold": "F3"
+  },
+  {
+   "what": "B06/status/F4/s0",
+   "seconds": 187.35,
+   "utc": "2026-12-25T02:29:01Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B06",
+   "task": "status",
+   "fold": "F4"
+  },
+  {
+   "what": "B09/departures/F1/s0",
+   "seconds": 1143.4,
+   "utc": "2026-12-25T02:48:04Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "B09/departures/F2/s0",
+   "seconds": 1119.8,
+   "utc": "2026-12-25T03:06:44Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "departures",
+   "fold": "F2"
+  },
+  {
+   "what": "B09/departures/F3/s0",
+   "seconds": 1783.6,
+   "utc": "2026-12-25T03:36:28Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "departures",
+   "fold": "F3"
+  },
+  {
+   "what": "B09/departures/F4/s0",
+   "seconds": 2155.74,
+   "utc": "2026-12-25T04:12:24Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "departures",
+   "fold": "F4"
+  },
+  {
+   "what": "B09/arrivals/F1/s0",
+   "seconds": 1140.03,
+   "utc": "2026-12-25T04:31:25Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "arrivals",
+   "fold": "F1"
+  },
+  {
+   "what": "B09/arrivals/F2/s0",
+   "seconds": 1116.71,
+   "utc": "2026-12-25T04:50:02Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "arrivals",
+   "fold": "F2"
+  },
+  {
+   "what": "B09/arrivals/F3/s0",
+   "seconds": 1779.13,
+   "utc": "2026-12-25T05:19:41Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "arrivals",
+   "fold": "F3"
+  },
+  {
+   "what": "B09/arrivals/F4/s0",
+   "seconds": 2297.46,
+   "utc": "2026-12-25T05:57:59Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "arrivals",
+   "fold": "F4"
+  },
+  {
+   "what": "B09/status/F1/s0",
+   "seconds": 1577.49,
+   "utc": "2026-12-25T06:24:17Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "status",
+   "fold": "F1"
+  },
+  {
+   "what": "B09/status/F2/s0",
+   "seconds": 1727.94,
+   "utc": "2026-12-25T06:53:05Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "status",
+   "fold": "F2"
+  },
+  {
+   "what": "B09/status/F3/s0",
+   "seconds": 2097.2,
+   "utc": "2026-12-25T07:28:03Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "status",
+   "fold": "F3"
+  },
+  {
+   "what": "B09/status/F4/s0",
+   "seconds": 2352.37,
+   "utc": "2026-12-25T08:07:16Z",
+   "session": "2026-12-25T01:40:15Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "status",
+   "fold": "F4"
+  }
+ ]
+}

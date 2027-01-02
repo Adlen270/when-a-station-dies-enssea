@@ -1,0 +1,25 @@
+{
+ "experiment_id": "UM-C1-B",
+ "question": "Which spatial relationships describe mobility dependence beyond proximity and shared seasonality?",
+ "hypotheses": {
+  "H-B1": "geographic and OD graphs are complementary (low overlap, OD edges carry out-of-block association beyond distance)",
+  "H-B2": "some distant stations are more strongly associated than near ones",
+  "H-B3": "raw correlations are inflated by common seasonality",
+  "H-B4": "spatial relationships differ across mobility regimes beyond sampling noise"
+ },
+ "variables": "hourly residual flows (discovery daytype x slot reference), 15-min departure/arrival residuals, training OD counts, distances",
+ "population": "all station pairs (exhaustive linear screening, 1,438,800 ordered pairs); nonlinear MI only on screened edges + matched controls",
+ "measurements": "top-10 graphs; Jaccard overlap; reciprocity; components; Louvain communities; Moran's I; distance-dependence curves",
+ "controls": "distance-matched non-neighbour pairs; out-degree-preserving random graphs; permutation null for Moran's I; split-half (odd/even day) within-regime graphs vs between-regime graphs; selection on discovery, strength on confirmation",
+ "minimum_effects": {
+  "H-B1": "Jaccard(geo, OD) < 0.5 and OD-edge confirmation factor-adjusted correlation exceeds distance-matched control by >= 0.02 (CI > 0)",
+  "H-B2": ">= 10% of residual-graph edges beyond 2 km and their confirmation correlation exceeds distance-matched controls by >= 0.02 (CI > 0)",
+  "H-B3": "median raw minus residual correlation >= 0.05 at <= 1 km",
+  "H-B4": "mean between-regime Jaccard < mean within-regime split-half Jaccard by >= 0.05"
+ },
+ "uncertainty": "cluster bootstrap over source stations (1,000); permutation null (199) for Moran's I",
+ "acceptance": "candidate only if criterion met on confirmation (out-of-block) data and control does not explain it",
+ "limitations": "OD counts are a training-period aggregate (start and end in training) and cannot be refit per block from the package",
+ "budget": "< 6 min L4",
+ "registered_utc": "2026-12-24T15:40:35Z"
+}

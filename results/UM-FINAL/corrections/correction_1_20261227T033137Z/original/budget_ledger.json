@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "session": "2026-12-27T03:03:19Z",
+   "stage": "C5G",
+   "seconds": 492.81,
+   "utc": "2026-12-27T03:10:15Z"
+  }
+ ],
+ "units": [],
+ "stage_status": {},
+ "reconciliation": [
+  {
+   "session": "2026-12-27T03:03:19Z",
+   "utc": "2026-12-27T03:10:15Z",
+   "units_before": 35.39,
+   "measured_campaign_cu": 0.0,
+   "ledger_campaign_cu": 0.068
+  }
+ ]
+}

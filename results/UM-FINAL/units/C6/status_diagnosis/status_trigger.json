@@ -1,0 +1,10 @@
+{
+ "train": true,
+ "horizons": [
+  1,
+  2,
+  4,
+  12
+ ],
+ "reason": "B02 above A3 (all and unchanged cells) at horizons [1, 2, 4, 12]"
+}

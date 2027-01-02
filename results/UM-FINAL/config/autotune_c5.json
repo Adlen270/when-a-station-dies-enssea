@@ -1,0 +1,38 @@
+{
+ "A3T/status/reduced/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 6.16796875,
+    "peak_alloc_gb": 5.141955375671387,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 6.171875,
+    "peak_alloc_gb": 5.179901599884033,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 6.166015625,
+    "peak_alloc_gb": 5.255796909332275,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 6.166015625,
+    "peak_alloc_gb": 5.408336639404297,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 6.169921875,
+    "peak_alloc_gb": 5.712190628051758,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-27T07:15:08Z"
+ }
+}

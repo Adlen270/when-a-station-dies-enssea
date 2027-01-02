@@ -1,0 +1,14 @@
+scenario,p,corrupted_share,observed_share_before,observed_share_after,targets_unchanged,hours,p_station,n_stations,radius_km,n_centres
+random_missing,0.05,0.05014472113715278,1.0,0.9498552788628473,True,,,,,
+random_missing,0.1,0.10020399305555555,1.0,0.8997960069444444,True,,,,,
+random_missing,0.2,0.2000686306423611,1.0,0.7999313693576389,True,,,,,
+contiguous_gap,,0.004122721354166667,1.0,0.9958772786458333,True,1,0.1,,,
+contiguous_gap,,0.0123681640625,1.0,0.9876318359375,True,3,0.1,,,
+contiguous_gap,,0.024736328125,1.0,0.975263671875,True,6,0.1,,,
+station_interruption,,0.0008333333333333334,1.0,0.9991666666666666,True,24,,1,,
+station_interruption,,0.01,1.0,0.99,True,24,,12,,
+spatial_cluster,,0.0027734375,1.0,0.9972265625,True,3,,,0.5,3
+spatial_cluster,,0.009620768229166667,1.0,0.9903792317708333,True,3,,,1.0,3
+network_gap,,0.041666666666666664,1.0,0.9583333333333334,True,1,,,,
+network_gap,,0.125,1.0,0.875,True,3,,,,
+

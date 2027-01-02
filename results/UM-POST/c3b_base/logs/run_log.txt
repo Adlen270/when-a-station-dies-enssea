@@ -1,0 +1,5 @@
+2026-12-27T19:46:21Z job B13S/departures/F1/s0 (STGCN, diagonal self-only Chebyshev support (L~ = -I, K = 3; no propagation between stations)) ...
+2026-12-27T19:58:17Z     inner epoch 1: train 0.42968, holdout 0.24358 (693 s)
+2026-12-27T20:10:11Z     inner epoch 2: train 0.40665, holdout 0.23701 (693 s)
+2026-12-27T20:22:07Z     inner epoch 3: train 0.40176, holdout 0.23327 (693 s)
+2026-12-27T20:23:15Z job B13S/departures/F1/s0 done in 2214 s (best epoch 3/3); full MAE h1=0.6369, h2=0.6497, h4=0.6650, h12=0.6912

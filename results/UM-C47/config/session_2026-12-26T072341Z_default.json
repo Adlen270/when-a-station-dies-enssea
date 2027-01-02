@@ -1,0 +1,36 @@
+{
+ "utc": "2026-12-26T07:23:41Z",
+ "mode": "default",
+ "settings": {
+  "units_budget": 2.0,
+  "units_per_hour": 2.73,
+  "reserve_minutes": 6.0,
+  "estimate_margin": 1.25,
+  "min_start_minutes": 1.0,
+  "boot": 1000,
+  "seed": 0,
+  "cluster_boot": 2000,
+  "thresholds": [
+   0.0,
+   0.01,
+   0.02,
+   0.03
+  ],
+  "resume": true,
+  "run": [
+   "INV",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "evidence_dir": "/content/c47proj",
+  "c45_dir": "/content/drive/MyDrive/UM-C45",
+  "need_data": true
+ },
+ "gpu": "NVIDIA L4",
+ "c47_code_hash": "fb0604a0d6c0ef84",
+ "package": "180097055248b8489caea4747977b45dee23bfa7fbe8af8287f64af08ad827a2"
+}

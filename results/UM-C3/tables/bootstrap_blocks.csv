@@ -1,0 +1,16 @@
+task,scope,days,block_days,n_blocks,last_block_days,distinct_resamples_bound,note
+departures,F1,31,7,5,3,5^5,
+departures,F2,30,7,5,2,5^5,
+departures,F3,31,7,5,3,5^5,
+departures,F4,31,7,5,3,5^5,
+departures,pooled F1+F2+F3+F4,123,7,18,4,18^18,CIs pooled over folds; per-fold estimates only for the >=3/4 rule
+arrivals,F1,31,7,5,3,5^5,
+arrivals,F2,30,7,5,2,5^5,
+arrivals,F3,31,7,5,3,5^5,
+arrivals,F4,31,7,5,3,5^5,
+arrivals,pooled F1+F2+F3+F4,123,7,18,4,18^18,CIs pooled over folds; per-fold estimates only for the >=3/4 rule
+status,F1,31,3,11,1,11^11,
+status,F2,30,3,10,3,10^10,
+status,F3,31,3,11,1,11^11,
+status,F4,31,3,11,1,11^11,
+status,pooled F1+F2+F3+F4,123,3,41,3,41^41,CIs pooled over folds; per-fold estimates only for the >=3/4 rule

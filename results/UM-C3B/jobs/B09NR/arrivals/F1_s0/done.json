@@ -1,0 +1,88 @@
+{
+ "job": "B09NR/arrivals/F1/s0",
+ "key": "6faf359d3f5c84b2",
+ "model": "B09NR",
+ "task": "arrivals",
+ "fold": "F1",
+ "seed": 0,
+ "protocol": "no_refit",
+ "source": {
+  "source": "/content/drive/MyDrive/UM-C1-001/UM-C3/jobs/B09/arrivals/F1_s0",
+  "c3_code_hash": "28ed78a8cd35b7d2",
+  "c3_best_epoch": 5,
+  "c3_epochs_inner": 7,
+  "c3_epoch_cap": 8
+ },
+ "selected_epoch": 5,
+ "best_epoch_within_c3b_cap": 3,
+ "selection_matches_c3b_cap": false,
+ "protocol_note": "B09 inner run used cap 8; its selected epoch 5 differs from the C3B 5-epoch selection (3); 5-epoch checkpoint not stored",
+ "seconds": 34.78,
+ "utc": "2026-12-25T18:39:03Z",
+ "numerics": {
+  "cells": 14284800,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 0,
+  "negative": 0,
+  "zero_forecasts_in_mask": 0,
+  "rate_model": true,
+  "min_rate": 0.0001397437445120886,
+  "max_rate": 21.015626907348633,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "samples": {
+  "eval": {
+   "h1": 3571200,
+   "h2": 3570000,
+   "h4": 3567600,
+   "h12": 3558000
+  },
+  "inner": {
+   "h1": 19228800,
+   "h2": 19227600,
+   "h4": 19225200,
+   "h12": 19215600,
+   "origins": 16032
+  },
+  "holdout": {
+   "h1": 1612800,
+   "h2": 1611600,
+   "h4": 1609200,
+   "h12": 1599600,
+   "origins": 1344
+  }
+ },
+ "prediction_file": "predictions/B09NR/F1_arrivals_s0.npz",
+ "targets_file": "targets/F1_arrivals.npz",
+ "full_population": {
+  "h1_mae": 0.6564241711469534,
+  "h1_rmse": 1.1598788472992283,
+  "h2_mae": 0.6684763305322129,
+  "h2_rmse": 1.1880164953725647,
+  "h4_mae": 0.6799007035542101,
+  "h4_rmse": 1.2224081683360004,
+  "h12_mae": 0.6947934232715008,
+  "h12_rmse": 1.2768776472858627
+ },
+ "n_params": 33284,
+ "diag_origins": [
+  17408,
+  17448,
+  17792,
+  17832,
+  18176,
+  18216,
+  18560,
+  18600,
+  19040,
+  19080,
+  19424,
+  19464,
+  19808,
+  19848,
+  20192,
+  20232
+ ]
+}

@@ -1,0 +1,9 @@
+task,comparison,A,B,class
+departures,probe geo vs own,geo,own,not_evaluated (0/4 folds)
+departures,probe od vs own,od,own,not_evaluated (0/4 folds)
+departures,probe random_dist vs own,random_dist,own,not_evaluated (0/4 folds)
+departures,probe network vs own,network,own,not_evaluated (0/4 folds)
+arrivals,probe geo vs own,geo,own,not_evaluated (0/4 folds)
+arrivals,probe od vs own,od,own,not_evaluated (0/4 folds)
+arrivals,probe random_dist vs own,random_dist,own,not_evaluated (0/4 folds)
+arrivals,probe network vs own,network,own,not_evaluated (0/4 folds)

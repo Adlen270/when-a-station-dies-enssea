@@ -1,0 +1,17 @@
+{
+ "strata": [
+  "activity_quintile",
+  "closure_duration",
+  "closure_phase",
+  "condition",
+  "day_type",
+  "difficulty",
+  "distance_ring",
+  "freshness",
+  "geo_community",
+  "hour_block",
+  "transition"
+ ],
+ "small_strata": 167,
+ "robustness_targets_unchanged": true
+}

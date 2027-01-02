@@ -1,0 +1,24 @@
+{
+ "entries": [
+  {
+   "what": "B09/departures/F1/s1",
+   "seconds": 773.09,
+   "utc": "2026-12-27T19:07:43Z",
+   "session": "2026-12-27T18:54:50Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "B09/departures/F4/s1",
+   "seconds": 2314.33,
+   "utc": "2026-12-27T19:46:18Z",
+   "session": "2026-12-27T18:54:50Z",
+   "kind": "job",
+   "model": "B09",
+   "task": "departures",
+   "fold": "F4"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "env": {
+  "gpu": "NVIDIA L4",
+  "nvidia_smi": "NVIDIA L4, 23034 MiB, 580.82.07",
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "cpu_count": 12,
+  "host_ram_gb": 53.0,
+  "utc": "2026-12-24T16:30:05Z",
+  "package_sha16": "4a3a27847ebfa22e"
+ },
+ "cache": {
+  "outputs_compared": 22,
+  "manifest_mismatches": [],
+  "recomputed_mismatches": [],
+  "checks_equal": true,
+  "platform_normalisation": {
+   "retro/outage_intervals.csv": "identical",
+   "static/norm_stats.json": "identical",
+   "static/static_features.npy": "identical"
+  },
+  "root_extra": {
+   "selected_stations_1200.csv": "d230505f6002a097",
+   "processed_flows/OD_training_counts.npy": "3e3e7d9c9f906c30"
+  },
+  "seconds": 44.4
+ },
+ "units_before": null,
+ "pilot_archive": {
+  "sha16": "ace8a6b8871c4543",
+  "files": [
+   "nvsmi_node_gru_L96.csv",
+   "nvsmi_graph_gru_L96.csv",
+   "l4_pilot.json",
+   "nvsmi_node_gru_L12.csv",
+   "l4_pilot.log"
+  ]
+ },
+ "pilot_summary": {
+  "gpu": "NVIDIA L4",
+  "equivalence_all_pass": true,
+  "sanitisation": {
+   "cross_split_targets_masked": 4800,
+   "masked_nonzero": 0,
+   "status_masked_not_minus1": 0,
+   "train_origin_29183_h1_valid": true,
+   "train_origin_29183_h_ge2_masked": true
+  },
+  "cache_verification": {
+   "outputs_compared": 22,
+   "outputs_matching": 19,
+   "output_mismatches": [
+    "retro/outage_intervals.csv",
+    "static/norm_stats.json",
+    "static/static_features.npy"
+   ],
+   "source_mismatches": [],
+   "checks_equal": true,
+   "remote_build_seconds": 20.5
+  },
+  "throughput": [
+   {
+    "loader": "gpu",
+    "lookback": 12,
+    "batch": 64,
+    "ms_per_batch": 2.05,
+    "origins_per_s": 31267.2,
+    "batch_mb": 37.8,
+    "peak_gpu_mem_gb": 1.33
+   },
+   {
+    "loader": "gpu",
+    "lookback": 96,
+    "batch": 32,
+    "ms_per_batch": 10.15,
+    "origins_per_s": 3152.4,
+    "batch_mb": 139.0,
+    "peak_gpu_mem_gb": 1.64
+   },
+   {
+    "loader": "gpu",
+    "lookback": 96,
+    "batch": 64,
+    "ms_per_batch": 21.26,
+    "origins_per_s": 3010.5,
+    "batch_mb": 278.0,
+    "peak_gpu_mem_gb": 2.08
+   },
+   {
+    "loader": "gpu",
+    "lookback": 96,
+    "batch": 128,
+    "ms_per_batch": 43.52,
+    "origins_per_s": 2941.1,
+    "batch_mb": 556.0,
+    "peak_gpu_mem_gb": 2.95
+   },
+   {
+    "loader": "gpu",
+    "lookback": 672,
+    "batch": 8,
+    "ms_per_batch": 18.48,
+    "origins_per_s": 433.0,
+    "batch_mb": 240.6,
+    "peak_gpu_mem_gb": 2.27
+   },
+   {
+    "loader": "gpu",
+    "lookback": 672,
+    "batch": 16,
+    "ms_per_batch": 38.18,
+    "origins_per_s": 419.1,
+    "batch_mb": 481.2,
+    "peak_gpu_mem_gb": 2.72
+   },
+   {
+    "loader": "cpu_memmap",
+    "lookback": 96,
+    "batch": 32,
+    "ms_per_batch": 273.4,
+    "origins_per_s": 117.0
+   }
+  ],
+  "synthetic_model_timing": [
+   {
+    "model": "node_gru",
+    "lookback": 96,
+    "batch": 16,
+    "params": 27596,
+    "s_per_step": 0.0925,
+    "origins_per_s": 173.0,
+    "epoch_minutes_29184_origins": 2.81,
+    "gpu_util_mean": 84.9,
+    "gpu_util_p10": 38.80000000000001,
+    "peak_alloc_gb": 8.52,
+    "nvsmi_mem_used_mb_max": 14538.0
+   },
+   {
+    "model": "graph_gru",
+    "lookback": 96,
+    "batch": 16,
+    "params": 44108,
+    "s_per_step": 0.093,
+    "origins_per_s": 172.0,
+    "epoch_minutes_29184_origins": 2.83,
+    "gpu_util_mean": 85.6,
+    "gpu_util_p10": 46.000000000000014,
+    "peak_alloc_gb": 8.53,
+    "nvsmi_mem_used_mb_max": 13478.0
+   },
+   {
+    "model": "node_gru",
+    "lookback": 12,
+    "batch": 64,
+    "params": 27596,
+    "s_per_step": 0.0464,
+    "origins_per_s": 1380.5,
+    "epoch_minutes_29184_origins": 0.35,
+    "gpu_util_mean": 72.2,
+    "gpu_util_p10": 0.0,
+    "peak_alloc_gb": 4.96,
+    "nvsmi_mem_used_mb_max": 7660.0
+   }
+  ],
+  "pilot_seconds": 57.0
+ },
+ "loader_sanity": {
+  "origins": [
+   0,
+   1,
+   95,
+   671,
+   15000,
+   29150,
+   29183
+  ],
+  "split": "train",
+  "all_pass": true,
+  "max_abs_diff": 9.5367431640625e-07,
+  "seconds": 1.1
+ }
+}

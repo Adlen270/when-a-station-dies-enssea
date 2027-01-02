@@ -1,0 +1,92 @@
+{
+ "job": "B09/status/F2/s0",
+ "key": "d9e2cccfd5836fa3",
+ "model": "B09",
+ "family": "neural",
+ "task": "status",
+ "fold": "F2",
+ "seed": 0,
+ "seconds": 1727.94,
+ "train_seconds": 1649.39,
+ "eval_seconds": 78.54,
+ "utc": "2026-12-25T06:53:05Z",
+ "device": "cuda",
+ "prediction_file": "predictions/B09/F2_status_s0.npz",
+ "targets_file": "targets/F2_status.npz",
+ "n_eval_cells": 13674942,
+ "samples": {
+  "eval": {
+   "h1": 3423195,
+   "h2": 3422005,
+   "h4": 3419626,
+   "h12": 3410116
+  },
+  "inner": {
+   "h1": 22548115,
+   "h2": 22548115,
+   "h4": 22548115,
+   "h12": 22548115,
+   "origins": 19008
+  },
+  "holdout": {
+   "h1": 1604421,
+   "h2": 1603247,
+   "h4": 1600898,
+   "h12": 1591475,
+   "origins": 1344
+  },
+  "refit": {
+   "h1": 24153709,
+   "h2": 24153709,
+   "h4": 24153709,
+   "h12": 24153709,
+   "origins": 20352
+  }
+ },
+ "numerics": {
+  "cells": 13824000,
+  "nan": 0,
+  "inf": 0,
+  "prob_out_of_range": 0,
+  "max_row_sum_dev": 1.7881393432617188e-07,
+  "min_prob": 3.4497204355263267e-13,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "numerical_warnings": [],
+ "quant_audit": {
+  "dtype": "float16",
+  "max_metric_reldiff": 1.6643930768872642e-06,
+  "worst_metric": [
+   "macro_f1_reldiff",
+   2
+  ],
+  "argmax_changed": 2
+ },
+ "host_rss_peak_gb": 8.7,
+ "device_used_peak_gb": 21.033,
+ "host_available_min_gb": 44.845,
+ "peak_alloc_gb": 10.397233009338379,
+ "peak_reserved_gb": 19.88671875,
+ "stop_reason": "epoch_cap",
+ "epoch_cap": 8,
+ "patience": 2,
+ "best_holdout_loss": 0.1453333500152152,
+ "cap_reached_still_improving": false,
+ "last_epoch_rel_holdout_gain": -5.522322229036611e-05,
+ "amp_skipped_steps": 0,
+ "clipped_steps": 0,
+ "fold_state_inner": "9dc0db0c0de0fddc",
+ "fold_state": "6be7484240642e35",
+ "best_epoch": 7,
+ "epochs_inner": 8,
+ "epochs_refit": 7,
+ "micro_batch": 16,
+ "effective_batch": 16,
+ "optimizer_updates": 18408,
+ "origin_exposure": 294528,
+ "n_params": 34316,
+ "oom_retries": [],
+ "inner_seconds": 835.6,
+ "refit_seconds": 781.3
+}

@@ -1,0 +1,74 @@
+{
+ "utc": "2026-12-26T16:02:49Z",
+ "mode": "full",
+ "settings": {
+  "models": [
+   "A1",
+   "A2",
+   "A3"
+  ],
+  "tasks": [
+   "departures",
+   "arrivals",
+   "status"
+  ],
+  "folds": [
+   "F1",
+   "F2",
+   "F3",
+   "F4"
+  ],
+  "seeds": [
+   0
+  ],
+  "max_epochs": 4,
+  "patience": 2,
+  "budget_gpu_hours": 12.0,
+  "session_hours": null,
+  "gate": "upper",
+  "units_per_hour": 2.73,
+  "units_before": null,
+  "oof_dtype": "float32",
+  "quant_audit_dtype": "float16",
+  "typical_inner_epochs": 5,
+  "typical_refit_epochs": 4,
+  "report_reserve_hours": 0.25,
+  "profile_minutes": 30.0,
+  "profile_steps": 12,
+  "profile_holdout_batches": 8,
+  "margin": 1.25,
+  "capacity": "reduced",
+  "c3_dir": null,
+  "approved_full": true,
+  "robustness": false,
+  "prior_unledgered_hours": 0.25,
+  "storage_factor": 2.0,
+  "storage_extra_gb": 2.0,
+  "approved_config": null,
+  "require_c3_targets": true,
+  "evidence_dir": "/content/c5proj"
+ },
+ "gpu": "NVIDIA L4",
+ "cache_verification": {
+  "outputs_compared": 22,
+  "manifest_mismatches": [],
+  "recomputed_mismatches": [],
+  "checks_equal": true,
+  "platform_normalisation": {
+   "retro/outage_intervals.csv": "identical",
+   "static/norm_stats.json": "identical",
+   "static/static_features.npy": "identical"
+  },
+  "root_extra": {
+   "selected_stations_1200.csv": "d230505f6002a097",
+   "processed_flows/OD_training_counts.npy": "3e3e7d9c9f906c30"
+  },
+  "seconds": 36.5
+ },
+ "package_sha256": "6a8915cb8845c66e8996034ea3cb79920c019187274f24b9fde3d77bb6950929",
+ "c5_code_hash": "6316f82526e35134",
+ "c3_code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "split_hash": "c831b1ae5345fe16",
+ "setup_seconds": 67.6
+}

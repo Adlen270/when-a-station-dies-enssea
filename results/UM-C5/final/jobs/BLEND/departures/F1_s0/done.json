@@ -1,0 +1,53 @@
+{
+ "model": "BLEND",
+ "task": "departures",
+ "fold": "F1",
+ "seed": 0,
+ "definition": "0.5 * B05 + 0.5 * B09 (fixed, no fitting)",
+ "sources": [
+  {
+   "model": "B05",
+   "task": "departures",
+   "fold": "F1",
+   "seed": 0,
+   "key": "dde01397b70ccbad",
+   "code_hash": "28ed78a8cd35b7d2",
+   "data_hash": "c79e7e280bdf32ae",
+   "split_hash": "c831b1ae5345fe16",
+   "targets": "F1_departures.npz",
+   "dtype": "float32",
+   "classes": null
+  },
+  {
+   "model": "B09",
+   "task": "departures",
+   "fold": "F1",
+   "seed": 0,
+   "key": "b8a8b4bc0723bf22",
+   "code_hash": "28ed78a8cd35b7d2",
+   "data_hash": "c79e7e280bdf32ae",
+   "split_hash": "c831b1ae5345fe16",
+   "targets": "F1_departures.npz",
+   "dtype": "float32",
+   "classes": null
+  }
+ ],
+ "source_validation": {
+  "B05": {
+   "sha256": "15ac1e68729539d01a80cab55b4affcb23e568b3d75e4343a16037a558c66451",
+   "key": "dde01397b70ccbad",
+   "manifest": true
+  },
+  "B09": {
+   "sha256": "7275efa2ea144f4e3964f035ed0e6bf908f1020ccb3098f649acd05c6efeb11b",
+   "key": "b8a8b4bc0723bf22",
+   "manifest": true
+  },
+  "targets_sha256": "4148b89731245143a8e8363ccc9068529ab7a1235898ebfe8b1217e7d16e5d19"
+ },
+ "key_identity": {
+  "verified": true,
+  "c3_targets_sha256": "4148b89731245143a8e8363ccc9068529ab7a1235898ebfe8b1217e7d16e5d19"
+ },
+ "utc": "2026-12-26T16:04:15Z"
+}

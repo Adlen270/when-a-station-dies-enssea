@@ -1,0 +1,73 @@
+{
+ "utc": "2026-12-26T00:02:01Z",
+ "mode": "default",
+ "settings": {
+  "units_budget": 7.0,
+  "units_per_hour": 2.73,
+  "units_before": null,
+  "reserve_minutes": 12.0,
+  "folds": [
+   "F1",
+   "F2",
+   "F3",
+   "F4"
+  ],
+  "discovery_fold": "F1",
+  "run": [
+   "A",
+   "G",
+   "E",
+   "H_obs",
+   "B",
+   "C",
+   "F",
+   "D",
+   "B_occlusion",
+   "C_replacement",
+   "H_corruption"
+  ],
+  "probe_stride": 3,
+  "probe_iters": 60,
+  "boot": 500,
+  "seed": 0,
+  "pilot_steps": 150,
+  "pilot_probe_every": 50,
+  "c3_dir": null,
+  "c3b_dir": null,
+  "verify_hashes": true,
+  "stations": null,
+  "graph_k": 10,
+  "occlusion_folds": [
+   "F1",
+   "F3"
+  ],
+  "corruption_folds": [
+   "F1"
+  ],
+  "fit_days": 56,
+  "threshold": 0.01,
+  "infer_stride": 2,
+  "pilot_batch": 8,
+  "resume": true,
+  "estimate_margin": 1.25
+ },
+ "gpu": "NVIDIA L4",
+ "cache_verification": {
+  "outputs_compared": 22,
+  "manifest_mismatches": [],
+  "recomputed_mismatches": [],
+  "checks_equal": true,
+  "platform_normalisation": {
+   "retro/outage_intervals.csv": "identical",
+   "static/norm_stats.json": "identical",
+   "static/static_features.npy": "identical"
+  },
+  "root_extra": {
+   "selected_stations_1200.csv": "d230505f6002a097",
+   "processed_flows/OD_training_counts.npy": "3e3e7d9c9f906c30"
+  },
+  "seconds": 38.1
+ },
+ "c4_code_hash": "36ce623c685b2b22",
+ "package_sha256": "5f0c758e19fd700d4e8b78e1436591889fb81b78bb8a040e835fa4f76ed903c2"
+}

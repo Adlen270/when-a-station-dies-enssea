@@ -1,0 +1,59 @@
+{
+ "uid": "g3/departures/F2",
+ "key": "0e26524d0aa7db99",
+ "stage": "C5G",
+ "seconds": 3.36,
+ "estimate_s": 13.7,
+ "utc": "2026-12-27T03:47:14Z",
+ "interventions": {
+  "geo/edge_drop50": {
+   "mae": 0.7237805429011429,
+   "rmse": 1.2386218886866207,
+   "wape": 0.6785162915515134,
+   "poisson_deviance": 1.0004773021627893
+  },
+  "geo/rewire_degree": {
+   "mae": 0.7246896049832322,
+   "rmse": 1.238811488791196,
+   "wape": 0.6793685021266375,
+   "poisson_deviance": 1.0005992091667602
+  },
+  "geo/identity": {
+   "mae": 0.7268585662969447,
+   "rmse": 1.2446261715904376,
+   "wape": 0.6814018195479651,
+   "poisson_deviance": 1.007855504166808
+  },
+  "geo/global_replace": {
+   "mae": 0.724335143841087,
+   "rmse": 1.2378152200538644,
+   "wape": 0.6790362085025183,
+   "poisson_deviance": 0.9985900326108276
+  },
+  "od/edge_drop50": {
+   "mae": 0.7230176158366699,
+   "rmse": 1.2378482676350377,
+   "wape": 0.677801076908639,
+   "poisson_deviance": 0.9993053265039686
+  },
+  "od/rewire_degree": {
+   "mae": 0.7230200890591538,
+   "rmse": 1.2378826882204692,
+   "wape": 0.6778033954591505,
+   "poisson_deviance": 0.9990594802947863
+  },
+  "od/identity": {
+   "mae": 0.7276133209334193,
+   "rmse": 1.247895034854629,
+   "wape": 0.6821093728553798,
+   "poisson_deviance": 1.0152213921337827
+  },
+  "od/global_replace": {
+   "mae": 0.7223447984166068,
+   "rmse": 1.237643998272025,
+   "wape": 0.6771703365754952,
+   "poisson_deviance": 0.9987474391207476
+  }
+ },
+ "note": "frozen-checkpoint inference-only interventions"
+}

@@ -1,0 +1,27 @@
+task,fold,kind,detail
+departures,F1,fit_only,no earlier OOF month: used only as fitting data
+departures,F2,fit,h1: 200000 cells from F1
+departures,F2,fit,h2: 200000 cells from F1
+departures,F2,fit,h4: 200000 cells from F1
+departures,F2,fit,h12: 200000 cells from F1
+departures,F3,fit,"h1: 200000 cells from F1,F2"
+departures,F3,fit,"h2: 200000 cells from F1,F2"
+departures,F3,fit,"h4: 200000 cells from F1,F2"
+departures,F3,fit,"h12: 200000 cells from F1,F2"
+departures,F4,fit,"h1: 199998 cells from F1,F2,F3"
+departures,F4,fit,"h2: 199998 cells from F1,F2,F3"
+departures,F4,fit,"h4: 199998 cells from F1,F2,F3"
+departures,F4,fit,"h12: 199998 cells from F1,F2,F3"
+arrivals,F1,fit_only,no earlier OOF month: used only as fitting data
+arrivals,F2,fit,h1: 200000 cells from F1
+arrivals,F2,fit,h2: 200000 cells from F1
+arrivals,F2,fit,h4: 200000 cells from F1
+arrivals,F2,fit,h12: 200000 cells from F1
+arrivals,F3,fit,"h1: 200000 cells from F1,F2"
+arrivals,F3,fit,"h2: 200000 cells from F1,F2"
+arrivals,F3,fit,"h4: 200000 cells from F1,F2"
+arrivals,F3,fit,"h12: 200000 cells from F1,F2"
+arrivals,F4,fit,"h1: 199998 cells from F1,F2,F3"
+arrivals,F4,fit,"h2: 199998 cells from F1,F2,F3"
+arrivals,F4,fit,"h4: 199998 cells from F1,F2,F3"
+arrivals,F4,fit,"h12: 199998 cells from F1,F2,F3"

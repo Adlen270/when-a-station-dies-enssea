@@ -1,0 +1,5 @@
+stage,spent_hours,spent_cu,cap_cu,status
+C5G,0.7543,2.059,6.0,complete
+C5R,1.5186,4.146,6.0,partial_budget_stop
+C6,2.1984,6.002,10.0,complete
+C7,0.8612,2.351,6.0,final_test_complete

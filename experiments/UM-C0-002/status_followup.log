@@ -1,0 +1,115 @@
+station 0 t=0s
+station 300 t=2s
+station 600 t=3s
+station 900 t=5s
+{
+ "cell_counts_by_split": {
+  "train": {
+   "open": 34776551,
+   "partial": 3,
+   "closed_fresh": 71120,
+   "closed_stale": 79901
+  },
+  "validation": {
+   "open": 6970139,
+   "partial": 0,
+   "closed_fresh": 34278,
+   "closed_stale": 22783
+  },
+  "test": {
+   "open": 6965187,
+   "partial": 0,
+   "closed_fresh": 29679,
+   "closed_stale": 32334
+  }
+ },
+ "closed_stale_total": 135018,
+ "dev_trips_per_cell_in_bin_ending_at_t": {
+  "train": {
+   "open": 1.6171,
+   "partial": 9.6667,
+   "closed_fresh": 0.2091,
+   "closed_stale": 0.0001
+  },
+  "validation": {
+   "open": 2.2309,
+   "partial": null,
+   "closed_fresh": 0.1015,
+   "closed_stale": 0.0
+  }
+ },
+ "dev_share_cells_with_trip_in_bin_ending_at_t": {
+  "train": {
+   "open": 0.4742,
+   "partial": 1.0,
+   "closed_fresh": 0.0919,
+   "closed_stale": 0.0001
+  },
+  "validation": {
+   "open": 0.5378,
+   "partial": null,
+   "closed_fresh": 0.0352,
+   "closed_stale": 0.0
+  }
+ },
+ "closed_cells_inside_validated_outage_interval": {
+  "stale": {
+   "train": 23241,
+   "validation": 12675
+  },
+  "fresh": {
+   "train": 13863,
+   "validation": 6251
+  },
+  "note": "validated_outages.csv is evaluation-only; overlap is descriptive"
+ },
+ "stale_episodes": {
+  "count": {
+   "train": 248,
+   "validation": 102,
+   "test": 126
+  },
+  "median_steps": {
+   "train": 115.5,
+   "validation": 95.0,
+   "test": 83.0
+  },
+  "p90_steps": {
+   "train": 582.4000000000001,
+   "validation": 664.2000000000004,
+   "test": 287.5
+  },
+  "end_type": {
+   "train": {
+    "reopened": 176,
+    "other_new_obs": 64,
+    "censored_at_split_end": 8
+   },
+   "validation": {
+    "reopened": 37,
+    "other_new_obs": 39,
+    "censored_at_split_end": 26
+   },
+   "test": {
+    "reopened": 55,
+    "other_new_obs": 57,
+    "censored_at_split_end": 14
+   }
+  }
+ },
+ "feed_consistency_dev": {
+  "train": {
+   "labels": 34652441,
+   "trips_since_ge1": 1665176,
+   "trips_since_ge3": 227453,
+   "trips_since_ge10": 85594
+  },
+  "validation": {
+   "labels": 6817476,
+   "trips_since_ge1": 312783,
+   "trips_since_ge3": 61340,
+   "trips_since_ge10": 26145
+  }
+ }
+}
+exit=0

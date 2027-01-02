@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When a Station Dies</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/geo/vendor/leaflet.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/geo/vendor/leaflet.js" defer></script>
+  <script type="module" src="/static/js/main.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1><img src="/static/icon.svg" alt="" width="20" height="20">When a Station Dies</h1>
+    <p class="source"><b>Historical replay</b>, <span id="period">one week of August 2025</span>. Forecasts by the frozen RASP-Net. Not live.</p>
+    <div class="search">
+      <input id="find" type="search" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Find a station or neighbourhood" aria-label="Find a station or neighbourhood">
+      <ul id="found" role="listbox" aria-label="Matches" hidden></ul>
+    </div>
+    <nav>
+      <button class="quiet" data-notes="test">Official test</button>
+      <button class="quiet" data-notes="method">How to read this</button>
+    </nav>
+  </header>
+
+  <div class="stage">
+    <section id="map" aria-label="Map of expected and recorded movements. Every place on it can also be reached with the search field."></section>
+    <div class="ask">
+      <label>Expected <select id="lead" aria-label="How far ahead the forecast was made"></select></label>
+      <label>against recorded <select id="flow" aria-label="Which movements to count"><option value="2">movements</option><option value="0">departures</option><option value="1">arrivals</option></select></label>
+    </div>
+  </div>
+
+  <ul id="key" class="key" aria-label="How to read the circles and the week below"></ul>
+
+  <section class="dock" aria-label="Time">
+    <div class="controls">
+      <button id="play" class="primary" aria-pressed="false"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg><span>Play the week</span></button>
+      <button id="speed" class="quiet"></button>
+      <output id="when"></output>
+      <div class="lengths" id="length" role="group" aria-label="Window length"></div>
+      <p class="hint">Drag across the week</p>
+    </div>
+    <div id="week" class="holder"></div>
+  </section>
+
+  <aside id="panel" aria-label="Reading"><div class="loading"><p>Loading the replay week...</p><p class="late">This normally takes a second or two. If nothing happens, press F5. A computer that is short of memory can block the page from loading; closing other programs helps.</p></div></aside>
+
+  <dialog id="notes" aria-label="Notes"></dialog>
+  <p id="live" class="unseen" role="status"></p>
+</body>
+</html>

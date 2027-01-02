@@ -1,0 +1,100 @@
+{
+ "inputs_identical": true,
+ "b09_reproduction": [
+  {
+   "source": "C3",
+   "model": "B09",
+   "task": "departures",
+   "fold": "F1",
+   "max_rel_err": 0.0,
+   "ok": true
+  }
+ ],
+ "b09_infer_origins_per_s": 433.5602294949182,
+ "probe_seconds": {
+  "direct_probe": 6.48,
+  "correction_probe": 0.13
+ },
+ "audit": {
+  "roots": {
+   "C3": "/content/drive/MyDrive/UM-C1-001/UM-C3",
+   "C3B": "/content/drive/MyDrive/UM-C3B"
+  },
+  "jobs": 93,
+  "ledger_gpu_hours": {
+   "C3": 6.765,
+   "C3B": 3.47
+  },
+  "by_source_state": {
+   "C3/done": 84,
+   "C3/interrupted": 1,
+   "C3B/done": 8
+  },
+  "c3_done_by_model": {
+   "B01": 12,
+   "B02": 12,
+   "B03": 12,
+   "B04": 12,
+   "B05": 12,
+   "B06": 12,
+   "B09": 12
+  },
+  "c3b": {
+   "done": {
+    "B09NR": 2,
+    "B13": 2,
+    "B14": 2,
+    "B15": 2
+   },
+   "folds": [
+    "F1"
+   ],
+   "tasks": [
+    "arrivals",
+    "departures"
+   ],
+   "epoch_caps": [
+    3
+   ],
+   "claim_6_graph_2_controls": true
+  },
+  "c3_code_hashes": [
+   "28ed78a8cd35b7d2"
+  ],
+  "c3_code_hash_matches_package3": true
+ },
+ "utc": "2026-12-26T00:10:53Z",
+ "budget_units_used_estimate": 0.458,
+ "budget_minutes_left": 143.8,
+ "estimates_minutes": {
+  "A": 8.0,
+  "G": 6.0,
+  "E": 1.2,
+  "H_obs": 4.0,
+  "B": 24.5,
+  "C": 4.6,
+  "F": 4.1,
+  "D": 6.0,
+  "B_occlusion": 23.5,
+  "C_replacement": 5.5,
+  "H_corruption": 18.3
+ },
+ "estimate_basis": {
+  "measured": [
+   "B",
+   "C",
+   "E",
+   "F (probe fit seconds)",
+   "B_occlusion",
+   "C_replacement",
+   "H_corruption (B09 inference origins/s)"
+  ],
+  "assumed": [
+   "A",
+   "G",
+   "H_obs",
+   "D (fixed minutes; corrected at run time by the observed/estimated ratio of completed investigations)"
+  ],
+  "gate": "an investigation starts only if estimate x max(1, observed/estimated ratio) x estimate_margin fits in the remaining budget minus the report reserve; otherwise it is recorded as skipped_budget and cheaper investigations may still run"
+ }
+}

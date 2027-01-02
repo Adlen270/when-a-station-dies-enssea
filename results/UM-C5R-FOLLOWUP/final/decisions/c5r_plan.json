@@ -1,0 +1,97 @@
+{
+ "stage": "C5R",
+ "included": [
+  "screen",
+  "controls",
+  "alt1",
+  "alt2"
+ ],
+ "mandatory_ok": true,
+ "rows": [
+  {
+   "stage": "C5R",
+   "group": "screen",
+   "mandatory": true,
+   "units": 22,
+   "pending": 0,
+   "pending_seconds": 0,
+   "upper_seconds": 0.0,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5R",
+   "group": "controls",
+   "mandatory": true,
+   "units": 16,
+   "pending": 0,
+   "pending_seconds": 0,
+   "upper_seconds": 0.0,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5R",
+   "group": "alt1",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 2390.5,
+   "upper_seconds": 2988.2,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5R",
+   "group": "alt2",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 2578.2,
+   "upper_seconds": 3222.7,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5R",
+   "group": "alt3",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 1128.0,
+   "upper_seconds": 1410.0,
+   "declared": true,
+   "fits": false,
+   "included": false
+  },
+  {
+   "stage": "C5R",
+   "group": "hybrid",
+   "mandatory": false,
+   "units": 0,
+   "pending": 0,
+   "pending_seconds": 0,
+   "upper_seconds": 0.0,
+   "declared": false,
+   "fits": true,
+   "included": false
+  },
+  {
+   "stage": "C5R",
+   "group": "incremental",
+   "mandatory": false,
+   "units": 16,
+   "pending": 16,
+   "pending_seconds": 4089.5,
+   "upper_seconds": 5111.9,
+   "declared": false,
+   "fits": false,
+   "included": false
+  }
+ ],
+ "remaining_s": 7619.3
+}

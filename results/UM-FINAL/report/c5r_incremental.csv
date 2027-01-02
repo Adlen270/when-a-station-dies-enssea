@@ -1,0 +1,3 @@
+task,comparison,A,B,family,class
+departures,R1 branch vs R0L branch on frozen RASP-Net,R1,R0L,C5R incremental,not_evaluated (0/4 folds)
+arrivals,R1 branch vs R0L branch on frozen RASP-Net,R1,R0L,C5R incremental,not_evaluated (0/4 folds)

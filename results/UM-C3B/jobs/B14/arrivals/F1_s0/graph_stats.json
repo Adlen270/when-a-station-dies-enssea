@@ -1,0 +1,180 @@
+{
+ "best": {
+  "graph": {
+   "n": 1200,
+   "self_weight_mean": 0.0006144607805857194,
+   "density_gt_uniform": 0.07710522657770365,
+   "density_gt_1e3": 0.06910202946900194,
+   "weight_quantiles": [
+    3.775681101103601e-09,
+    1.6203402992687188e-05,
+    0.0005289268330670916,
+    0.013407375235110522,
+    0.12957770922779577,
+    0.9424442648887634
+   ],
+   "row_entropy_mean": 3.587751437084019,
+   "effective_neighbours_median": 36.178959448320825,
+   "in_strength_cv": 1.2155913885193237,
+   "in_strength_max_over_mean": 15.66582331947149,
+   "symmetry": 0.9528684917353992,
+   "top5_mass": 0.5137663016430064,
+   "top10_mass": 0.6334980752101822,
+   "mass_weighted_distance_km": 6.153942366354638,
+   "top10_median_distance_km": 6.039616823196411,
+   "all_pairs_median_distance_km": 6.007116794586182,
+   "mass_on_geographic_edges": 0.00699012883476651,
+   "top10_overlap_with_geographic": 0.0075
+  },
+  "distance_profile": [
+   {
+    "band_km": "[0,0.25)",
+    "mass_share": 0.0008625363856670994,
+    "pair_share": 0.0011982207395051432
+   },
+   {
+    "band_km": "[0.25,0.5)",
+    "mass_share": 0.00417003021666204,
+    "pair_share": 0.005358632193494579
+   },
+   {
+    "band_km": "[0.5,1)",
+    "mass_share": 0.017655174183040755,
+    "pair_share": 0.018864331387267168
+   },
+   {
+    "band_km": "[1,2)",
+    "mass_share": 0.06113988392668299,
+    "pair_share": 0.06306783430636642
+   },
+   {
+    "band_km": "[2,4)",
+    "mass_share": 0.1729114995592268,
+    "pair_share": 0.1857422852376981
+   },
+   {
+    "band_km": "[4,8)",
+    "mass_share": 0.452146909545722,
+    "pair_share": 0.4461467889908257
+   },
+   {
+    "band_km": "[8,16)",
+    "mass_share": 0.29111396618299834,
+    "pair_share": 0.2796219071448429
+   },
+   {
+    "band_km": "[16,inf)",
+    "mass_share": 0.0,
+    "pair_share": 0.0
+   }
+  ],
+  "embeddings": {
+   "E1": {
+    "cos_mean": -0.00028343065556813254,
+    "cos_q05": -0.521639371904287,
+    "cos_q95": 0.5225572727840505,
+    "spearman_cos_vs_distance": 0.00032557195503055207,
+    "norm_mean": 3.210233239792265,
+    "dim": 10
+   },
+   "E2": {
+    "cos_mean": -0.00020720855735474052,
+    "cos_q05": -0.5222909276084218,
+    "cos_q95": 0.5215227817030679,
+    "spearman_cos_vs_distance": -0.0002167938949614717,
+    "norm_mean": 3.3001093661762337,
+    "dim": 10
+   }
+  }
+ },
+ "last": {
+  "graph": {
+   "n": 1200,
+   "self_weight_mean": 0.0006144607805857194,
+   "density_gt_uniform": 0.07710522657770365,
+   "density_gt_1e3": 0.06910202946900194,
+   "weight_quantiles": [
+    3.775681101103601e-09,
+    1.6203402992687188e-05,
+    0.0005289268330670916,
+    0.013407375235110522,
+    0.12957770922779577,
+    0.9424442648887634
+   ],
+   "row_entropy_mean": 3.587751437084019,
+   "effective_neighbours_median": 36.178959448320825,
+   "in_strength_cv": 1.2155913885193237,
+   "in_strength_max_over_mean": 15.66582331947149,
+   "symmetry": 0.9528684917353992,
+   "top5_mass": 0.5137663016430064,
+   "top10_mass": 0.6334980752101822,
+   "mass_weighted_distance_km": 6.153942366354638,
+   "top10_median_distance_km": 6.039616823196411,
+   "all_pairs_median_distance_km": 6.007116794586182,
+   "mass_on_geographic_edges": 0.00699012883476651,
+   "top10_overlap_with_geographic": 0.0075
+  },
+  "distance_profile": [
+   {
+    "band_km": "[0,0.25)",
+    "mass_share": 0.0008625363856670994,
+    "pair_share": 0.0011982207395051432
+   },
+   {
+    "band_km": "[0.25,0.5)",
+    "mass_share": 0.00417003021666204,
+    "pair_share": 0.005358632193494579
+   },
+   {
+    "band_km": "[0.5,1)",
+    "mass_share": 0.017655174183040755,
+    "pair_share": 0.018864331387267168
+   },
+   {
+    "band_km": "[1,2)",
+    "mass_share": 0.06113988392668299,
+    "pair_share": 0.06306783430636642
+   },
+   {
+    "band_km": "[2,4)",
+    "mass_share": 0.1729114995592268,
+    "pair_share": 0.1857422852376981
+   },
+   {
+    "band_km": "[4,8)",
+    "mass_share": 0.452146909545722,
+    "pair_share": 0.4461467889908257
+   },
+   {
+    "band_km": "[8,16)",
+    "mass_share": 0.29111396618299834,
+    "pair_share": 0.2796219071448429
+   },
+   {
+    "band_km": "[16,inf)",
+    "mass_share": 0.0,
+    "pair_share": 0.0
+   }
+  ],
+  "embeddings": {
+   "E1": {
+    "cos_mean": -0.00028343065556813254,
+    "cos_q05": -0.521639371904287,
+    "cos_q95": 0.5225572727840505,
+    "spearman_cos_vs_distance": 0.00032557195503055207,
+    "norm_mean": 3.210233239792265,
+    "dim": 10
+   },
+   "E2": {
+    "cos_mean": -0.00020720855735474052,
+    "cos_q05": -0.5222909276084218,
+    "cos_q95": 0.5215227817030679,
+    "spearman_cos_vs_distance": -0.0002167938949614717,
+    "norm_mean": 3.3001093661762337,
+    "dim": 10
+   }
+  }
+ },
+ "best_epoch": 3,
+ "last_epoch": 3
+}

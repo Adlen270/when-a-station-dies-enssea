@@ -1,0 +1,14 @@
+{
+ "entries": [
+  {
+   "what": "B13S/departures/F1/s0",
+   "seconds": 2213.76,
+   "utc": "2026-12-27T20:23:15Z",
+   "session": "2026-12-27T19:46:20Z",
+   "kind": "job",
+   "model": "B13S",
+   "task": "departures",
+   "fold": "F1"
+  }
+ ]
+}

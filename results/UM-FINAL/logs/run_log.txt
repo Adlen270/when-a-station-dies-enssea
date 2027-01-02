@@ -1,0 +1,334 @@
+2026-12-27T03:03:34Z preflight: NVIDIA L4; 1200 stations; rows [0, 29184); Drive free 5.6 GB; OOF storage estimate 3.8 GB; xgboost 3.4.1; cupy True
+2026-12-27T03:08:53Z     [ok] protected rows absent (T <= DEV_END)
+2026-12-27T03:08:53Z     [ok] base statistics fail closed (NaN without fold view)
+2026-12-27T03:08:54Z     [ok] inputs/features/naive predictions invariant to future rows
+2026-12-27T03:08:54Z     [ok] planted leaky feature is detected by the perturbation test
+2026-12-27T03:08:54Z     [ok] target indexes (flow t+h-1, status t+h) and parity with DeviceContract.batch
+2026-12-27T03:08:55Z     [ok] targets beyond the training end are masked and sanitised
+2026-12-27T03:09:06Z     [ok] fold/inner-local preprocessing, profile and GLM standardisation use rows < fit end only
+2026-12-27T03:09:07Z     [ok] training gradients invariant to inner-holdout outcomes
+2026-12-27T03:09:07Z     [ok] flow-availability channel = time validity; station masking zeroes only that station's flow history
+2026-12-27T03:09:08Z     [ok] flow-availability inputs invariant to future target availability (target masks do change)
+2026-12-27T03:09:08Z     [ok] seasonal anchors: max source offset flow <= -1, status <= 0 for every horizon; guard rejects a violating anchor
+2026-12-27T03:09:08Z     [ok] masked Poisson NLL and cross-entropy equal hand computations (zero-valid horizons excluded)
+2026-12-27T03:09:08Z     [ok] TCN receptive field covers the lookback; patch anchors causal
+2026-12-27T03:09:08Z     [ok] CPU/GPU parity max 4.77e-07
+2026-12-27T03:09:08Z contract checks: 14/14 passed (16.2 s)
+2026-12-27T03:09:27Z boundary checks: 192 fold/task/window/horizon rows passed (18.2 s)
+2026-12-27T03:09:27Z     [ok] protected rows absent (T <= DEV_END)
+2026-12-27T03:09:29Z     [ok] C5 inputs (x, ctx, anchors, profile, R, local anomaly, q, p0) invariant to rows after the origin
+2026-12-27T03:09:29Z     [ok] planted leaky profile cutoff (after the target bin) is detected
+2026-12-27T03:09:30Z     [ok] profile at holdout/evaluation rows frozen at the fit end (inner end / fold end)
+2026-12-27T03:09:31Z     [ok] training gradients invariant to inner-holdout outcomes (A1, A2, A3)
+2026-12-27T03:09:32Z     [ok] real zero demand distinguished from a missing measurement (availability, anomaly, q)
+2026-12-27T03:09:33Z     [ok] masked (corrupted) recent bins never reach any input (k = 4, 12); visible when unmasked
+2026-12-27T03:09:35Z     [ok] micro-batch accumulation equals the single effective-batch gradient (FP32, rel. grad norm <= 1e-4)
+2026-12-27T03:09:35Z     [ok] AMP diagnostic: fp16-autocast loss and gradients finite (relative differences to FP32 recorded, not thresholded)
+2026-12-27T03:09:36Z     [ok] finite outputs for every architecture and task
+2026-12-27T03:09:36Z     [ok] RASP flow mean at initialisation = causal profile anchor (inverse softplus exact)
+2026-12-27T03:09:36Z     [ok] protected rows absent (T <= DEV_END)
+2026-12-27T03:09:37Z     [ok] C5 inputs (x, ctx, anchors, profile, R, local anomaly, q, p0) invariant to rows after the origin
+2026-12-27T03:09:37Z     [ok] planted leaky profile cutoff (after the target bin) is detected
+2026-12-27T03:09:38Z     [ok] profile at holdout/evaluation rows frozen at the fit end (inner end / fold end)
+2026-12-27T03:09:39Z     [ok] training gradients invariant to inner-holdout outcomes (A1, A2, A3)
+2026-12-27T03:09:39Z     [ok] real zero demand distinguished from a missing measurement (availability, anomaly, q)
+2026-12-27T03:09:41Z     [ok] masked (corrupted) recent bins never reach any input (k = 4, 12); visible when unmasked
+2026-12-27T03:09:43Z     [ok] micro-batch accumulation equals the single effective-batch gradient (FP32, rel. grad norm <= 1e-4)
+2026-12-27T03:09:43Z     [ok] AMP diagnostic: fp16-autocast loss and gradients finite (relative differences to FP32 recorded, not thresholded)
+2026-12-27T03:09:43Z     [ok] finite outputs for every architecture and task
+2026-12-27T03:09:43Z     [ok] RASP flow mean at initialisation = causal profile anchor (inverse softplus exact)
+2026-12-27T03:09:44Z C5 checks: 23/23 passed (17.2 s)
+2026-12-27T03:09:44Z     profile banks built in 0.0 s (1.57 GB)
+2026-12-27T03:09:49Z campaign checks: 20/20 passed
+2026-12-27T03:10:15Z campaign profile: 26.2 s; core {'flow': 0.0022200686591012137, 'status': 0.002240068146160671}; reps 11/11
+2026-12-27T03:10:15Z C5 key identity: 36/36 jobs
+2026-12-27T03:32:47Z preflight: NVIDIA L4; 1200 stations; rows [0, 29184); Drive free 5.6 GB; OOF storage estimate 3.8 GB; xgboost 3.4.1; cupy True
+2026-12-27T03:37:42Z contract checks: already passed for this code/data hash
+2026-12-27T03:37:42Z boundary checks: already passed for this code/data hash
+2026-12-27T03:37:42Z C5 checks: already passed for this code/data hash
+2026-12-27T03:37:42Z campaign checks: already passed for this code/data/device
+2026-12-27T03:37:42Z campaign profile: reusing the measurement for this code/device
+2026-12-27T03:37:42Z C5 key identity: 36/36 jobs
+2026-12-27T03:37:44Z     profile banks built in 0.2 s (1.57 GB)
+2026-12-27T03:42:27Z preflight: NVIDIA L4; 1200 stations; rows [0, 29184); Drive free 5.6 GB; OOF storage estimate 3.8 GB; xgboost 3.4.1; cupy True
+2026-12-27T03:42:43Z contract checks: already passed for this code/data hash
+2026-12-27T03:42:43Z boundary checks: already passed for this code/data hash
+2026-12-27T03:42:43Z C5 checks: already passed for this code/data hash
+2026-12-27T03:42:43Z campaign checks: already passed for this code/data/device
+2026-12-27T03:42:43Z campaign profile: reusing the measurement for this code/device
+2026-12-27T03:42:43Z C5 key identity: 36/36 jobs
+2026-12-27T03:42:43Z C5G: included groups ['g2_matched', 'g3_interventions', 'g2_adaptive', 'g4_corruption']
+2026-12-27T03:42:44Z     profile banks built in 0.0 s (1.57 GB)
+2026-12-27T03:43:35Z     core/departures/F1: done in 0 s (estimate 1 s)
+2026-12-27T03:43:41Z     g2/self/departures/F1: done in 7 s (estimate 10 s)
+2026-12-27T03:43:49Z     g2/geo/departures/F1: done in 7 s (estimate 10 s)
+2026-12-27T03:43:56Z     g2/od/departures/F1: done in 7 s (estimate 10 s)
+2026-12-27T03:44:03Z     g2/func/departures/F1: done in 7 s (estimate 11 s)
+2026-12-27T03:44:11Z     g2/random_deg/departures/F1: done in 7 s (estimate 10 s)
+2026-12-27T03:44:18Z     g2/random_dist/departures/F1: done in 7 s (estimate 10 s)
+2026-12-27T03:44:25Z     g2/network/departures/F1: done in 7 s (estimate 10 s)
+2026-12-27T03:44:44Z     g2/adaptive/departures/F1: done in 18 s (estimate 21 s)
+2026-12-27T03:44:48Z     g3/departures/F1: done in 4 s (estimate 14 s)
+2026-12-27T03:44:57Z     g4corr/departures/F1: done in 8 s (estimate 21 s)
+2026-12-27T03:45:51Z     core/departures/F2: done in 0 s (estimate 1 s)
+2026-12-27T03:45:59Z     g2/self/departures/F2: done in 8 s (estimate 11 s)
+2026-12-27T03:46:07Z     g2/geo/departures/F2: done in 8 s (estimate 12 s)
+2026-12-27T03:46:16Z     g2/od/departures/F2: done in 8 s (estimate 11 s)
+2026-12-27T03:46:24Z     g2/func/departures/F2: done in 8 s (estimate 12 s)
+2026-12-27T03:46:33Z     g2/random_deg/departures/F2: done in 8 s (estimate 11 s)
+2026-12-27T03:46:41Z     g2/random_dist/departures/F2: done in 8 s (estimate 11 s)
+2026-12-27T03:46:49Z     g2/network/departures/F2: done in 8 s (estimate 11 s)
+2026-12-27T03:47:11Z     g2/adaptive/departures/F2: done in 21 s (estimate 24 s)
+2026-12-27T03:47:14Z     g3/departures/F2: done in 3 s (estimate 14 s)
+2026-12-27T03:47:23Z     g4corr/departures/F2: done in 8 s (estimate 20 s)
+2026-12-27T03:48:24Z     core/departures/F3: done in 0 s (estimate 1 s)
+2026-12-27T03:48:33Z     g2/self/departures/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:48:42Z     g2/geo/departures/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:48:52Z     g2/od/departures/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:49:02Z     g2/func/departures/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:49:11Z     g2/random_deg/departures/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:49:21Z     g2/random_dist/departures/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:49:30Z     g2/network/departures/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:49:55Z     g2/adaptive/departures/F3: done in 24 s (estimate 27 s)
+2026-12-27T03:49:59Z     g3/departures/F3: done in 4 s (estimate 14 s)
+2026-12-27T03:50:07Z     g4corr/departures/F3: done in 8 s (estimate 21 s)
+2026-12-27T03:51:15Z     core/departures/F4: done in 0 s (estimate 1 s)
+2026-12-27T03:51:25Z     g2/self/departures/F4: done in 10 s (estimate 14 s)
+2026-12-27T03:51:35Z     g2/geo/departures/F4: done in 11 s (estimate 14 s)
+2026-12-27T03:51:46Z     g2/od/departures/F4: done in 11 s (estimate 14 s)
+2026-12-27T03:51:57Z     g2/func/departures/F4: done in 11 s (estimate 14 s)
+2026-12-27T03:52:08Z     g2/random_deg/departures/F4: done in 11 s (estimate 14 s)
+2026-12-27T03:52:19Z     g2/random_dist/departures/F4: done in 11 s (estimate 14 s)
+2026-12-27T03:52:29Z     g2/network/departures/F4: done in 10 s (estimate 14 s)
+2026-12-27T03:52:56Z     g2/adaptive/departures/F4: done in 27 s (estimate 30 s)
+2026-12-27T03:53:00Z     g3/departures/F4: done in 4 s (estimate 14 s)
+2026-12-27T03:53:09Z     g4corr/departures/F4: done in 8 s (estimate 21 s)
+2026-12-27T03:53:56Z     core/arrivals/F1: done in 0 s (estimate 1 s)
+2026-12-27T03:54:03Z     g2/self/arrivals/F1: done in 6 s (estimate 10 s)
+2026-12-27T03:54:11Z     g2/geo/arrivals/F1: done in 7 s (estimate 10 s)
+2026-12-27T03:54:18Z     g2/od/arrivals/F1: done in 7 s (estimate 10 s)
+2026-12-27T03:54:25Z     g2/func/arrivals/F1: done in 7 s (estimate 11 s)
+2026-12-27T03:54:33Z     g2/random_deg/arrivals/F1: done in 7 s (estimate 10 s)
+2026-12-27T03:54:40Z     g2/random_dist/arrivals/F1: done in 7 s (estimate 10 s)
+2026-12-27T03:54:48Z     g2/network/arrivals/F1: done in 7 s (estimate 10 s)
+2026-12-27T03:55:06Z     g2/adaptive/arrivals/F1: done in 18 s (estimate 21 s)
+2026-12-27T03:55:10Z     g3/arrivals/F1: done in 4 s (estimate 14 s)
+2026-12-27T03:55:19Z     g4corr/arrivals/F1: done in 8 s (estimate 21 s)
+2026-12-27T03:56:12Z     core/arrivals/F2: done in 0 s (estimate 1 s)
+2026-12-27T03:56:20Z     g2/self/arrivals/F2: done in 8 s (estimate 11 s)
+2026-12-27T03:56:29Z     g2/geo/arrivals/F2: done in 8 s (estimate 12 s)
+2026-12-27T03:56:38Z     g2/od/arrivals/F2: done in 9 s (estimate 11 s)
+2026-12-27T03:56:46Z     g2/func/arrivals/F2: done in 8 s (estimate 12 s)
+2026-12-27T03:56:55Z     g2/random_deg/arrivals/F2: done in 8 s (estimate 11 s)
+2026-12-27T03:57:04Z     g2/random_dist/arrivals/F2: done in 8 s (estimate 11 s)
+2026-12-27T03:57:12Z     g2/network/arrivals/F2: done in 8 s (estimate 11 s)
+2026-12-27T03:57:34Z     g2/adaptive/arrivals/F2: done in 21 s (estimate 24 s)
+2026-12-27T03:57:37Z     g3/arrivals/F2: done in 3 s (estimate 14 s)
+2026-12-27T03:57:46Z     g4corr/arrivals/F2: done in 8 s (estimate 20 s)
+2026-12-27T03:58:46Z     core/arrivals/F3: done in 0 s (estimate 1 s)
+2026-12-27T03:58:55Z     g2/self/arrivals/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:59:04Z     g2/geo/arrivals/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:59:14Z     g2/od/arrivals/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:59:23Z     g2/func/arrivals/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:59:33Z     g2/random_deg/arrivals/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:59:43Z     g2/random_dist/arrivals/F3: done in 9 s (estimate 13 s)
+2026-12-27T03:59:52Z     g2/network/arrivals/F3: done in 9 s (estimate 13 s)
+2026-12-27T04:00:17Z     g2/adaptive/arrivals/F3: done in 24 s (estimate 27 s)
+2026-12-27T04:00:21Z     g3/arrivals/F3: done in 4 s (estimate 14 s)
+2026-12-27T04:00:29Z     g4corr/arrivals/F3: done in 8 s (estimate 21 s)
+2026-12-27T04:01:36Z     core/arrivals/F4: done in 0 s (estimate 1 s)
+2026-12-27T04:01:46Z     g2/self/arrivals/F4: done in 10 s (estimate 14 s)
+2026-12-27T04:01:57Z     g2/geo/arrivals/F4: done in 11 s (estimate 14 s)
+2026-12-27T04:02:08Z     g2/od/arrivals/F4: done in 11 s (estimate 14 s)
+2026-12-27T04:02:19Z     g2/func/arrivals/F4: done in 11 s (estimate 14 s)
+2026-12-27T04:02:30Z     g2/random_deg/arrivals/F4: done in 11 s (estimate 14 s)
+2026-12-27T04:02:41Z     g2/random_dist/arrivals/F4: done in 11 s (estimate 14 s)
+2026-12-27T04:02:51Z     g2/network/arrivals/F4: done in 10 s (estimate 14 s)
+2026-12-27T04:03:19Z     g2/adaptive/arrivals/F4: done in 27 s (estimate 30 s)
+2026-12-27T04:03:23Z     g3/arrivals/F4: done in 4 s (estimate 14 s)
+2026-12-27T04:03:31Z     g4corr/arrivals/F4: done in 8 s (estimate 21 s)
+2026-12-27T04:04:24Z     core/status/F1: done in 1 s (estimate 1 s)
+2026-12-27T04:04:31Z     g2/self/status/F1: done in 7 s (estimate 10 s)
+2026-12-27T04:04:39Z     g2/geo/status/F1: done in 8 s (estimate 10 s)
+2026-12-27T04:04:46Z     g2/od/status/F1: done in 8 s (estimate 10 s)
+2026-12-27T04:04:54Z     g2/random_deg/status/F1: done in 8 s (estimate 10 s)
+2026-12-27T04:05:02Z     g2/random_dist/status/F1: done in 7 s (estimate 10 s)
+2026-12-27T04:05:09Z     g2/network/status/F1: done in 7 s (estimate 10 s)
+2026-12-27T04:05:16Z     g3/status/F1: done in 7 s (estimate 14 s)
+2026-12-27T04:06:11Z     core/status/F2: done in 1 s (estimate 1 s)
+2026-12-27T04:06:19Z     g2/self/status/F2: done in 8 s (estimate 11 s)
+2026-12-27T04:06:28Z     g2/geo/status/F2: done in 9 s (estimate 12 s)
+2026-12-27T04:06:37Z     g2/od/status/F2: done in 8 s (estimate 11 s)
+2026-12-27T04:06:46Z     g2/random_deg/status/F2: done in 9 s (estimate 11 s)
+2026-12-27T04:06:54Z     g2/random_dist/status/F2: done in 8 s (estimate 11 s)
+2026-12-27T04:07:03Z     g2/network/status/F2: done in 8 s (estimate 11 s)
+2026-12-27T04:07:10Z     g3/status/F2: done in 7 s (estimate 14 s)
+2026-12-27T04:08:11Z     core/status/F3: done in 1 s (estimate 1 s)
+2026-12-27T04:08:20Z     g2/self/status/F3: done in 9 s (estimate 13 s)
+2026-12-27T04:08:30Z     g2/geo/status/F3: done in 10 s (estimate 13 s)
+2026-12-27T04:08:40Z     g2/od/status/F3: done in 10 s (estimate 13 s)
+2026-12-27T04:08:50Z     g2/random_deg/status/F3: done in 10 s (estimate 13 s)
+2026-12-27T04:09:00Z     g2/random_dist/status/F3: done in 10 s (estimate 13 s)
+2026-12-27T04:09:09Z     g2/network/status/F3: done in 9 s (estimate 13 s)
+2026-12-27T04:09:17Z     g3/status/F3: done in 7 s (estimate 14 s)
+2026-12-27T04:10:24Z     core/status/F4: done in 1 s (estimate 1 s)
+2026-12-27T04:10:35Z     g2/self/status/F4: done in 10 s (estimate 14 s)
+2026-12-27T04:10:46Z     g2/geo/status/F4: done in 11 s (estimate 14 s)
+2026-12-27T04:10:57Z     g2/od/status/F4: done in 11 s (estimate 14 s)
+2026-12-27T04:11:08Z     g2/random_deg/status/F4: done in 11 s (estimate 14 s)
+2026-12-27T04:11:19Z     g2/random_dist/status/F4: done in 11 s (estimate 14 s)
+2026-12-27T04:11:30Z     g2/network/status/F4: done in 11 s (estimate 14 s)
+2026-12-27T04:11:37Z     g3/status/F4: done in 7 s (estimate 14 s)
+2026-12-27T04:11:52Z C5R: included groups ['screen', 'controls']
+2026-12-27T04:12:59Z     screen/R0/departures: done in 67 s (estimate 75 s)
+2026-12-27T04:14:04Z     screen/R0/arrivals: done in 64 s (estimate 75 s)
+2026-12-27T04:16:10Z     screen/R0L/departures: done in 126 s (estimate 128 s)
+2026-12-27T04:18:16Z     screen/R0L/arrivals: done in 125 s (estimate 128 s)
+2026-12-27T04:21:40Z     screen/R1/departures: done in 204 s (estimate 204 s)
+2026-12-27T04:25:04Z     screen/R1/arrivals: done in 204 s (estimate 204 s)
+2026-12-27T04:29:10Z     screen/R2/departures: done in 245 s (estimate 251 s)
+2026-12-27T04:33:15Z     screen/R2/arrivals: done in 245 s (estimate 251 s)
+2026-12-27T04:37:20Z     screen/R2N/departures: done in 244 s (estimate 252 s)
+2026-12-27T04:41:24Z     screen/R2N/arrivals: done in 244 s (estimate 252 s)
+2026-12-27T04:44:59Z     screen/R3/departures: done in 215 s (estimate 222 s)
+2026-12-27T04:48:34Z     screen/R3/arrivals: done in 215 s (estimate 222 s)
+2026-12-27T04:52:13Z     screen/R4/departures: done in 218 s (estimate 225 s)
+2026-12-27T04:55:51Z     screen/R4/arrivals: done in 218 s (estimate 225 s)
+2026-12-27T04:57:02Z     screen/R5/departures: done in 70 s (estimate 76 s)
+2026-12-27T04:58:12Z     screen/R5/arrivals: done in 70 s (estimate 76 s)
+2026-12-27T04:58:42Z     screen/R6/departures: done in 29 s (estimate 41 s)
+2026-12-27T04:59:12Z     screen/R6/arrivals: done in 29 s (estimate 41 s)
+2026-12-27T05:00:47Z     screen/R7/departures: done in 95 s (estimate 97 s)
+2026-12-27T05:02:22Z     screen/R7/arrivals: done in 95 s (estimate 97 s)
+2026-12-27T05:04:05Z     screen/R8/departures: done in 102 s (estimate 105 s)
+2026-12-27T05:05:47Z     screen/R8/arrivals: done in 102 s (estimate 105 s)
+2026-12-27T05:07:05Z     rep/R0/departures/F1: done in 77 s (estimate 88 s)
+2026-12-27T05:08:34Z     rep/R0/departures/F2: done in 89 s (estimate 102 s)
+2026-12-27T05:10:14Z     rep/R0/departures/F3: done in 100 s (estimate 115 s)
+2026-12-27T05:12:07Z     rep/R0/departures/F4: done in 112 s (estimate 129 s)
+2026-12-27T05:13:23Z     rep/R0/arrivals/F1: done in 76 s (estimate 88 s)
+2026-12-27T05:14:51Z     rep/R0/arrivals/F2: done in 88 s (estimate 102 s)
+2026-12-27T05:16:31Z     rep/R0/arrivals/F3: done in 99 s (estimate 115 s)
+2026-12-27T05:18:23Z     rep/R0/arrivals/F4: done in 111 s (estimate 129 s)
+2026-12-27T05:20:53Z     rep/R0L/departures/F1: done in 150 s (estimate 153 s)
+2026-12-27T05:23:46Z     rep/R0L/departures/F2: done in 172 s (estimate 176 s)
+2026-12-27T05:27:01Z     rep/R0L/departures/F3: done in 195 s (estimate 199 s)
+2026-12-27T05:30:39Z     rep/R0L/departures/F4: done in 218 s (estimate 222 s)
+2026-12-27T05:33:10Z     rep/R0L/arrivals/F1: done in 150 s (estimate 153 s)
+2026-12-27T05:36:02Z     rep/R0L/arrivals/F2: done in 172 s (estimate 176 s)
+2026-12-27T05:39:17Z     rep/R0L/arrivals/F3: done in 195 s (estimate 199 s)
+2026-12-27T05:42:56Z     rep/R0L/arrivals/F4: done in 218 s (estimate 222 s)
+2026-12-27T05:42:59Z C6: included groups ['robustness', 'diagnosis', 'A3S', 'A3T']
+2026-12-27T05:43:50Z     robust/A1/departures/F1: done in 51 s (estimate 54 s)
+2026-12-27T05:44:40Z     robust/A1/departures/F2: done in 49 s (estimate 52 s)
+2026-12-27T05:45:31Z     robust/A1/departures/F3: done in 51 s (estimate 54 s)
+2026-12-27T05:46:22Z     robust/A1/departures/F4: done in 51 s (estimate 54 s)
+2026-12-27T05:47:13Z     robust/A1/arrivals/F1: done in 51 s (estimate 54 s)
+2026-12-27T05:48:03Z     robust/A1/arrivals/F2: done in 49 s (estimate 52 s)
+2026-12-27T05:48:54Z     robust/A1/arrivals/F3: done in 51 s (estimate 54 s)
+2026-12-27T05:49:46Z     robust/A1/arrivals/F4: done in 51 s (estimate 54 s)
+2026-12-27T05:50:39Z     robust/A1/status/F1: done in 53 s (estimate 64 s)
+2026-12-27T05:51:31Z     robust/A1/status/F2: done in 52 s (estimate 62 s)
+2026-12-27T05:52:25Z     robust/A1/status/F3: done in 53 s (estimate 64 s)
+2026-12-27T05:53:19Z     robust/A1/status/F4: done in 53 s (estimate 64 s)
+2026-12-27T05:54:30Z     robust/A2/departures/F1: done in 71 s (estimate 74 s)
+2026-12-27T05:55:38Z     robust/A2/departures/F2: done in 68 s (estimate 72 s)
+2026-12-27T05:56:49Z     robust/A2/departures/F3: done in 71 s (estimate 74 s)
+2026-12-27T05:58:01Z     robust/A2/departures/F4: done in 71 s (estimate 74 s)
+2026-12-27T05:59:12Z     robust/A2/arrivals/F1: done in 71 s (estimate 74 s)
+2026-12-27T06:00:20Z     robust/A2/arrivals/F2: done in 68 s (estimate 72 s)
+2026-12-27T06:01:31Z     robust/A2/arrivals/F3: done in 71 s (estimate 74 s)
+2026-12-27T06:02:43Z     robust/A2/arrivals/F4: done in 71 s (estimate 74 s)
+2026-12-27T06:03:56Z     robust/A2/status/F1: done in 73 s (estimate 89 s)
+2026-12-27T06:05:07Z     robust/A2/status/F2: done in 71 s (estimate 86 s)
+2026-12-27T06:06:21Z     robust/A2/status/F3: done in 73 s (estimate 89 s)
+2026-12-27T06:07:34Z     robust/A2/status/F4: done in 73 s (estimate 89 s)
+2026-12-27T06:08:15Z     robust/A3/departures/F1: done in 40 s (estimate 44 s)
+2026-12-27T06:08:54Z     robust/A3/departures/F2: done in 39 s (estimate 43 s)
+2026-12-27T06:09:35Z     robust/A3/departures/F3: done in 40 s (estimate 44 s)
+2026-12-27T06:10:15Z     robust/A3/departures/F4: done in 40 s (estimate 44 s)
+2026-12-27T06:10:56Z     robust/A3/arrivals/F1: done in 40 s (estimate 44 s)
+2026-12-27T06:11:35Z     robust/A3/arrivals/F2: done in 39 s (estimate 43 s)
+2026-12-27T06:12:15Z     robust/A3/arrivals/F3: done in 40 s (estimate 44 s)
+2026-12-27T06:12:56Z     robust/A3/arrivals/F4: done in 40 s (estimate 44 s)
+2026-12-27T06:13:39Z     robust/A3/status/F1: done in 43 s (estimate 44 s)
+2026-12-27T06:14:21Z     robust/A3/status/F2: done in 41 s (estimate 43 s)
+2026-12-27T06:15:04Z     robust/A3/status/F3: done in 43 s (estimate 44 s)
+2026-12-27T06:15:47Z     robust/A3/status/F4: done in 43 s (estimate 44 s)
+2026-12-27T06:18:25Z C6-B diagnosis: 560 rows; persistence-aware training TRIGGERED (B02 above A3 (all and unchanged cells) at horizons [1, 2, 4, 12])
+2026-12-27T06:18:56Z     status_diagnosis: done in 189 s (estimate 600 s)
+2026-12-27T06:20:16Z     inner epoch 1: train 0.41959, holdout 0.23734
+2026-12-27T06:21:36Z     inner epoch 2: train 0.40791, holdout 0.24024
+2026-12-27T06:22:57Z     inner epoch 3: train 0.40485, holdout 0.23376
+2026-12-27T06:24:17Z     inner epoch 4: train 0.40218, holdout 0.24430
+2026-12-27T06:25:39Z     refit epoch 1: train 0.40578
+2026-12-27T06:27:01Z     refit epoch 2: train 0.39416
+2026-12-27T06:28:24Z     refit epoch 3: train 0.39141
+2026-12-27T06:30:45Z     inner epoch 1: train 0.39341, holdout 0.33188
+2026-12-27T06:32:19Z     inner epoch 2: train 0.38178, holdout 0.33235
+2026-12-27T06:33:53Z     inner epoch 3: train 0.37884, holdout 0.32871
+2026-12-27T06:35:27Z     inner epoch 4: train 0.37687, holdout 0.32620
+2026-12-27T06:37:03Z     refit epoch 1: train 0.38976
+2026-12-27T06:38:39Z     refit epoch 2: train 0.37785
+2026-12-27T06:40:15Z     refit epoch 3: train 0.37485
+2026-12-27T06:41:52Z     refit epoch 4: train 0.37295
+2026-12-27T06:44:25Z     inner epoch 1: train 0.37885, holdout 0.24765
+2026-12-27T06:46:13Z     inner epoch 2: train 0.36741, holdout 0.24497
+2026-12-27T06:48:00Z     inner epoch 3: train 0.36440, holdout 0.24308
+2026-12-27T06:49:48Z     inner epoch 4: train 0.36248, holdout 0.24185
+2026-12-27T06:51:38Z     refit epoch 1: train 0.37106
+2026-12-27T06:53:29Z     refit epoch 2: train 0.36002
+2026-12-27T06:55:19Z     refit epoch 3: train 0.35649
+2026-12-27T06:57:09Z     refit epoch 4: train 0.35461
+2026-12-27T06:59:59Z     inner epoch 1: train 0.36382, holdout 0.19750
+2026-12-27T07:02:00Z     inner epoch 2: train 0.35296, holdout 0.19233
+2026-12-27T07:04:02Z     inner epoch 3: train 0.34982, holdout 0.19149
+2026-12-27T07:06:03Z     inner epoch 4: train 0.34787, holdout 0.18926
+2026-12-27T07:08:07Z     refit epoch 1: train 0.35562
+2026-12-27T07:10:11Z     refit epoch 2: train 0.34482
+2026-12-27T07:12:16Z     refit epoch 3: train 0.34154
+2026-12-27T07:14:20Z     refit epoch 4: train 0.33967
+2026-12-27T07:15:07Z job A3T/status/F1/s0 (RASP-Net status with persistence-aware transition anchor) ...
+2026-12-27T07:15:08Z     autotune status: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 6.169921875, 'peak_alloc_gb': 5.712190628051758, 'status': 'ok'})
+2026-12-27T07:16:01Z     inner epoch 1: train 0.13993, holdout 0.17826 (50 s)
+2026-12-27T07:16:54Z     inner epoch 2: train 0.12940, holdout 0.17643 (50 s)
+2026-12-27T07:17:47Z     inner epoch 3: train 0.12660, holdout 0.16881 (50 s)
+2026-12-27T07:18:40Z     inner epoch 4: train 0.12490, holdout 0.16876 (50 s)
+2026-12-27T07:19:34Z     refit epoch 1: train 0.14190 (54 s)
+2026-12-27T07:20:28Z     refit epoch 2: train 0.13178 (54 s)
+2026-12-27T07:21:22Z     refit epoch 3: train 0.12906 (54 s)
+2026-12-27T07:22:17Z     refit epoch 4: train 0.12745 (54 s)
+2026-12-27T07:23:47Z job A3T/status/F1/s0 done in 520 s; full-population h1 macro_f1=0.8227, h2 macro_f1=0.7559, h4 macro_f1=0.6829, h12 macro_f1=0.5535
+2026-12-27T07:23:48Z job A3T/status/F2/s0 (RASP-Net status with persistence-aware transition anchor) ...
+2026-12-27T07:24:50Z     inner epoch 1: train 0.14482, holdout 0.15429 (59 s)
+2026-12-27T07:25:52Z     inner epoch 2: train 0.13397, holdout 0.14938 (59 s)
+2026-12-27T07:26:55Z     inner epoch 3: train 0.13123, holdout 0.14896 (59 s)
+2026-12-27T07:27:57Z     inner epoch 4: train 0.12976, holdout 0.15120 (59 s)
+2026-12-27T07:29:00Z     refit epoch 1: train 0.14593 (63 s)
+2026-12-27T07:30:04Z     refit epoch 2: train 0.13523 (64 s)
+2026-12-27T07:31:08Z     refit epoch 3: train 0.13241 (63 s)
+2026-12-27T07:32:35Z job A3T/status/F2/s0 done in 527 s; full-population h1 macro_f1=0.8227, h2 macro_f1=0.7597, h4 macro_f1=0.6894, h12 macro_f1=0.5522
+2026-12-27T07:32:35Z job A3T/status/F3/s0 (RASP-Net status with persistence-aware transition anchor) ...
+2026-12-27T07:33:47Z     inner epoch 1: train 0.14707, holdout 0.16377 (68 s)
+2026-12-27T07:34:58Z     inner epoch 2: train 0.13651, holdout 0.16202 (68 s)
+2026-12-27T07:36:09Z     inner epoch 3: train 0.13372, holdout 0.15770 (68 s)
+2026-12-27T07:37:20Z     inner epoch 4: train 0.13230, holdout 0.15722 (68 s)
+2026-12-27T07:38:33Z     refit epoch 1: train 0.14855 (72 s)
+2026-12-27T07:39:45Z     refit epoch 2: train 0.13748 (72 s)
+2026-12-27T07:40:57Z     refit epoch 3: train 0.13466 (72 s)
+2026-12-27T07:42:10Z     refit epoch 4: train 0.13332 (73 s)
+2026-12-27T07:43:41Z job A3T/status/F3/s0 done in 665 s; full-population h1 macro_f1=0.8124, h2 macro_f1=0.7459, h4 macro_f1=0.6757, h12 macro_f1=0.5582
+2026-12-27T07:43:41Z job A3T/status/F4/s0 (RASP-Net status with persistence-aware transition anchor) ...
+2026-12-27T07:45:02Z     inner epoch 1: train 0.14816, holdout 0.16349 (78 s)
+2026-12-27T07:46:22Z     inner epoch 2: train 0.13770, holdout 0.16244 (78 s)
+2026-12-27T07:47:43Z     inner epoch 3: train 0.13495, holdout 0.15759 (78 s)
+2026-12-27T07:49:04Z     inner epoch 4: train 0.13366, holdout 0.15796 (78 s)
+2026-12-27T07:50:25Z     refit epoch 1: train 0.14896 (82 s)
+2026-12-27T07:51:46Z     refit epoch 2: train 0.13826 (81 s)
+2026-12-27T07:53:08Z     refit epoch 3: train 0.13577 (81 s)
+2026-12-27T07:54:38Z job A3T/status/F4/s0 done in 657 s; full-population h1 macro_f1=0.8057, h2 macro_f1=0.7356, h4 macro_f1=0.6589, h12 macro_f1=0.5320
+2026-12-27T07:54:53Z C7 freeze: 3 contenders, 9 checkpoints; manifest 553f465084c7e0f8
+2026-12-27T07:54:54Z sealed runner: phase validation; rows [0, 35040) on device; evaluation periods ['VAL']; fit end 26208
+2026-12-27T07:54:55Z     profile banks built in 0.0 s (1.88 GB)
+2026-12-27T08:31:28Z sealed runner: phase test; rows [0, 40896) on device; evaluation periods ['VAL', 'TEST']; fit end 26208
+2026-12-27T08:31:29Z     profile banks built in 0.0 s (2.19 GB)

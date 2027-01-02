@@ -1,0 +1,19 @@
+{
+ "uid": "status_diagnosis",
+ "key": "3f467135b78a7af8",
+ "stage": "C6",
+ "seconds": 189.09,
+ "estimate_s": 600.0,
+ "utc": "2026-12-27T06:18:56Z",
+ "trigger": {
+  "train": true,
+  "horizons": [
+   1,
+   2,
+   4,
+   12
+  ],
+  "reason": "B02 above A3 (all and unchanged cells) at horizons [1, 2, 4, 12]"
+ },
+ "rows": 560
+}

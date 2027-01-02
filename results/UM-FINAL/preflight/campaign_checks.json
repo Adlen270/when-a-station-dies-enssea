@@ -1,0 +1,109 @@
+{
+ "utc": "2026-12-27T03:09:49Z",
+ "code_hash": "3e6ea48b5c472bea",
+ "data_hash": "c79e7e280bdf32ae",
+ "device": "cuda",
+ "checks": [
+  {
+   "check": "station-level feature bank equals C5 bank for uniform masks (departures)",
+   "passed": true,
+   "detail": "0.0"
+  },
+  {
+   "check": "cached-core forward equals the RASP-Net forward (departures)",
+   "passed": true,
+   "detail": "0.0"
+  },
+  {
+   "check": "end-of-period horizon targets masked (departures)",
+   "passed": true,
+   "detail": "last origin"
+  },
+  {
+   "check": "station-level feature bank equals C5 bank for uniform masks (status)",
+   "passed": true,
+   "detail": "0.0"
+  },
+  {
+   "check": "cached-core forward equals the RASP-Net forward (status)",
+   "passed": true,
+   "detail": "0.0"
+  },
+  {
+   "check": "end-of-period horizon targets masked (status)",
+   "passed": true,
+   "detail": "last origin"
+  },
+  {
+   "check": "stale status view delays status by 8 steps and keeps flows",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "clustered corruption removes ~20% of stations in whole communities",
+   "passed": true,
+   "detail": "0.21166667342185974"
+  },
+  {
+   "check": "representation R0 forward finite on real data",
+   "passed": true,
+   "detail": "(2, 1200, 4, 1)"
+  },
+  {
+   "check": "representation R0L forward finite on real data",
+   "passed": true,
+   "detail": "(2, 1200, 4, 1)"
+  },
+  {
+   "check": "representation R1 forward finite on real data",
+   "passed": true,
+   "detail": "(2, 1200, 4, 1)"
+  },
+  {
+   "check": "representation R2 forward finite on real data",
+   "passed": true,
+   "detail": "(2, 1200, 4, 1)"
+  },
+  {
+   "check": "representation R2N forward finite on real data",
+   "passed": true,
+   "detail": "(2, 1200, 4, 1)"
+  },
+  {
+   "check": "representation R3 forward finite on real data",
+   "passed": true,
+   "detail": "(2, 1200, 4, 1)"
+  },
+  {
+   "check": "representation R4 forward finite on real data",
+   "passed": true,
+   "detail": "(2, 1200, 4, 1)"
+  },
+  {
+   "check": "representation R5 forward finite on real data",
+   "passed": true,
+   "detail": "(2, 1200, 4, 1)"
+  },
+  {
+   "check": "representation R6 forward finite on real data",
+   "passed": true,
+   "detail": "(2, 1200, 4, 1)"
+  },
+  {
+   "check": "representation R7 forward finite on real data",
+   "passed": true,
+   "detail": "(2, 1200, 4, 1)"
+  },
+  {
+   "check": "representation R8 forward finite on real data",
+   "passed": true,
+   "detail": "(2, 1200, 4, 1)"
+  },
+  {
+   "check": "CPU/GPU parity of representation encoders and spatial branches (rel <= 1e-3)",
+   "passed": true,
+   "detail": "0.0001541056262794882"
+  }
+ ],
+ "all_passed": true
+}

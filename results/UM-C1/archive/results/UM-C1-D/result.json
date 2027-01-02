@@ -1,0 +1,577 @@
+{
+ "n_stations": 1200,
+ "weekday_offday_profile_corr": [
+  0.6160247027873993,
+  0.607190452516079,
+  0.6231665015220642
+ ],
+ "monthly_daily_volume": {
+  "1": 107415.09375,
+  "2": 114299.859375,
+  "3": 160640.765625,
+  "4": 192913.171875,
+  "5": 216108.703125,
+  "6": 245339.4375,
+  "7": 249929.453125,
+  "8": 256622.359375,
+  "11": 191974.625,
+  "12": 116015.2890625
+ },
+ "lag1_resid_acf_by_regime": {
+  "discovery": {
+   "am_peak_workday": [
+    0.18434377759695053,
+    0.16924421545118093,
+    0.20087985787540674
+   ],
+   "midday_workday": [
+    0.18837644159793854,
+    0.17660509049892426,
+    0.20161977410316467
+   ],
+   "pm_peak_workday": [
+    0.2752319276332855,
+    0.2517645049840212,
+    0.2946089506149292
+   ],
+   "evening": [
+    0.21197669208049774,
+    0.19717340506613254,
+    0.22242291271686554
+   ],
+   "night": [
+    0.1072450764477253,
+    0.09997051348909736,
+    0.11439921706914902
+   ],
+   "offday_daytime": [
+    0.2980416417121887,
+    0.27966670617461203,
+    0.3207249462604523
+   ],
+   "high_activity_anomaly": [
+    0.17911063134670258,
+    0.17000490240752697,
+    0.18873653449118138
+   ],
+   "low_activity_anomaly": [
+    0.1642102152109146,
+    0.15025275945663452,
+    0.17802954465150833
+   ]
+  },
+  "confirmation": {
+   "am_peak_workday": [
+    0.1060095764696598,
+    0.09528134018182755,
+    0.11780206831172109
+   ],
+   "midday_workday": [
+    0.1295921877026558,
+    0.12090493077412248,
+    0.1346907777711749
+   ],
+   "pm_peak_workday": [
+    0.18545488268136978,
+    0.17273490969091654,
+    0.19687079694122075
+   ],
+   "evening": [
+    0.17648033052682877,
+    0.16449008882045746,
+    0.18500985093414785
+   ],
+   "night": [
+    0.08860861137509346,
+    0.08267694339156151,
+    0.09392107278108597
+   ],
+   "offday_daytime": [
+    0.17619498074054718,
+    0.16844111680984497,
+    0.18621990084648132
+   ],
+   "high_activity_anomaly": [
+    0.12181203812360764,
+    0.11492389440536499,
+    0.12886817753314972
+   ],
+   "low_activity_anomaly": [
+    0.18367069959640503,
+    0.17011786997318268,
+    0.19579840451478958
+   ]
+  }
+ },
+ "regime_contrasts": {
+  "discovery": {
+   "am_peak_minus_night": [
+    0.06630150973796844,
+    0.05999523364007473,
+    0.07702817022800446
+   ],
+   "high_minus_low_activity": [
+    0.005772113800048828,
+    0.0030743926763534546,
+    0.009134154208004475
+   ],
+   "offday_minus_midday_workday": [
+    0.0866759642958641,
+    0.08042440423741937,
+    0.09428663412109017
+   ]
+  },
+  "confirmation": {
+   "am_peak_minus_night": [
+    0.020719442516565323,
+    0.015124848950654269,
+    0.029607072472572327
+   ],
+   "high_minus_low_activity": [
+    -0.047137802466750145,
+    -0.0517919659614563,
+    -0.04116027057170868
+   ],
+   "offday_minus_midday_workday": [
+    0.04797814413905144,
+    0.042112437449395655,
+    0.0524536200799048
+   ]
+  }
+ },
+ "day_regimes": {
+  "k": 2,
+  "silhouette": {
+   "2": 0.46181485056877136,
+   "3": 0.45584067702293396,
+   "4": 0.28750643134117126,
+   "5": 0.26337653398513794,
+   "6": 0.2959797978401184
+  },
+  "n_days": 301,
+  "ari_vs_workday_offday": 0.8567828104840203,
+  "ari_discovery": 0.7895936481313007,
+  "ari_confirmation": 1.0,
+  "contingency": [
+   [
+    197,
+    1
+   ],
+   [
+    10,
+    93
+   ]
+  ],
+  "by_month": {
+   "1": [
+    21,
+    10
+   ],
+   "2": [
+    19,
+    9
+   ],
+   "3": [
+    21,
+    9
+   ],
+   "4": [
+    21,
+    9
+   ],
+   "5": [
+    20,
+    11
+   ],
+   "6": [
+    20,
+    10
+   ],
+   "7": [
+    22,
+    9
+   ],
+   "8": [
+    21,
+    9
+   ],
+   "11": [
+    17,
+    12
+   ],
+   "12": [
+    16,
+    15
+   ]
+  },
+  "run_length_mean": 3.2717391304347827,
+  "transition": [
+   [
+    0.768,
+    0.232
+   ],
+   [
+    0.43,
+    0.57
+   ]
+  ]
+ },
+ "change_points": {
+  "n_days": 301,
+  "fdr_significant": 783,
+  "frac_significant": 0.6525,
+  "significant_and_shift_ge_0p25": 335,
+  "gradual_drift": 278,
+  "coincident_with_closure_change": 13,
+  "unexplained_frac": 0.03666666666666667,
+  "change_month_hist": {
+   "1": 2,
+   "2": 1,
+   "3": 1,
+   "4": 1,
+   "5": 0,
+   "6": 6,
+   "7": 8,
+   "8": 12,
+   "11": 11,
+   "12": 2
+  }
+ },
+ "rolling": {
+  "cols": [
+   "start_step",
+   "median_lag1_resid_acf",
+   "median_geo5_hourly_resid_corr",
+   "network_trips_per_day"
+  ],
+  "rows": [
+   [
+    0,
+    0.2902818024158478,
+    0.20092329382896423,
+    228394.4375
+   ],
+   [
+    672,
+    0.20061074197292328,
+    0.2043161243200302,
+    208301.9375
+   ],
+   [
+    1344,
+    0.17119154334068298,
+    0.30488088726997375,
+    172706.359375
+   ],
+   [
+    2016,
+    0.11205660551786423,
+    0.27665412425994873,
+    131891.359375
+   ],
+   [
+    2688,
+    0.09230849146842957,
+    0.22061698138713837,
+    132182.796875
+   ],
+   [
+    3360,
+    0.08635593205690384,
+    0.20332977175712585,
+    141745.4375
+   ],
+   [
+    4032,
+    0.16691488027572632,
+    0.4250355660915375,
+    104737.7890625
+   ],
+   [
+    4704,
+    0.20756302773952484,
+    0.4953573942184448,
+    78541.21875
+   ],
+   [
+    5376,
+    0.14622730016708374,
+    0.3616737425327301,
+    94763.078125
+   ],
+   [
+    6048,
+    0.08734453469514847,
+    0.208672896027565,
+    109920.6484375
+   ],
+   [
+    6720,
+    0.1025029867887497,
+    0.2749209702014923,
+    105711.6484375
+   ],
+   [
+    7392,
+    0.10747659206390381,
+    0.2767390310764313,
+    106113.7890625
+   ],
+   [
+    8064,
+    0.07797957211732864,
+    0.17757485806941986,
+    119910.359375
+   ],
+   [
+    8736,
+    0.09774927794933319,
+    0.21762265264987946,
+    111931.71875
+   ],
+   [
+    9408,
+    0.12416522949934006,
+    0.29327723383903503,
+    97704.2890625
+   ],
+   [
+    10080,
+    0.11546652019023895,
+    0.298136830329895,
+    111471.21875
+   ],
+   [
+    10752,
+    0.08446010947227478,
+    0.21105670928955078,
+    137301.21875
+   ],
+   [
+    11424,
+    0.0861608013510704,
+    0.1741119772195816,
+    154658.359375
+   ],
+   [
+    12096,
+    0.07905255258083344,
+    0.10803241282701492,
+    168318.359375
+   ],
+   [
+    12768,
+    0.08939655870199203,
+    0.15159589052200317,
+    161236.71875
+   ],
+   [
+    13440,
+    0.1155666634440422,
+    0.1896972507238388,
+    167843.5
+   ],
+   [
+    14112,
+    0.11682286858558655,
+    0.20138727128505707,
+    170204.859375
+   ],
+   [
+    14784,
+    0.11588477343320847,
+    0.2520968019962311,
+    158386.0
+   ],
+   [
+    15456,
+    0.19082161784172058,
+    0.2980342507362366,
+    191038.515625
+   ],
+   [
+    16128,
+    0.3219241201877594,
+    0.21839727461338043,
+    233081.875
+   ],
+   [
+    16800,
+    0.37176141142845154,
+    0.2703794538974762,
+    230959.4375
+   ],
+   [
+    17472,
+    0.3359058201313019,
+    0.33144301176071167,
+    213861.578125
+   ],
+   [
+    18144,
+    0.37929922342300415,
+    0.34863516688346863,
+    215667.296875
+   ],
+   [
+    18816,
+    0.3386828601360321,
+    0.31572234630584717,
+    210166.796875
+   ],
+   [
+    19488,
+    0.33999645709991455,
+    0.2722846567630768,
+    227326.796875
+   ],
+   [
+    20160,
+    0.4415508508682251,
+    0.27307364344596863,
+    253753.875
+   ],
+   [
+    20832,
+    0.3974682092666626,
+    0.3044945001602173,
+    234685.15625
+   ],
+   [
+    21504,
+    0.384674996137619,
+    0.2713460326194763,
+    236516.375
+   ],
+   [
+    22176,
+    0.3927185535430908,
+    0.2234516590833664,
+    244777.078125
+   ],
+   [
+    22848,
+    0.34689855575561523,
+    0.22487089037895203,
+    231294.4375
+   ],
+   [
+    23520,
+    0.4283466339111328,
+    0.27654922008514404,
+    243059.21875
+   ],
+   [
+    24192,
+    0.5290201902389526,
+    0.2707228362560272,
+    265927.9375
+   ],
+   [
+    24864,
+    0.4925473630428314,
+    0.23945209383964539,
+    263856.4375
+   ],
+   [
+    25536,
+    0.4886699616909027,
+    0.2480160892009735,
+    261725.515625
+   ],
+   [
+    26208,
+    0.5122148394584656,
+    0.25553280115127563,
+    265431.8125
+   ],
+   [
+    26880,
+    0.46693095564842224,
+    0.2706240117549896,
+    252135.65625
+   ],
+   [
+    27552,
+    0.44588422775268555,
+    0.2500488758087158,
+    249434.9375
+   ]
+  ]
+ },
+ "findings": [
+  {
+   "fid": "D-D1",
+   "title": "Short-term dependence differs by time of day",
+   "evidence": "median station difference in pooled lag-1 residual ACF: discovery [0.06630150973796844, 0.05999523364007473, 0.07702817022800446], confirmation [0.020719442516565323, 0.015124848950654269, 0.029607072472572327]",
+   "magnitude": "0.021",
+   "uncertainty": "station bootstrap",
+   "stability": "discovery vs confirmation",
+   "status": "rejected",
+   "confounding": "regime noise level differs (count magnitude)",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "regime-conditioned temporal encoder (time-of-day embedding gating)",
+   "smallest_test": "C5 add calendar-conditioned gating vs plain calendar features",
+   "priority": "medium",
+   "cost": "low",
+   "hypothesis": "H-D1"
+  },
+  {
+   "fid": "D-D2",
+   "title": "Short-term dependence differs between high and low activity",
+   "evidence": "median station difference in pooled lag-1 residual ACF: discovery [0.005772113800048828, 0.0030743926763534546, 0.009134154208004475], confirmation [-0.047137802466750145, -0.0517919659614563, -0.04116027057170868]",
+   "magnitude": "-0.047",
+   "uncertainty": "station bootstrap",
+   "stability": "discovery vs confirmation",
+   "status": "rejected",
+   "confounding": "regime noise level differs (count magnitude)",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "regime-conditioned temporal encoder (time-of-day embedding gating)",
+   "smallest_test": "C5 add calendar-conditioned gating vs plain calendar features",
+   "priority": "medium",
+   "cost": "low",
+   "hypothesis": "H-D2"
+  },
+  {
+   "fid": "D-D3",
+   "title": "Station structural changes beyond calendar and closures",
+   "evidence": "783 stations FDR-significant (65.2%); 335 with shift >= 0.25 log-share; 278 gradual drifts (step not better than linear trend); 13 abrupt and coincident with closure-fraction change; abrupt unexplained 3.7%",
+   "magnitude": "3.7% of stations",
+   "uncertainty": "week-block permutation + BH 5%",
+   "stability": "single change per station",
+   "status": "rejected",
+   "confounding": "nearby station openings, construction, docking changes (unobserved)",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "time-varying station embeddings / recency-weighted references",
+   "smallest_test": "C2 validation-fold design robust to station drift; C5 rolling vs static station profiles",
+   "priority": "medium",
+   "cost": "low",
+   "hypothesis": "H-D3"
+  },
+  {
+   "fid": "D-D4",
+   "title": "Empirical day regimes vs calendar regimes",
+   "evidence": "k=2 day-profile clusters; ARI vs workday/off-day 0.857 (discovery 0.790, confirmation 1.000); contingency [[197, 1], [10, 93]]",
+   "magnitude": "ARI 0.857",
+   "uncertainty": "single clustering",
+   "stability": "discovery fit, confirmation assignment",
+   "status": "rejected",
+   "confounding": "holidays, weather days, school calendar",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "empirical regime label as an input (if available at origin) or mixture-of-experts",
+   "smallest_test": "C4 baseline error by empirical regime",
+   "priority": "low",
+   "cost": "low",
+   "hypothesis": "H-D1"
+  }
+ ],
+ "elapsed_s": 2.1
+}

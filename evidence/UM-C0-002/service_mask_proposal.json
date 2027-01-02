@@ -1,0 +1,32 @@
+{
+ "experiment_id": "UM-C0-002",
+ "component": "service_mask_proposal",
+ "rules": "UM-C0-002 follow-up: quantify a candidate station-day out-of-service rule for flow targets (proposal only).\n\nRule P1 (retrospective, label-side only, never a model input): a station-UTC-day is OUT_OF_SERVICE when\nit has zero trips (departures+arrivals) in that day AND no station-time cell of the day is an\noperational status observation (status_valid_24h & renting==1 & returning==1).\nRule P2 (stricter): zero trips for the day AND zero trips on both neighbouring days.",
+ "train": {
+  "station_days": 364800,
+  "zero_trip_days": 2226,
+  "p1_out_of_service": 1707,
+  "p2_three_zero_days": 1307,
+  "p1_and_p2": 1294,
+  "zero_trip_but_operational": 519,
+  "stations_with_p1": 215
+ },
+ "validation": {
+  "station_days": 73200,
+  "zero_trip_days": 1827,
+  "p1_out_of_service": 1770,
+  "p2_three_zero_days": 1617,
+  "p1_and_p2": 1617,
+  "zero_trip_but_operational": 57,
+  "stations_with_p1": 135
+ },
+ "test": {
+  "station_days": 73200,
+  "zero_trip_days": 2517,
+  "p1_out_of_service": 2232,
+  "p2_three_zero_days": 2117,
+  "p1_and_p2": 2083,
+  "zero_trip_but_operational": 285,
+  "stations_with_p1": 142
+ }
+}

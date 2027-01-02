@@ -1,0 +1,25 @@
+{
+ "records": [
+  {
+   "utc": "2026-12-27T03:02:34Z",
+   "units_before": 35.39,
+   "units_after": null,
+   "units_per_hour": 2.73,
+   "note": "session start, MODE=preflight"
+  },
+  {
+   "utc": "2026-12-27T03:42:23Z",
+   "units_before": 34.25,
+   "units_after": null,
+   "units_per_hour": 2.73,
+   "note": "session start, MODE=campaign"
+  },
+  {
+   "utc": "2026-12-27T08:31:24Z",
+   "units_before": 21.07,
+   "units_after": null,
+   "units_per_hour": 2.73,
+   "note": "session start, MODE=final_test"
+  }
+ ]
+}

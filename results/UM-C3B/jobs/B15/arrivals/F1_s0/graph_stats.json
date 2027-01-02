@@ -1,0 +1,164 @@
+{
+ "best": {
+  "graph": {
+   "n": 1200,
+   "self_weight_mean": 0.2280749699809671,
+   "density_gt_uniform": 0.0926209341117598,
+   "density_gt_1e3": 0.08176536002224076,
+   "weight_quantiles": [
+    1.6739886386785141e-12,
+    3.668331555672921e-05,
+    0.0007399474212434148,
+    0.01083864628337324,
+    0.06701885801553498,
+    0.7445867657661438
+   ],
+   "row_entropy_mean": 3.762978345615129,
+   "effective_neighbours_median": 61.277359133664184,
+   "in_strength_cv": 1.2084338502201102,
+   "in_strength_max_over_mean": 12.553430670333203,
+   "symmetry": 0.5274043846611959,
+   "top5_mass": 0.2831863000159487,
+   "top10_mass": 0.36660403749678133,
+   "mass_weighted_distance_km": 5.898465028648184,
+   "top10_median_distance_km": 5.779597759246826,
+   "all_pairs_median_distance_km": 6.007116794586182,
+   "mass_on_geographic_edges": 0.007994181734843562,
+   "top10_overlap_with_geographic": 0.011
+  },
+  "distance_profile": [
+   {
+    "band_km": "[0,0.25)",
+    "mass_share": 0.0013717864500463676,
+    "pair_share": 0.0011982207395051432
+   },
+   {
+    "band_km": "[0.25,0.5)",
+    "mass_share": 0.006162412239139241,
+    "pair_share": 0.005358632193494579
+   },
+   {
+    "band_km": "[0.5,1)",
+    "mass_share": 0.021882846533557734,
+    "pair_share": 0.018864331387267168
+   },
+   {
+    "band_km": "[1,2)",
+    "mass_share": 0.06918353473482079,
+    "pair_share": 0.06306783430636642
+   },
+   {
+    "band_km": "[2,4)",
+    "mass_share": 0.19454201493806342,
+    "pair_share": 0.1857422852376981
+   },
+   {
+    "band_km": "[4,8)",
+    "mass_share": 0.44431740970004474,
+    "pair_share": 0.4461467889908257
+   },
+   {
+    "band_km": "[8,16)",
+    "mass_share": 0.2625399954043276,
+    "pair_share": 0.2796219071448429
+   },
+   {
+    "band_km": "[16,inf)",
+    "mass_share": 0.0,
+    "pair_share": 0.0
+   }
+  ],
+  "embeddings": {
+   "E": {
+    "cos_mean": 0.0023055518911415922,
+    "cos_q05": -0.5203239401207209,
+    "cos_q95": 0.5249004117442391,
+    "spearman_cos_vs_distance": -0.0035799734070791414,
+    "norm_mean": 3.023872782699531,
+    "dim": 10
+   }
+  }
+ },
+ "last": {
+  "graph": {
+   "n": 1200,
+   "self_weight_mean": 0.2280749699809671,
+   "density_gt_uniform": 0.0926209341117598,
+   "density_gt_1e3": 0.08176536002224076,
+   "weight_quantiles": [
+    1.6739886386785141e-12,
+    3.668331555672921e-05,
+    0.0007399474212434148,
+    0.01083864628337324,
+    0.06701885801553498,
+    0.7445867657661438
+   ],
+   "row_entropy_mean": 3.762978345615129,
+   "effective_neighbours_median": 61.277359133664184,
+   "in_strength_cv": 1.2084338502201102,
+   "in_strength_max_over_mean": 12.553430670333203,
+   "symmetry": 0.5274043846611959,
+   "top5_mass": 0.2831863000159487,
+   "top10_mass": 0.36660403749678133,
+   "mass_weighted_distance_km": 5.898465028648184,
+   "top10_median_distance_km": 5.779597759246826,
+   "all_pairs_median_distance_km": 6.007116794586182,
+   "mass_on_geographic_edges": 0.007994181734843562,
+   "top10_overlap_with_geographic": 0.011
+  },
+  "distance_profile": [
+   {
+    "band_km": "[0,0.25)",
+    "mass_share": 0.0013717864500463676,
+    "pair_share": 0.0011982207395051432
+   },
+   {
+    "band_km": "[0.25,0.5)",
+    "mass_share": 0.006162412239139241,
+    "pair_share": 0.005358632193494579
+   },
+   {
+    "band_km": "[0.5,1)",
+    "mass_share": 0.021882846533557734,
+    "pair_share": 0.018864331387267168
+   },
+   {
+    "band_km": "[1,2)",
+    "mass_share": 0.06918353473482079,
+    "pair_share": 0.06306783430636642
+   },
+   {
+    "band_km": "[2,4)",
+    "mass_share": 0.19454201493806342,
+    "pair_share": 0.1857422852376981
+   },
+   {
+    "band_km": "[4,8)",
+    "mass_share": 0.44431740970004474,
+    "pair_share": 0.4461467889908257
+   },
+   {
+    "band_km": "[8,16)",
+    "mass_share": 0.2625399954043276,
+    "pair_share": 0.2796219071448429
+   },
+   {
+    "band_km": "[16,inf)",
+    "mass_share": 0.0,
+    "pair_share": 0.0
+   }
+  ],
+  "embeddings": {
+   "E": {
+    "cos_mean": 0.0023055518911415922,
+    "cos_q05": -0.5203239401207209,
+    "cos_q95": 0.5249004117442391,
+    "spearman_cos_vs_distance": -0.0035799734070791414,
+    "norm_mean": 3.023872782699531,
+    "dim": 10
+   }
+  }
+ },
+ "best_epoch": 3,
+ "last_epoch": 3
+}

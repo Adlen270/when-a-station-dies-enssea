@@ -1,0 +1,8 @@
+{
+ "screening_oof_float32_gb": 7.419242470675419,
+ "screening_oof_float16_gb": 3.7627888426124576,
+ "checkpoints_gb": 0.4860427518913686,
+ "targets_gb": 0.043548345565795905,
+ "confirmation_extra_two_seeds_float32_gb_if_all_learned_promoted": 14.45482800226132,
+ "drive_free_gb": 11.301212310791016
+}

@@ -1,0 +1,125 @@
+[15:38:28 +  0.0 min] device: NVIDIA L4
+[15:38:28 +  0.0 min] loading training rows to the device ...
+[15:38:28 +  0.0 min] loaded 1200 stations x 29184 steps (1 s); GPU memory 0.76 GB
+[15:38:28 +  0.0 min] UM-C1-A Temporal intelligence: running ...
+[15:38:29 +  0.0 min]   A: ACFs done 1.0 s
+[15:38:34 +  0.1 min]   A: spectra done 5.8 s
+[15:38:36 +  0.1 min]   A: CMI done 7.5 s
+[15:38:37 +  0.2 min]   A: multires done 8.6 s
+[15:40:16 +  1.8 min]   A: linear information done 107.5 s
+[15:40:18 +  1.8 min]   A: memory groups done 109.4 s
+[15:40:35 +  2.1 min] UM-C1-A done in 127 s; findings D-A1=rejected, D-A2=inconclusive, D-A3=candidate, D-A4=candidate, D-A5=rejected
+[15:40:35 +  2.1 min] UM-C1-B Spatial intelligence: running ...
+[15:40:35 +  2.1 min]   B: correlations 0.1 s
+[15:40:38 +  2.2 min]   B: graphs 2.9 s
+[15:40:45 +  2.3 min]   B: stability/controls 9.8 s
+[15:40:48 +  2.3 min]   B: Moran 12.9 s
+[15:40:50 +  2.4 min]   B: MI 14.5 s
+[15:41:09 +  2.7 min] UM-C1-B done in 34 s; findings D-B1=inconclusive, D-B2=rejected, D-B3=candidate, D-B4=rejected, D-B5=rejected
+[15:41:09 +  2.7 min] UM-C1-E Disruption intelligence: running ...
+[15:41:09 +  2.7 min]   E: episodes and O/E 0.6 s
+[15:41:10 +  2.7 min]   E: event windows 1.3 s (52615 pairs, 1096 events)
+[15:41:11 +  2.7 min]   E: event study summaries 2.6 s
+[15:41:19 +  2.8 min] UM-C1-E done in 10 s; findings D-E1=inconclusive, D-E2=candidate, D-E3=candidate, D-E4=candidate
+[15:41:19 +  2.9 min] UM-C1-C Multi-task intelligence: running ...
+[15:41:20 +  2.9 min]   C: coupling and censoring 1.4 s
+[15:41:21 +  2.9 min]   C: status information and transitions 2.4 s
+[15:41:27 +  3.0 min] UM-C1-C done in 9 s; findings D-C1=candidate, D-C2=candidate, D-C3=candidate, D-C4=rejected, D-C5=candidate
+[15:41:27 +  3.0 min] UM-C1-D Regime intelligence: running ...
+[15:41:28 +  3.0 min]   D: regimes 0.9 s
+[15:41:29 +  3.0 min]   D: change points 1.8 s
+[15:41:34 +  3.1 min] UM-C1-D done in 7 s; findings D-D1=rejected, D-D2=rejected, D-D3=rejected, D-D4=rejected
+[15:41:34 +  3.1 min] UM-C1-F Representation intelligence: running ...
+[15:42:41 +  4.2 min]   F: linear representations 66.2 s
+[15:42:41 +  4.2 min]   F: status representations 67.1 s
+[15:42:46 +  4.3 min] UM-C1-F done in 72 s; findings D-F1=candidate, D-F2=rejected, D-F3=candidate, D-F4=candidate, D-F5=inconclusive
+[15:42:47 +  4.3 min] UM-C1-G Predictability intelligence: running ...
+[15:42:48 +  4.3 min]   G: metrics 1.3 s
+[15:42:53 +  4.4 min] UM-C1-G done in 7 s; findings D-G1=candidate, D-G2=candidate, D-G3=candidate, D-G4=rejected, D-G5=candidate
+[15:42:53 +  4.4 min] session total 4.4 min
+[16:30:09 +  0.0 min] device: NVIDIA L4
+[16:30:10 +  0.0 min] UM-C1-A Temporal intelligence: already done (126.8 s) - skipped (force=True to rerun)
+[16:30:10 +  0.0 min] UM-C1-B Spatial intelligence: already done (33.6 s) - skipped (force=True to rerun)
+[16:30:10 +  0.0 min] UM-C1-E Disruption intelligence: already done (9.7 s) - skipped (force=True to rerun)
+[16:30:10 +  0.0 min] UM-C1-C Multi-task intelligence: already done (8.6 s) - skipped (force=True to rerun)
+[16:30:10 +  0.0 min] UM-C1-D Regime intelligence: already done (7.1 s) - skipped (force=True to rerun)
+[16:30:10 +  0.0 min] UM-C1-F Representation intelligence: already done (72.1 s) - skipped (force=True to rerun)
+[16:30:10 +  0.0 min] UM-C1-G Predictability intelligence: already done (6.6 s) - skipped (force=True to rerun)
+[16:30:16 +  0.1 min] fold-local states fitted (6 s): F1=39d2df0d60f22ae7, F2=56c8a2497c81912b, F3=0a3e7992908910d7, F4=2eb2fb50b97f3c69
+[16:30:16 +  0.1 min] UM-C2-B Leakage and preprocessing adversarial audit: running ...
+[16:30:23 +  0.2 min]   B: PASS isolation_train_F1_L96
+[16:30:35 +  0.4 min]   B: PASS isolation_train_F1_L672
+[16:30:40 +  0.5 min]   B: PASS isolation_train_F2_L96
+[16:30:50 +  0.7 min]   B: PASS isolation_train_F2_L672
+[16:30:54 +  0.7 min]   B: PASS isolation_train_F3_L96
+[16:31:05 +  0.9 min]   B: PASS isolation_train_F3_L672
+[16:31:09 +  1.0 min]   B: PASS isolation_train_F4_L96
+[16:31:19 +  1.2 min]   B: PASS isolation_train_F4_L672
+[16:31:23 +  1.2 min]   B: PASS isolation_train_official_L96
+[16:31:32 +  1.4 min]   B: PASS isolation_train_official_L672
+[16:31:34 +  1.4 min]   B: PASS isolation_official_validation_vs_test
+[16:31:36 +  1.4 min]   B: PASS target_boundary_F1_train
+[16:31:37 +  1.5 min]   B: PASS target_boundary_F1_validation
+[16:31:38 +  1.5 min]   B: PASS target_boundary_F2_train
+[16:31:40 +  1.5 min]   B: PASS target_boundary_F2_validation
+[16:31:41 +  1.5 min]   B: PASS target_boundary_F3_train
+[16:31:43 +  1.6 min]   B: PASS target_boundary_F3_validation
+[16:31:44 +  1.6 min]   B: PASS target_boundary_F4_train
+[16:31:46 +  1.6 min]   B: PASS target_boundary_F4_validation
+[16:31:51 +  1.7 min]   B: PASS planted_boundary_error_detected
+[16:31:51 +  1.7 min]   B: PASS invalid_split_rejected_17400
+[16:31:51 +  1.7 min]   B: PASS invalid_split_rejected_29184
+[16:32:14 +  2.1 min]   B: PASS causal_probe_loader_inputs
+[16:32:25 +  2.3 min]   B: PASS planted_future_feature_detected
+[16:32:32 +  2.4 min]   B: PASS fold_local_preprocessing_isolated_F1
+[16:32:40 +  2.5 min]   B: PASS planted_full_data_normalisation_detected
+[16:32:47 +  2.6 min]   B: PASS seasonal_reference_isolated_F1
+[16:32:47 +  2.6 min]   B: PASS fold_od_rebuild_reproduces_processed_training_od
+[16:32:47 +  2.6 min]   B: PASS cache_od_adjacency_is_full_training_only
+[16:32:47 +  2.6 min]   B: PASS no_retrospective_input_keys
+[16:32:48 +  2.7 min]   B: PASS cpu_gpu_equivalence_fold_F1_fold_local_stats
+[16:32:48 +  2.7 min] UM-C2-A Temporal validation design: folds, purging, coverage, shift: running ...
+[16:33:05 +  2.9 min]   A: coverage F1_train
+[16:33:06 +  2.9 min]   A: coverage F1_validation
+[16:33:10 +  3.0 min]   A: coverage F2_train
+[16:33:10 +  3.0 min]   A: coverage F2_validation
+[16:33:14 +  3.1 min]   A: coverage F3_train
+[16:33:15 +  3.1 min]   A: coverage F3_validation
+[16:33:20 +  3.2 min]   A: coverage F4_train
+[16:33:20 +  3.2 min]   A: coverage F4_validation
+[16:33:25 +  3.3 min]   A: coverage official_train
+[16:33:26 +  3.3 min]   A: coverage official_validation
+[16:33:33 +  3.4 min] UM-C2-E Evaluation strata and robustness protocol coverage: running ...
+[16:33:50 +  3.7 min]   E: strata F1_validation
+[16:34:05 +  3.9 min]   E: strata F2_validation
+[16:34:25 +  4.3 min]   E: strata F3_validation
+[16:34:49 +  4.7 min]   E: strata F4_validation
+[16:35:36 +  5.4 min]   E: strata official_validation
+[16:35:39 +  5.5 min] UM-C2-D Metric and uncertainty framework diagnostics: running ...
+[16:36:07 +  6.0 min]   D: reference statistics F1
+[16:36:33 +  6.4 min]   D: reference statistics F2
+[16:37:02 +  6.9 min]   D: reference statistics F3
+[16:37:30 +  7.3 min]   D: reference statistics F4
+[16:38:07 +  8.0 min] UM-C2-P Synthetic-loss L4 profiling for cost estimates: running ...
+[16:38:14 +  8.1 min]   P: temporal_only_M2_G0 L=96 B=8 bf16=False: 61 ms/step
+[16:38:17 +  8.1 min]   P: temporal_only_M2_G0 L=96 B=16 bf16=False: 129 ms/step
+[16:38:18 +  8.2 min]   P: temporal_only_M2_G0 L=96 B=8 bf16=True: 35 ms/step
+[16:38:20 +  8.2 min]   P: temporal_only_M2_G0 L=96 B=16 bf16=True: 70 ms/step
+[16:38:21 +  8.2 min]   P: single_graph_G1 L=96 B=8 bf16=False: 62 ms/step
+[16:38:24 +  8.3 min]   P: single_graph_G1 L=96 B=16 bf16=False: 131 ms/step
+[16:38:25 +  8.3 min]   P: single_graph_G1 L=96 B=8 bf16=True: 35 ms/step
+[16:38:27 +  8.3 min]   P: single_graph_G1 L=96 B=16 bf16=True: 70 ms/step
+[16:38:28 +  8.3 min]   P: two_graph_G4 L=96 B=8 bf16=False: 63 ms/step
+[16:38:31 +  8.4 min]   P: two_graph_G4 L=96 B=16 bf16=False: 132 ms/step
+[16:38:32 +  8.4 min]   P: two_graph_G4 L=96 B=8 bf16=True: 35 ms/step
+[16:38:34 +  8.4 min]   P: two_graph_G4 L=96 B=16 bf16=True: 70 ms/step
+[16:38:35 +  8.4 min]   P: single_task_flow_M0_unit L=96 B=8 bf16=False: 62 ms/step
+[16:38:38 +  8.5 min]   P: single_task_flow_M0_unit L=96 B=16 bf16=False: 129 ms/step
+[16:38:39 +  8.5 min]   P: single_task_flow_M0_unit L=96 B=8 bf16=True: 35 ms/step
+[16:38:41 +  8.5 min]   P: single_task_flow_M0_unit L=96 B=16 bf16=True: 69 ms/step
+[16:38:44 +  8.6 min]   P: temporal_only_M2_G0 L=192 B=8 bf16=False: 128 ms/step
+[16:38:44 +  8.6 min] UM-C2-P FAILED: OutOfMemoryError('CUDA out of memory. Tried to allocate 5.28 GiB. GPU 0 has a total capacity of 22.03 GiB of which 2.83 GiB is free. Including non-PyTorch memory, this process has 19.20 GiB memory in use. Of the allocated memory 18.73 GiB is allocated by PyTorch, and 223.56 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)')
+[16:38:56 +  8.8 min] UM-C2 figures: 11
+[16:38:56 +  8.8 min] UM-C2 leakage audit: 31/31 passed; training blocked: False; dashboard: /content/drive/MyDrive/UM-C2/results/dashboard.md
+[16:38:57 +  8.8 min] UM-C2 review archive: /content/drive/MyDrive/UM-C2/UM-C2_review.zip
+[16:38:57 +  8.8 min] session total 8.8 min

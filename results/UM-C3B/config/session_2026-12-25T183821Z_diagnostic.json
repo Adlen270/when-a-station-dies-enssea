@@ -1,0 +1,62 @@
+{
+ "utc": "2026-12-25T18:38:22Z",
+ "mode": "diagnostic",
+ "settings": {
+  "models": [
+   "B13",
+   "B14",
+   "B15"
+  ],
+  "tasks": [
+   "arrivals",
+   "departures"
+  ],
+  "folds": [
+   "F1"
+  ],
+  "seeds": [
+   0
+  ],
+  "max_epochs": 3,
+  "patience": 2,
+  "units_budget": 20.0,
+  "units_per_hour": 2.73,
+  "units_before": 75.08,
+  "profile_minutes": 30,
+  "profile_units": 1.5,
+  "oof_dtype": "float32",
+  "stgcn_prop": "dense",
+  "gwn_prop": "dense",
+  "c3_dir": "/content/drive/MyDrive/UM-C1-001/UM-C3",
+  "diag_origins": 16,
+  "profile_steps": 6,
+  "profile_warmup": 2,
+  "eval_seconds": 120.0,
+  "margin": 1.25,
+  "gpu_hours_budget": 6.0,
+  "resume": true
+ },
+ "gpu": "NVIDIA L4",
+ "cache_verification": {
+  "outputs_compared": 22,
+  "manifest_mismatches": [],
+  "recomputed_mismatches": [],
+  "checks_equal": true,
+  "platform_normalisation": {
+   "retro/outage_intervals.csv": "identical",
+   "static/norm_stats.json": "identical",
+   "static/static_features.npy": "identical"
+  },
+  "root_extra": {
+   "selected_stations_1200.csv": "d230505f6002a097",
+   "processed_flows/OD_training_counts.npy": "3e3e7d9c9f906c30"
+  },
+  "seconds": 34.9
+ },
+ "package_sha256": "8672440716ada3367e8f23b8c81e856890f04fa24b0cfa62389b8da9aaedd4df",
+ "c3b_code_hash": "61b29299a4ca0988",
+ "c3_code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "split_hash": "c831b1ae5345fe16",
+ "setup_seconds": 37.7
+}

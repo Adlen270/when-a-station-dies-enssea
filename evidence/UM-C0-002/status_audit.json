@@ -1,0 +1,336 @@
+{
+ "experiment_id": "UM-C0-002",
+ "component": "status_audit",
+ "first_known_step": {
+  "min": 61,
+  "max": 2749,
+  "median": 61,
+  "min_utc": "2024-11-01 15:15:00+00:00"
+ },
+ "unknown_reasons_by_split": {
+  "train": {
+   "potential": 35020800,
+   "never_observed_yet": 93225,
+   "stale_over_24h": 169095,
+   "closed_or_not_renting_returning": 71123,
+   "zero_bikes_zero_docks": 34916,
+   "other": 0,
+   "class_valid": 34652441
+  },
+  "validation": {
+   "potential": 7027200,
+   "never_observed_yet": 0,
+   "stale_over_24h": 168917,
+   "closed_or_not_renting_returning": 34278,
+   "zero_bikes_zero_docks": 6529,
+   "other": 0,
+   "class_valid": 6817476
+  },
+  "test": {
+   "potential": 7027200,
+   "never_observed_yet": 0,
+   "stale_over_24h": 249400,
+   "closed_or_not_renting_returning": 29679,
+   "zero_bikes_zero_docks": 9494,
+   "other": 0,
+   "class_valid": 6738627
+  }
+ },
+ "observation_age_hist_minutes": {
+  "edges": [
+   0,
+   15,
+   60,
+   180,
+   360,
+   720,
+   1440,
+   2880,
+   10080,
+   "inf"
+  ],
+  "train": [
+   16841016,
+   8636143,
+   5502222,
+   2466018,
+   1060586,
+   252485,
+   52451,
+   47433,
+   69221
+  ],
+  "validation": [
+   3805239,
+   1604267,
+   928375,
+   367450,
+   131404,
+   21548,
+   11218,
+   26789,
+   130910
+  ]
+ },
+ "observed_minus_reported_seconds_hist": {
+  "edges": [
+   -1000000000.0,
+   0,
+   60,
+   120,
+   300,
+   900,
+   3600,
+   86400,
+   1000000000000.0
+  ],
+  "counts": [
+   0,
+   7678298,
+   28007665,
+   13159555,
+   92666,
+   22461,
+   8161,
+   13169
+  ]
+ },
+ "mask_checks": {
+  "cv_implies_sv": 0,
+  "cv_class_negative": 0,
+  "sv_differs_from_known_and_age_le_24h": 0,
+  "operational_equals_status_valid": true,
+  "cap_valid_outside_status_valid": 0
+ },
+ "network_scraper_gaps": {
+  "rule": "runs >= 4 steps (1 h) with < 1% stations receiving a new observation",
+  "n": 4,
+  "gaps": [
+   {
+    "start_utc": "2024-11-01 00:00:00+00:00",
+    "end_utc": "2024-11-01 15:15:00+00:00",
+    "steps": 61,
+    "split": "train"
+   },
+   {
+    "start_utc": "2024-11-05 05:15:00+00:00",
+    "end_utc": "2024-11-05 10:15:00+00:00",
+    "steps": 20,
+    "split": "train"
+   },
+   {
+    "start_utc": "2025-06-04 13:30:00+00:00",
+    "end_utc": "2025-06-05 08:45:00+00:00",
+    "steps": 77,
+    "split": "train"
+   },
+   {
+    "start_utc": "2025-10-20 14:30:00+00:00",
+    "end_utc": "2025-10-20 23:15:00+00:00",
+    "steps": 35,
+    "split": "validation"
+   }
+  ]
+ },
+ "closure_episodes_asof": {
+  "episodes": {
+   "train": 11837,
+   "validation": 2186,
+   "test": 2943
+  },
+  "closed_station_steps": {
+   "train": 151021,
+   "validation": 57061,
+   "test": 62013
+  }
+ },
+ "absent_station_months": {
+  "n": 74,
+  "flow_total_sum": 21475,
+  "with_nonzero_flow": 7,
+  "class_valid_steps_sum": 0
+ },
+ "zero_flow_station_months": [
+  {
+   "month": "202411",
+   "stations_zero_flow": 1,
+   "stations_lt_10": 1
+  },
+  {
+   "month": "202412",
+   "stations_zero_flow": 0,
+   "stations_lt_10": 0
+  },
+  {
+   "month": "202501",
+   "stations_zero_flow": 0,
+   "stations_lt_10": 0
+  },
+  {
+   "month": "202502",
+   "stations_zero_flow": 0,
+   "stations_lt_10": 0
+  },
+  {
+   "month": "202503",
+   "stations_zero_flow": 0,
+   "stations_lt_10": 0
+  },
+  {
+   "month": "202504",
+   "stations_zero_flow": 0,
+   "stations_lt_10": 0
+  },
+  {
+   "month": "202505",
+   "stations_zero_flow": 0,
+   "stations_lt_10": 0
+  },
+  {
+   "month": "202506",
+   "stations_zero_flow": 0,
+   "stations_lt_10": 0
+  },
+  {
+   "month": "202507",
+   "stations_zero_flow": 0,
+   "stations_lt_10": 0
+  },
+  {
+   "month": "202508",
+   "stations_zero_flow": 0,
+   "stations_lt_10": 0
+  },
+  {
+   "month": "202509",
+   "stations_zero_flow": 14,
+   "stations_lt_10": 14
+  },
+  {
+   "month": "202510",
+   "stations_zero_flow": 15,
+   "stations_lt_10": 16
+  },
+  {
+   "month": "202511",
+   "stations_zero_flow": 23,
+   "stations_lt_10": 23
+  },
+  {
+   "month": "202512",
+   "stations_zero_flow": 20,
+   "stations_lt_10": 21
+  }
+ ],
+ "alignment": {
+  "definition": "corr(bikes[t+1]-bikes[t], arrivals-departures in bin t+lag); t, t+1, t+lag all in train [0,29184); closed states excluded; per station then averaged (v2, boundary-fixed)",
+  "lags": [
+   -24,
+   -23,
+   -22,
+   -21,
+   -20,
+   -19,
+   -18,
+   -17,
+   -16,
+   -15,
+   -14,
+   -13,
+   -12,
+   -11,
+   -10,
+   -9,
+   -8,
+   -7,
+   -6,
+   -5,
+   -4,
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "mean_corr": [
+   -0.0077,
+   -0.0067,
+   -0.0057,
+   -0.0042,
+   -0.0028,
+   -0.002,
+   -0.0014,
+   0.0,
+   0.0016,
+   0.0024,
+   0.0036,
+   0.0055,
+   0.0079,
+   0.0092,
+   0.0113,
+   0.0143,
+   0.0174,
+   0.0205,
+   0.0232,
+   0.028,
+   0.0353,
+   0.0393,
+   0.0437,
+   0.2423,
+   0.7231,
+   0.043,
+   0.039,
+   0.0357,
+   0.0307,
+   0.0241,
+   0.0209,
+   0.018,
+   0.0157,
+   0.0123,
+   0.0098,
+   0.0081,
+   0.0069,
+   0.0046,
+   0.0031,
+   0.0023,
+   0.0011,
+   -0.0006,
+   -0.0014,
+   -0.0017,
+   -0.0029,
+   -0.0043,
+   -0.0059,
+   -0.0065,
+   -0.008
+  ],
+  "argmax_lag": 0,
+  "stations_argmax_lag_counts": {
+   "-6": 1,
+   "0": 1199
+  }
+ },
+ "elapsed_seconds": 19.5
+}

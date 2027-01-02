@@ -1,0 +1,92 @@
+{
+ "job": "B09/status/F3/s0",
+ "key": "d1e8b57909bd86b2",
+ "model": "B09",
+ "family": "neural",
+ "task": "status",
+ "fold": "F3",
+ "seed": 0,
+ "seconds": 2097.2,
+ "train_seconds": 2016.95,
+ "eval_seconds": 80.25,
+ "utc": "2026-12-25T07:28:03Z",
+ "device": "cuda",
+ "prediction_file": "predictions/B09/F3_status_s0.npz",
+ "targets_file": "targets/F3_status.npz",
+ "n_eval_cells": 14167747,
+ "samples": {
+  "eval": {
+   "h1": 3546412,
+   "h2": 3545218,
+   "h4": 3542831,
+   "h12": 3533286
+  },
+  "inner": {
+   "h1": 25980987,
+   "h2": 25980987,
+   "h4": 25980987,
+   "h12": 25980987,
+   "origins": 21888
+  },
+  "holdout": {
+   "h1": 1595913,
+   "h2": 1594720,
+   "h4": 1592334,
+   "h12": 1582785,
+   "origins": 1344
+  },
+  "refit": {
+   "h1": 27578093,
+   "h2": 27578093,
+   "h4": 27578093,
+   "h12": 27578093,
+   "origins": 23232
+  }
+ },
+ "numerics": {
+  "cells": 14284800,
+  "nan": 0,
+  "inf": 0,
+  "prob_out_of_range": 0,
+  "max_row_sum_dev": 1.7881393432617188e-07,
+  "min_prob": 1.5102419098286801e-12,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "numerical_warnings": [],
+ "quant_audit": {
+  "dtype": "float16",
+  "max_metric_reldiff": 5.958269620190848e-07,
+  "worst_metric": [
+   "log_loss_reldiff",
+   1
+  ],
+  "argmax_changed": 0
+ },
+ "host_rss_peak_gb": 8.764,
+ "device_used_peak_gb": 21.033,
+ "host_available_min_gb": 44.764,
+ "peak_alloc_gb": 10.397340297698975,
+ "peak_reserved_gb": 19.88671875,
+ "stop_reason": "epoch_cap_still_improving",
+ "epoch_cap": 8,
+ "patience": 2,
+ "best_holdout_loss": 0.15438661127831982,
+ "cap_reached_still_improving": true,
+ "last_epoch_rel_holdout_gain": 0.0027750235818356406,
+ "amp_skipped_steps": 0,
+ "clipped_steps": 0,
+ "fold_state_inner": "06f4bce40ac5d910",
+ "fold_state": "1ec2e9468c26d214",
+ "best_epoch": 8,
+ "epochs_inner": 8,
+ "epochs_refit": 8,
+ "micro_batch": 16,
+ "effective_batch": 16,
+ "optimizer_updates": 22560,
+ "origin_exposure": 360960,
+ "n_params": 34316,
+ "oom_retries": [],
+ "inner_seconds": 963.0,
+ "refit_seconds": 1021.2
+}

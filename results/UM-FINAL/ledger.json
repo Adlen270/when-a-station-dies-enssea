@@ -1,0 +1,56 @@
+{
+ "entries": [
+  {
+   "what": "contract_checks",
+   "seconds": 16.21,
+   "utc": "2026-12-27T03:09:08Z",
+   "session": "2026-12-27T03:03:19Z"
+  },
+  {
+   "what": "c5_checks",
+   "seconds": 17.17,
+   "utc": "2026-12-27T03:09:44Z",
+   "session": "2026-12-27T03:03:19Z"
+  },
+  {
+   "what": "A3T/status/F1/s0",
+   "seconds": 520.15,
+   "utc": "2026-12-27T07:23:47Z",
+   "session": "2026-12-27T03:42:27Z",
+   "kind": "job",
+   "model": "A3T",
+   "task": "status",
+   "fold": "F1"
+  },
+  {
+   "what": "A3T/status/F2/s0",
+   "seconds": 526.95,
+   "utc": "2026-12-27T07:32:35Z",
+   "session": "2026-12-27T03:42:27Z",
+   "kind": "job",
+   "model": "A3T",
+   "task": "status",
+   "fold": "F2"
+  },
+  {
+   "what": "A3T/status/F3/s0",
+   "seconds": 665.43,
+   "utc": "2026-12-27T07:43:41Z",
+   "session": "2026-12-27T03:42:27Z",
+   "kind": "job",
+   "model": "A3T",
+   "task": "status",
+   "fold": "F3"
+  },
+  {
+   "what": "A3T/status/F4/s0",
+   "seconds": 657.2,
+   "utc": "2026-12-27T07:54:38Z",
+   "session": "2026-12-27T03:42:27Z",
+   "kind": "job",
+   "model": "A3T",
+   "task": "status",
+   "fold": "F4"
+  }
+ ]
+}

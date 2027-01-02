@@ -1,0 +1,17 @@
+{
+ "name": "Weekly seasonal naive (same target slot 1 week earlier)",
+ "family": "naive",
+ "kind": "seasonal",
+ "lag": 672,
+ "id": "B04",
+ "version": "UM-C3-baselines-v1",
+ "job": "B04/arrivals/F1/s0",
+ "key": "48b5f5367e3f6950",
+ "task": "arrivals",
+ "fold": "F1",
+ "seed": 0,
+ "code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "split_hash": "c831b1ae5345fe16",
+ "created_utc": "2026-12-25T01:56:49Z"
+}

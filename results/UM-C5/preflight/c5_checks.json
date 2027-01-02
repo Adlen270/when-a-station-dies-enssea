@@ -1,0 +1,315 @@
+{
+ "utc": "2026-12-26T15:24:50Z",
+ "code_hash": "f47828f491391f3e",
+ "data_hash": "c79e7e280bdf32ae",
+ "stations": [
+  6,
+  19,
+  86,
+  100,
+  121,
+  139,
+  143,
+  247,
+  276,
+  308,
+  350,
+  377,
+  387,
+  400,
+  407,
+  410,
+  427,
+  441,
+  448,
+  454,
+  491,
+  515,
+  525,
+  555,
+  589,
+  600,
+  620,
+  625,
+  632,
+  639,
+  643,
+  662,
+  700,
+  723,
+  730,
+  782,
+  829,
+  881,
+  884,
+  900,
+  907,
+  908,
+  921,
+  932,
+  950,
+  956,
+  958,
+  960,
+  984,
+  1030,
+  1075,
+  1079,
+  1083,
+  1088,
+  1089,
+  1092,
+  1097,
+  1100,
+  1119,
+  1141,
+  1177,
+  1178,
+  1185,
+  1186
+ ],
+ "checks": [
+  {
+   "check": "protected rows absent (T <= DEV_END)",
+   "passed": true,
+   "detail": "29184",
+   "fold": "F1"
+  },
+  {
+   "check": "C5 inputs (x, ctx, anchors, profile, R, local anomaly, q, p0) invariant to rows after the origin",
+   "passed": true,
+   "detail": "",
+   "fold": "F1"
+  },
+  {
+   "check": "planted leaky profile cutoff (after the target bin) is detected",
+   "passed": true,
+   "detail": "",
+   "fold": "F1"
+  },
+  {
+   "check": "profile at holdout/evaluation rows frozen at the fit end (inner end / fold end)",
+   "passed": true,
+   "detail": "",
+   "fold": "F1"
+  },
+  {
+   "check": "training gradients invariant to inner-holdout outcomes (A1, A2, A3)",
+   "passed": true,
+   "detail": "",
+   "fold": "F1"
+  },
+  {
+   "check": "real zero demand distinguished from a missing measurement (availability, anomaly, q)",
+   "passed": true,
+   "detail": "",
+   "fold": "F1"
+  },
+  {
+   "check": "masked (corrupted) recent bins never reach any input (k = 4, 12); visible when unmasked",
+   "passed": true,
+   "detail": "",
+   "fold": "F1"
+  },
+  {
+   "check": "micro-batch accumulation equals the single effective-batch gradient (FP32, rel. grad norm <= 1e-4)",
+   "passed": true,
+   "detail": "worst 4.90e-07",
+   "fold": "F1"
+  },
+  {
+   "check": "AMP diagnostic: fp16-autocast loss and gradients finite (relative differences to FP32 recorded, not thresholded)",
+   "passed": true,
+   "detail": "A1/arrivals loss 4.9e-05 grad 5.2e-04; A1/status loss 1.1e-05 grad 4.5e-04; A2/arrivals loss 1.2e-04 grad 5.1e-04; A2/status loss 4.4e-05 grad 8.0e-04; A3/arrivals loss 7.2e-06 grad 3.5e-04; A3/status loss 3.9e-07 grad 1.5e-03",
+   "amp": [
+    {
+     "model": "A1",
+     "task": "arrivals",
+     "loss_rel": 4.8785539547679946e-05,
+     "grad_rel": 0.0005190541851334274,
+     "finite": true
+    },
+    {
+     "model": "A1",
+     "task": "status",
+     "loss_rel": 1.1467182957858313e-05,
+     "grad_rel": 0.00045428291196003556,
+     "finite": true
+    },
+    {
+     "model": "A2",
+     "task": "arrivals",
+     "loss_rel": 0.00012369759497232735,
+     "grad_rel": 0.000513814389705658,
+     "finite": true
+    },
+    {
+     "model": "A2",
+     "task": "status",
+     "loss_rel": 4.370358874439262e-05,
+     "grad_rel": 0.0008013185579329729,
+     "finite": true
+    },
+    {
+     "model": "A3",
+     "task": "arrivals",
+     "loss_rel": 7.220814950414933e-06,
+     "grad_rel": 0.0003514518029987812,
+     "finite": true
+    },
+    {
+     "model": "A3",
+     "task": "status",
+     "loss_rel": 3.862180619762512e-07,
+     "grad_rel": 0.0014604073949158192,
+     "finite": true
+    }
+   ],
+   "fold": "F1"
+  },
+  {
+   "check": "finite outputs for every architecture and task",
+   "passed": true,
+   "detail": "",
+   "fold": "F1"
+  },
+  {
+   "check": "RASP flow mean at initialisation = causal profile anchor (inverse softplus exact)",
+   "passed": true,
+   "detail": "",
+   "fold": "F1"
+  },
+  {
+   "check": "protected rows absent (T <= DEV_END)",
+   "passed": true,
+   "detail": "29184",
+   "fold": "F4"
+  },
+  {
+   "check": "C5 inputs (x, ctx, anchors, profile, R, local anomaly, q, p0) invariant to rows after the origin",
+   "passed": true,
+   "detail": "",
+   "fold": "F4"
+  },
+  {
+   "check": "planted leaky profile cutoff (after the target bin) is detected",
+   "passed": true,
+   "detail": "",
+   "fold": "F4"
+  },
+  {
+   "check": "profile at holdout/evaluation rows frozen at the fit end (inner end / fold end)",
+   "passed": true,
+   "detail": "",
+   "fold": "F4"
+  },
+  {
+   "check": "training gradients invariant to inner-holdout outcomes (A1, A2, A3)",
+   "passed": true,
+   "detail": "",
+   "fold": "F4"
+  },
+  {
+   "check": "real zero demand distinguished from a missing measurement (availability, anomaly, q)",
+   "passed": true,
+   "detail": "",
+   "fold": "F4"
+  },
+  {
+   "check": "masked (corrupted) recent bins never reach any input (k = 4, 12); visible when unmasked",
+   "passed": true,
+   "detail": "",
+   "fold": "F4"
+  },
+  {
+   "check": "micro-batch accumulation equals the single effective-batch gradient (FP32, rel. grad norm <= 1e-4)",
+   "passed": true,
+   "detail": "worst 4.78e-07",
+   "fold": "F4"
+  },
+  {
+   "check": "AMP diagnostic: fp16-autocast loss and gradients finite (relative differences to FP32 recorded, not thresholded)",
+   "passed": true,
+   "detail": "A1/arrivals loss 4.3e-05 grad 4.5e-04; A1/status loss 2.4e-06 grad 4.3e-04; A2/arrivals loss 2.2e-05 grad 4.7e-04; A2/status loss 4.0e-05 grad 8.1e-04; A3/arrivals loss 3.5e-07 grad 3.8e-04; A3/status loss 8.2e-08 grad 1.4e-02",
+   "amp": [
+    {
+     "model": "A1",
+     "task": "arrivals",
+     "loss_rel": 4.317903585615568e-05,
+     "grad_rel": 0.00045122779556550086,
+     "finite": true
+    },
+    {
+     "model": "A1",
+     "task": "status",
+     "loss_rel": 2.3750285436108243e-06,
+     "grad_rel": 0.00043163515510968864,
+     "finite": true
+    },
+    {
+     "model": "A2",
+     "task": "arrivals",
+     "loss_rel": 2.2428295778809115e-05,
+     "grad_rel": 0.00047380145406350493,
+     "finite": true
+    },
+    {
+     "model": "A2",
+     "task": "status",
+     "loss_rel": 3.994186772615649e-05,
+     "grad_rel": 0.0008115924429148436,
+     "finite": true
+    },
+    {
+     "model": "A3",
+     "task": "arrivals",
+     "loss_rel": 3.5232241657467966e-07,
+     "grad_rel": 0.0003775649529416114,
+     "finite": true
+    },
+    {
+     "model": "A3",
+     "task": "status",
+     "loss_rel": 8.205131507565966e-08,
+     "grad_rel": 0.014368188567459583,
+     "finite": true
+    }
+   ],
+   "fold": "F4"
+  },
+  {
+   "check": "finite outputs for every architecture and task",
+   "passed": true,
+   "detail": "",
+   "fold": "F4"
+  },
+  {
+   "check": "RASP flow mean at initialisation = causal profile anchor (inverse softplus exact)",
+   "passed": true,
+   "detail": "",
+   "fold": "F4"
+  },
+  {
+   "check": "CPU/GPU parity of C5 inputs (<= 1e-5) and forward passes (<= 1e-4)",
+   "fold": "F4",
+   "passed": true,
+   "detail": "{\"inputs_departures\": 4.76837158203125e-07, \"A1_departures\": 5.5730342864990234e-06, \"A2_departures\": 2.384185791015625e-07, \"A3_departures\": 2.384185791015625e-07, \"inputs_arrivals\": 4.76837158203125e-07, \"A1_arrivals\": 5.5730342864990234e-06, \"A2_arrivals\": 2.384185791015625e-07, \"A3_arrivals\": 2.384185791015625e-07, \"inputs_status\": 4.76837158203125e-07, \"A1_status\": 1.0326504707336426e-05, \"A2_status\": 2.980232238769531e-07, \"A3_status\": 4.76837158203125e-07}"
+  }
+ ],
+ "parity": {
+  "inputs_departures": 4.76837158203125e-07,
+  "A1_departures": 5.5730342864990234e-06,
+  "A2_departures": 2.384185791015625e-07,
+  "A3_departures": 2.384185791015625e-07,
+  "inputs_arrivals": 4.76837158203125e-07,
+  "A1_arrivals": 5.5730342864990234e-06,
+  "A2_arrivals": 2.384185791015625e-07,
+  "A3_arrivals": 2.384185791015625e-07,
+  "inputs_status": 4.76837158203125e-07,
+  "A1_status": 1.0326504707336426e-05,
+  "A2_status": 2.980232238769531e-07,
+  "A3_status": 4.76837158203125e-07
+ },
+ "all_passed": true,
+ "seconds": 16.6
+}

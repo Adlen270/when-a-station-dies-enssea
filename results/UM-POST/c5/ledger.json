@@ -1,0 +1,90 @@
+{
+ "entries": [
+  {
+   "what": "c5_checks",
+   "seconds": 17.53,
+   "utc": "2026-12-27T17:28:28Z",
+   "session": "2026-12-27T17:27:44Z"
+  },
+  {
+   "what": "A3-direct/departures/F1/s0",
+   "seconds": 411.34,
+   "utc": "2026-12-27T17:55:08Z",
+   "session": "2026-12-27T17:33:10Z",
+   "kind": "job",
+   "model": "A3-direct",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "A3-direct/departures/F2/s0",
+   "seconds": 280.34,
+   "utc": "2026-12-27T17:59:49Z",
+   "session": "2026-12-27T17:33:10Z",
+   "kind": "job",
+   "model": "A3-direct",
+   "task": "departures",
+   "fold": "F2"
+  },
+  {
+   "what": "A3-direct/departures/F3/s0",
+   "seconds": 536.92,
+   "utc": "2026-12-27T18:08:46Z",
+   "session": "2026-12-27T17:33:10Z",
+   "kind": "job",
+   "model": "A3-direct",
+   "task": "departures",
+   "fold": "F3"
+  },
+  {
+   "what": "A3-direct/departures/F4/s0",
+   "seconds": 682.79,
+   "utc": "2026-12-27T18:20:09Z",
+   "session": "2026-12-27T17:33:10Z",
+   "kind": "job",
+   "model": "A3-direct",
+   "task": "departures",
+   "fold": "F4"
+  },
+  {
+   "what": "A3/departures/F1/s1",
+   "seconds": 402.93,
+   "utc": "2026-12-27T18:26:54Z",
+   "session": "2026-12-27T17:33:10Z",
+   "kind": "job",
+   "model": "A3",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "A3/departures/F2/s1",
+   "seconds": 467.41,
+   "utc": "2026-12-27T18:34:42Z",
+   "session": "2026-12-27T17:33:10Z",
+   "kind": "job",
+   "model": "A3",
+   "task": "departures",
+   "fold": "F2"
+  },
+  {
+   "what": "A3/departures/F3/s1",
+   "seconds": 605.67,
+   "utc": "2026-12-27T18:44:48Z",
+   "session": "2026-12-27T17:33:10Z",
+   "kind": "job",
+   "model": "A3",
+   "task": "departures",
+   "fold": "F3"
+  },
+  {
+   "what": "A3/departures/F4/s1",
+   "seconds": 596.99,
+   "utc": "2026-12-27T18:54:46Z",
+   "session": "2026-12-27T17:33:10Z",
+   "kind": "job",
+   "model": "A3",
+   "task": "departures",
+   "fold": "F4"
+  }
+ ]
+}

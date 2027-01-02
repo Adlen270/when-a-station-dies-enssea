@@ -1,0 +1,71 @@
+{
+ "job": "B05/status/F4/s0",
+ "key": "d552bb2b68af6ae9",
+ "model": "B05",
+ "family": "naive",
+ "task": "status",
+ "fold": "F4",
+ "seed": 0,
+ "seconds": 74.9,
+ "train_seconds": 0.35,
+ "eval_seconds": 74.55,
+ "utc": "2026-12-25T01:21:32Z",
+ "device": "cuda",
+ "prediction_file": "predictions/B05/F4_status_s0.npz",
+ "targets_file": "targets/F4_status.npz",
+ "n_eval_cells": 14084235,
+ "samples": {
+  "eval": {
+   "h1": 3525546,
+   "h2": 3524350,
+   "h4": 3521956,
+   "h12": 3512383
+  },
+  "refit": {
+   "h1": 31125699,
+   "h2": 31125699,
+   "h4": 31125699,
+   "h12": 31125699,
+   "origins": 26208
+  }
+ },
+ "numerics": {
+  "cells": 14284800,
+  "nan": 0,
+  "inf": 0,
+  "prob_out_of_range": 0,
+  "max_row_sum_dev": 1.1920928955078125e-07,
+  "min_prob": 5.852324402866316e-09,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "numerical_warnings": [],
+ "quant_audit": {
+  "dtype": "float16",
+  "max_metric_reldiff": 6.139356642492268e-07,
+  "worst_metric": [
+   "log_loss_reldiff",
+   1
+  ],
+  "argmax_changed": 0
+ },
+ "host_rss_peak_gb": 4.955,
+ "device_used_peak_gb": 1.408,
+ "host_available_min_gb": 47.423,
+ "peak_alloc_gb": 1.0921273231506348,
+ "peak_reserved_gb": 1.166015625,
+ "fallback_share": 0.0,
+ "profile": {
+  "flow_keys_without_data": 0,
+  "flow_keys_fallback_slot": 0,
+  "status_label_count": 31125699,
+  "status_class_counts": [
+   890658,
+   28435838,
+   1799203
+  ],
+  "majority_class": 1,
+  "fit_end": 26208
+ },
+ "fold_state": "14bda42fc899bfa1"
+}

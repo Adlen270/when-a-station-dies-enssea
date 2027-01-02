@@ -1,0 +1,4 @@
+model,task,trainable_params
+B09,arrivals,33284
+B09,departures,33284
+B09,status,34316

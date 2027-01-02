@@ -1,0 +1,73 @@
+{
+ "stage": "C5G",
+ "included": [
+  "g2_matched",
+  "g3_interventions",
+  "g2_adaptive",
+  "g4_corruption"
+ ],
+ "mandatory_ok": true,
+ "rows": [
+  {
+   "stage": "C5G",
+   "group": "g2_matched",
+   "mandatory": true,
+   "units": 92,
+   "pending": 92,
+   "pending_seconds": 1615.8,
+   "upper_seconds": 2019.7,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5G",
+   "group": "g1_probes",
+   "mandatory": false,
+   "units": 40,
+   "pending": 40,
+   "pending_seconds": 1710.3,
+   "upper_seconds": 2137.9,
+   "declared": false,
+   "fits": true,
+   "included": false
+  },
+  {
+   "stage": "C5G",
+   "group": "g3_interventions",
+   "mandatory": false,
+   "units": 12,
+   "pending": 12,
+   "pending_seconds": 168.4,
+   "upper_seconds": 210.5,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5G",
+   "group": "g2_adaptive",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 203.3,
+   "upper_seconds": 254.2,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5G",
+   "group": "g4_corruption",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 163.4,
+   "upper_seconds": 204.2,
+   "declared": true,
+   "fits": true,
+   "included": true
+  }
+ ],
+ "remaining_s": 6657.2
+}

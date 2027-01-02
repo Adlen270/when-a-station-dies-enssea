@@ -1,0 +1,48 @@
+{
+ "uid": "robust/A2/departures/F3",
+ "key": "eee82e1e8bcbf891",
+ "stage": "C6",
+ "seconds": 70.72,
+ "estimate_s": 74.3,
+ "utc": "2026-12-27T05:56:49Z",
+ "model": "A2",
+ "results": {
+  "clean": {
+   "mae": 0.7437453711795604,
+   "rmse": 1.2512761328946516,
+   "wape": 0.6834376115274307,
+   "poisson_deviance": 0.9950363563437733
+  },
+  "network_gap_1h": {
+   "mae": 0.7501427104145191,
+   "rmse": 1.3377382173320895,
+   "wape": 0.689316212479174,
+   "poisson_deviance": 1.0631204938486802
+  },
+  "contiguous_gap_6h": {
+   "mae": 0.771431245487041,
+   "rmse": 1.426373309463601,
+   "wape": 0.70887853330385,
+   "poisson_deviance": 1.212282000187831
+  },
+  "station_missing20_3h": {
+   "mae": 0.7494824466045503,
+   "rmse": 1.2902815899903464,
+   "wape": 0.6887094871955634,
+   "poisson_deviance": 1.0332046623668698
+  },
+  "clustered_missing_3h": {
+   "mae": 0.749035118193623,
+   "rmse": 1.2866842677075734,
+   "wape": 0.6882984311102694,
+   "poisson_deviance": 1.0320430836963106
+  },
+  "stale_status_2h": {
+   "mae": 0.7342395740452818,
+   "rmse": 1.2801126616936653,
+   "wape": 0.6747026068593517,
+   "poisson_deviance": 1.0345367323011743
+  }
+ },
+ "simulated": true
+}

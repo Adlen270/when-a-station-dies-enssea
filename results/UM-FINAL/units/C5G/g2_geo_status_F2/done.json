@@ -1,0 +1,12 @@
+{
+ "uid": "g2/geo/status/F2",
+ "key": "d11d2a2fe2ff26d0",
+ "stage": "C5G",
+ "seconds": 8.56,
+ "estimate_s": 11.5,
+ "utc": "2026-12-27T04:06:28Z",
+ "kind": "geo",
+ "n_params": 2739,
+ "epochs": 2,
+ "final_train_loss": 0.13046028084303224
+}

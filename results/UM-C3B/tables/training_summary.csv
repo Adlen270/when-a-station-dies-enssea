@@ -1,0 +1,9 @@
+model,task,fold,seconds,train_seconds,best_epoch,epochs_inner,stop_reason,best_holdout_loss,micro_batch,n_params,optimizer_updates,amp_skipped_steps,nonfinite_grad_steps,clipped_steps,peak_alloc_gb,peak_reserved_gb,host_rss_peak_gb,selected_epoch,selection_matches_c3b_cap
+B09NR,arrivals,F1,34.78,,,,,,,33284,,,,,,,,5.0,False
+B09NR,departures,F1,28.21,,,,,,,33284,,,,,,,,5.0,False
+B13,arrivals,F1,2214.48,2147.48,2.0,3.0,epoch_cap,0.2212464749002006,16.0,1247940,3006.0,0.0,0.0,17.0,8.18586254119873,14.43359375,3.89,,
+B13,departures,F1,2207.28,2140.29,3.0,3.0,epoch_cap_still_improving,0.23112948379527515,16.0,1247940,3006.0,0.0,0.0,14.0,8.186732292175293,14.369140625,3.909,,
+B14,arrivals,F1,2561.03,2471.66,3.0,3.0,epoch_cap_still_improving,0.23148366234356255,16.0,131236,3006.0,0.0,0.0,9.0,9.325177192687988,13.54296875,4.029,,
+B14,departures,F1,2558.65,2469.45,3.0,3.0,epoch_cap_still_improving,0.23882046837676707,16.0,131236,3006.0,0.0,0.0,8.0,9.325177192687988,13.54296875,4.017,,
+B15,arrivals,F1,1305.94,1272.55,3.0,3.0,epoch_cap_still_improving,0.2478358826517081,16.0,146212,3006.0,0.0,0.0,3.0,4.358962059020996,5.859375,4.021,,
+B15,departures,F1,1307.42,1273.97,3.0,3.0,epoch_cap_still_improving,0.2571554141459419,16.0,146212,3006.0,2.0,2.0,2.0,4.358962059020996,5.859375,4.035,,

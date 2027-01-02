@@ -1,0 +1,12 @@
+{
+ "uid": "g2/adaptive/arrivals/F3",
+ "key": "42f19a40440afb83",
+ "stage": "C5G",
+ "seconds": 24.25,
+ "estimate_s": 26.9,
+ "utc": "2026-12-27T04:00:17Z",
+ "kind": "adaptive",
+ "n_params": 12241,
+ "epochs": 2,
+ "final_train_loss": 0.3456844481544636
+}

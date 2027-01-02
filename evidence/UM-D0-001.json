@@ -1,0 +1,302 @@
+{
+  "experiment_id": "UM-D0-001",
+  "archive": "urban_mobility_1200.zip",
+  "dataset_version": "1.0",
+  "station_time_cells": 49075200,
+  "split_boundaries_utc": {
+    "train": {
+      "start": "2024-11-01T00:00:00+00:00",
+      "last": "2025-08-31T23:45:00+00:00"
+    },
+    "validation": {
+      "start": "2025-09-01T00:00:00+00:00",
+      "last": "2025-10-31T23:45:00+00:00"
+    },
+    "test": {
+      "start": "2025-11-01T00:00:00+00:00",
+      "last": "2025-12-31T23:45:00+00:00"
+    }
+  },
+  "flow_totals": [
+    40259831,
+    40160518
+  ],
+  "class_counts": {
+    "train": {
+      "0": 1014251,
+      "1": 31639497,
+      "2": 1998693
+    },
+    "validation": {
+      "0": 285058,
+      "1": 6141038,
+      "2": 391380
+    },
+    "test": {
+      "0": 267548,
+      "1": 6174734,
+      "2": 296345
+    }
+  },
+  "checks": [
+    {
+      "name": "archive_members",
+      "passed": true,
+      "detail": {
+        "entries": 42,
+        "expected": 42
+      }
+    },
+    {
+      "name": "manifest_sha256_and_sizes",
+      "passed": true,
+      "detail": {
+        "verified": 41,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "contiguous_chronological_splits",
+      "passed": true,
+      "detail": {
+        "train": [
+          0,
+          29184
+        ],
+        "validation": [
+          29184,
+          35040
+        ],
+        "test": [
+          35040,
+          40896
+        ]
+      }
+    },
+    {
+      "name": "utc_grid",
+      "passed": true,
+      "detail": {
+        "time_steps": 40896,
+        "interval_seconds": 900
+      }
+    },
+    {
+      "name": "station_indices",
+      "passed": true,
+      "detail": 1200
+    },
+    {
+      "name": "unique_id",
+      "passed": true,
+      "detail": 1200
+    },
+    {
+      "name": "unique_nuid",
+      "passed": true,
+      "detail": 1200
+    },
+    {
+      "name": "unique_trip_station_id",
+      "passed": true,
+      "detail": 1200
+    },
+    {
+      "name": "selection_last_seen_before_validation",
+      "passed": true,
+      "detail": {
+        "latest_selection_record": "2025-08-31T23:57:15.000000",
+        "validation_start": "2025-09-01T00:00:00+00:00",
+        "note": "Date check only; selection provenance still requires independent review."
+      }
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202411.npy",
+      "passed": true,
+      "detail": [
+        2880,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202412.npy",
+      "passed": true,
+      "detail": [
+        2976,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202501.npy",
+      "passed": true,
+      "detail": [
+        2976,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202502.npy",
+      "passed": true,
+      "detail": [
+        2688,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202503.npy",
+      "passed": true,
+      "detail": [
+        2976,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202504.npy",
+      "passed": true,
+      "detail": [
+        2880,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202505.npy",
+      "passed": true,
+      "detail": [
+        2976,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202506.npy",
+      "passed": true,
+      "detail": [
+        2880,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202507.npy",
+      "passed": true,
+      "detail": [
+        2976,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202508.npy",
+      "passed": true,
+      "detail": [
+        2976,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202509.npy",
+      "passed": true,
+      "detail": [
+        2880,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202510.npy",
+      "passed": true,
+      "detail": [
+        2976,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202511.npy",
+      "passed": true,
+      "detail": [
+        2880,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_array:processed_flows/flows_202512.npy",
+      "passed": true,
+      "detail": [
+        2976,
+        1200,
+        2
+      ]
+    },
+    {
+      "name": "flow_time_coverage",
+      "passed": true,
+      "detail": 40896
+    },
+    {
+      "name": "flow_mask",
+      "passed": true,
+      "detail": {
+        "valid": 40784
+      }
+    },
+    {
+      "name": "od_array",
+      "passed": true,
+      "detail": {
+        "edges_with_trips": 746977,
+        "note": "Training-only provenance not independently verified by shape and integrity checks."
+      }
+    },
+    {
+      "name": "classification_arrays",
+      "passed": true,
+      "detail": [
+        1200,
+        40896
+      ]
+    },
+    {
+      "name": "classification_mask_excludes_unknown",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "classification_count:train",
+      "passed": true,
+      "detail": {
+        "observed": 34652441,
+        "reported": 34652441
+      }
+    },
+    {
+      "name": "classification_count:validation",
+      "passed": true,
+      "detail": {
+        "observed": 6817476,
+        "reported": 6817476
+      }
+    },
+    {
+      "name": "classification_count:test",
+      "passed": true,
+      "detail": {
+        "observed": 6738627,
+        "reported": 6738627
+      }
+    }
+  ],
+  "decision": "PASS_PACKAGE_CHECKS",
+  "limitations": [
+    "Package checks do not independently reconstruct source records.",
+    "Station selection, OD training-only provenance, split-aware target loader, weather availability, and outage handling still need review."
+  ]
+}

@@ -1,0 +1,277 @@
+{
+ "version": "UM-FINAL-campaign-v2",
+ "freeze_manifest_sha256": "553f465084c7e0f8e8a2fb44120d500739629e32543ebe45430d83ad54aab011",
+ "c7_plan_sha256": "8c1936aab4f776df3343e12170ac68d1c173a4353c7cc389aa30b78f970b7462",
+ "c7_plan_included": [
+  "validation_test_primary",
+  "test_descriptive"
+ ],
+ "selected": {
+  "departures": "A3",
+  "arrivals": "A3",
+  "status": "A3"
+ },
+ "research_arm": {
+  "departures": "A3",
+  "arrivals": "A3",
+  "status": "A3"
+ },
+ "operational_arm": {
+  "departures": "A3",
+  "arrivals": "A3",
+  "status": "A3"
+ },
+ "baseline_wins": {},
+ "scores": {
+  "departures": {
+   "A1": 0.8773840416233423,
+   "A2": 0.875012896732064,
+   "A3": 0.8748736467035968
+  },
+  "arrivals": {
+   "A1": 0.8779637051186702,
+   "A2": 0.8731584979721438,
+   "A3": 0.8724204993571243
+  },
+  "status": {
+   "A1": -0.695202048067406,
+   "A2": -0.6930932800943141,
+   "A3": -0.7100308151700941
+  }
+ },
+ "operational_scores": {
+  "departures": {
+   "A1": 0.8773840416233423,
+   "A2": 0.875012896732064,
+   "A3": 0.8748736467035968,
+   "B02": 1.2659251908339981,
+   "B05": 1.0,
+   "B09": 0.8883133448842924,
+   "BLEND": 0.9078961741441927
+  },
+  "arrivals": {
+   "A1": 0.8779637051186702,
+   "A2": 0.8731584979721438,
+   "A3": 0.8724204993571243,
+   "B02": 1.270950030019703,
+   "B05": 1.0,
+   "B09": 0.9091122315717957,
+   "BLEND": 0.911489336948502
+  },
+  "status": {
+   "A1": -0.695202048067406,
+   "A2": -0.6930932800943141,
+   "A3": -0.7100308151700941,
+   "B02": -0.6994071481379155,
+   "B05": -0.3518586667811767,
+   "B09": -0.7015576627922548
+  }
+ },
+ "final_entries": [
+  {
+   "model": "A3",
+   "task": "departures",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A3/departures/F4_s0/final_model.pt",
+   "sha256": "cfbad6632c66373562078e6498c087d6797cf51c804b889692c80210993bafe0",
+   "job_key": "b39a62b40f4df97a",
+   "best_epoch": 4,
+   "train_seconds": 694.75,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   },
+   "role": "research_arm_F4_checkpoint"
+  },
+  {
+   "model": "B09",
+   "task": "departures",
+   "checkpoint": "/content/drive/MyDrive/UM-C1-001/UM-C3/jobs/B09/departures/F4_s0/final_model.pt",
+   "sha256": "097df6a42293685a5adfe0d651ba0715273e8c10005f3007959588bcb9685aa9",
+   "role": "comparator"
+  },
+  {
+   "model": "A3",
+   "task": "arrivals",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A3/arrivals/F4_s0/final_model.pt",
+   "sha256": "dc243e1fb9fb23d4b2bf05c773d1c469df8b19db5f5dd86231241a3d9dee79b4",
+   "job_key": "1601c9602a97e6c0",
+   "best_epoch": 4,
+   "train_seconds": 696.81,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   },
+   "role": "research_arm_F4_checkpoint"
+  },
+  {
+   "model": "B09",
+   "task": "arrivals",
+   "checkpoint": "/content/drive/MyDrive/UM-C1-001/UM-C3/jobs/B09/arrivals/F4_s0/final_model.pt",
+   "sha256": "c5608e4f31a731aebd1d65b47650c039b7e6aedc8a955fb08e905a713dc6086c",
+   "role": "comparator"
+  },
+  {
+   "model": "A3",
+   "task": "status",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A3/status/F4_s0/final_model.pt",
+   "sha256": "efbd4cbe260d2f5acadfaabe91cbe64fc815093ce73721db550d9fae900e79d5",
+   "job_key": "182e5f3fb0878b4d",
+   "best_epoch": 4,
+   "train_seconds": 763.62,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   },
+   "role": "research_arm_F4_checkpoint"
+  },
+  {
+   "model": "B09",
+   "task": "status",
+   "checkpoint": "/content/drive/MyDrive/UM-C1-001/UM-C3/jobs/B09/status/F4_s0/final_model.pt",
+   "sha256": "d8412f42c3c58d02caccfe9e54289c9f40a926028e43c22c0901548fd6ff7a1b",
+   "role": "comparator"
+  }
+ ],
+ "descriptive_entries": [
+  {
+   "model": "A1",
+   "task": "departures",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A1/departures/F4_s0/final_model.pt",
+   "sha256": "b55aea6e25eadc9c4825ca1f1104db71360c4e22b368b07d37632004ac9d89d3",
+   "job_key": "5eefa36a58e6c5be",
+   "best_epoch": 4,
+   "train_seconds": 1217.69,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   },
+   "role": "descriptive"
+  },
+  {
+   "model": "A1",
+   "task": "arrivals",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A1/arrivals/F4_s0/final_model.pt",
+   "sha256": "3fb5bd04ecac7bf56716b1f01261027c223b01110ceea72f0fa638934c39adb3",
+   "job_key": "a20a688d925c3837",
+   "best_epoch": 4,
+   "train_seconds": 1215.62,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   },
+   "role": "descriptive"
+  },
+  {
+   "model": "A1",
+   "task": "status",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A1/status/F4_s0/final_model.pt",
+   "sha256": "fb0060f4877c286a096f67094897e261aaac4d4816b7760d56cd84335f5a1965",
+   "job_key": "b33cc2d81ead468b",
+   "best_epoch": 3,
+   "train_seconds": 1137.41,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   },
+   "role": "descriptive"
+  },
+  {
+   "model": "A2",
+   "task": "departures",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A2/departures/F4_s0/final_model.pt",
+   "sha256": "55919b4a6f8cb0c76da8a8ca5dbffc05959ba4128ee2db64c9894fec875d78b5",
+   "job_key": "754be8e6c6858d18",
+   "best_epoch": 4,
+   "train_seconds": 1247.85,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   },
+   "role": "descriptive"
+  },
+  {
+   "model": "A2",
+   "task": "arrivals",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A2/arrivals/F4_s0/final_model.pt",
+   "sha256": "1cc42b37bc7b86b4f4b99ed2dbe92768a05f57b1fffabc8af1951f2440f18ebd",
+   "job_key": "5e3907ffdfeb952e",
+   "best_epoch": 4,
+   "train_seconds": 1248.72,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   },
+   "role": "descriptive"
+  },
+  {
+   "model": "A2",
+   "task": "status",
+   "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A2/status/F4_s0/final_model.pt",
+   "sha256": "42e581280d9e20b6ef5b33c797f9b4dd4bf07af6bcc0b1ebb7ee25bb8dd67951",
+   "job_key": "244b55a2900e1e81",
+   "best_epoch": 3,
+   "train_seconds": 1156.57,
+   "fit_end": 26208,
+   "state": {},
+   "config": {
+    "capacity": "reduced"
+   },
+   "role": "descriptive"
+  }
+ ],
+ "comparators": {
+  "departures": [
+   "B02",
+   "B05",
+   "B09",
+   "BLEND"
+  ],
+  "arrivals": [
+   "B02",
+   "B05",
+   "B09",
+   "BLEND"
+  ],
+  "status": [
+   "B02",
+   "B05",
+   "B09"
+  ]
+ },
+ "primary_arm": "frozen F4-fold checkpoints for every model (equal training window [0, 26208)): research arm, operational arm, B02, B05, B09, BLEND",
+ "secondary_arm": "refit not declared or not applicable",
+ "test_protocol": {
+  "period": [
+   35040,
+   40896
+  ],
+  "metrics": [
+   "mae",
+   "rmse",
+   "wape",
+   "station_macro_nmae",
+   "poisson_deviance",
+   "macro_f1",
+   "per-class precision/recall",
+   "balanced_accuracy",
+   "log_loss",
+   "brier",
+   "ece",
+   "ap_empty",
+   "ap_full",
+   "transition/no_transition",
+   "reported-disruption populations"
+  ],
+  "comparisons": "C2: paired day-block bootstrap (7 flows / 3 status days, B=1000), 1% minimum, MAE and RMSE agreement, Bonferroni over horizons",
+  "rule": "evaluated once; no tuning after test access; each arm gated separately"
+ },
+ "utc": "2026-12-27T08:19:36Z"
+}

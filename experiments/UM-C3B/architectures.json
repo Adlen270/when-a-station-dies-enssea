@@ -1,0 +1,222 @@
+{
+ "B13": {
+  "config": {
+   "name": "STGCN (fixed geographic graph, Chebyshev K=3)",
+   "arch": "stgcn",
+   "lookback": 96,
+   "kt": 3,
+   "ks": 3,
+   "blocks": [
+    [
+     64,
+     16,
+     64
+    ],
+    [
+     64,
+     16,
+     64
+    ]
+   ],
+   "prop": "dense",
+   "graph": "distance",
+   "id": "B13",
+   "version": "UM-C3B-stgnn-v1",
+   "family": "stgnn",
+   "train": {
+    "effective_batch": 16,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "max_epochs": 5,
+    "patience": 2,
+    "amp": "fp16",
+    "micro_batches": [
+     1,
+     2,
+     4,
+     8,
+     16
+    ],
+    "mem_fraction": 0.8,
+    "optimizer": "Adam"
+   }
+  },
+  "reference": {
+   "paper": "Yu, Yin, Zhu (2018). Spatio-Temporal Graph Convolutional Networks: A Deep Learning Framework for Traffic Forecasting. IJCAI 2018, pp. 3634-3640. arXiv:1709.04875",
+   "code": "https://github.com/VeritasYin/STGCN_IJCAI-18 (official TensorFlow)"
+  },
+  "deviations": [
+   "Input window 96 steps (24 h) and 32 C3 input channels for all three models, identical to the B09 GRU comparator (papers: 12 steps of speed/flow).",
+   "Direct four-horizon output through the C3 head (MLP on the final representation + static and target-calendar context), identical to B09; the papers use a 1x1 convolution / fully connected output over 12 consecutive horizons.",
+   "Masked Poisson NLL on counts (C3 loss contract); the papers use MAE / L1 or L2 on normalised speeds.",
+   "Effective batch 16 origins x 1,200 stations, Adam 1e-3, no weight decay, gradient clip 1.0, fp16 autocast: the C3 settings, not the paper settings (batch 50/64, lr schedules).",
+   "No dropout (C3 portfolio has none; keeps gradient accumulation exactly equivalent across micro-batch sizes).",
+   "Diagnostic protocol: at most 5 inner epochs, patience 2, no refit, checkpoint selected on the inner holdout only.",
+   "Two ST-Conv blocks (64, 16, 64) as in the paper; Kt = 3, Ks = 3 Chebyshev on the C0 static distance kNN Gaussian graph (symmetric, 10-17 neighbours) with exact lambda_max; temporal output layer (kernel 88, GLU) + layer norm, then the C3 head replaces the paper's sigmoid 1x1 convolution + fully connected layer.",
+   "Graph propagation as a dense (N x N) matrix product on tensor cores by default; an exact sparse neighbour-gather implementation is profiled as the alternative (prop='sparse'). Both compute the same operator."
+  ],
+  "params": {
+   "arrivals": 1247940,
+   "departures": 1247940
+  },
+  "complexity_macs_per_origin": {
+   "graph_macs": 33914880000,
+   "conv_macs": 5382144000
+  }
+ },
+ "B14": {
+  "config": {
+   "name": "Graph WaveNet (fixed transition + adaptive adjacency)",
+   "arch": "gwn",
+   "lookback": 96,
+   "residual": 32,
+   "dilation_ch": 32,
+   "skip": 64,
+   "end": 128,
+   "kernel": 2,
+   "dilations": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    32
+   ],
+   "order": 2,
+   "emb": 10,
+   "prop": "dense",
+   "graph": "distance",
+   "id": "B14",
+   "version": "UM-C3B-stgnn-v1",
+   "family": "stgnn",
+   "train": {
+    "effective_batch": 16,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "max_epochs": 5,
+    "patience": 2,
+    "amp": "fp16",
+    "micro_batches": [
+     1,
+     2,
+     4,
+     8,
+     16
+    ],
+    "mem_fraction": 0.8,
+    "optimizer": "Adam"
+   }
+  },
+  "reference": {
+   "paper": "Wu, Pan, Long, Jiang, Zhang (2019). Graph WaveNet for Deep Spatial-Temporal Graph Modeling. IJCAI 2019, pp. 1907-1913. arXiv:1906.00121",
+   "code": "https://github.com/nnzhan/Graph-WaveNet (official PyTorch)"
+  },
+  "deviations": [
+   "Input window 96 steps (24 h) and 32 C3 input channels for all three models, identical to the B09 GRU comparator (papers: 12 steps of speed/flow).",
+   "Direct four-horizon output through the C3 head (MLP on the final representation + static and target-calendar context), identical to B09; the papers use a 1x1 convolution / fully connected output over 12 consecutive horizons.",
+   "Masked Poisson NLL on counts (C3 loss contract); the papers use MAE / L1 or L2 on normalised speeds.",
+   "Effective batch 16 origins x 1,200 stations, Adam 1e-3, no weight decay, gradient clip 1.0, fp16 autocast: the C3 settings, not the paper settings (batch 50/64, lr schedules).",
+   "No dropout (C3 portfolio has none; keeps gradient accumulation exactly equivalent across micro-batch sizes).",
+   "Diagnostic protocol: at most 5 inner epochs, patience 2, no refit, checkpoint selected on the inner holdout only.",
+   "One stack of 7 gated dilated layers, kernel 2, dilations (1, 2, 4, 8, 16, 32, 32): receptive field 96 = window, so the representation of the last step sees the whole window (paper: 4 blocks x (1, 2), receptive field 13 for 12 inputs).",
+   "Residual / dilation 32, skip 64, end 128 channels (paper 32 / 32 / 256 / 512): compact as required by the brief.",
+   "The C0 distance graph is symmetric, so the forward and backward transition matrices are identical: one fixed support D^-1 A plus the adaptive support softmax(relu(E1 E2^T)), diffusion order 2 (paper: two transition supports + adaptive).",
+   "The last layer's graph convolution and residual branch are not computed: their output is unused in the official code (only the skip sum feeds the output), so outputs are identical and the dead parameters are absent.",
+   "LayerNorm over channels instead of BatchNorm2d (batch statistics would depend on the memory-dependent micro-batch size).",
+   "Node embeddings dimension 10, initialised N(0, 1) as in the official code; dense adaptive adjacency, no top-k sparsification.",
+   "Fixed transition support propagated densely by default; prop='sparse' is the exact neighbour-gather alternative (profiled).",
+   "Diffusion follows the paper's equation (P x, A x: row i aggregates over j); the official code's einsum aggregates with the transposed matrices."
+  ],
+  "params": {
+   "arrivals": 131236,
+   "departures": 131236
+  },
+  "complexity_macs_per_origin": {
+   "graph_macs": 84049920000,
+   "conv_macs": 5047910400
+  }
+ },
+ "B15": {
+  "config": {
+   "name": "AGCRN (node-adaptive parameters, adaptive graph, 1 layer)",
+   "arch": "agcrn",
+   "lookback": 96,
+   "hidden": 32,
+   "emb": 10,
+   "cheb_k": 2,
+   "id": "B15",
+   "version": "UM-C3B-stgnn-v1",
+   "family": "stgnn",
+   "train": {
+    "effective_batch": 16,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "max_epochs": 5,
+    "patience": 2,
+    "amp": "fp16",
+    "micro_batches": [
+     1,
+     2,
+     4,
+     8,
+     16
+    ],
+    "mem_fraction": 0.8,
+    "optimizer": "Adam"
+   }
+  },
+  "reference": {
+   "paper": "Bai, Yao, Li, Wang, Wang (2020). Adaptive Graph Convolutional Recurrent Network for Traffic Forecasting. NeurIPS 2020. arXiv:2007.02842",
+   "code": "https://github.com/LeiBAI/AGCRN (official PyTorch)"
+  },
+  "deviations": [
+   "Input window 96 steps (24 h) and 32 C3 input channels for all three models, identical to the B09 GRU comparator (papers: 12 steps of speed/flow).",
+   "Direct four-horizon output through the C3 head (MLP on the final representation + static and target-calendar context), identical to B09; the papers use a 1x1 convolution / fully connected output over 12 consecutive horizons.",
+   "Masked Poisson NLL on counts (C3 loss contract); the papers use MAE / L1 or L2 on normalised speeds.",
+   "Effective batch 16 origins x 1,200 stations, Adam 1e-3, no weight decay, gradient clip 1.0, fp16 autocast: the C3 settings, not the paper settings (batch 50/64, lr schedules).",
+   "No dropout (C3 portfolio has none; keeps gradient accumulation exactly equivalent across micro-batch sizes).",
+   "Diagnostic protocol: at most 5 inner epochs, patience 2, no refit, checkpoint selected on the inner holdout only.",
+   "One AGCRN layer, hidden 32, embedding 10, Chebyshev order 2 (supports I and softmax(relu(E E^T))) (paper: 2 layers, hidden 64, embedding 10 for PEMS04).",
+   "Node-specific weights and the adaptive support are generated once per forward pass and reused at every recurrent step (mathematically identical to recomputing them per step; never cached across optimizer updates).",
+   "Output from the last hidden state through the C3 head (paper: 1x1 convolution over the last hidden state)."
+  ],
+  "params": {
+   "arrivals": 146212,
+   "departures": 146212
+  },
+  "complexity_macs_per_origin": {
+   "graph_macs": 13271040000,
+   "conv_macs": 1415577600
+  }
+ },
+ "fixed_graph": {
+  "n": 1200,
+  "symmetric": true,
+  "nnz_offdiag": 13592,
+  "degree_min": 10,
+  "degree_max": 17,
+  "lambda_max": 1.9999998109337622,
+  "transition_fwd_equals_bwd": true,
+  "weight_quantiles": [
+   3.0684978520870585e-30,
+   1.4845900481175203e-10,
+   3.5561384379434458e-06,
+   0.00031142904481384903,
+   0.01306883106008172,
+   0.18718500286340647,
+   0.9324788451194763
+  ]
+ },
+ "control": {
+  "id": "B09NR",
+  "params": {
+   "arrivals": 33284,
+   "departures": 33284
+  },
+  "note": "C3 B09 GRU inner checkpoint selected on the inner holdout, evaluated without refit (inference only)"
+ }
+}

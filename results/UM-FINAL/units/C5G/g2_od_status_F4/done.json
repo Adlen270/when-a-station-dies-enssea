@@ -1,0 +1,12 @@
+{
+ "uid": "g2/od/status/F4",
+ "key": "1b5892ecf7b30050",
+ "stage": "C5G",
+ "seconds": 10.75,
+ "estimate_s": 13.8,
+ "utc": "2026-12-27T04:10:57Z",
+ "kind": "od",
+ "n_params": 2739,
+ "epochs": 2,
+ "final_train_loss": 0.13369782093880522
+}

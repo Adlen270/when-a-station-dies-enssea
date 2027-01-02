@@ -1,0 +1,18 @@
+{
+ "uid": "screen/R3/arrivals",
+ "key": "fdf57e8bfffc3d3a",
+ "stage": "C5R",
+ "seconds": 214.76,
+ "estimate_s": 221.6,
+ "utc": "2026-12-27T04:48:34Z",
+ "rep": "R3",
+ "task": "arrivals",
+ "holdout_nll": 0.25692994725573154,
+ "holdout_mae": 0.6695298549221881,
+ "n_params": 22545,
+ "holdout": [
+  16032,
+  17376
+ ],
+ "screen_fold": "F1"
+}

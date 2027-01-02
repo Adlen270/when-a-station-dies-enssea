@@ -1,0 +1,370 @@
+{
+ "experiment_id": "UM-C0-002",
+ "component": "status_followup",
+ "definitions": "at grid time t (as-of state, known observation):\n  open          renting==1 & returning==1\n  partial       exactly one of renting/returning == 0\n  closed_fresh  renting==0 & returning==0 & observation age <= 24 h\n  closed_stale  renting==0 & returning==0 & observation age  > 24 h\nFeed-consistency probe (input-safe at t): trips (dep+arr) recorded at the station in complete bins\nafter the last status observation and before t. In a change-only archive any trip should create a\nnew observation, so many trips since an unchanged observation indicate a stuck/absent feed.",
+ "cell_counts_by_split": {
+  "train": {
+   "open": 34776551,
+   "partial": 3,
+   "closed_fresh": 71120,
+   "closed_stale": 79901
+  },
+  "validation": {
+   "open": 6970139,
+   "partial": 0,
+   "closed_fresh": 34278,
+   "closed_stale": 22783
+  },
+  "test": {
+   "open": 6965187,
+   "partial": 0,
+   "closed_fresh": 29679,
+   "closed_stale": 32334
+  }
+ },
+ "closed_both_flags_total": 270095,
+ "closed_stale_total": 135018,
+ "dev_trips_per_cell_in_bin_ending_at_t": {
+  "train": {
+   "open": 1.6171,
+   "partial": 9.6667,
+   "closed_fresh": 0.2091,
+   "closed_stale": 0.0001
+  },
+  "validation": {
+   "open": 2.2309,
+   "partial": null,
+   "closed_fresh": 0.1015,
+   "closed_stale": 0.0
+  }
+ },
+ "dev_share_cells_with_trip_in_bin_ending_at_t": {
+  "train": {
+   "open": 0.4742,
+   "partial": 1.0,
+   "closed_fresh": 0.0919,
+   "closed_stale": 0.0001
+  },
+  "validation": {
+   "open": 0.5378,
+   "partial": null,
+   "closed_fresh": 0.0352,
+   "closed_stale": 0.0
+  }
+ },
+ "dev_flow_valid_cells": {
+  "train": {
+   "open": 34767234,
+   "partial": 3,
+   "closed_fresh": 71101,
+   "closed_stale": 79733
+  },
+  "validation": {
+   "open": 6970139,
+   "partial": 0,
+   "closed_fresh": 34278,
+   "closed_stale": 22783
+  }
+ },
+ "closed_cells_inside_validated_outage_interval": {
+  "stale": {
+   "train": 23241,
+   "validation": 12675
+  },
+  "fresh": {
+   "train": 13863,
+   "validation": 6251
+  },
+  "note": "validated_outages.csv is evaluation-only; overlap is descriptive"
+ },
+ "stale_episodes": {
+  "count": {
+   "train": 248,
+   "validation": 102,
+   "test": 126
+  },
+  "median_steps": {
+   "train": 115.5,
+   "validation": 95.0,
+   "test": 83.0
+  },
+  "p90_steps": {
+   "train": 582.4000000000001,
+   "validation": 664.2000000000004,
+   "test": 287.5
+  },
+  "end_type": {
+   "train": {
+    "reopened": 176,
+    "other_new_obs": 64,
+    "censored_at_split_end": 8
+   },
+   "validation": {
+    "reopened": 37,
+    "other_new_obs": 39,
+    "censored_at_split_end": 26
+   },
+   "test": {
+    "reopened": 55,
+    "other_new_obs": 57,
+    "censored_at_split_end": 14
+   }
+  }
+ },
+ "stale_closed_train_trips_top_stations": [
+  [
+   976,
+   4
+  ],
+  [
+   261,
+   2
+  ],
+  [
+   674,
+   2
+  ],
+  [
+   1168,
+   1
+  ]
+ ],
+ "freshness_sensitivity_dev": {
+  "train": {
+   "1": {
+    "labels": 25464192,
+    "empty": 634623,
+    "full": 1169941
+   },
+   "3": {
+    "labels": 30937521,
+    "empty": 854592,
+    "full": 1588271
+   },
+   "6": {
+    "labels": 33384776,
+    "empty": 956972,
+    "full": 1828948
+   },
+   "12": {
+    "labels": 34423496,
+    "empty": 1001416,
+    "full": 1959310
+   },
+   "24": {
+    "labels": 34652441,
+    "empty": 1014251,
+    "full": 1998693
+   },
+   "48": {
+    "labels": 34681150,
+    "empty": 1017395,
+    "full": 2009306
+   },
+   "168": {
+    "labels": 34702663,
+    "empty": 1024518,
+    "full": 2012442
+   }
+  },
+  "validation": {
+   "1": {
+    "labels": 5402240,
+    "empty": 189644,
+    "full": 251688
+   },
+   "3": {
+    "labels": 6323820,
+    "empty": 247153,
+    "full": 332527
+   },
+   "6": {
+    "labels": 6683444,
+    "empty": 273263,
+    "full": 373850
+   },
+   "12": {
+    "labels": 6804504,
+    "empty": 283409,
+    "full": 389193
+   },
+   "24": {
+    "labels": 6817476,
+    "empty": 285058,
+    "full": 391380
+   },
+   "48": {
+    "labels": 6821634,
+    "empty": 285657,
+    "full": 392236
+   },
+   "168": {
+    "labels": 6837865,
+    "empty": 288057,
+    "full": 394270
+   }
+  }
+ },
+ "class_by_age_bucket_dev": {
+  "edges_min": [
+   0,
+   15,
+   60,
+   180,
+   360,
+   1440,
+   "inf"
+  ],
+  "classes": [
+   "empty",
+   "normal",
+   "full"
+  ],
+  "train": [
+   [
+    334176,
+    15838336,
+    652400
+   ],
+   [
+    299798,
+    7808535,
+    516552
+   ],
+   [
+    220435,
+    4845334,
+    418988
+   ],
+   [
+    102525,
+    2106142,
+    240896
+   ],
+   [
+    57316,
+    1041145,
+    169855
+   ],
+   [
+    16973,
+    48291,
+    15767
+   ]
+  ],
+  "validation": [
+   [
+    106293,
+    3546353,
+    149032
+   ],
+   [
+    83351,
+    1414555,
+    102656
+   ],
+   [
+    57509,
+    783232,
+    80839
+   ],
+   [
+    26110,
+    292191,
+    41323
+   ],
+   [
+    11795,
+    104707,
+    17530
+   ],
+   [
+    13379,
+    106841,
+    24416
+   ]
+  ]
+ },
+ "feed_consistency_dev": {
+  "train": {
+   "labels": 34652441,
+   "trips_since_ge1": 1665176,
+   "trips_since_ge3": 227453,
+   "trips_since_ge10": 85594
+  },
+  "validation": {
+   "labels": 6817476,
+   "trips_since_ge1": 312783,
+   "trips_since_ge3": 61340,
+   "trips_since_ge10": 26145
+  }
+ },
+ "feed_consistency_by_age_dev": {
+  "edges_min": [
+   0,
+   15,
+   60,
+   180,
+   360,
+   1440,
+   "inf"
+  ],
+  "cols": [
+   "labels_24h",
+   "trips_since_ge3"
+  ],
+  "train": [
+   [
+    16824912,
+    0
+   ],
+   [
+    8624885,
+    102035
+   ],
+   [
+    5484757,
+    28185
+   ],
+   [
+    2449563,
+    22958
+   ],
+   [
+    1268316,
+    74274
+   ],
+   [
+    8,
+    1
+   ]
+  ],
+  "validation": [
+   [
+    3801678,
+    0
+   ],
+   [
+    1600562,
+    22294
+   ],
+   [
+    921580,
+    9693
+   ],
+   [
+    359624,
+    13124
+   ],
+   [
+    134032,
+    16229
+   ],
+   [
+    0,
+    0
+   ]
+  ]
+ },
+ "elapsed_seconds": 6.1
+}

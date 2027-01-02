@@ -1,0 +1,12 @@
+{
+ "uid": "g2/network/status/F1",
+ "key": "05f1f0bc783b361a",
+ "stage": "C5G",
+ "seconds": 7.01,
+ "estimate_s": 10.4,
+ "utc": "2026-12-27T04:05:09Z",
+ "kind": "network",
+ "n_params": 2739,
+ "epochs": 2,
+ "final_train_loss": 0.12669042299602792
+}

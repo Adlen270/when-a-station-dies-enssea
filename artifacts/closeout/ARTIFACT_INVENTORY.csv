@@ -1,0 +1,21 @@
+item,path,present,bytes,sha256,zip_crc,members
+C5 review archive,results/UM-C5/UM-C5_review.zip,True,5545387,73ca78aad27ef73b8ed4ce192752960820a96faf444b62fb0732b3857300ac19,ok,329
+C5 profile archive,results/UM-C5/UM-C5_profile_review.zip,True,185567,50d27590487f6810e7e6b0f5c8c9f00c18c266f8370d9559f59c37865d07c3b8,ok,20
+C4 review archive,results/UM-C4/UM-C4_review.zip,True,9590248,c8a833b0edf24867890c98518fac3703ed3f64671d7d81a700055b7a30dbcea7,ok,121
+C4.7 review archive (in Git),results/UM-C47/UM-C47_review.zip,True,2770073,b682035f5d0d9901ed734a614020c398c69d261ce4905300d74afedc176dfe08,ok,47
+C5R follow-up archive (incl. unit checkpoints; local only),results/UM-C5R-FOLLOWUP/UM-C5R_FOLLOWUP_FULL_20261227_102756.zip,True,12410550,8bde6a6d755067772eec7e15ef527849ba010c6d815c2ecbd233a1c897ee6bc2,ok,326
+"C5R follow-up archive, Downloads copy",C:/Users/USER/Downloads/UM-C5R_FOLLOWUP_FULL_20261227_102756.zip,True,12410550,8bde6a6d755067772eec7e15ef527849ba010c6d815c2ecbd233a1c897ee6bc2,ok,326
+UM-FINAL package 2,outputs/UM-FINAL_upload/UM-FINAL_package.zip,True,6110432,8518b604169a042bc8a25de5433f0771e87c59bd8b6f3b8899b6c49a59f9915d,ok,147
+UM-FINAL notebook,outputs/UM-FINAL_upload/UM-FINAL_Master_Research.ipynb,True,7575,d7f73a27100f4f4b9e1d6af96b6fc709d8541d80d34c41e6bcc514c872631362,,
+Processed dataset package,outputs/UM-C1-001_upload/urban_mobility_1200.zip,True,288924435,894dd6cf60d3093dd349954930708053c5e2951780e03a3dca2d997977457851,ok,42
+Contract cache manifest,work/UM-C0-003/cache/manifest.json,True,2968,983602cb2e1653afe9a3578d10f8d920295c1ea3d33a1cfc152b1df969c9c9cf,,
+Closeout export cell,notebooks/UM-CLOSEOUT_drive_export_cell.py,True,34702,1f640a5e7c5d663669d79b77503351f0e9d1a8bcef1df5a47d862a0d6372bdf2,,
+Correction 1 cell,notebooks/UM-FINAL_correction_1_cell.py,True,15936,b09b6496825b4831e18c00679d6f07b3d7301614277db8692156ab79965f07e6,,
+C5R follow-up PC cell,notebooks/UM-FINAL_C5R_followup_PC_cell.py,True,12743,2350fef587e11612a05435bd5c2c9c8a6461e81743f1dc1c734c3726c9a75aea,,
+"A3 frozen checkpoints F4 (departures, arrivals, status)",MyDrive/UM-C5/jobs/A3/<task>/F4_s0/final_model.pt,False,,,,
+A3 saved development predictions F4,MyDrive/UM-C5/predictions/A3/F4_<task>_s0.npz,False,,,,
+"C5 per-job checkpoints, predictions, targets (all models)","MyDrive/UM-C5/{jobs,predictions,targets}",False,,,,
+UM-FINAL campaign outputs C5G / C5R / C6 / C7,"MyDrive/UM-FINAL/{units,jobs,decisions,c7,report,preflight,profile,config}",False,,,,
+C7 freeze + selection manifests (seal c535dad3…),"MyDrive/UM-FINAL/c7/{freeze_manifest.json,selection_manifest.json,.sha256}",False,,,,
+UM-FINAL final review ZIP,MyDrive/UM-FINAL (review archive),False,,,,
+C3 B09 F4 comparator checkpoints,MyDrive/UM-C1-001/UM-C3/jobs/B09/<task>/F4_s0 (local copy present in results/UM-C3/jobs/B09),local copy,,,,

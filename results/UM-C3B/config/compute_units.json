@@ -1,0 +1,18 @@
+{
+ "records": [
+  {
+   "utc": "2026-12-25T18:11:52Z",
+   "units_before": null,
+   "units_after": null,
+   "units_per_hour": null,
+   "note": "session start, MODE=profile"
+  },
+  {
+   "utc": "2026-12-25T18:37:44Z",
+   "units_before": 75.08,
+   "units_after": null,
+   "units_per_hour": 2.73,
+   "note": "session start, MODE=diagnostic"
+  }
+ ]
+}

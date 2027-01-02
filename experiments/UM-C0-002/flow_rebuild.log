@@ -1,0 +1,17 @@
+202410 rows=5150054 t=3s
+202411 rows=3710134 t=6s
+202412 rows=2311171 t=8s
+202501 rows=2124475 t=10s
+202502 rows=2031257 t=11s
+202503 rows=3168271 t=14s
+202504 rows=3724596 t=17s
+202505 rows=4325553 t=20s
+202506 rows=4759345 t=24s
+202507 rows=4988053 t=28s
+202508 rows=5121533 t=32s
+202509 rows=5287447 t=36s
+202510 rows=4731900 t=40s
+202511 rows=3417052 t=43s
+202512 rows=2091620 t=44s
+{"total_valid_cells_differ": 0, "total_masked_cells_differ": 0, "od": {"rebuilt_sum": 24307206, "processed_sum": 24307206, "cells_differ": 0, "nonzero": 746977, "start_train_any_end_sum": 24308944, "excluded_boundary_trips": 1738}, "elapsed_seconds": 46.6}
+exit=0

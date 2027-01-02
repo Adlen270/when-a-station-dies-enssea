@@ -1,0 +1,278 @@
+C:\Users\USER\Documents\Codex\2026-12-22\projet-spatio-temporel\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1437: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+     split   task flow_target  horizon_steps  horizon_min  potential     full  operational  dis_reported_affected  dis_reported_neighbor  dis_confirmed_affected  dis_confirmed_neighbor  dis_any_affected  dis_any_neighbor  stations_with_operational_loss
+     train  flows         bin              1           15   35020800 35011200     34847592                 150834                 594201                   11072                   53309             42285            195748                             215
+     train  flows         bin              2           30   35020800 35010000     34846420                 150826                 594167                   11072                   53309             42285            195748                             215
+     train  flows         bin              4           60   35020800 35007600     34844076                 150811                 594104                   11072                   53309             42285            195748                             215
+     train  flows         bin             12          180   35020800 34998000     34834700                 150746                 593827                   11072                   53309             42285            195748                             215
+     train status           -              1           15   35020800 34652441     34652441                  11818                 584542                       0                   49724                 0            183589                               0
+     train status           -              2           30   35020800 34652441     34652441                  14842                 584708                       0                   49724                 0            183589                               0
+     train status           -              4           60   35020800 34652441     34652441                  18141                 584601                       0                   49724                 0            183589                               0
+     train status           -             12          180   35020800 34652441     34652441                  28748                 583885                       0                   49724                 0            183589                               0
+validation  flows         bin              1           15    7027200  7027200      6857280                  57061                 236269                    5453                   23097             21785             89622                             135
+validation  flows         bin              2           30    7027200  7026000      6856111                  57030                 236155                    5453                   23097             21783             89612                             135
+validation  flows         bin              4           60    7027200  7023600      6853773                  56968                 235927                    5453                   23097             21779             89592                             135
+validation  flows         bin             12          180    7027200  7014000      6844421                  56718                 234993                    5453                   23097             21763             89512                             135
+validation status           -              1           15    7027200  6816307      6816307                   2154                 227605                       0                   21599                 0             82201                               0
+validation status           -              2           30    7027200  6815138      6815138                   2923                 227450                       0                   21599                 0             82191                               0
+validation status           -              4           60    7027200  6812801      6812801                   4239                 227148                       0                   21599                 0             82171                               0
+validation status           -             12          180    7027200  6803452      6803452                   9020                 225961                       0                   21599                 0             82091                               0
+      test  flows         bin              1           15    7027200  6902400      6691912                  59041                 242160                    1595                    7729             14347             59415                             137
+      test  flows         bin              2           30    7027200  6901200      6690768                  59020                 242100                    1595                    7729             14332             59366                             137
+      test  flows         bin              4           60    7027200  6898800      6688480                  58983                 241987                    1595                    7729             14302             59268                             137
+      test  flows         bin             12          180    7027200  6889200      6679328                  58829                 241514                    1595                    7729             14177             58876                             137
+      test status           -              1           15    7027200  6737496      6737496                   2938                 233262                       0                    6411                 0             49940                               0
+      test status           -              2           30    7027200  6736365      6736365                   4243                 233193                       0                    6411                 0             49897                               0
+      test status           -              4           60    7027200  6734103      6734103                   5411                 233232                       0                    6411                 0             49811                               0
+      test status           -             12          180    7027200  6725054      6725054                   9396                 232262                       0                    6411                 0             49467                               0
+{
+ "experiment_id": "UM-C0-003",
+ "component": "smoke",
+ "rss_after_open_mb": 88,
+ "population_seconds": 69.0,
+ "throughput": [
+  {
+   "lookback": 12,
+   "batch": 32,
+   "megabytes_per_origin": 0.59,
+   "seconds_per_batch": 0.092,
+   "origins_per_second": 349.0,
+   "batch_megabytes": 18.9,
+   "rss_mb": 730
+  },
+  {
+   "lookback": 96,
+   "batch": 32,
+   "megabytes_per_origin": 4.34,
+   "seconds_per_batch": 0.526,
+   "origins_per_second": 60.9,
+   "batch_megabytes": 139.0,
+   "rss_mb": 1097
+  },
+  {
+   "lookback": 672,
+   "batch": 4,
+   "megabytes_per_origin": 30.08,
+   "seconds_per_batch": 0.447,
+   "origins_per_second": 9.0,
+   "batch_megabytes": 120.3,
+   "rss_mb": 1235
+  }
+ ],
+ "event_counts": {
+  "train": {
+   "reported_closure_episodes": 11837,
+   "stations_with_reported_closure": 1185,
+   "validated_contradicted": 72,
+   "validated_confirmed": 51,
+   "validated_unverifiable": 43,
+   "validated_candidate_only": 7
+  },
+  "validation": {
+   "reported_closure_episodes": 2194,
+   "stations_with_reported_closure": 673,
+   "validated_contradicted": 32,
+   "validated_confirmed": 28,
+   "validated_unverifiable": 19,
+   "validated_candidate_only": 11
+  },
+  "test": {
+   "reported_closure_episodes": 2974,
+   "stations_with_reported_closure": 1024,
+   "validated_unverifiable": 22,
+   "validated_contradicted": 19,
+   "validated_confirmed": 9,
+   "validated_candidate_only": 5
+  }
+ },
+ "trivial_bootstrap_ci_validation": {
+  "full": {
+   "departures_h1": {
+    "mae": 0.8943237721966283,
+    "mae_ci": [
+     0.8617991821268619,
+     0.9230625301195663
+    ],
+    "rmse": 1.6705105944463259,
+    "rmse_ci": [
+     1.6266314755955524,
+     1.7106481442801356
+    ],
+    "n": 878400,
+    "days": 61
+   },
+   "status_h1": {
+    "macro_f1": 0.8114640269470156,
+    "ci": [
+     0.8060174467571856,
+     0.8178544043672356
+    ]
+   }
+  },
+  "operational": {
+   "departures_h1": {
+    "mae": 0.9164835053164543,
+    "mae_ci": [
+     0.8839518997299978,
+     0.9453030648720464
+    ],
+    "rmse": 1.69108080955032,
+    "rmse_ci": [
+     1.6469948653208961,
+     1.7309935974449426
+    ],
+    "n": 857160,
+    "days": 61
+   },
+   "status_h1": {
+    "macro_f1": 0.8114640269470156,
+    "ci": [
+     0.8060174467571856,
+     0.8178544043672356
+    ]
+   }
+  },
+  "dis_reported_affected": {
+   "departures_h1": {
+    "mae": 0.04636785659027749,
+    "mae_ci": [
+     0.03398413035524549,
+     0.06080584160683431
+    ],
+    "rmse": 0.43488461820127305,
+    "rmse_ci": [
+     0.33282187497150195,
+     0.5417321169973527
+    ],
+    "n": 7117,
+    "days": 61
+   },
+   "status_h1": {
+    "macro_f1": 0.02027027027027027,
+    "ci": [
+     0.009038026213167457,
+     0.03282070707070707
+    ]
+   }
+  },
+  "dis_reported_neighbor": {
+   "departures_h1": {
+    "mae": 1.0443923664964758,
+    "mae_ci": [
+     0.9735369320800298,
+     1.1129070275516384
+    ],
+    "rmse": 1.9129819731889988,
+    "rmse_ci": [
+     1.8091518017115729,
+     2.0133132757712304
+    ],
+    "n": 29442,
+    "days": 61
+   },
+   "status_h1": {
+    "macro_f1": 0.7947572705875103,
+    "ci": [
+     0.7834806742052298,
+     0.8059268207906239
+    ]
+   }
+  },
+  "dis_confirmed_affected": {
+   "departures_h1": {
+    "mae": 0.02202643311846449,
+    "mae_ci": [
+     1.2368516599738767e-09,
+     0.062031504744110205
+    ],
+    "rmse": 0.3963860234529468,
+    "rmse_ci": [
+     1.2142660402165404e-08,
+     0.6904839473805519
+    ],
+    "n": 681,
+    "days": 61
+   },
+   "status_h1": {
+    "macro_f1": NaN,
+    "ci": [
+     NaN,
+     NaN
+    ]
+   }
+  },
+  "dis_confirmed_neighbor": {
+   "departures_h1": {
+    "mae": 1.3972935510474844,
+    "mae_ci": [
+     1.2892429943406476,
+     1.5038764346577382
+    ],
+    "rmse": 2.5690330097197407,
+    "rmse_ci": [
+     2.381754880048878,
+     2.7420572937778855
+    ],
+    "n": 2882,
+    "days": 61
+   },
+   "status_h1": {
+    "macro_f1": 0.7710093511490599,
+    "ci": [
+     0.7457901442684036,
+     0.79561741834415
+    ]
+   }
+  },
+  "dis_any_affected": {
+   "departures_h1": {
+    "mae": 0.017640575903472285,
+    "mae_ci": [
+     0.006153319854369927,
+     0.033284780004477786
+    ],
+    "rmse": 0.32078551145382456,
+    "rmse_ci": [
+     0.1476605005036258,
+     0.46955582263562734
+    ],
+    "n": 2721,
+    "days": 61
+   },
+   "status_h1": {
+    "macro_f1": NaN,
+    "ci": [
+     NaN,
+     NaN
+    ]
+   }
+  },
+  "dis_any_neighbor": {
+   "departures_h1": {
+    "mae": 1.1461909898951148,
+    "mae_ci": [
+     1.08267887245448,
+     1.2106673982948095
+    ],
+    "rmse": 2.0836623483318952,
+    "rmse_ci": [
+     1.9713940530497078,
+     2.1937802511796387
+    ],
+    "n": 11184,
+    "days": 61
+   },
+   "status_h1": {
+    "macro_f1": 0.7807294091558411,
+    "ci": [
+     0.7651865427449077,
+     0.7965060200105428
+    ]
+   }
+  }
+ },
+ "figure_stats_seconds": 3.8,
+ "rss_mb": 1201,
+ "peak_working_set_mb": 2454,
+ "elapsed_seconds": 102.3
+}

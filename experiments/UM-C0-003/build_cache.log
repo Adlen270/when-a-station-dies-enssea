@@ -1,0 +1,11 @@
+{
+ "future_observations": 0,
+ "p1_cells_differing_from_UM_C0_002": 0,
+ "network_gap_steps": 181,
+ "outage_intervals_by_tier": {
+  "contradicted": 123,
+  "confirmed": 88,
+  "unverifiable": 84,
+  "candidate_only": 23
+ }
+} 14.3

@@ -1,0 +1,1014 @@
+{
+  "bundles": [
+    {
+      "filename": "C0-C2-artifacts-01.zip",
+      "size": 20950530,
+      "sha256": "a35f5c15da1b26023d308b8ea89be679f45ff8002c124b0bc55069694a117fe4",
+      "entries": [
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-B/graphs.npz",
+          "size": 19136388,
+          "sha256": "6150b4c5c64c8ca6931a4911a05820e28ef12d876baa1cf1a42dc17b8950ada8"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_01_graph_family_maps.png",
+          "size": 1710018,
+          "sha256": "9c81faf0ccacadf6cdc0be900b8496c8f2b2cb748c8f9644a75f0d4d03d12a71"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_05_edge_strength_vs_matched.png",
+          "size": 145914,
+          "sha256": "37d665b4a23151fe2262e01371f6bbfe37cecd8a7ff9545e7b1c0fc7601e93ea"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-F/rep_skill.npz",
+          "size": 5845,
+          "sha256": "97d2f75df90c139fa6c8d5e837719caa58d46950650a1796ef2b167ec54c5942"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-E/example_event.npz",
+          "size": 1321,
+          "sha256": "0949c59e2c718ee088e0fa759e8e5d80e4ebb5e80e0c2c9e75fb04539b53663e"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-C/balance_hist.npy",
+          "size": 376,
+          "sha256": "a0ee034ac4e2ee5016486c0ea7181ee96df5b30c53fe90e8e28f481d2a3ffcc8"
+        }
+      ]
+    },
+    {
+      "filename": "C0-C2-artifacts-02.zip",
+      "size": 20958660,
+      "sha256": "b6c002d0aa1ee128eee115fc7b0558ea2bab0f46ea191f74f9b1a85df96f13ee",
+      "entries": [
+        {
+          "path": "outputs/UM-C0-003_review.zip",
+          "size": 7636631,
+          "sha256": "a84e8175c28156b07571ded7e58cb3f3bec78dcec851955167d8269d074ed07b"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-A/wavelet.npz",
+          "size": 7359139,
+          "sha256": "d10b2026047d5d511bb9930cef4943243e77b75bc82db3232c20a29e042df48c"
+        },
+        {
+          "path": "outputs/UM-C1_upload/c1_package.zip",
+          "size": 4308184,
+          "sha256": "fad72f6ef5572b0cd2529ac1163d027df0216707df8c9b33f068e3d091c6cb16"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-D/regime.npz",
+          "size": 1410107,
+          "sha256": "2f222539c5d6e9f9eb48ee5c6c7a63612620b6ba5ba0a38ea9c5f02c0408c1d4"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_08_memory_groups.png",
+          "size": 281875,
+          "sha256": "463445d048d54fd76a86eec7441d7f9a4a74b3cf881e7ba112f3043d0c83b287"
+        },
+        {
+          "path": "results/UM-C1/UM-C1-001_results.zip",
+          "size": 2501,
+          "sha256": "ace8a6b8871c4543475de66c93fe19488204f56bec4cb6d5a6f0b12c868d8bcd"
+        }
+      ]
+    },
+    {
+      "filename": "C0-C2-artifacts-03.zip",
+      "size": 14110222,
+      "sha256": "c622e7eeeb8d72819140657a47318823bf7827864c645a8c283505e723096dae",
+      "entries": [
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_10_interactive_graphs.html",
+          "size": 6696018,
+          "sha256": "296fa06fdab18d5910c1c8b5aef74641a16f4455c69c3af93f545484b87eff85"
+        },
+        {
+          "path": "outputs/UM-C2_code_4a3a27847ebfa22e.zip",
+          "size": 4300498,
+          "sha256": "4a3a27847ebfa22ef8ba81376c3e5b6a9f3298bf9e3c80edb40ee57a4f3240a5"
+        },
+        {
+          "path": "experiments/UM-C2/fold_od.npz",
+          "size": 4036456,
+          "sha256": "6df3f420742ab5fc39721f581c0989852b0ccb852f5d5d974524bbef0d68ccd1"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-A/acf.npz",
+          "size": 3293013,
+          "sha256": "f779e8cbf2719a0ca15988e2f987520cafc73c38af50b3e92738f9fb29bc667f"
+        },
+        {
+          "path": "notebooks/Urban_Mobility_Research_executed.ipynb",
+          "size": 2095222,
+          "sha256": "a4c09f8b44919a5b13286cd8fe33c8a32d85f68e18f7d27fc82631a1020f146f"
+        },
+        {
+          "path": "report/figures/c0/fig05_temporal_patterns.png",
+          "size": 546245,
+          "sha256": "fb5e94f40b1e00c4a8ea38f69d32a0ec1f96d88fd00a39d843e4bc70cd237679"
+        },
+        {
+          "path": "report/figures/c2/c2_09_graph_configurations.pdf",
+          "size": 32260,
+          "sha256": "d22a4966e81896b552c51fafd92b4ec44839914aedad3f83d0e7f3ba169407a0"
+        }
+      ]
+    },
+    {
+      "filename": "C0-C2-artifacts-04.zip",
+      "size": 18311217,
+      "sha256": "aa1fbd90fb065200bc3556c7c6449f0d887b8b8651e9decfc1f8b3ae69b8becd",
+      "entries": [
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_02_station_lag_heatmap.png",
+          "size": 1116862,
+          "sha256": "afc050485e8beb9722bcb5b37afa010d8522c7429ce8ff00cda769ccd30be1f2"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-C/durations_full.npy",
+          "size": 1105760,
+          "sha256": "516db9320e10efdb5ffbc8ec42153c1a59f5ba5111dbfaef7421b77bd28bcd50"
+        },
+        {
+          "path": "report/figures/c0/fig02_training_od_graph.png",
+          "size": 1007522,
+          "sha256": "5ea809da0ba9ffaae09c4386c6a5146a5dcd6eccf15f571a1d3614d7e727f5cc"
+        },
+        {
+          "path": "report/figures/c0/fig01_station_selection_map.png",
+          "size": 726605,
+          "sha256": "f312fe92ca3c4ae3dce26410539117d7358deb57cda84cb6c4256e0b8d7c068c"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_02_od_flow_map.png",
+          "size": 673691,
+          "sha256": "7fbc982540770cbd3067317440c98b62a7c0b0f961b572eaa685801c93a6dfc5"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1g_01_predictability_maps.png",
+          "size": 644734,
+          "sha256": "2cb198af4b378c0dcadf340b21bb13d998eabca62c03cc874411d2db5c47fc62"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_06_wavelet_representative.png",
+          "size": 630548,
+          "sha256": "be5578e726d88fa530c4fbdc5d7d7d871f59e4db1ed6c627c9493aa367b16448"
+        },
+        {
+          "path": "report/figures/c0/fig06_status_class_patterns.png",
+          "size": 626879,
+          "sha256": "1de6fc8054efa260550e319a71d99b3b917031d3d808ad652b524aae9b9ce129"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-C/durations_empty.npy",
+          "size": 609588,
+          "sha256": "ff1136497a5f6bbe461cc246a174d27aca6c45041e3dce9e3075224b65b248f7"
+        },
+        {
+          "path": "evidence/UM-C0-002/status_timeseries.csv.gz",
+          "size": 522808,
+          "sha256": "088b3664ae6866316c1656990e845c06cd14d3eba349e787d9a3e97cd6c6cfc5"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_07_block_bootstrap_sensitivity.png",
+          "size": 507253,
+          "sha256": "7bd36c3d6938ee247ae251292649368ad459d03fc222adb7c053d5a7deb3caf1"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_02_station_lag_heatmap.pdf",
+          "size": 499595,
+          "sha256": "8194d096d79d8bbe5dfc03be230e10c004d96dd81acae7e9b0f247b94bc9aeda"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_01_graph_family_maps.pdf",
+          "size": 499120,
+          "sha256": "5de9e39ad12fb29d1a392fa56ce40c3e84d0f0c04065cdf8114cf71662633a6b"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_03_event_study.png",
+          "size": 435055,
+          "sha256": "365ced3b25372afc41117ed31a27a7409cbc7fc4af17dcaaf2445df4fbef7a6e"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-A/lininfo.npz",
+          "size": 427738,
+          "sha256": "cd51c585f46f16b1fa5dd59553b8e40700136fee501171ef9a97ac65fc7dcdee"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_02_closure_map.png",
+          "size": 387192,
+          "sha256": "179b9255d1cc194673fd9188f7bdad24c94a65aab78091993645cfeb51aec075"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_05_change_points.png",
+          "size": 357900,
+          "sha256": "2e5c3aef7e1a9c76528a67e7647b0c0dd89de05d93167bdea8835c13be87889b"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_03_population_coverage.png",
+          "size": 356872,
+          "sha256": "d2f17d60e1c1ead70c4bbb34c54d88d44c5a8b283121d0a5d7965d4b373a2c73"
+        },
+        {
+          "path": "evidence/UM-C0-003/smoke_eval/origin_metrics.npz",
+          "size": 356525,
+          "sha256": "59827496b9b15ca6160ffbe52fd2336898d2c188e98f1434a770e07977047eae"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1f_03_status_event_representations.png",
+          "size": 334078,
+          "sha256": "415c2a5edee7ab2127269c4ad5daa496d62e391302779514253cac7a1387b946"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_01_acf_raw_null_residual.png",
+          "size": 330146,
+          "sha256": "dc0e3dca551de0a002f2e8951b5b0e617591275f6a70560d0213d206776a407e"
+        },
+        {
+          "path": "report/figures/c0/fig03_coverage_timeline.png",
+          "size": 319597,
+          "sha256": "4833ce5031880e4b469046e8deadf9c8d745725310fe638ad8ef0c8327c2b0b6"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_12_profile_memory_throughput.png",
+          "size": 306008,
+          "sha256": "fa7e1bf710d08efc5b3187ed1dc51ecadf0de388e12951226100d3ec4e7a7d5b"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_04_distribution_shift.png",
+          "size": 303990,
+          "sha256": "ec8ddc3f3d247c29c9d37bc968d59c7c57c0b249b5383c80ece76be2d4a99532"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_06_regime_graph_stability.png",
+          "size": 297329,
+          "sha256": "02d6087447c480bf44d9dad11884461213d36e59b6fc02b96486bd24bcc6b59b"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1f_04_profile_embedding.png",
+          "size": 288329,
+          "sha256": "53e8179c1774439524a2278e814ffe759949fddbe55349f1bc7a40eeb64161ac"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_02_profiles.png",
+          "size": 281736,
+          "sha256": "595b2cf71c898bef4b99543c11d53c1ac9c6cc19a672acbfaabe3eb7680307e1"
+        },
+        {
+          "path": "report/figures/c0/fig02_training_od_graph.pdf",
+          "size": 274186,
+          "sha256": "f5ce076773e382ddff8d2b48b93b049effb760ae99a8e48a8ea4468048df92a6"
+        },
+        {
+          "path": "report/figures/c0/fig08_freshness_sensitivity.png",
+          "size": 270410,
+          "sha256": "19b54f4b48bbf11da1409a47875cc747763e98cfa81d820677e0c74f0f0a76c9"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_06_wavelet_representative.pdf",
+          "size": 264953,
+          "sha256": "6530e72690e8a506aebc4d4c11db60a9bf1eec33e1d2f2d7be2796abd7051fea"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_09_block_stability.png",
+          "size": 262210,
+          "sha256": "4579004b366faf298bf9840cc4d0e3cb854ee8824e24222d704ffce2a55f75d6"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_04_lookback_information.png",
+          "size": 260180,
+          "sha256": "ffcf180b5d7be5311557fa37e8c8077256ef0ae43de35920a40295c07101a72b"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_02_flow_given_inventory.png",
+          "size": 257837,
+          "sha256": "ef1cc942b23c2d595eb9eae54cd2365153b19a0777c9bc8bf4b662fa1edf340c"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_09_communities_factor_graph.png",
+          "size": 250811,
+          "sha256": "9c7c8566f7de742ff10f80ed4d83204b3489f7e84316daac049c1cab3c215f60"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_06_task_groups.png",
+          "size": 248614,
+          "sha256": "cbbe0a301d7e58217362043029fadd1067d6e6eb33ece4c531d818f035c30a86"
+        },
+        {
+          "path": "report/figures/c0/fig13_target_distributions.png",
+          "size": 246877,
+          "sha256": "3ae0caca1d5025efd1f29a54cce67d0ae68f9e495fd7f3050010494a42e07b9a"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_07_reliability_cooccurrence.png",
+          "size": 243649,
+          "sha256": "3ce38bcabe45e3ac6564ad7e1b5b175356d274b7dca234b1b1fbf5b3efad3e66"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1f_01_compression_information.png",
+          "size": 239130,
+          "sha256": "fabd8424ad65df916463319ca20030b63fb183e7ac8e4ab89f57b9ff1ed07c80"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_06_strata.png",
+          "size": 236908,
+          "sha256": "2466a8a10cf7fed6bcf82317ee798e941387756547120beae7e9973e9091fda8"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1g_03_difficulty_vs_activity_reliability.png",
+          "size": 236707,
+          "sha256": "4eaf00fb8921fdc382f818996a31ba441a4f24093213a3f1db91038ef4a3456e"
+        },
+        {
+          "path": "outputs/UM-C1_code_ca2a2e50b8aa98b4.zip",
+          "size": 230494,
+          "sha256": "ca2a2e50b8aa98b4a26aec6ba503f122274c310ab94e922efe9e28b9136cc0d9"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_06_rolling.png",
+          "size": 229384,
+          "sha256": "688f4c92f95d00e0780c290a94bea18223f48b97e35058124101010980e41358"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1g_04_difficulty_groups.png",
+          "size": 228911,
+          "sha256": "14807d246b73d8b20ca99979b222bbd420d2c50b75ea403c9c431e878d477094"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_01_calendar_heatmap.png",
+          "size": 227483,
+          "sha256": "c86387ec3c87ea5538b6adc74267a9c16b4beb0d6b3454d3aafd1ed091ce3ac6"
+        },
+        {
+          "path": "report/figures/c0/fig04_station_month_presence.png",
+          "size": 226961,
+          "sha256": "ab144c6fb78f295324e9eda430a73de6d579b9c1b375f8483ed470a1224d5599"
+        },
+        {
+          "path": "report/figures/c0/fig14_status_imbalance_persistence.png",
+          "size": 222978,
+          "sha256": "f623ced019f742c7c386bf6440f93f9fdf7e36ad957c6979a584dbcecf74ee36"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_05_spectrum.png",
+          "size": 220266,
+          "sha256": "19193dabee8e1e4178f86c7fa60d8264ffe5567675055aea29673c5021769fd8"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_07_morans_I_by_regime.png",
+          "size": 219410,
+          "sha256": "395ab81d07835ff8a4cbae6bd73ae48c062dee0190829100c7a241b73764a177"
+        },
+        {
+          "path": "report/figures/c0/fig11_stale_closure_and_feed_consistency.png",
+          "size": 219280,
+          "sha256": "4b278e365e598116ebf45565f83ef1fd318d691ee053f760461ddf37b24691aa"
+        },
+        {
+          "path": "report/figures/c2/c2_08_mtl_configurations.png",
+          "size": 219276,
+          "sha256": "b2be7669d68dd18f961b6147d9f45a54e501b053fd52e95aec42421230a5e8e5"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_06_disruption_coverage.png",
+          "size": 218820,
+          "sha256": "e3633e165bddffdf165ad3adf1958ac95926875c26a710383a1ef9e8c1168394"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_08_mtl_configurations.png",
+          "size": 217106,
+          "sha256": "b2e0755f6ecce09fa1ab073c930692f13bcf336ee7cf811d8a1dac64d014dc70"
+        },
+        {
+          "path": "report/figures/c0/fig15_evaluation_populations.png",
+          "size": 216143,
+          "sha256": "2ac7350b48bd35bbca0e5d35185fadb8d122fbab1979ffd12cd62d7c82d6e5f2"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_03_graph_overlap.png",
+          "size": 214572,
+          "sha256": "ba10270c4527886e9dde8fcb4dd40f9ebdff15f55c714beca45ad5a439538935"
+        },
+        {
+          "path": "report/figures/c0/fig12_forecast_alignment.png",
+          "size": 211948,
+          "sha256": "91d3d83e30a5ef56be99c79b60fbf74486e90dfcca054c6932808f6d57b94592"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-A/spectra.npz",
+          "size": 207717,
+          "sha256": "30ec3474348882e7829fbdf9d22943e33e9903208b59eba1978047d8a1a4aef9"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_05_inventory_balance.png",
+          "size": 203874,
+          "sha256": "2f1cba0d4b8225c8b876df0e8a6672c3345b6b4857458e9076d075dcbc55c300"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-E/event_curves.npz",
+          "size": 19238,
+          "sha256": "29c07276f3ea28e59ed868dd505f3f7dfcfcd29787d6f7757bc831524529215b"
+        }
+      ]
+    },
+    {
+      "filename": "C0-C2-artifacts-05.zip",
+      "size": 7557245,
+      "sha256": "9d1acb4ff36e3dcf2065f61ee2d4410300eda8ef8b338e1dc60ed64119463502",
+      "entries": [
+        {
+          "path": "results/UM-C1/archive/results/figures/c1g_02_status_persistence_entropy.png",
+          "size": 201410,
+          "sha256": "e75b7593c27e92d33bb89287c1d6673305d09ff38992ee461f32dfca203bf94c"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_07_multiresolution_acf.png",
+          "size": 198400,
+          "sha256": "c4a806444c7ed5f3a43319bcbdd3fc1651521836f84720b55e29f85d79f0a3c5"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1g_01_predictability_maps.pdf",
+          "size": 197991,
+          "sha256": "b5a33b9193ccf2de8ae0b859fd6b01da75d03e10f27e010c991a1dd2283d70be"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_01_dep_arr_coupling.png",
+          "size": 192194,
+          "sha256": "91dd1739048c7d71f460bfa8ad21a94a0f303329b17d6b5fb65e7b3bed848cf5"
+        },
+        {
+          "path": "report/figures/c0/fig16_service_mask_impact.png",
+          "size": 191371,
+          "sha256": "d5d85a15e03c74f02f9c3edf0b50619910ed4d2d9bd1a893fdc9eee7e70c2818"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_01_validation_timeline.png",
+          "size": 185281,
+          "sha256": "42a3218abe7750b1bc28840dacc67adec8b2162306a78ee7f479d34ef6674347"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_09_graph_configurations.png",
+          "size": 184183,
+          "sha256": "132031d3e6e95afdc1d51627e773541ab3d8cbee45ac57ea40e96ac901ee728a"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_08_reliability_trips_OE.png",
+          "size": 181061,
+          "sha256": "6645fdc5e78a95412be61f54225cbb1b0e3d29ea708cf2b18c1bab4afb0b2720"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_09_example_event_map.png",
+          "size": 180316,
+          "sha256": "bcb6da38dc457780a5529c17462f03a6ea1f0d06d91c7ad06542fe9b3f9391f2"
+        },
+        {
+          "path": "report/figures/c0/fig10_outage_example.png",
+          "size": 178592,
+          "sha256": "4d9bbee777baf9f04aba81e8cf8fc1a39f0c49ceef8a7f88d561fc962b085f3d"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_10_regime_configurations.png",
+          "size": 177531,
+          "sha256": "659efa147cff9062a9ff911b170d7c2d6ec608c9e136f6c9ebfc1a65c5224622"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_08_lagged_directional.png",
+          "size": 176868,
+          "sha256": "cc11acbf705ef6bc336a0074ee74f691fbf133f9b9fb81cc2b470fef3d0e5183"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1f_02_representation_comparison.png",
+          "size": 176043,
+          "sha256": "70690ea3dc2a99a8c17d50861d5cbbac601ca64ac7979d4ff8de03c94650fb5a"
+        },
+        {
+          "path": "report/figures/c2/c2_01_validation_timeline.png",
+          "size": 166057,
+          "sha256": "1f051b72183e8df324ac9ded5c4c4d0c6212ff43129cc7b7064a077ffb442946"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_04_distance_dependence.png",
+          "size": 164874,
+          "sha256": "f294ece1d025b86c44af8f404c591e920196e6b749e77bea8fe73f43b8aa6b3c"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_05_class_balance_activity.png",
+          "size": 164106,
+          "sha256": "8af54fd74fc6b06c01a7cd1c5c2ef0f09a9166f01a133863a0535e1043b18d5c"
+        },
+        {
+          "path": "report/figures/c2/c2_09_graph_configurations.png",
+          "size": 161104,
+          "sha256": "26d3d00b8b182c0be8a8675823508072a7834c68af1ef409dbd7a64ab4551df1"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_03_status_information.png",
+          "size": 157689,
+          "sha256": "561904de4341ece8f3d36d60b740a1c1f7b27bcf392d48c96fff98528c738d92"
+        },
+        {
+          "path": "report/figures/c2/c2_10_regime_configurations.png",
+          "size": 157050,
+          "sha256": "a87831dc294fc601a36b301d52176abc2bdde009c0aee99914234e0b3bda8614"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_04_reopening.png",
+          "size": 156809,
+          "sha256": "6b4092deaf90699450a9a4d1a7bd7f782cd45c010df0e5345f0ad35899bb1458"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_09_communities_factor_graph.pdf",
+          "size": 156166,
+          "sha256": "4138eda635392bb83f2f38fecfbde2a403ef29814da2f750c1cf7d8a535ef782"
+        },
+        {
+          "path": "report/figures/c0/fig09_status_trip_alignment.png",
+          "size": 155529,
+          "sha256": "b3145eaad751c377f9d57405a3278b21b2b02d10ff0473ede4bbae95f1ce4832"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_02_boundary_purging.png",
+          "size": 155464,
+          "sha256": "e6320972975fa4bf5a1c7f7eff17abd5764fbc5c1f008fa3fc1206c7837b5c29"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_10_conditional_mi.png",
+          "size": 154550,
+          "sha256": "2b6b9342e8b7cbe68888ed435cf7c860684064b7434c1cae745726cbc3b4e73c"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_04_dependence_by_regime.png",
+          "size": 139349,
+          "sha256": "4fef4a923ade76b66f4f87fd90c2aa7babaabe9e7e40b0d5c0d0f4fc8da4a22c"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_06_task_groups.pdf",
+          "size": 138289,
+          "sha256": "bc1aa4a61ecf6c98a60d2d9bf009499018606ec5ccb5e3e6b51fab8146a98be9"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_11_fold_local_preprocessing.png",
+          "size": 133179,
+          "sha256": "03c7b90e17ed415cde7862646f825eedd3898f80cd93d811af13e04e4d5f80ae"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_03_horizon_lag_relevance.png",
+          "size": 121328,
+          "sha256": "8acf042638408810cacbd555e1423f2fd3464b584d4822f8bd12c1497ba0f4d3"
+        },
+        {
+          "path": "report/figures/c2/c2_02_boundary_purging.png",
+          "size": 120059,
+          "sha256": "167cc4dd019645eafa592efb8fdd047463103439e904ca6900872eeeda6c7bfa"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_04_status_transitions.png",
+          "size": 117903,
+          "sha256": "cf00a1bb50f8ce0f60ef6cdacf45d4f6bb4940bb909c59d6e9c2c4666d8474f3"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_01_episode_durations.png",
+          "size": 114293,
+          "sha256": "5cce15a40ae9a7f3283a901f05fea2455228c59e947a152c9be33dce68e7cb2d"
+        },
+        {
+          "path": "evidence/UM-C0-002/alignment_station_corr.csv.gz",
+          "size": 113625,
+          "sha256": "26dd6a08e00153ed9dd55a504592b3ed6b871bce0a5eb8577b07ba57b06bbb3a"
+        },
+        {
+          "path": "evidence/UM-C0-002/superseded/alignment_station_corr_v1.csv.gz",
+          "size": 113339,
+          "sha256": "de2f75a23d04695ac92871e7352973ae80f5a4901e6e484e77e75f83cb1e8d9a"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_05_distance_decay.png",
+          "size": 110977,
+          "sha256": "e716b2f044c2fb197e256bd0617e950f0d4b29818b7345365cc975e8a670d6f9"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1g_04_difficulty_groups.pdf",
+          "size": 105780,
+          "sha256": "38edfe0c8f6f11e5c4fd6602456b7c8ac087d7c73ef6098c7b1471e93226a7a2"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_05_spectrum.pdf",
+          "size": 105149,
+          "sha256": "e96656ae98a3dc22bd3e2301b1462bc94132830b1c1bd8393d9049290c7ec3a0"
+        },
+        {
+          "path": "report/figures/c0/fig07_label_exclusion_reasons.png",
+          "size": 101479,
+          "sha256": "afb471f714cb9e196d8234428658b418cd45d31c709c7cf2e83dfd3b00a09774"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-A/memory_groups.npz",
+          "size": 100959,
+          "sha256": "5e8714b1888999d028c7e3490b494f58b6c5b5a0513905f54095de6f3379986d"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_03_day_regime_timeline.png",
+          "size": 99895,
+          "sha256": "55f46ea7e2c4360d63a1cf8f6fc9b1a444649e289e5b12a8c5aa98b353458806"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-G/predictability.npz",
+          "size": 97603,
+          "sha256": "730b52d0b292ccf0f692c2a220f6a72434314db781f12e0c3dac56e2940d0c22"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-F/profiles.npz",
+          "size": 94054,
+          "sha256": "07be537c704e783369ea1249c3591288e9ae328f0fe575c984b5858c5ff19f32"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_08_memory_groups.pdf",
+          "size": 90952,
+          "sha256": "1ff3a4e033227bc3fd7aeab8f4122f3100ac40a5fea3e0776c1b7880d8b33611"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-E/episodes.npz",
+          "size": 85186,
+          "sha256": "00274f35190cc2d986fb3e18bea30b641136e50126c0732d402601b269fa3072"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_03_horizon_lag_relevance.pdf",
+          "size": 81537,
+          "sha256": "d06100e36d4fd5595626a8285d64dfa78be59a6f49d516f1267da355a9ed9d22"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_02_closure_map.pdf",
+          "size": 81418,
+          "sha256": "9c95424fa5d11584deeb6d54ca3c406787e7c4dc74fa8835515858959897d138"
+        },
+        {
+          "path": "report/figures/c0/fig06_status_class_patterns.pdf",
+          "size": 79888,
+          "sha256": "7571fd9b183f0cd9a52837e94504974c9a5f97dc31013bc12d5b54e0fc4e6000"
+        },
+        {
+          "path": "evidence/UM-C0-003/station_full_vs_operational_train.npy",
+          "size": 76928,
+          "sha256": "3047e19fb5e316af1080258da9cae26e2666b5ba6b2b4d10af3efac3a40cb99d"
+        },
+        {
+          "path": "evidence/UM-C0-003/station_full_vs_operational_validation.npy",
+          "size": 76928,
+          "sha256": "beef2f175ac9af6494d4f401a71edb28315a8cf5fb12aa6194151cd61e91c959"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_01_calendar_heatmap.pdf",
+          "size": 76746,
+          "sha256": "58d8b9e14f5143752434455341a593260288fc1ce2a15eef6b34662599f05277"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-C/multitask.npz",
+          "size": 74923,
+          "sha256": "607b17d72eb08c546ddbef7e3fba25a4a50ef515f2d703b61638b1aa1df1c5b2"
+        },
+        {
+          "path": "report/figures/c0/fig01_station_selection_map.pdf",
+          "size": 73430,
+          "sha256": "b3148d67ab4a0e3e263160ad50526a6265abbb86d7c7e52da1682bc1a459a9d6"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_01_acf_raw_null_residual.pdf",
+          "size": 71808,
+          "sha256": "dde54688210c48c63e2946c5c3681ec8830b72c4e51ad353bbddff52d8489282"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1f_04_profile_embedding.pdf",
+          "size": 68332,
+          "sha256": "4c802f3dbd9afb54e1ac8a7eecb06f3fe6e2cf956ccf2e04afae20220fd574c3"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_09_block_stability.pdf",
+          "size": 67898,
+          "sha256": "4cfc01b4865169831130452f5f55be3cc79034f6ec252d68223d605c1004d6a4"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_02_od_flow_map.pdf",
+          "size": 64246,
+          "sha256": "1123a9606acfea09f682536f10527c31c2b4af4bc54d8b51629e64fe3e44d00b"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1g_03_difficulty_vs_activity_reliability.pdf",
+          "size": 59620,
+          "sha256": "c341e91b4d6e45ffdc85e1ef23176df954e56953b8a8b6e4ac2694634f1b40e5"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_03_population_coverage.pdf",
+          "size": 59576,
+          "sha256": "296be8391505f3fa0deb231bc4b8464f86ba73c8cf4137d3ff285b3969c4de79"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_05_change_points.pdf",
+          "size": 57914,
+          "sha256": "8af08b079800f7e243672aa66eface83153af96cd357bf235ce49de1c565dea8"
+        },
+        {
+          "path": "report/figures/c0/fig10_outage_example.pdf",
+          "size": 47124,
+          "sha256": "d6364ad8299bcadf1189c4ba48397d7ee09d499428e40501a2cd586191f271af"
+        },
+        {
+          "path": "report/figures/c0/fig05_temporal_patterns.pdf",
+          "size": 46856,
+          "sha256": "c3c9788a1f5c32f8f7dd051e07df357bb5de96b62aeb99955d46535061972556"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_06_regime_graph_stability.pdf",
+          "size": 46311,
+          "sha256": "834dcb3a3a6939c55f9349150aff59d49a57d0aef852bb4f6358aa39b64ee203"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_03_event_study.pdf",
+          "size": 45903,
+          "sha256": "37861074021dbf67853c123c3e290ef04e9a215c170aea7a676b7d33a214da2f"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_07_reliability_cooccurrence.pdf",
+          "size": 44107,
+          "sha256": "be0f4e9480236fb70403df71f3f9f661cfa45d6e9b33c2a71ea74c387638849b"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_03_graph_overlap.pdf",
+          "size": 43953,
+          "sha256": "ef6f68a0c33abc9406a9cdac149479b24174423fd2f271873e9ca8d078ada435"
+        },
+        {
+          "path": "report/figures/c0/fig03_coverage_timeline.pdf",
+          "size": 41545,
+          "sha256": "4787fff0d3d1f0043dbfa22fbf8ab89e0ba8370c25c36641c44afa4b5b020d9a"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_09_example_event_map.pdf",
+          "size": 39212,
+          "sha256": "bca9fefc0a2371880630e589a84d0ddbccbed1303e7a7633ce996a2f00faa3cc"
+        },
+        {
+          "path": "report/figures/c0/fig15_evaluation_populations.pdf",
+          "size": 38542,
+          "sha256": "7bf0aa528b1c061ca0504666930ba32658c00a33c5b88046a0a835b3571993ca"
+        },
+        {
+          "path": "report/figures/c0/fig12_forecast_alignment.pdf",
+          "size": 38443,
+          "sha256": "b14ba8bd20578be6517192b61db0119bf445b9f98c4014260851641337bd619b"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_02_flow_given_inventory.pdf",
+          "size": 36441,
+          "sha256": "5e2ffd92f5f1b54b18a4d2417072b4ea6fc8b9cbbf1a3cea6e0188e4292ad3b9"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_07_block_bootstrap_sensitivity.pdf",
+          "size": 36438,
+          "sha256": "db786134675703032ed9e39c03544484d28a8f4c436d41cf3203fc29398c0051"
+        },
+        {
+          "path": "report/figures/c0/fig13_target_distributions.pdf",
+          "size": 36302,
+          "sha256": "70ff84966ae8b5ec8c46b97a42629ff916372b6c8d9b35fb78bc1a8439975c67"
+        },
+        {
+          "path": "report/figures/c0/fig04_station_month_presence.pdf",
+          "size": 36256,
+          "sha256": "70dcd8a1d46cb2a69db5718faadbf7152c235f52290a5d74a9a2bfbd412a4fd3"
+        },
+        {
+          "path": "report/figures/c0/fig08_freshness_sensitivity.pdf",
+          "size": 35901,
+          "sha256": "df4d910c73ab4fb23dfb6689eadb893a7bee8b5bff2e597322e7907652dbbc8b"
+        },
+        {
+          "path": "report/figures/c0/fig11_stale_closure_and_feed_consistency.pdf",
+          "size": 35850,
+          "sha256": "f2758f179086e89ef80fa1908cff3c46082382ff965c1ee9e90d81e465299185"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_02_profiles.pdf",
+          "size": 35655,
+          "sha256": "cef1fcf471a71f713f09a34d76545fd5929ba570929553ff4cd8ee3447e11378"
+        },
+        {
+          "path": "report/figures/c0/fig16_service_mask_impact.pdf",
+          "size": 35648,
+          "sha256": "b5ed9d1b6b73ee0dbaa1d174d1c6cf91f9b7a4d21c1978f080c7cfa57d01ea37"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_04_lookback_information.pdf",
+          "size": 34229,
+          "sha256": "8066069757f0cefd18b0e1f747239b95b3f978ec3a5e2071604f5168bbe4976d"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1f_01_compression_information.pdf",
+          "size": 33513,
+          "sha256": "b94d36ef9169852ba38a10dca6cabfd762737b5f5b9616b5242c696a5fc46a54"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_12_profile_memory_throughput.pdf",
+          "size": 33416,
+          "sha256": "5ebe85cdb578f54b2d6ad05852b3b7d260c7ca46f6302de056f2a365aa847a60"
+        },
+        {
+          "path": "report/figures/c0/fig14_status_imbalance_persistence.pdf",
+          "size": 32628,
+          "sha256": "5fded353e570592223ff7922ebb922b5a478f3d7cd1a535ab9673f62c33bd6ab"
+        },
+        {
+          "path": "report/figures/c2/c2_08_mtl_configurations.pdf",
+          "size": 31608,
+          "sha256": "ee34901e3a62fbb684c27be867ec6636333d1cf6020599eca1c5167aad98c4ae"
+        },
+        {
+          "path": "report/figures/c0/fig09_status_trip_alignment.pdf",
+          "size": 31449,
+          "sha256": "67e1b72d175f27a7ebfab702b1b3251fc7cfa56a82002d84255ae4131e4560af"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_07_multiresolution_acf.pdf",
+          "size": 30798,
+          "sha256": "4ce125a26130e11b89ef5a0536768b9382b35683c8847fcae603f0d1cf855678"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_05_inventory_balance.pdf",
+          "size": 30343,
+          "sha256": "e1b4716138908a3d72205785cef20253bfea496c8092296635d941c8abae1339"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_01_dep_arr_coupling.pdf",
+          "size": 30279,
+          "sha256": "67a18526d24dbb7e69254d9c15a03662bb4ea90c337de11a5abaf48b4c352835"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_09_graph_configurations.pdf",
+          "size": 30027,
+          "sha256": "336e2844d65916fb429fac2a3da0f9cdab9cb23b129150867ebc2bd67bf00a06"
+        },
+        {
+          "path": "report/figures/c2/c2_02_boundary_purging.pdf",
+          "size": 29930,
+          "sha256": "300cf211550edf3700e4d5ae5cf52a31dfd8cb8eee22eee7e202b0ae66b1b21e"
+        },
+        {
+          "path": "report/figures/c0/fig07_label_exclusion_reasons.pdf",
+          "size": 29536,
+          "sha256": "2a54dada4b1ae46d48753b6b33f9683a03e367bad0e9c46448192cb3a0910b8f"
+        },
+        {
+          "path": "report/figures/c2/c2_01_validation_timeline.pdf",
+          "size": 29477,
+          "sha256": "afaad8bf59cc90c9d973b65080f4f1a0e71622a2717fcd44d713d876b2673c01"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_08_mtl_configurations.pdf",
+          "size": 29398,
+          "sha256": "61f33a126713b8423806500b97eb0a2c0505f70ff438b7f8dda29e71d1d0e3f7"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_08_reliability_trips_OE.pdf",
+          "size": 29295,
+          "sha256": "67a362398ebb7b7c30066fcb6c6401f5cced2c8ee468dc0b11328a7c35959558"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_04_status_transitions.pdf",
+          "size": 29260,
+          "sha256": "ed4447ff584206522d7811e3ba30eeb6f77f44bd9c0888c31ed0f3c9f4966f0a"
+        },
+        {
+          "path": "report/figures/c2/c2_10_regime_configurations.pdf",
+          "size": 29189,
+          "sha256": "8fb080920062166525fa32d4e8a530b552d858f4f26911168beaa24d291e7ddf"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_06_rolling.pdf",
+          "size": 28626,
+          "sha256": "fd20a74b8255e771f4843be30e7615de00214757abd4520ceba42ea0e7756387"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1f_02_representation_comparison.pdf",
+          "size": 28355,
+          "sha256": "0633bca0cb192a26b0b0e8aabc26ffe0df14452b93a24523b92260261badc50c"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1f_03_status_event_representations.pdf",
+          "size": 28229,
+          "sha256": "0663eef7ee2812a4505a14019c7d4e1829b24060e02694955b66ae09b262e5f1"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_06_disruption_coverage.pdf",
+          "size": 28215,
+          "sha256": "6361357784e0895c5ba645fcb050ac41ec7491481844c8735064173423dc2d1d"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_07_morans_I_by_regime.pdf",
+          "size": 28042,
+          "sha256": "f9d61ecb9d774745b9f58ac7d6ec4373e02acfe33573733c7cbc555a1d2d06db"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1g_02_status_persistence_entropy.pdf",
+          "size": 27795,
+          "sha256": "6c64a29e610d776265dc74c3b1711de58a94382ab8436db1e81c759120c0c58f"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_04_distribution_shift.pdf",
+          "size": 27756,
+          "sha256": "c75ea3ecb5a406c6f822618dffea7e8e7609a78a3a0f83157a2d2a77e7228d2c"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_08_lagged_directional.pdf",
+          "size": 27426,
+          "sha256": "b82131100f9053636e7613096dae4a6bda849080ecd12a0ed0398f12b9f440f8"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_02_boundary_purging.pdf",
+          "size": 27314,
+          "sha256": "e8f9470e1eebf62ed0aaca215bbad309a9f6e9779fe663d117fcc81e183799a9"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_10_regime_configurations.pdf",
+          "size": 27124,
+          "sha256": "99dcc62c70db2696b816bd9c1ed67d8f9ea29018beff8183fb569696a5de141b"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1c_03_status_information.pdf",
+          "size": 27033,
+          "sha256": "59a99937d5492a8ae70315a50203dccf1c3ef424338ae2ab7ccf741f7601111b"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_01_validation_timeline.pdf",
+          "size": 26610,
+          "sha256": "5a05864f7ca39c723dddb4883d3555f6dfa0e1b1166b0744d5b2b705d1a88426"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_06_strata.pdf",
+          "size": 26430,
+          "sha256": "796f3e614a430009e69b7d772a829356616b5d8f5279a12afe23cfd22feec4a4"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_03_day_regime_timeline.pdf",
+          "size": 26335,
+          "sha256": "be88e2a46d0c4a2e9bdfff6af953fe03fbd20efca44f154001b9d467b35e97a1"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1d_04_dependence_by_regime.pdf",
+          "size": 26306,
+          "sha256": "b30418523467be7bbc5b93629a894607cd0058e2f3dae351013d3c7acc2b9d32"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_04_distance_dependence.pdf",
+          "size": 26131,
+          "sha256": "363b7a4a9dc44a096319ed6dcb2726c1a71726bb4e553aa03228e4638c5977a2"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1b_05_edge_strength_vs_matched.pdf",
+          "size": 25915,
+          "sha256": "e234bf04394632a01e62cef4a24df6bcba3f356d3508fee3c4c6b4e2b8ce6479"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1a_10_conditional_mi.pdf",
+          "size": 25820,
+          "sha256": "7461f714621043526c84147c9263388d3471050b04f413f10d0ea91c26fd6797"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_01_episode_durations.pdf",
+          "size": 25639,
+          "sha256": "58775234c8001737e5c06ee4c60ad97ee19c521569ddfc97f1a13e2ade174614"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_11_fold_local_preprocessing.pdf",
+          "size": 25566,
+          "sha256": "1eca15bcac5d7a64c19943b78ffee4982926be62cc0aa8ca74d77097cc83f24e"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_04_reopening.pdf",
+          "size": 25200,
+          "sha256": "5bad88d506e1c4dc8e9c37d2a7a6680fc9fa9314f5b947b73a658e9ebe0d902a"
+        },
+        {
+          "path": "results/UM-C1/archive/results/figures/c1e_05_distance_decay.pdf",
+          "size": 24498,
+          "sha256": "7447531e5bb666c2ce889de253bb8a92fbedaac09ea5df492e312d54dbe6aeec"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/figures/c2_05_class_balance_activity.pdf",
+          "size": 24378,
+          "sha256": "47e6ef2ced52564bc252d9bdbbc90620dd8076fdd658548344ab87cc631b82ba"
+        },
+        {
+          "path": "results/UM-C1/archive/results/UM-C1-A/horizon_lag_relevance.npy",
+          "size": 10880,
+          "sha256": "2a6c169bdb8d6b3680defc194a40d9001dc6d8081293516fc7d01287c5a1f093"
+        },
+        {
+          "path": "results/UM-C2/archive_corrected/results/UM-C2-A/profiles.npz",
+          "size": 2188,
+          "sha256": "6ff5420e7a61672a07d046dc7e9e0262297d5eb9a70351a9fd3ec29b189d9a97"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+ "experiment_id": "UM-C0-002",
+ "component": "selection_check",
+ "inputs_training_only": {
+  "monthly_inventory_months": [
+   "202411",
+   "202412",
+   "202501",
+   "202502",
+   "202503",
+   "202504",
+   "202505",
+   "202506",
+   "202507",
+   "202508"
+  ],
+  "checkpoint_months": [
+   "202411",
+   "202412",
+   "202501",
+   "202502",
+   "202503",
+   "202504",
+   "202505",
+   "202506",
+   "202507",
+   "202508"
+  ],
+  "monthly_inventory_only_train": true,
+  "checkpoints_only_train": true,
+  "pool_last_seen_max": "2025-08-31T23:57:15.000000",
+  "selected_last_seen_max": "2025-08-31T23:57:15.000000"
+ },
+ "funnel": {
+  "status_stations_seen_in_training": 2268,
+  "present_all_10_training_months": 2154,
+  "and_single_native_id": 2154,
+  "and_trip_code_mapped": 2051,
+  "eligible_pool_file": 1976,
+  "selected": 1200,
+  "unexplained_mapped_full_presence_not_in_pool": 75,
+  "not_in_pool_examples": [
+   {
+    "id": "76608a6af67660fb16e19990334ddef2",
+    "name": "South Waterfront Walkway - Sinatra Dr & 1 St",
+    "observations": 23902,
+    "first_seen": "2024-11-01T15:13:29.000000",
+    "last_seen": "2025-08-31T23:42:15.000000"
+   },
+   {
+    "id": "3492197593f5b76019b07834125012c6",
+    "name": "York St & Marin Blvd",
+    "observations": 8979,
+    "first_seen": "2024-11-01T15:13:29.000000",
+    "last_seen": "2025-08-31T23:54:15.000000"
+   },
+   {
+    "id": "c0cf00b8106d6170caf57ad7cfff730b",
+    "name": "Essex Light Rail",
+    "observations": 10885,
+    "first_seen": "2024-11-01T15:13:29.000000",
+    "last_seen": "2025-08-31T23:18:16.000000"
+   },
+   {
+    "id": "8c272f8b59fc8e531c1c0b4881e54141",
+    "name": "Van Vorst Park",
+    "observations": 17522,
+    "first_seen": "2024-11-01T15:13:29.000000",
+    "last_seen": "2025-08-31T23:51:14.000000"
+   },
+   {
+    "id": "9df9e5b12591766b02406ab3ff25d95e",
+    "name": "Clinton St & 7 St",
+    "observations": 22050,
+    "first_seen": "2024-11-01T15:13:29.000000",
+    "last_seen": "2025-08-31T23:45:14.000000"
+   },
+   {
+    "id": "490f4229e50eac6c6db3e5fa8b021321",
+    "name": "Southwest Park - Jackson St & Observer Hwy",
+    "observations": 18009,
+    "first_seen": "2024-11-01T15:13:29.000000",
+    "last_seen": "2025-08-31T23:54:15.000000"
+   },
+   {
+    "id": "1d3dd54e12bc93ef93ae358ee34a6d5c",
+    "name": "JC Medical Center",
+    "observations": 15451,
+    "first_seen": "2024-11-01T15:13:29.000000",
+    "last_seen": "2025-08-31T23:42:15.000000"
+   },
+   {
+    "id": "91067aaf7deffebaf85ac9b9915449ae",
+    "name": "Adams St & 12 St",
+    "observations": 11335,
+    "first_seen": "2024-11-01T15:13:29.000000",
+    "last_seen": "2025-08-31T23:48:15.000000"
+   },
+   {
+    "id": "94e681f1f00389434269b49f410ec7de",
+    "name": "Jersey & 3rd",
+    "observations": 14459,
+    "first_seen": "2024-11-01T15:13:29.000000",
+    "last_seen": "2025-08-31T23:27:15.000000"
+   },
+   {
+    "id": "af52b2ea7e80a75630f16894572f9b6c",
+    "name": "Fairmount Ave",
+    "observations": 9073,
+    "first_seen": "2024-11-01T15:13:29.000000",
+    "last_seen": "2025-08-31T22:51:15.000000"
+   }
+  ],
+  "not_in_pool_first_seen_after_2024-11-30": 0,
+  "not_in_pool_last_seen_before_2025-08-01": 0
+ },
+ "activity_from_checkpoints_matches": {
+  "arrivals": true,
+  "departures": true
+ },
+ "top1200_by_activity_overlap": 939,
+ "inferred_rule": {
+  "description": "selected = 1,200 eligible-pool stations nearest (haversine) to the anchor among stations with training activity >= floor",
+  "anchor_name": "Driggs Ave & N Henry St",
+  "anchor_id": "83e63b926c9c990b6a7f5f474b281a41",
+  "anchor_lat": 40.72325,
+  "anchor_lon": -73.94308,
+  "activity_floor_tested": 2400,
+  "overlap_with_selected": 1200,
+  "exact": true,
+  "radius_km": 7.0443,
+  "pool_inside_radius": 1228,
+  "excluded_inside_radius_max_activity": 2377,
+  "selected_min_activity": 2418,
+  "floor_interval_consistent": [
+   2378,
+   2418
+  ],
+  "uniqueness_note": "The floor is identifiable only within the interval above; the anchor choice is a free design parameter whose rationale is undocumented."
+ },
+ "selection_bias": {
+  "pool_activity_median": 15640.0,
+  "selected_activity_median": 32632.5,
+  "pool_lat_range": [
+   40.633385,
+   40.8863
+  ],
+  "selected_lat_range": [
+   40.66034,
+   40.7859201
+  ],
+  "share_of_pool_training_trips": 0.8533844906765436
+ }
+}

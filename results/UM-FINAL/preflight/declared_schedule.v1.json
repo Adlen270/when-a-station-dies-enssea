@@ -1,0 +1,296 @@
+{
+ "utc": "2026-12-27T03:10:15Z",
+ "version": "UM-FINAL-campaign-v2",
+ "code_hash": "3e6ea48b5c472bea",
+ "reserve_cu": 7.39,
+ "stage_cu": {
+  "C5G": 6.0,
+  "C5R": 6.0,
+  "C6": 10.0,
+  "C7": 6.0
+ },
+ "units_before": 35.39,
+ "stages": {
+  "C5G": {
+   "included": [],
+   "mandatory_ok": false
+  },
+  "C5R": {
+   "included": [
+    "screen",
+    "controls"
+   ],
+   "mandatory_ok": true
+  },
+  "C6": {
+   "included": [
+    "robustness",
+    "diagnosis",
+    "A3S",
+    "A3T"
+   ],
+   "mandatory_ok": true
+  },
+  "C7": {
+   "included": [
+    "validation_test_primary",
+    "test_descriptive"
+   ],
+   "mandatory_ok": true
+  }
+ },
+ "rows": [
+  {
+   "stage": "C5G",
+   "group": "g2_matched",
+   "mandatory": true,
+   "units": 92,
+   "pending": 92,
+   "pending_seconds": 116179.8,
+   "upper_seconds": 145224.8,
+   "declared": true,
+   "fits": false,
+   "included": false
+  },
+  {
+   "stage": "C5G",
+   "group": "g1_probes",
+   "mandatory": false,
+   "units": 40,
+   "pending": 40,
+   "pending_seconds": 2217.0,
+   "upper_seconds": 2771.3,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5G",
+   "group": "g3_interventions",
+   "mandatory": false,
+   "units": 12,
+   "pending": 12,
+   "pending_seconds": 390.1,
+   "upper_seconds": 487.6,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5G",
+   "group": "g2_adaptive",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 222.9,
+   "upper_seconds": 278.6,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5G",
+   "group": "g4_corruption",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 164.7,
+   "upper_seconds": 205.9,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5R",
+   "group": "screen",
+   "mandatory": true,
+   "units": 22,
+   "pending": 22,
+   "pending_seconds": 3352.4,
+   "upper_seconds": 4190.5,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5R",
+   "group": "controls",
+   "mandatory": true,
+   "units": 16,
+   "pending": 16,
+   "pending_seconds": 2368.3,
+   "upper_seconds": 2960.3,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C5R",
+   "group": "alt1",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 2940.9,
+   "upper_seconds": 3676.1,
+   "declared": true,
+   "fits": false,
+   "included": false
+  },
+  {
+   "stage": "C5R",
+   "group": "alt2",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 2940.9,
+   "upper_seconds": 3676.1,
+   "declared": true,
+   "fits": false,
+   "included": false
+  },
+  {
+   "stage": "C5R",
+   "group": "alt3",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 2940.9,
+   "upper_seconds": 3676.1,
+   "declared": true,
+   "fits": false,
+   "included": false
+  },
+  {
+   "stage": "C5R",
+   "group": "hybrid",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 2940.9,
+   "upper_seconds": 3676.1,
+   "declared": true,
+   "fits": false,
+   "included": false
+  },
+  {
+   "stage": "C5R",
+   "group": "incremental",
+   "mandatory": false,
+   "units": 16,
+   "pending": 16,
+   "pending_seconds": 4026.2,
+   "upper_seconds": 5032.8,
+   "declared": true,
+   "fits": false,
+   "included": false
+  },
+  {
+   "stage": "C6",
+   "group": "robustness",
+   "mandatory": true,
+   "units": 36,
+   "pending": 36,
+   "pending_seconds": 2146.7,
+   "upper_seconds": 2683.3,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C6",
+   "group": "diagnosis",
+   "mandatory": true,
+   "units": 1,
+   "pending": 1,
+   "pending_seconds": 600.0,
+   "upper_seconds": 750.0,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C6",
+   "group": "A3S",
+   "mandatory": false,
+   "units": 4,
+   "pending": 4,
+   "pending_seconds": 3738.8,
+   "upper_seconds": 4673.5,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C6",
+   "group": "A3T",
+   "mandatory": false,
+   "units": 4,
+   "pending": 4,
+   "pending_seconds": 2769.8,
+   "upper_seconds": 3462.3,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C6",
+   "group": "A3plus",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 5779.6,
+   "upper_seconds": 7224.6,
+   "declared": true,
+   "fits": false,
+   "included": false
+  },
+  {
+   "stage": "C6",
+   "group": "seed1",
+   "mandatory": false,
+   "units": 8,
+   "pending": 8,
+   "pending_seconds": 5091.9,
+   "upper_seconds": 6364.9,
+   "declared": true,
+   "fits": false,
+   "included": false
+  },
+  {
+   "stage": "C7",
+   "group": "validation_test_primary",
+   "mandatory": true,
+   "units": 2,
+   "pending": 2,
+   "pending_seconds": 2264.2,
+   "upper_seconds": 2830.3,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C7",
+   "group": "test_descriptive",
+   "mandatory": false,
+   "units": 1,
+   "pending": 1,
+   "pending_seconds": 614.8,
+   "upper_seconds": 768.5,
+   "declared": true,
+   "fits": true,
+   "included": true
+  },
+  {
+   "stage": "C7",
+   "group": "refit_secondary",
+   "mandatory": false,
+   "units": 1,
+   "pending": 1,
+   "pending_seconds": 32400.0,
+   "upper_seconds": 40500.0,
+   "declared": true,
+   "fits": false,
+   "included": false
+  }
+ ]
+}

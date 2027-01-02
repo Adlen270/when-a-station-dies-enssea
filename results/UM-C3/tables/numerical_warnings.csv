@@ -1,0 +1,23 @@
+model,family,task,fold,seed,warning
+B09,neural,arrivals,F3,0,inner epoch 8: 1 optimizer steps skipped by the fp16 GradScaler (overflow)
+B09,neural,arrivals,F3,0,inner epoch 8: 1 steps with non-finite gradient norm
+B09,neural,arrivals,F4,0,inner epoch 7: 1 optimizer steps skipped by the fp16 GradScaler (overflow)
+B09,neural,arrivals,F4,0,inner epoch 7: 1 steps with non-finite gradient norm
+B09,neural,arrivals,F4,0,inner epoch 8: 1 optimizer steps skipped by the fp16 GradScaler (overflow)
+B09,neural,arrivals,F4,0,inner epoch 8: 1 steps with non-finite gradient norm
+B09,neural,arrivals,F4,0,refit epoch 7: 1 optimizer steps skipped by the fp16 GradScaler (overflow)
+B09,neural,arrivals,F4,0,refit epoch 7: 1 steps with non-finite gradient norm
+B09,neural,arrivals,F4,0,refit epoch 8: 1 optimizer steps skipped by the fp16 GradScaler (overflow)
+B09,neural,arrivals,F4,0,refit epoch 8: 1 steps with non-finite gradient norm
+B09,neural,departures,F3,0,inner epoch 8: 2 optimizer steps skipped by the fp16 GradScaler (overflow)
+B09,neural,departures,F3,0,inner epoch 8: 2 steps with non-finite gradient norm
+B09,neural,departures,F4,0,inner epoch 7: 1 optimizer steps skipped by the fp16 GradScaler (overflow)
+B09,neural,departures,F4,0,inner epoch 7: 1 steps with non-finite gradient norm
+B09,neural,departures,F4,0,inner epoch 8: 1 optimizer steps skipped by the fp16 GradScaler (overflow)
+B09,neural,departures,F4,0,inner epoch 8: 1 steps with non-finite gradient norm
+B09,neural,departures,F4,0,refit epoch 7: 1 optimizer steps skipped by the fp16 GradScaler (overflow)
+B09,neural,departures,F4,0,refit epoch 7: 1 steps with non-finite gradient norm
+B09,neural,status,F4,0,inner epoch 8: 1 optimizer steps skipped by the fp16 GradScaler (overflow)
+B09,neural,status,F4,0,inner epoch 8: 1 steps with non-finite gradient norm
+B09,neural,status,F4,0,refit epoch 8: 1 optimizer steps skipped by the fp16 GradScaler (overflow)
+B09,neural,status,F4,0,refit epoch 8: 1 steps with non-finite gradient norm

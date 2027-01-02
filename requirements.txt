@@ -1,0 +1,18 @@
+# When a Station Dies — tested with Python 3.12.6 on Windows 11 (CPU), 2026-12-27.
+# Core research code, tests and the historical-replay application (CPU inference).
+numpy==2.1.1
+pandas==2.2.2
+pyarrow==26.0.1
+scipy==1.18.1
+scikit-learn==1.10.0
+networkx==3.7
+matplotlib==3.11.2
+tzdata==2026.6
+psutil==7.2.2
+pytest==9.2.0
+# PyTorch: CPU wheel locally (pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu also works);
+# the L4 training runs used Colab's CUDA build of the same major version.
+torch==2.16.0
+# The application itself (app/app.py) needs only numpy and tzdata from this list; app.prepare, which installs its replay file, loads the
+# research code and needs torch too. The packages of the former Streamlit application are in app/previous_versions/.
+# Optional, not needed for the app or tests: xgboost==3.5.0 (B07 baseline code), folium (C1 interactive maps), cupy (Colab GPU)

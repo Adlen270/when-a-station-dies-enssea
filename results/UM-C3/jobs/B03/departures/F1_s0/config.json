@@ -1,0 +1,17 @@
+{
+ "name": "Daily seasonal naive (same target slot 1 day earlier)",
+ "family": "naive",
+ "kind": "seasonal",
+ "lag": 96,
+ "id": "B03",
+ "version": "UM-C3-baselines-v1",
+ "job": "B03/departures/F1/s0",
+ "key": "c037379b1e3e14ed",
+ "task": "departures",
+ "fold": "F1",
+ "seed": 0,
+ "code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "split_hash": "c831b1ae5345fe16",
+ "created_utc": "2026-12-25T01:50:54Z"
+}

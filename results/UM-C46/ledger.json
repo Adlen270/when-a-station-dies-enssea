@@ -1,0 +1,27 @@
+{
+ "sessions": [
+  {
+   "start_utc": "2026-12-26T03:58:34Z",
+   "seconds": 876.8,
+   "events": [
+    {
+     "utc": "2026-12-26T04:03:56Z",
+     "kind": "preflight_done",
+     "what": "preflight",
+     "minutes_left": 59.5
+    }
+   ],
+   "units_estimate": 0.665
+  }
+ ],
+ "units": [
+  {
+   "utc": "2026-12-26T03:58:00Z",
+   "units_before": 59.92,
+   "units_after": null,
+   "units_per_hour": 2.73,
+   "note": "session start, MODE=default",
+   "spent": null
+  }
+ ]
+}

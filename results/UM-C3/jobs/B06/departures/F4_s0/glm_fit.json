@@ -1,0 +1,38 @@
+{
+ "fold_state": "14bda42fc899bfa1",
+ "glm": [
+  {
+   "h": 1,
+   "iterations": 11,
+   "max_iter": 25,
+   "converged": true,
+   "n_train_rows": 31440000,
+   "final_objective": 11726728.548775319
+  },
+  {
+   "h": 2,
+   "iterations": 11,
+   "max_iter": 25,
+   "converged": true,
+   "n_train_rows": 31438800,
+   "final_objective": 12134416.331075411
+  },
+  {
+   "h": 4,
+   "iterations": 10,
+   "max_iter": 25,
+   "converged": true,
+   "n_train_rows": 31436400,
+   "final_objective": 12570074.55906764
+  },
+  {
+   "h": 12,
+   "iterations": 9,
+   "max_iter": 25,
+   "converged": true,
+   "n_train_rows": 31426800,
+   "final_objective": 13147963.816663215
+  }
+ ],
+ "fit_seconds": 80.2
+}

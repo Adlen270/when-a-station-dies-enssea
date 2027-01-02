@@ -1,0 +1,29 @@
+{
+ "acceptance": {
+  "A3S": {
+   "accepted": false,
+   "beneficial": 0,
+   "harmful": 0,
+   "evaluated": 8,
+   "runtime_ratio": 0.7067628224835959,
+   "tasks": [
+    "departures",
+    "arrivals"
+   ],
+   "rule": ">= 4 beneficial task-horizon comparisons vs C5 RASP-Net, none harmful, runtime <= 2x"
+  },
+  "A3T": {
+   "accepted": false,
+   "beneficial": 0,
+   "harmful": 0,
+   "evaluated": 4,
+   "runtime_ratio": 0.9409365966773607,
+   "tasks": [
+    "status"
+   ],
+   "rule": ">= 2 beneficial task-horizon comparisons vs C5 RASP-Net, none harmful, runtime <= 2x"
+  }
+ },
+ "robustness_rows": 81,
+ "seed_rows": 0
+}

@@ -1,0 +1,47 @@
+{
+ "utc": "2026-12-26T16:03:50Z",
+ "approved": {
+  "models": [
+   "A1",
+   "A2",
+   "A3"
+  ],
+  "capacity": "reduced",
+  "tasks": [
+   "departures",
+   "arrivals",
+   "status"
+  ],
+  "folds": [
+   "F1",
+   "F2",
+   "F3",
+   "F4"
+  ],
+  "seeds": [
+   0
+  ],
+  "max_epochs": 4,
+  "patience": 2,
+  "budget_gpu_hours": 12.0,
+  "n_stations": 1200
+ },
+ "approved_config_hash": "c123cb88efd67c2a",
+ "c5_code_hash": "6316f82526e35134",
+ "perf_hash": "84585afbeaf8bceb",
+ "profile_code_hashes": [
+  "f47828f491391f3e"
+ ],
+ "pending_jobs": 36,
+ "schedule_upper_hours_pending": 11.048,
+ "spent_hours": 0.314,
+ "report_reserve_hours": 0.25,
+ "cap_hours": 12.0,
+ "fits": true,
+ "storage_need_gb": 8.33,
+ "storage_free_gb": 8.4,
+ "c3_key_identity": {
+  "verified": 12,
+  "total": 12
+ }
+}

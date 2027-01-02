@@ -1,0 +1,16 @@
+{'name': 'Global node-independent GRU', 'family': 'neural', 'arch': 'gru', 'lookback': 96, 'hidden': 64, 'id': 'B09', 'version': 'UM-C3-baselines-v1', 'train': {'effective_batch': 16, 'lr': 0.001, 'weight_decay': 0.0, 'grad_clip': 1.0, 'max_epochs': 8, 'patience': 2, 'amp': 'fp16', 'micro_batches': (1, 2, 4, 8, 16), 'mem_fraction': 0.8, 'optimizer': 'Adam'}}
+
+GRU(
+  (enc): GRUEnc(
+    (gru): GRU(32, 64, batch_first=True)
+  )
+  (head): Head(
+    (net): Sequential(
+      (0): Linear(in_features=108, out_features=128, bias=True)
+      (1): ReLU()
+      (2): Linear(in_features=128, out_features=4, bias=True)
+    )
+  )
+)
+
+parameters: 33284

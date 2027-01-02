@@ -1,0 +1,38 @@
+{
+ "n_checks": 31,
+ "passed": 31,
+ "critical_failures": [],
+ "training_blocked": false,
+ "residual_dependencies": [
+  {
+   "item": "station universe",
+   "status": "limitation",
+   "detail": "the 1,200 stations were selected with Nov-Aug training activity (UM-C0-002); fixed universe for all folds"
+  },
+  {
+   "item": "cache static features / norm stats / capacity_ref / activity quintiles",
+   "status": "replaced fold-locally",
+   "detail": "cache versions are fitted on the whole training period; internal folds must use FoldState (fit on [0, E))"
+  },
+  {
+   "item": "C1 discovery",
+   "status": "limitation",
+   "detail": "C1 used all training months (incl. May-Aug = fold validation months) to motivate hypotheses; fold estimates for C1-motivated components are exposed to selection bias; official validation is the cleaner confirmation"
+  },
+  {
+   "item": "official validation",
+   "status": "limitation",
+   "detail": "partly characterised in C0 audits / trivial-predictor smoke tests; not fully unseen"
+  },
+  {
+   "item": "service mask P1 / validated outages",
+   "status": "evaluation-only",
+   "detail": "retrospective; never inputs (checked: no input keys)"
+  },
+  {
+   "item": "weather",
+   "status": "excluded",
+   "detail": "D4: weather publication latency unverified; off by default"
+  }
+ ]
+}

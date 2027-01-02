@@ -1,0 +1,98 @@
+{
+ "job": "B09/arrivals/F3/s0",
+ "key": "69e27a42a8e5d6e4",
+ "model": "B09",
+ "family": "neural",
+ "task": "arrivals",
+ "fold": "F3",
+ "seed": 0,
+ "seconds": 1779.13,
+ "train_seconds": 1760.48,
+ "eval_seconds": 18.65,
+ "utc": "2026-12-25T05:19:41Z",
+ "device": "cuda",
+ "prediction_file": "predictions/B09/F3_arrivals_s0.npz",
+ "targets_file": "targets/F3_arrivals.npz",
+ "n_eval_cells": 14266800,
+ "samples": {
+  "eval": {
+   "h1": 3571200,
+   "h2": 3570000,
+   "h4": 3567600,
+   "h12": 3558000
+  },
+  "inner": {
+   "h1": 26256000,
+   "h2": 26254800,
+   "h4": 26252400,
+   "h12": 26242800,
+   "origins": 21888
+  },
+  "holdout": {
+   "h1": 1612800,
+   "h2": 1611600,
+   "h4": 1609200,
+   "h12": 1599600,
+   "origins": 1344
+  },
+  "refit": {
+   "h1": 27868800,
+   "h2": 27867600,
+   "h4": 27865200,
+   "h12": 27855600,
+   "origins": 23232
+  }
+ },
+ "numerics": {
+  "cells": 14284800,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 0,
+  "negative": 0,
+  "zero_forecasts_in_mask": 0,
+  "rate_model": true,
+  "min_rate": 0.00011424079275457188,
+  "max_rate": 24.281251907348633,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "numerical_warnings": [
+  "inner epoch 8: 1 optimizer steps skipped by the fp16 GradScaler (overflow)",
+  "inner epoch 8: 1 steps with non-finite gradient norm"
+ ],
+ "quant_audit": {
+  "dtype": "float16",
+  "max_metric_reldiff": 2.7698342521310727e-06,
+  "worst_metric": [
+   "rmse_reldiff",
+   1
+  ],
+  "argmax_changed": 0
+ },
+ "host_rss_peak_gb": 8.319,
+ "device_used_peak_gb": 21.031,
+ "host_available_min_gb": 45.234,
+ "peak_alloc_gb": 10.394883632659912,
+ "peak_reserved_gb": 19.884765625,
+ "stop_reason": "patience_exhausted_at_cap",
+ "epoch_cap": 8,
+ "patience": 2,
+ "best_holdout_loss": 0.25348591332558396,
+ "cap_reached_still_improving": false,
+ "last_epoch_rel_holdout_gain": 0.005947194130383003,
+ "amp_skipped_steps": 1,
+ "clipped_steps": 0,
+ "fold_state_inner": "06f4bce40ac5d910",
+ "fold_state": "1ec2e9468c26d214",
+ "best_epoch": 6,
+ "epochs_inner": 8,
+ "epochs_refit": 6,
+ "micro_batch": 16,
+ "effective_batch": 16,
+ "optimizer_updates": 19656,
+ "origin_exposure": 314496,
+ "n_params": 33284,
+ "oom_retries": [],
+ "inner_seconds": 962.3,
+ "refit_seconds": 765.8
+}

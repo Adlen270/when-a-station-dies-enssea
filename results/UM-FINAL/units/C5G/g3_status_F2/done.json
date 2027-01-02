@@ -1,0 +1,51 @@
+{
+ "uid": "g3/status/F2",
+ "key": "ed4b14565d5e64a3",
+ "stage": "C5G",
+ "seconds": 6.78,
+ "estimate_s": 13.7,
+ "utc": "2026-12-27T04:07:10Z",
+ "interventions": {
+  "geo/edge_drop50": {
+   "macro_f1": 0.7095337234454425,
+   "log_loss": 0.16976965962839777,
+   "brier": 0.09824788824021782
+  },
+  "geo/rewire_degree": {
+   "macro_f1": 0.6983064432548374,
+   "log_loss": 0.1715742441117156,
+   "brier": 0.09914581017519689
+  },
+  "geo/identity": {
+   "macro_f1": 0.7170544871218628,
+   "log_loss": 0.17143683077750552,
+   "brier": 0.09942668977624232
+  },
+  "geo/global_replace": {
+   "macro_f1": 0.6971596691018873,
+   "log_loss": 0.17126278138244275,
+   "brier": 0.09890670070661792
+  },
+  "od/edge_drop50": {
+   "macro_f1": 0.7073473706109169,
+   "log_loss": 0.17071915499705323,
+   "brier": 0.09864729794408308
+  },
+  "od/rewire_degree": {
+   "macro_f1": 0.7017858193417051,
+   "log_loss": 0.17145470104466934,
+   "brier": 0.09902450379905421
+  },
+  "od/identity": {
+   "macro_f1": 0.7187313046782369,
+   "log_loss": 0.17653335970113604,
+   "brier": 0.10314049561915184
+  },
+  "od/global_replace": {
+   "macro_f1": 0.7020179553470816,
+   "log_loss": 0.17091724255328436,
+   "brier": 0.09878715609178346
+  }
+ },
+ "note": "frozen-checkpoint inference-only interventions"
+}

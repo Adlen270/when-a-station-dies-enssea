@@ -1,0 +1,13 @@
+{
+ "utc": "2026-12-27T00:10:09Z",
+ "session": "2026-12-26T16:02:49Z",
+ "counts": {
+  "done": 36,
+  "skipped": 0,
+  "failed": 0
+ },
+ "budget_stop": null,
+ "spent_gpu_hours": 8.419453782627317,
+ "selected": 36,
+ "pending": []
+}

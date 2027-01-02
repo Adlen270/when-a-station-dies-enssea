@@ -1,0 +1,947 @@
+{
+ "n_stations": 1200,
+ "k": 10,
+ "hours_discovery": 4870,
+ "hours_confirmation": 2424,
+ "network_factor_beta_median": 1.0518200397491455,
+ "lagged_dir_best_lag_share": [
+  487638,
+  380726,
+  309101,
+  262535
+ ],
+ "od_stations_with_lt_k_destinations": 0,
+ "graph_metrics": {
+  "geo": {
+   "edge_km_median": 0.40317919850349426,
+   "edge_km_p90": 0.5927435159683228,
+   "frac_edges_le_1km": 0.997,
+   "reciprocity": 0.8673333333333333,
+   "indegree_max": 17,
+   "indegree_gini": 0.12767138888888888,
+   "weak_components": 1,
+   "strong_components": 1,
+   "communities": 15,
+   "modularity": 0.8342184679234732,
+   "community_within_km_median": 1.4906097650527954,
+   "weight_quantiles": [
+    -0.5927435159683228,
+    -0.40317919850349426,
+    -0.23009443432092663
+   ]
+  },
+  "od": {
+   "edge_km_median": 0.8546109199523926,
+   "edge_km_p90": 1.7823193073272705,
+   "frac_edges_le_1km": 0.6093333333333333,
+   "reciprocity": 0.361,
+   "indegree_max": 76,
+   "indegree_gini": 0.5035390277777778,
+   "weak_components": 1,
+   "strong_components": 72,
+   "communities": 12,
+   "modularity": 0.7807176722365923,
+   "community_within_km_median": 1.664508581161499,
+   "weight_quantiles": [
+    60.0,
+    283.0,
+    922.0
+   ]
+  },
+  "behavior": {
+   "edge_km_median": 4.432916641235352,
+   "edge_km_p90": 9.26887321472168,
+   "frac_edges_le_1km": 0.15675,
+   "reciprocity": 0.1585,
+   "indegree_max": 154,
+   "indegree_gini": 0.76730375,
+   "weak_components": 1,
+   "strong_components": 769,
+   "communities": 9,
+   "modularity": 0.5800456348153715,
+   "community_within_km_median": 5.115798473358154,
+   "weight_quantiles": [
+    0.5959130704402924,
+    0.8564352989196777,
+    0.9250611960887909
+   ]
+  },
+  "raw_corr": {
+   "edge_km_median": 5.248416900634766,
+   "edge_km_p90": 9.44785213470459,
+   "frac_edges_le_1km": 0.10441666666666667,
+   "reciprocity": 0.0685,
+   "indegree_max": 615,
+   "indegree_gini": 0.9149366666666666,
+   "weak_components": 1,
+   "strong_components": 967,
+   "communities": 6,
+   "modularity": 0.45963695642591756,
+   "community_within_km_median": 5.758290767669678,
+   "weight_quantiles": [
+    0.40918475687503814,
+    0.7136793732643127,
+    0.8390470743179321
+   ]
+  },
+  "residual_corr": {
+   "edge_km_median": 5.491313934326172,
+   "edge_km_p90": 9.54766845703125,
+   "frac_edges_le_1km": 0.09125,
+   "reciprocity": 0.046,
+   "indegree_max": 860,
+   "indegree_gini": 0.9400284722222222,
+   "weak_components": 1,
+   "strong_components": 1025,
+   "communities": 6,
+   "modularity": 0.3647578834626738,
+   "community_within_km_median": 5.326725006103516,
+   "weight_quantiles": [
+    0.24720505326986314,
+    0.5147324204444885,
+    0.6776656448841095
+   ]
+  },
+  "factor_corr": {
+   "edge_km_median": 2.676415205001831,
+   "edge_km_p90": 8.361400604248047,
+   "frac_edges_le_1km": 0.24141666666666667,
+   "reciprocity": 0.2976666666666667,
+   "indegree_max": 155,
+   "indegree_gini": 0.5980643055555556,
+   "weak_components": 1,
+   "strong_components": 115,
+   "communities": 9,
+   "modularity": 0.567242070125472,
+   "community_within_km_median": 4.414717674255371,
+   "weight_quantiles": [
+    0.04423136413097382,
+    0.061605632305145264,
+    0.15349512100219728
+   ]
+  },
+  "lagged_dir": {
+   "edge_km_median": 5.984683990478516,
+   "edge_km_p90": 9.832573890686035,
+   "frac_edges_le_1km": 0.04625,
+   "reciprocity": 0.0175,
+   "indegree_max": 1074,
+   "indegree_gini": 0.9668144444444444,
+   "weak_components": 1,
+   "strong_components": 1150,
+   "communities": 7,
+   "modularity": 0.20923336631097866,
+   "community_within_km_median": 6.070836544036865,
+   "weight_quantiles": [
+    0.08131948933005333,
+    0.19767379015684128,
+    0.3245437622070313
+   ]
+  }
+ },
+ "overlap_jaccard": {
+  "graphs": [
+   "geo",
+   "od",
+   "behavior",
+   "raw_corr",
+   "residual_corr",
+   "factor_corr",
+   "lagged_dir"
+  ],
+  "matrix": [
+   [
+    1.0,
+    0.15478997257373814,
+    0.04552385101285123,
+    0.022059449791329528,
+    0.018459579885423297,
+    0.06567203942986546,
+    0.007049345417925478
+   ],
+   [
+    0.15478997257373814,
+    1.0,
+    0.031903001117894916,
+    0.0350181128169743,
+    0.0313265437669202,
+    0.06241699867197875,
+    0.02314874024811357
+   ],
+   [
+    0.04552385101285123,
+    0.031903001117894916,
+    1.0,
+    0.16828116633403106,
+    0.07773137545466792,
+    0.03905100008658759,
+    0.034973478804605634
+   ],
+   [
+    0.022059449791329528,
+    0.0350181128169743,
+    0.16828116633403106,
+    1.0,
+    0.33965950320960087,
+    0.04771467237089099,
+    0.14678899082568808
+   ],
+   [
+    0.018459579885423297,
+    0.0313265437669202,
+    0.07773137545466792,
+    0.33965950320960087,
+    1.0,
+    0.05346326046879115,
+    0.3109023377758357
+   ],
+   [
+    0.06567203942986546,
+    0.06241699867197875,
+    0.03905100008658759,
+    0.04771467237089099,
+    0.05346326046879115,
+    1.0,
+    0.023497803744296133
+   ],
+   [
+    0.007049345417925478,
+    0.02314874024811357,
+    0.034973478804605634,
+    0.14678899082568808,
+    0.3109023377758357,
+    0.023497803744296133,
+    1.0
+   ]
+  ],
+  "unique_edge_fraction": {
+   "geo": 0.6065833333333334,
+   "od": 0.592,
+   "behavior": 0.6049166666666667,
+   "raw_corr": 0.29391666666666666,
+   "residual_corr": 0.21683333333333332,
+   "factor_corr": 0.69675,
+   "lagged_dir": 0.479
+  },
+  "random_expectation": 0.008340283569641367
+ },
+ "stability_D_vs_C_jaccard": {
+  "behavior": 0.242163957903122,
+  "residual_corr": 0.1488055475226528,
+  "factor_corr": 0.08435762530383271,
+  "lagged_dir": 0.1862398116016537
+ },
+ "stability_blocks_factor_corr_jaccard": {
+  "B1-B2": 0.06880147393885783,
+  "B1-B3": 0.07107117133239424,
+  "B1-B4": 0.056851387203554385,
+  "B2-B3": 0.07812534408316142,
+  "B2-B4": 0.05211202260931363,
+  "B3-B4": 0.0793296841903653
+ },
+ "out_of_block_edge_strength": {
+  "geo": {
+   "edge_mean": 0.04267427325248718,
+   "control_mean": 0.03980167955160141,
+   "diff": 0.002872589516921653,
+   "ci": [
+    -0.0008866028187588877,
+    0.006427171515119955
+   ],
+   "n_edges": 3657,
+   "frac_edges_gt2km": 0.0,
+   "frac_gt2km_edges_above_control": null,
+   "frac_all_edges_beyond2km_and_above_control": 0.0,
+   "residual_corr_edge_mean_C": 0.2704838216304779,
+   "far_diff": null,
+   "far_ci": [
+    null,
+    null
+   ]
+  },
+  "od": {
+   "edge_mean": 0.040079642087221146,
+   "control_mean": 0.027019500732421875,
+   "diff": 0.013060142171084367,
+   "ci": [
+    0.010892202122561293,
+    0.015096308154100553
+   ],
+   "n_edges": 11702,
+   "frac_edges_gt2km": 0.07460263202871303,
+   "frac_gt2km_edges_above_control": 0.5899198167239404,
+   "frac_all_edges_beyond2km_and_above_control": 0.04400957101350197,
+   "residual_corr_edge_mean_C": 0.28873103857040405,
+   "far_diff": 0.015604826170318511,
+   "far_ci": [
+    0.010805071964911445,
+    0.021604346766474176
+   ]
+  },
+  "behavior": {
+   "edge_mean": 0.038239866495132446,
+   "control_mean": 0.010921373963356018,
+   "diff": 0.027318492841960317,
+   "ci": [
+    0.024999823973123968,
+    0.029924618694835745
+   ],
+   "n_edges": 11911,
+   "frac_edges_gt2km": 0.7519939551674922,
+   "frac_gt2km_edges_above_control": 0.6274422239589148,
+   "frac_all_edges_beyond2km_and_above_control": 0.4718327596339518,
+   "residual_corr_edge_mean_C": 0.318286657333374,
+   "far_diff": 0.021644360332265862,
+   "far_ci": [
+    0.0194174995437511,
+    0.02403711044572816
+   ]
+  },
+  "raw_corr": {
+   "edge_mean": 0.03534356877207756,
+   "control_mean": 0.0068337819539010525,
+   "diff": 0.028509788204014428,
+   "ci": [
+    0.025968217860721846,
+    0.031169111260889962
+   ],
+   "n_edges": 11980,
+   "frac_edges_gt2km": 0.7979966611018364,
+   "frac_gt2km_edges_above_control": 0.6337866108786611,
+   "frac_all_edges_beyond2km_and_above_control": 0.5057595993322204,
+   "residual_corr_edge_mean_C": 0.3358885943889618,
+   "far_diff": 0.021903738041721806,
+   "far_ci": [
+    0.019808953188608185,
+    0.024287012213396516
+   ]
+  },
+  "residual_corr": {
+   "edge_mean": 0.02974064089357853,
+   "control_mean": 0.0053377351723611355,
+   "diff": 0.024402903178580404,
+   "ci": [
+    0.022146303052249763,
+    0.027162224908883398
+   ],
+   "n_edges": 11986,
+   "frac_edges_gt2km": 0.8104455197730686,
+   "frac_gt2km_edges_above_control": 0.6169446160181182,
+   "frac_all_edges_beyond2km_and_above_control": 0.5,
+   "residual_corr_edge_mean_C": 0.3484054207801819,
+   "far_diff": 0.019043517508814275,
+   "far_ci": [
+    0.016971918448724838,
+    0.021041555754453843
+   ]
+  },
+  "factor_corr": {
+   "edge_mean": 0.052039772272109985,
+   "control_mean": 0.014655768871307373,
+   "diff": 0.03738400054761371,
+   "ci": [
+    0.03454377998512862,
+    0.04045325007364414
+   ],
+   "n_edges": 11917,
+   "frac_edges_gt2km": 0.5895779139045062,
+   "frac_gt2km_edges_above_control": 0.6673783091374893,
+   "frac_all_edges_beyond2km_and_above_control": 0.39347151128639757,
+   "residual_corr_edge_mean_C": 0.2617909014225006,
+   "far_diff": 0.032492377803547065,
+   "far_ci": [
+    0.029549707714120386,
+    0.035368325756622604
+   ]
+  },
+  "lagged_dir": {
+   "edge_mean": 0.011079358868300915,
+   "control_mean": 0.0009802153799682856,
+   "diff": 0.010099143488217407,
+   "ci": [
+    0.008393580749368298,
+    0.011783725261145097
+   ],
+   "n_edges": 11998,
+   "frac_edges_gt2km": 0.8649774962493749,
+   "frac_gt2km_edges_above_control": 0.5536712275968395,
+   "frac_all_edges_beyond2km_and_above_control": 0.478913152192032,
+   "residual_corr_edge_mean_C": 0.34579998254776,
+   "far_diff": 0.009461719465859764,
+   "far_ci": [
+    0.007832668226561876,
+    0.010969742862921699
+   ]
+  },
+  "random_outdegree_preserving": {
+   "edge_mean": -0.0003817968536168337,
+   "control_mean": -8.053820056375116e-05,
+   "diff": -0.0003012586385011673
+  }
+ },
+ "distance_dependence": {
+  "bins_km": [
+   0.0,
+   0.25,
+   0.5,
+   1.0,
+   2.0,
+   4.0,
+   8.0,
+   16.0,
+   60.0
+  ],
+  "raw": [
+   [
+    0.6270802021026611,
+    0.4050419330596924,
+    0.7455328106880188
+   ],
+   [
+    0.6118430495262146,
+    0.3992881178855896,
+    0.7400850057601929
+   ],
+   [
+    0.6031206846237183,
+    0.3811696767807007,
+    0.7246649265289307
+   ],
+   [
+    0.5663130283355713,
+    0.3624289929866791,
+    0.6955772638320923
+   ],
+   [
+    0.5377461314201355,
+    0.3579588532447815,
+    0.6648962497711182
+   ],
+   [
+    0.4712677001953125,
+    0.3362014591693878,
+    0.6035797595977783
+   ],
+   [
+    0.3915250897407532,
+    0.3006417453289032,
+    0.5018238425254822
+   ],
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  "residual": [
+   [
+    0.3992069363594055,
+    0.21605369448661804,
+    0.5341954231262207
+   ],
+   [
+    0.38592588901519775,
+    0.20770609378814697,
+    0.5355972647666931
+   ],
+   [
+    0.386104553937912,
+    0.20722340047359467,
+    0.5232723355293274
+   ],
+   [
+    0.35605719685554504,
+    0.19485126435756683,
+    0.4920632839202881
+   ],
+   [
+    0.3369408845901489,
+    0.19270047545433044,
+    0.46190086007118225
+   ],
+   [
+    0.28534042835235596,
+    0.18182671070098877,
+    0.4022931456565857
+   ],
+   [
+    0.22034743428230286,
+    0.15479981899261475,
+    0.3089699149131775
+   ],
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  "factor_adjusted": [
+   [
+    0.026338379830121994,
+    0.004206807818263769,
+    0.05312401428818703
+   ],
+   [
+    0.024094313383102417,
+    0.006139510311186314,
+    0.043842658400535583
+   ],
+   [
+    0.01867673359811306,
+    0.002775509376078844,
+    0.03639381378889084
+   ],
+   [
+    0.010149121284484863,
+    -0.005082655698060989,
+    0.026536324992775917
+   ],
+   [
+    0.003165071364492178,
+    -0.01133463904261589,
+    0.017729049548506737
+   ],
+   [
+    -0.0028325223829597235,
+    -0.016317473724484444,
+    0.010478554293513298
+   ],
+   [
+    -0.004838700406253338,
+    -0.017475206404924393,
+    0.007603858597576618
+   ],
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  "factor_adjusted_C": [
+   [
+    0.04030533879995346,
+    0.004412302281707525,
+    0.08467134833335876
+   ],
+   [
+    0.03539341688156128,
+    0.007435370236635208,
+    0.06729086488485336
+   ],
+   [
+    0.025159424170851707,
+    -0.0002972265356220305,
+    0.05332071706652641
+   ],
+   [
+    0.012984632514417171,
+    -0.010516226291656494,
+    0.037794195115566254
+   ],
+   [
+    0.0036080835852771997,
+    -0.01854294165968895,
+    0.026003286242485046
+   ],
+   [
+    -0.0037411281373351812,
+    -0.024812083691358566,
+    0.016701344400644302
+   ],
+   [
+    -0.006090336013585329,
+    -0.025623921304941177,
+    0.012663567438721657
+   ],
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  "od_share_mean": [
+   0.0061852612683352464,
+   0.005498250006390196,
+   0.004355483442863032,
+   0.001831442291469714,
+   0.00044446882434546065,
+   6.975269758914233e-05,
+   7.4970061091389655e-06,
+   null
+  ],
+  "n_pairs": [
+   862,
+   3855,
+   13571,
+   45371,
+   133623,
+   320958,
+   201160,
+   0
+  ]
+ },
+ "seasonal_inflation_le1km": 0.18401172757148743,
+ "seasonal_inflation_all": 0.17277103662490845,
+ "stations_with_far_stronger_than_near_median": 0.9908333333333333,
+ "morans_I": {
+  "all": {
+   "raw": {
+    "I": 0.13657435774803162,
+    "null_mean": -0.0010881871467383242,
+    "null_p95": 0.0011920388555154194,
+    "p": 0.005
+   },
+   "residual": {
+    "I": 0.0639994889497757,
+    "null_mean": -0.0009552773162292611,
+    "null_p95": -7.448986289091413e-05,
+    "p": 0.005
+   },
+   "factor_adjusted": {
+    "I": 0.04482027888298035,
+    "null_mean": -0.0009150230368171075,
+    "null_p95": -0.00034176762274000803,
+    "p": 0.005
+   }
+  },
+  "am_peak_workday": {
+   "raw": {
+    "I": 0.1354549080133438,
+    "null_mean": -0.0006118130400092482,
+    "null_p95": 0.0040857754647731755,
+    "p": 0.01
+   },
+   "residual": {
+    "I": 0.0799349918961525,
+    "null_mean": -0.0007985286153019512,
+    "null_p95": 0.0018921459675766497,
+    "p": 0.01
+   },
+   "factor_adjusted": {
+    "I": 0.05199176445603371,
+    "null_mean": -0.0008599366896066725,
+    "null_p95": 0.0011100562638603148,
+    "p": 0.01
+   }
+  },
+  "midday_workday": {
+   "raw": {
+    "I": 0.0520210936665535,
+    "null_mean": -0.0008906335914423724,
+    "null_p95": 0.0005009481275919823,
+    "p": 0.01
+   },
+   "residual": {
+    "I": 0.05030768737196922,
+    "null_mean": -0.0008754768045326438,
+    "null_p95": 0.00032059051445685124,
+    "p": 0.01
+   },
+   "factor_adjusted": {
+    "I": 0.029682762920856476,
+    "null_mean": -0.0008469281583345928,
+    "null_p95": -8.113789954222752e-05,
+    "p": 0.01
+   }
+  },
+  "pm_peak_workday": {
+   "raw": {
+    "I": 0.10784757137298584,
+    "null_mean": -0.0009733488771628184,
+    "null_p95": 0.0014024495263583938,
+    "p": 0.01
+   },
+   "residual": {
+    "I": 0.09947916865348816,
+    "null_mean": -0.0009678195865765729,
+    "null_p95": 0.0012572041945531963,
+    "p": 0.01
+   },
+   "factor_adjusted": {
+    "I": 0.048539504408836365,
+    "null_mean": -0.0009334584631715463,
+    "null_p95": 7.926234393380516e-05,
+    "p": 0.01
+   }
+  },
+  "night": {
+   "raw": {
+    "I": 0.25364434719085693,
+    "null_mean": -0.001215416430770549,
+    "null_p95": 0.006035580998286604,
+    "p": 0.01
+   },
+   "residual": {
+    "I": 0.04063381627202034,
+    "null_mean": -0.0008860898081117987,
+    "null_p95": -0.00010016194682975806,
+    "p": 0.01
+   },
+   "factor_adjusted": {
+    "I": 0.04499157890677452,
+    "null_mean": -0.0008545467188730871,
+    "null_p95": 7.761739543639081e-05,
+    "p": 0.01
+   }
+  },
+  "offday_daytime": {
+   "raw": {
+    "I": 0.09567317366600037,
+    "null_mean": -0.00108352016655827,
+    "null_p95": 0.0013958339695818718,
+    "p": 0.01
+   },
+   "residual": {
+    "I": 0.09955521672964096,
+    "null_mean": -0.0011096442482966902,
+    "null_p95": 0.0008646753325592722,
+    "p": 0.01
+   },
+   "factor_adjusted": {
+    "I": 0.046773575246334076,
+    "null_mean": -0.0008587962057032255,
+    "null_p95": 0.00027959831058979004,
+    "p": 0.01
+   }
+  },
+  "low_activity_anomaly": {
+   "raw": {
+    "I": 0.09206437319517136,
+    "null_mean": -0.0009666746277846438,
+    "null_p95": 0.0008945842972025272,
+    "p": 0.01
+   },
+   "residual": {
+    "I": 0.10897711664438248,
+    "null_mean": -0.001021365414797199,
+    "null_p95": 0.0009867182467132806,
+    "p": 0.01
+   },
+   "factor_adjusted": {
+    "I": 0.06530463695526123,
+    "null_mean": -0.0008945117025554411,
+    "null_p95": 0.00011353001682437019,
+    "p": 0.01
+   }
+  },
+  "high_activity_anomaly": {
+   "raw": {
+    "I": 0.11764223873615265,
+    "null_mean": -0.0009627726735215394,
+    "null_p95": 0.001046462182421237,
+    "p": 0.01
+   },
+   "residual": {
+    "I": 0.05455340817570686,
+    "null_mean": -0.000925491406513799,
+    "null_p95": 6.95749491569584e-05,
+    "p": 0.01
+   },
+   "factor_adjusted": {
+    "I": 0.036913007497787476,
+    "null_mean": -0.0008802047530599624,
+    "null_p95": -0.0001979885768378154,
+    "p": 0.01
+   }
+  }
+ },
+ "regime_graphs": {
+  "regimes": [
+   "am_peak_workday",
+   "midday_workday",
+   "pm_peak_workday",
+   "night",
+   "offday_daytime",
+   "low_activity_anomaly",
+   "high_activity_anomaly"
+  ],
+  "between_jaccard": [
+   [
+    1.0,
+    0.031335344866691615,
+    0.045923442384355695,
+    0.008259660589381953,
+    0.021321481809097906,
+    0.08983716711851386,
+    0.09423764874616268
+   ],
+   [
+    0.031335344866691615,
+    1.0,
+    0.05085083689959851,
+    0.012224945533769063,
+    0.033848664522039135,
+    0.04909533449007133,
+    0.0982377202404292
+   ],
+   [
+    0.045923442384355695,
+    0.05085083689959851,
+    1.0,
+    0.013382496273363147,
+    0.037926164392882655,
+    0.08680136971158642,
+    0.15940297025242844
+   ],
+   [
+    0.008259660589381953,
+    0.012224945533769063,
+    0.013382496273363147,
+    1.0,
+    0.011244553376906318,
+    0.02960304150900126,
+    0.02806913116123642
+   ],
+   [
+    0.021321481809097906,
+    0.033848664522039135,
+    0.037926164392882655,
+    0.011244553376906318,
+    1.0,
+    0.042652177830196404,
+    0.1792196770234696
+   ],
+   [
+    0.08983716711851386,
+    0.04909533449007133,
+    0.08680136971158642,
+    0.02960304150900126,
+    0.042652177830196404,
+    1.0,
+    0.0830157013322648
+   ],
+   [
+    0.09423764874616268,
+    0.0982377202404292,
+    0.15940297025242844,
+    0.02806913116123642,
+    0.1792196770234696,
+    0.0830157013322648,
+    1.0
+   ]
+  ],
+  "within_split_half_jaccard": {
+   "am_peak_workday": 0.12024672258998884,
+   "midday_workday": 0.053456283783296164,
+   "pm_peak_workday": 0.07499430208021539,
+   "night": 0.06841687509257169,
+   "offday_daytime": 0.05556712372308347,
+   "low_activity_anomaly": 0.12627330730271905,
+   "high_activity_anomaly": 0.12125505865250447
+  },
+  "hours": {
+   "all": 4870,
+   "am_peak_workday": 417,
+   "midday_workday": 834,
+   "pm_peak_workday": 556,
+   "night": 1216,
+   "offday_daytime": 512,
+   "low_activity_anomaly": 1624,
+   "high_activity_anomaly": 1623
+  },
+  "mean_between": 0.05745188238397364,
+  "mean_within": 0.08860138188919701
+ },
+ "nonlinear_mi_screened": {
+  "n_pairs": 31501,
+  "coverage_of_all_pairs": 0.021893939393939393,
+  "mi_edge_median": 0.05362861113373896,
+  "mi_control_median": 0.040106410076542254,
+  "gaussian_mi_median": 0.06636199355125427,
+  "frac_pairs_mi_excess_gt_2x_gaussian": 0.16751849147646106,
+  "median_mi_minus_gaussian": -0.017232106856058138
+ },
+ "findings": [
+  {
+   "fid": "D-B1",
+   "title": "OD graph complements geographic proximity",
+   "evidence": "Jaccard(geo,OD)=0.155; confirmation factor-adjusted corr of OD edges 0.040 vs distance-matched 0.027 (diff 0.013 [0.011,0.015]); geo edges diff 0.003",
+   "magnitude": "diff 0.013",
+   "uncertainty": "cluster bootstrap over source stations",
+   "stability": "selection on discovery, strength on confirmation",
+   "status": "inconclusive",
+   "confounding": "OD aggregated over the full training period (includes confirmation) - not discovery-fitted",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "multi-graph (distance + OD) message passing",
+   "smallest_test": "C5 distance vs distance+OD graph ablation",
+   "priority": "high",
+   "cost": "medium",
+   "hypothesis": "H-B1"
+  },
+  {
+   "fid": "D-B2",
+   "title": "Distant behaviourally coupled station pairs",
+   "evidence": "81.0% of discovery residual-corr top-10 edges are > 2 km; 50.0% of all such edges are > 2 km and exceed a distance-matched control on confirmation; stations with a far (>2 km) partner stronger than their 10-nearest median: 99.1%; far-edge confirmation diff vs matched 0.019043517508814275 CI [0.016971918448724838, 0.021041555754453843]",
+   "magnitude": "far diff 0.019043517508814275",
+   "uncertainty": "cluster bootstrap over source stations",
+   "stability": "D->C Jaccard of residual graph 0.149",
+   "status": "rejected",
+   "confounding": "shared land-use / commuter timing; not causal",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "learned or correlation-based long-range edges",
+   "smallest_test": "C5 add residual-corr graph to distance graph",
+   "priority": "medium",
+   "cost": "medium",
+   "hypothesis": "H-B2"
+  },
+  {
+   "fid": "D-B3",
+   "title": "Raw spatial correlation is inflated by shared seasonality",
+   "evidence": "median raw minus residual hourly correlation within 1 km: 0.184; all pairs 0.173",
+   "magnitude": "0.184",
+   "uncertainty": "distribution over pairs (descriptive)",
+   "stability": "discovery; confirmation curve in result.json",
+   "status": "candidate",
+   "confounding": "",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "build correlation graphs on deseasonalised residuals only",
+   "smallest_test": "C5 raw-corr vs residual-corr graph",
+   "priority": "medium",
+   "cost": "none",
+   "hypothesis": "H-B3"
+  },
+  {
+   "fid": "D-B4",
+   "title": "Regime-dependent spatial dependence",
+   "evidence": "mean within-regime split-half Jaccard 0.089 vs between-regime 0.057",
+   "magnitude": "gap 0.031",
+   "uncertainty": "split-half control per regime",
+   "stability": "discovery only",
+   "status": "rejected",
+   "confounding": "regime hour counts differ (noise level differs)",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "regime-conditioned or dynamic graph",
+   "smallest_test": "C5 static vs time-of-day-conditioned adjacency",
+   "priority": "medium",
+   "cost": "medium",
+   "hypothesis": "H-B4/H-D1"
+  },
+  {
+   "fid": "D-B5",
+   "title": "Nonlinear pairwise dependence beyond linear correlation",
+   "evidence": "screened 31501 pairs (2.19% of ordered pairs); median null-corrected MI edges 0.0536 vs matched controls 0.0401 bits; Gaussian-implied 0.0664; pairs with MI > 2x Gaussian: 16.8%",
+   "magnitude": "0.0536 bits",
+   "uncertainty": "descriptive",
+   "stability": "confirmation hours, discovery-fitted bins",
+   "status": "rejected",
+   "confounding": "",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "nonlinear edge functions",
+   "smallest_test": "C5 linear vs MLP message function",
+   "priority": "low",
+   "cost": "low",
+   "hypothesis": "H-B1"
+  }
+ ],
+ "elapsed_s": 16.2
+}

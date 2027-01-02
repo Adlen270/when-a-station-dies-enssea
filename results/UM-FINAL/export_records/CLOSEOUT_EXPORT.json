@@ -1,0 +1,68 @@
+{
+ "utc": "20261227T121221Z",
+ "scope": "essential",
+ "part_gb": 1.0,
+ "seal": "c535dad31ad54c24531c70d130af60b9ef75406fe03d528c158a6bcd08818f43",
+ "freeze_manifest_sha256": "553f465084c7e0f8e8a2fb44120d500739629e32543ebe45430d83ad54aab011",
+ "files": 2120,
+ "bytes": 8958312871,
+ "stage_files": {
+  "C5G": 544,
+  "C5R": 140,
+  "C6": 258,
+  "C7": 171
+ },
+ "missing_required": [],
+ "a3_checkpoints_match_freeze": {
+  "departures": true,
+  "arrivals": true,
+  "status": true
+ },
+ "archives": {
+  "UM-CLOSEOUT_frozen_manifests_checkpoints_20261227T121221Z.zip": {
+   "sha256": "1cfb4ccecd13eb6409f5d936414242340dfe8344c9e0fa04d782544cecab5cba",
+   "bytes": 2269131
+  },
+  "app_bundle.zip": {
+   "sha256": "069444620d399ca0655a7043eed9947915de3a5961ad3c4fcec2ef087f992345",
+   "bytes": 28598146
+  },
+  "UM-FINAL_essential_20261227T121221Z_part01of05.zip": {
+   "sha256": "d612b11e0bdf352b0426c1e3c4675ffb18028c7491de96e6b7c6272f68a93b0c",
+   "bytes": 1010491120
+  },
+  "UM-FINAL_essential_20261227T121221Z_part02of05.zip": {
+   "sha256": "0693aa179ffe23e097c2d9d2163c5aab99acbb342849b45b30ace365ce27aa17",
+   "bytes": 859573512
+  },
+  "UM-FINAL_essential_20261227T121221Z_part03of05.zip": {
+   "sha256": "8478fbf37fc8599cb980af5c76115978498b43ec5b57ede1de67c792713600ff",
+   "bytes": 1047160874
+  },
+  "UM-FINAL_essential_20261227T121221Z_part04of05.zip": {
+   "sha256": "d52e4443c9471eb47a205704518197823b8ccfafef9268d7352e369061a8eaa3",
+   "bytes": 992582755
+  },
+  "UM-FINAL_essential_20261227T121221Z_part05of05.zip": {
+   "sha256": "0f37d984c0fffdc15fc90546127e068123c651b064e1cdf092b55a43c70329f0",
+   "bytes": 933411682
+  },
+  "UM-C5_essential_20261227T121221Z_part01of01.zip": {
+   "sha256": "9c43785e71ef5324450012c40b0be3d7ffacd1c45941012b9b9625845596910a",
+   "bytes": 306372921
+  },
+  "UM-C3_essential_20261227T121221Z_part01of01.zip": {
+   "sha256": "23581f774e834b19ea2507b2fdb2d337aa63553be8bc83d62190b1c7bff5cf9f",
+   "bytes": 413549
+  }
+ },
+ "drive_written": false,
+ "gpu_used": false,
+ "seconds": 2050,
+ "app_files": {
+  "app/__init__.py": "d3875ad8252d7bcecb801665350bc0de3e94b97007ccd7efabb48c4fdeb5a71d",
+  "app/replay.py": "f84c5618eabd4932fdd73ffc18605d528967cc9014cafc1eae023b9bfdec4e5b",
+  "app/prepare.py": "1b0e37eec8590d9cc68e6e1be50195f35d9f2a934c0d3c057aab3c5eb33091aa"
+ },
+ "note": "Drive read-only; development-month replay only; no official validation/test rows read by the app bundle"
+}

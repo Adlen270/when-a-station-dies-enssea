@@ -1,0 +1,50 @@
+{
+ "included": [
+  "POST-01",
+  "POST-02",
+  "POST-03",
+  "POST-04",
+  "POST-05"
+ ],
+ "dropped_to_fit": [
+  "POST-06"
+ ],
+ "projected_upper_cu": 13.031,
+ "effective_cap_cu": 12.0,
+ "fits_on_upper": false,
+ "spent_cu": 0.666,
+ "rate": 2.73,
+ "setup_h_remaining": 0.248,
+ "expected_h": {
+  "POST-01": 0.234,
+  "POST-02": 0.668,
+  "POST-03": 0.668,
+  "POST-04": 0.949,
+  "POST-05": 0.679,
+  "POST-06": 1.005
+ },
+ "upper_h": {
+  "POST-01": 0.284,
+  "POST-02": 0.848,
+  "POST-03": 0.848,
+  "POST-04": 1.361,
+  "POST-05": 0.841,
+  "POST-06": 1.248
+ },
+ "expected_cu": {
+  "POST-01": 0.64,
+  "POST-02": 1.82,
+  "POST-03": 1.82,
+  "POST-04": 2.59,
+  "POST-05": 1.85,
+  "POST-06": 2.74
+ },
+ "upper_cu": {
+  "POST-01": 0.77,
+  "POST-02": 2.32,
+  "POST-03": 2.32,
+  "POST-04": 3.71,
+  "POST-05": 2.3,
+  "POST-06": 3.41
+ }
+}

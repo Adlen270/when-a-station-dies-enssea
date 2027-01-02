@@ -1,0 +1,71 @@
+{
+ "name": "STGCN, diagonal self-only Chebyshev support (L~ = -I, K = 3; no propagation between stations)",
+ "arch": "stgcn",
+ "lookback": 96,
+ "kt": 3,
+ "ks": 3,
+ "blocks": [
+  [
+   64,
+   16,
+   64
+  ],
+  [
+   64,
+   16,
+   64
+  ]
+ ],
+ "prop": "dense",
+ "graph": "self_diagonal",
+ "id": "B13S",
+ "version": "UM-C3B-stgnn-v1",
+ "family": "stgnn",
+ "train": {
+  "effective_batch": 16,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0,
+  "max_epochs": 3,
+  "patience": 2,
+  "amp": "fp16",
+  "micro_batches": [
+   1,
+   2,
+   4,
+   8,
+   16
+  ],
+  "mem_fraction": 0.8,
+  "optimizer": "Adam"
+ },
+ "support": "L~ = -I (scaled Laplacian of A = I)",
+ "experiment": "POST-05",
+ "label": "post-test supplementary analysis",
+ "job": "B13S/departures/F1/s0",
+ "key": "f52ef80f3998851b",
+ "task": "departures",
+ "fold": "F1",
+ "seed": 0,
+ "code_hash": "61b29299a4ca0988",
+ "c3_code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "split_hash": "c831b1ae5345fe16",
+ "protocol": "inner training, inner-holdout checkpoint selection, no refit, outer-month evaluation",
+ "reference": {
+  "paper": "Yu, Yin, Zhu (2018). Spatio-Temporal Graph Convolutional Networks: A Deep Learning Framework for Traffic Forecasting. IJCAI 2018, pp. 3634-3640. arXiv:1709.04875",
+  "code": "https://github.com/VeritasYin/STGCN_IJCAI-18 (official TensorFlow)"
+ },
+ "deviations": [
+  "Input window 96 steps (24 h) and 32 C3 input channels for all three models, identical to the B09 GRU comparator (papers: 12 steps of speed/flow).",
+  "Direct four-horizon output through the C3 head (MLP on the final representation + static and target-calendar context), identical to B09; the papers use a 1x1 convolution / fully connected output over 12 consecutive horizons.",
+  "Masked Poisson NLL on counts (C3 loss contract); the papers use MAE / L1 or L2 on normalised speeds.",
+  "Effective batch 16 origins x 1,200 stations, Adam 1e-3, no weight decay, gradient clip 1.0, fp16 autocast: the C3 settings, not the paper settings (batch 50/64, lr schedules).",
+  "No dropout (C3 portfolio has none; keeps gradient accumulation exactly equivalent across micro-batch sizes).",
+  "Diagnostic protocol: at most 5 inner epochs, patience 2, no refit, checkpoint selected on the inner holdout only.",
+  "Two ST-Conv blocks (64, 16, 64) as in the paper; Kt = 3, Ks = 3 Chebyshev on the C0 static distance kNN Gaussian graph (symmetric, 10-17 neighbours) with exact lambda_max; temporal output layer (kernel 88, GLU) + layer norm, then the C3 head replaces the paper's sigmoid 1x1 convolution + fully connected layer.",
+  "Graph propagation as a dense (N x N) matrix product on tensor cores by default; an exact sparse neighbour-gather implementation is profiled as the alternative (prop='sparse'). Both compute the same operator.",
+  "UM-POST POST-05: the Chebyshev support is the diagonal L~ = -I (scaled Laplacian of the self-loop-only graph), so the spatial layer mixes channels within each station only. K = 3, every parameter tensor and NodeLayerNorm are unchanged."
+ ],
+ "created_utc": "2026-12-27T19:46:21Z"
+}

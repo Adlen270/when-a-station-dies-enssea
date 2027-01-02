@@ -1,0 +1,101 @@
+{
+ "job": "A3/departures/F1/s0",
+ "key": "96f7b21cdc9eb5d2",
+ "model": "A3",
+ "family": "c5",
+ "task": "departures",
+ "fold": "F1",
+ "seed": 0,
+ "seconds": 416.78,
+ "train_seconds": 398.25,
+ "eval_seconds": 18.54,
+ "utc": "2026-12-26T22:19:10Z",
+ "device": "cuda",
+ "prediction_file": "predictions/A3/F1_departures_s0.npz",
+ "targets_file": "targets/F1_departures.npz",
+ "n_eval_cells": 14266800,
+ "samples": {
+  "eval": {
+   "h1": 3571200,
+   "h2": 3570000,
+   "h4": 3567600,
+   "h12": 3558000
+  },
+  "inner": {
+   "h1": 19228800,
+   "h2": 19227600,
+   "h4": 19225200,
+   "h12": 19215600,
+   "origins": 16032
+  },
+  "holdout": {
+   "h1": 1612800,
+   "h2": 1611600,
+   "h4": 1609200,
+   "h12": 1599600,
+   "origins": 1344
+  },
+  "refit": {
+   "h1": 20841600,
+   "h2": 20840400,
+   "h4": 20838000,
+   "h12": 20828400,
+   "origins": 17376
+  }
+ },
+ "numerics": {
+  "cells": 14284800,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 0,
+  "negative": 0,
+  "zero_forecasts_in_mask": 0,
+  "rate_model": true,
+  "min_rate": 1.9633946521935286e-06,
+  "max_rate": 33.04145812988281,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "numerical_warnings": [],
+ "quant_audit": {
+  "dtype": "float16",
+  "max_metric_reldiff": 3.077911560058711e-07,
+  "worst_metric": [
+   "wape_reldiff",
+   12
+  ],
+  "argmax_changed": 0
+ },
+ "host_rss_peak_gb": 6.874,
+ "device_used_peak_gb": 5.105,
+ "host_available_min_gb": 45.599,
+ "peak_alloc_gb": 4.170162677764893,
+ "peak_reserved_gb": 4.85546875,
+ "stop_reason": "epoch_cap",
+ "epoch_cap": 4,
+ "patience": 2,
+ "best_holdout_loss": 0.24066839147727953,
+ "cap_reached_still_improving": false,
+ "best_epoch": 3,
+ "epochs_inner": 4,
+ "epochs_refit": 3,
+ "micro_batch": 16,
+ "effective_batch": 16,
+ "optimizer_updates": 7266,
+ "n_params": 33746,
+ "capacity": "reduced",
+ "oom_retries": [],
+ "inner_seconds": 221.8,
+ "refit_seconds": 169.4,
+ "predict_seconds": 6.6,
+ "amp_skipped_steps": 0,
+ "fold_state_inner": "54d2a33b4a8cf792",
+ "fold_state": "3163624c33580088",
+ "c5_code_hash": "6316f82526e35134",
+ "perf_hash": "84585afbeaf8bceb",
+ "key_identity": {
+  "verified": true,
+  "c3_targets_sha256": "4148b89731245143a8e8363ccc9068529ab7a1235898ebfe8b1217e7d16e5d19",
+  "n_cells": 14266800
+ }
+}

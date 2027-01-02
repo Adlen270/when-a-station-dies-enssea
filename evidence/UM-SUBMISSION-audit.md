@@ -1,0 +1,6 @@
+# Submission repository audit (27 December 2026)
+
+- Required directory structure checked. Compact campaign: 581 file SHA-256s and 3 frozen manifest seals match. POST: 216 result members and 38 pinned reference files match; five mandatory experiments done. `python scripts/audit_submission.py` passes without ML libraries, without data access and without GPU.
+- Fresh staging checkout of the local closeout branch, existing project Python environment: application replay tests 8 passed; architecture-discovery tests 22 passed, 3 skipped (data-dependent). The remaining CPU suite was interrupted by the execution environment blocking an incidental external telemetry request; no full-suite pass or fresh dependency-install result is claimed. Earlier per-stage tests are recorded in their own evidence files.
+- Large raw archives, replay assets, trained weights and full prediction arrays are not added by this update. Two duplicate review ZIPs for C4/C5 are retained locally rather than added to the new remote tree. Compact records/figures remain. The new small NPZs contain aggregate comparison statistics, not individual predictions. Existing historical tracked assets are not rewritten.
+- Next: install and demonstrate the authorised replay bundle locally; complete report screenshots, reference author checks, contribution table and owner licence approval.

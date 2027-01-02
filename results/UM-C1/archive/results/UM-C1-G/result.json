@@ -1,0 +1,532 @@
+{
+ "n_stations": 1200,
+ "station_metrics_median": {
+  "discovery": {
+   "zero_frac": [
+    0.7029902637004852,
+    0.6764626875519753,
+    0.7197308242321014
+   ],
+   "zero_poisson": [
+    0.6803096532821655,
+    0.647034764289856,
+    0.6972735397517681
+   ],
+   "dispersion": [
+    1.278830647468567,
+    1.2565597325563431,
+    1.3015318393707276
+   ],
+   "poisson_share": [
+    0.7826657295227051,
+    0.7686038017272949,
+    0.7973094582557678
+   ],
+   "empty_rate": [
+    0.013533213641494513,
+    0.010994430631399155,
+    0.015522989607416092
+   ],
+   "full_rate": [
+    0.0347821693867445,
+    0.03047705921344459,
+    0.038273537531495094
+   ],
+   "empty_onsets_per_day": [
+    0.29556649923324585,
+    0.2463054208084941,
+    0.3497536778450012
+   ],
+   "full_onsets_per_day": [
+    0.6527093648910522,
+    0.5713669620454311,
+    0.7389162182807922
+   ],
+   "stale_frac": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "missing_frac": [
+    0.0031301314011216164,
+    0.0031301314011216164,
+    0.0031301314011216164
+   ]
+  },
+  "confirmation": {
+   "zero_frac": [
+    0.5744378864765167,
+    0.5544012926518918,
+    0.5942733749747277
+   ],
+   "zero_poisson": [
+    0.542317807674408,
+    0.5167512595653534,
+    0.5657912045717239
+   ],
+   "dispersion": [
+    1.2345236539840698,
+    1.2221960797905922,
+    1.2525103092193604
+   ],
+   "poisson_share": [
+    0.8104775846004486,
+    0.7989928871393204,
+    0.8186606138944625
+   ],
+   "empty_rate": [
+    0.01676639076322317,
+    0.014825675741303713,
+    0.01890991162508726
+   ],
+   "full_rate": [
+    0.041559210047125816,
+    0.0383651458658278,
+    0.04532268461771309
+   ],
+   "empty_onsets_per_day": [
+    0.514851450920105,
+    0.4554455280303955,
+    0.5742574334144592
+   ],
+   "full_onsets_per_day": [
+    0.9603960514068604,
+    0.8712871074676514,
+    1.0396039485931396
+   ],
+   "stale_frac": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "missing_frac": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "excess_zero_frac_median": {
+  "discovery": [
+   0.02355295419692993,
+   0.021471500396728516,
+   0.025882513448596
+  ],
+  "confirmation": [
+   0.02120022475719452,
+   0.01986013874411583,
+   0.021937623620033264
+  ]
+ },
+ "stale_vs_fresh_ce_h4": {
+  "stale": 0.241281091789594,
+  "fresh": 0.36063665493992203,
+  "diff": [
+   -0.11935556315032803,
+   -0.1312065427171196,
+   -0.10841152148680726
+  ],
+  "n_stale": 132217,
+  "n_fresh": 11388441,
+  "stations": 1200
+ },
+ "status_persistence_discovery": {
+  "1": {
+   "empty": 0.7679471373558044,
+   "normal": 0.979816734790802,
+   "full": 0.7895736694335938,
+   "all": 0.9630409479141235
+  },
+  "2": {
+   "empty": 0.6734580397605896,
+   "normal": 0.972089409828186,
+   "full": 0.7117582559585571,
+   "all": 0.948888897895813
+  },
+  "4": {
+   "empty": 0.5671584010124207,
+   "normal": 0.963397204875946,
+   "full": 0.6240965127944946,
+   "all": 0.9329633116722107
+  },
+  "8": {
+   "empty": 0.4479268491268158,
+   "normal": 0.9532682299613953,
+   "full": 0.5191640257835388,
+   "all": 0.9143824577331543
+  },
+  "12": {
+   "empty": 0.3700522184371948,
+   "normal": 0.9463332295417786,
+   "full": 0.44429871439933777,
+   "all": 0.9015998244285583
+  },
+  "24": {
+   "empty": 0.21612393856048584,
+   "normal": 0.9330466389656067,
+   "full": 0.2924436628818512,
+   "all": 0.8764700889587402
+  },
+  "48": {
+   "empty": 0.09686771035194397,
+   "normal": 0.9242848753929138,
+   "full": 0.179679736495018,
+   "all": 0.8586380481719971
+  },
+  "96": {
+   "empty": 0.23626385629177094,
+   "normal": 0.9338362812995911,
+   "full": 0.30995917320251465,
+   "all": 0.8787278532981873
+  }
+ },
+ "status_cross_entropy_bits": {
+  "1": {
+   "cond_class_hour_conf": 0.24648333128633346,
+   "hour_only_conf": 0.5191505794172745,
+   "in_sample_discovery": 0.2019593761475157
+  },
+  "2": {
+   "cond_class_hour_conf": 0.30416354815320984,
+   "hour_only_conf": 0.5190801689223126,
+   "in_sample_discovery": 0.25573670242188024
+  },
+  "4": {
+   "cond_class_hour_conf": 0.35926686907412964,
+   "hour_only_conf": 0.5190144886001297,
+   "in_sample_discovery": 0.30896549425436665
+  },
+  "8": {
+   "cond_class_hour_conf": 0.4128737787866794,
+   "hour_only_conf": 0.5189670226621824,
+   "in_sample_discovery": 0.3624037584232974
+  },
+  "12": {
+   "cond_class_hour_conf": 0.4442394064010877,
+   "hour_only_conf": 0.5189628358590078,
+   "in_sample_discovery": 0.39450126825587983
+  },
+  "24": {
+   "cond_class_hour_conf": 0.4923279194728609,
+   "hour_only_conf": 0.5189201540573221,
+   "in_sample_discovery": 0.4489095915644805
+  },
+  "48": {
+   "cond_class_hour_conf": 0.5153997653721515,
+   "hour_only_conf": 0.5201413387251804,
+   "in_sample_discovery": 0.4803166856583268
+  },
+  "96": {
+   "cond_class_hour_conf": 0.482101804679478,
+   "hour_only_conf": 0.5212400453493233,
+   "in_sample_discovery": 0.44988176969884797
+  }
+ },
+ "difficulty_groups": {
+  "k": 3,
+  "silhouette": {
+   "2": 0.3471159821745753,
+   "3": 0.3514859519399685,
+   "4": 0.316783415624033,
+   "5": 0.2866100542618717,
+   "6": 0.29571679513290516
+  },
+  "sizes": [
+   581,
+   565,
+   54
+  ],
+  "consistency_on_C": 0.8758333333333334,
+  "feature_names": [
+   "log_activity",
+   "zero_frac",
+   "dispersion",
+   "poisson_share",
+   "empty_rate",
+   "full_rate",
+   "onsets_per_day",
+   "stale_frac"
+  ],
+  "centroids": [
+   [
+    9.3035,
+    0.8482,
+    1.133,
+    0.8885,
+    0.0302,
+    0.0522,
+    0.9575,
+    0.0025
+   ],
+   [
+    11.1315,
+    0.5285,
+    1.583,
+    0.6509,
+    0.0211,
+    0.063,
+    2.5172,
+    0.0013
+   ],
+   [
+    11.0699,
+    0.5997,
+    2.2219,
+    0.5014,
+    0.0866,
+    0.0377,
+    2.2956,
+    0.0559
+   ]
+  ]
+ },
+ "associations": [
+  {
+   "target": "poisson_share",
+   "descriptor": "log_activity",
+   "spearman": -0.8689664896079753,
+   "p": 0.0,
+   "bh5": true
+  },
+  {
+   "target": "poisson_share",
+   "descriptor": "capacity",
+   "spearman": -0.7646526204477856,
+   "p": 7.615300247680654e-231,
+   "bh5": true
+  },
+  {
+   "target": "poisson_share",
+   "descriptor": "stale_frac",
+   "spearman": 0.06557036004688027,
+   "p": 0.023116636062781276,
+   "bh5": true
+  },
+  {
+   "target": "poisson_share",
+   "descriptor": "closed_frac",
+   "spearman": -0.4075607961471778,
+   "p": 3.1339385653039307e-49,
+   "bh5": true
+  },
+  {
+   "target": "poisson_share",
+   "descriptor": "od_out_degree",
+   "spearman": -0.7355865965118423,
+   "p": 7.443949043813064e-205,
+   "bh5": true
+  },
+  {
+   "target": "status_ce_h4_conf",
+   "descriptor": "log_activity",
+   "spearman": 0.22280153050595325,
+   "p": 5.792802407967991e-15,
+   "bh5": true
+  },
+  {
+   "target": "status_ce_h4_conf",
+   "descriptor": "capacity",
+   "spearman": -0.06302642506631743,
+   "p": 0.029021466898138174,
+   "bh5": true
+  },
+  {
+   "target": "status_ce_h4_conf",
+   "descriptor": "stale_frac",
+   "spearman": -0.05979235364080981,
+   "p": 0.03836231622612436,
+   "bh5": false
+  },
+  {
+   "target": "status_ce_h4_conf",
+   "descriptor": "closed_frac",
+   "spearman": 0.07123925581337504,
+   "p": 0.01357318478607278,
+   "bh5": true
+  },
+  {
+   "target": "status_ce_h4_conf",
+   "descriptor": "od_out_degree",
+   "spearman": 0.24360734219399888,
+   "p": 1.1357702764082357e-17,
+   "bh5": true
+  },
+  {
+   "target": "empty_rate",
+   "descriptor": "log_activity",
+   "spearman": 0.02517738740575586,
+   "p": 0.38353607632754183,
+   "bh5": false
+  },
+  {
+   "target": "empty_rate",
+   "descriptor": "capacity",
+   "spearman": -0.153249723100589,
+   "p": 9.568406287582553e-08,
+   "bh5": true
+  },
+  {
+   "target": "empty_rate",
+   "descriptor": "stale_frac",
+   "spearman": -0.038457949440445324,
+   "p": 0.18308158258011437,
+   "bh5": false
+  },
+  {
+   "target": "empty_rate",
+   "descriptor": "closed_frac",
+   "spearman": -0.036089725637374455,
+   "p": 0.21155944786118877,
+   "bh5": false
+  },
+  {
+   "target": "empty_rate",
+   "descriptor": "od_out_degree",
+   "spearman": -0.04844349914376051,
+   "p": 0.09347054538750625,
+   "bh5": false
+  },
+  {
+   "target": "full_rate",
+   "descriptor": "log_activity",
+   "spearman": 0.08421334246357864,
+   "p": 0.00350725469632081,
+   "bh5": true
+  },
+  {
+   "target": "full_rate",
+   "descriptor": "capacity",
+   "spearman": -0.003311589044460796,
+   "p": 0.9087641060375221,
+   "bh5": false
+  },
+  {
+   "target": "full_rate",
+   "descriptor": "stale_frac",
+   "spearman": 0.034004394427706995,
+   "p": 0.23917173584998322,
+   "bh5": false
+  },
+  {
+   "target": "full_rate",
+   "descriptor": "closed_frac",
+   "spearman": 0.06933004289774068,
+   "p": 0.016303438871831465,
+   "bh5": true
+  },
+  {
+   "target": "full_rate",
+   "descriptor": "od_out_degree",
+   "spearman": 0.16213896863625873,
+   "p": 1.621194987233667e-08,
+   "bh5": true
+  }
+ ],
+ "recommended_subgroups": {
+  "activity_quintile": [
+   240,
+   240,
+   240,
+   240,
+   240
+  ],
+  "empty_prone_top_decile": 120,
+  "full_prone_top_decile": 120,
+  "high_staleness_gt_10pct": 11,
+  "high_excess_zeros_top_decile": 120,
+  "definitions": "thresholds fitted on discovery; to be frozen in C2"
+ },
+ "findings": [
+  {
+   "fid": "D-G1",
+   "title": "15-min station flows are noise-dominated around the calendar reference",
+   "evidence": "median Poisson share of residual variance: discovery [0.7826657295227051, 0.7686038017272949, 0.7973094582557678], confirmation [0.8104775846004486, 0.7989928871393204, 0.8186606138944625]",
+   "magnitude": "0.810",
+   "uncertainty": "station bootstrap",
+   "stability": "both blocks",
+   "status": "candidate",
+   "confounding": "in-block reference absorbs some signal; proxy, not an irreducible-error bound",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "report flow gains by activity stratum; expect small 15-min MAE headroom",
+   "smallest_test": "C3 baseline headroom analysis",
+   "priority": "high",
+   "cost": "none",
+   "hypothesis": "H-G1"
+  },
+  {
+   "fid": "D-G2",
+   "title": "Overdispersion relative to Poisson",
+   "evidence": "median dispersion index: discovery [1.278830647468567, 1.2565597325563431, 1.3015318393707276], confirmation [1.2345236539840698, 1.2221960797905922, 1.2525103092193604]; excess zero fraction {'discovery': [0.02355295419692993, 0.021471500396728516, 0.025882513448596], 'confirmation': [0.02120022475719452, 0.01986013874411583, 0.021937623620033264]}",
+   "magnitude": "1.235",
+   "uncertainty": "station bootstrap",
+   "stability": "both blocks",
+   "status": "candidate",
+   "confounding": "",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "count likelihood (negative binomial / zero-inflated) as candidate loss",
+   "smallest_test": "C3/C5 Poisson vs NB loss at matched model",
+   "priority": "medium",
+   "cost": "low",
+   "hypothesis": "H-G2"
+  },
+  {
+   "fid": "D-G3",
+   "title": "Status persistence by horizon",
+   "evidence": "P(same class): h=1: 0.963, h=2: 0.949, h=4: 0.933, h=8: 0.914, h=12: 0.902, h=24: 0.876, h=48: 0.859, h=96: 0.879; CE (bits) class+hour vs hour-only on confirmation: h=1: 0.246/0.519, h=2: 0.304/0.519, h=4: 0.359/0.519, h=8: 0.413/0.519, h=12: 0.444/0.519, h=24: 0.492/0.519, h=48: 0.515/0.520, h=96: 0.482/0.521",
+   "magnitude": "h=1 0.963",
+   "uncertainty": "pooled",
+   "stability": "discovery fit",
+   "status": "candidate",
+   "confounding": "",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "persistence baseline mandatory; evaluate transitions separately",
+   "smallest_test": "C3 persistence baseline + transition subgroup",
+   "priority": "high",
+   "cost": "none",
+   "hypothesis": "H-G3"
+  },
+  {
+   "fid": "D-G4",
+   "title": "Stale origins carry less status information",
+   "evidence": "CE h=60 min stale 0.241 vs fresh 0.361 bits; diff [-0.11935556315032803, -0.1312065427171196, -0.10841152148680726]",
+   "magnitude": "-0.119",
+   "uncertainty": "joint station bootstrap",
+   "stability": "confirmation",
+   "status": "rejected",
+   "confounding": "stale stations differ in class mix",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "observation-age input and age-aware status head",
+   "smallest_test": "C5 age-feature ablation on stale-origin subgroup",
+   "priority": "high",
+   "cost": "low",
+   "hypothesis": "H-G4/H5"
+  },
+  {
+   "fid": "D-G5",
+   "title": "Station difficulty groups",
+   "evidence": "k=3, sizes [581, 565, 54], silhouette 0.351, consistency 0.88",
+   "magnitude": "0.88",
+   "uncertainty": "single clustering",
+   "stability": "discovery fit, confirmation assignment",
+   "status": "candidate",
+   "confounding": "",
+   "redundancy": "",
+   "inference": "available at origin",
+   "interpretation": "",
+   "intervention": "evaluation subgroups and per-group diagnostics",
+   "smallest_test": "C2 subgroup definitions frozen for validation",
+   "priority": "medium",
+   "cost": "none",
+   "hypothesis": "H-G5"
+  }
+ ],
+ "elapsed_s": 2.0
+}

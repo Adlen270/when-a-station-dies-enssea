@@ -1,0 +1,12 @@
+{
+ "uid": "g2/self/departures/F1",
+ "key": "d31ac92013218cf7",
+ "stage": "C5G",
+ "seconds": 6.56,
+ "estimate_s": 10.4,
+ "utc": "2026-12-27T03:43:41Z",
+ "kind": "self",
+ "n_params": 2641,
+ "epochs": 2,
+ "final_train_loss": 0.3930582942417094
+}

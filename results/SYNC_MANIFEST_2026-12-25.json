@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-25",
+  "scope": "C0-C2 completed research and C3 package 3 pilot; C3 full training continues; no final scores or test access",
+  "source_drive_pilot": "private",
+  "local_and_drive_only": [
+    {
+      "path": "results/UM-C1/archive/results/figures/c1b_10_interactive_graphs.html",
+      "bytes": 6696018,
+      "sha256": "296fa06fdab18d5910c1c8b5aef74641a16f4455c69c3af93f545484b87eff85",
+      "storage": "local PC; original C1/C2 Drive archive paths documented in results/README.md"
+    },
+    {
+      "path": "results/UM-C1/archive/results/UM-C1-A/wavelet.npz",
+      "bytes": 7359139,
+      "sha256": "d10b2026047d5d511bb9930cef4943243e77b75bc82db3232c20a29e042df48c",
+      "storage": "local PC; original C1/C2 Drive archive paths documented in results/README.md"
+    },
+    {
+      "path": "results/UM-C1/archive/results/UM-C1-B/graphs.npz",
+      "bytes": 19136388,
+      "sha256": "6150b4c5c64c8ca6931a4911a05820e28ef12d876baa1cf1a42dc17b8950ada8",
+      "storage": "local PC; original C1/C2 Drive archive paths documented in results/README.md"
+    },
+    {
+      "path": "results/UM-C1/UM-C1_review.zip",
+      "bytes": 49456140,
+      "sha256": "169b6886672ed92bea5f3c08add691b9c43a15b778cec913ce61717f3af1fd11",
+      "storage": "local PC; original C1/C2 Drive archive paths documented in results/README.md"
+    },
+    {
+      "path": "results/UM-C2/UM-C2_review.zip",
+      "bytes": 2572744,
+      "sha256": "317607a985dc9dfd0fe03674cc8676d2c0153cb3e43ea0a0537f84e88b93d44d",
+      "storage": "local PC; original C1/C2 Drive archive paths documented in results/README.md"
+    },
+    {
+      "path": "results/UM-C2/UM-C2_review_corrected.zip",
+      "bytes": 2888708,
+      "sha256": "20e6dfcb24a37e47038756aab836ab9aa485b31e9152d96718ac1159ca299c06",
+      "storage": "local PC; original C1/C2 Drive archive paths documented in results/README.md"
+    }
+  ],
+  "additional_local_artifacts": "artifacts/C0-C2-artifacts-01.zip through -05.zip and outputs/ packages remain local; original archives and processed cache on Drive, see artifacts/manifest.json and results/README.md. Package 3 file hash 21358770a0411db04f6f4a4823085ecad9808d0a1075ce5d91e3bc44e495f392.",
+  "pilot_snapshot_missing": [
+    "pilot.json",
+    "storage_summary.json",
+    "epoch_ckpt/"
+  ],
+  "pilot_snapshot_note": "Pilot report and CSV snapshots retrieved from Drive; JSON fetch returned empty, so not copied; original files remain in Drive. Do not treat pilot as completed model training.",
+  "active_results": "MyDrive/UM-C1-001/UM-C3/; full run artifacts, OOF and checkpoints not copied while jobs write. Retrieve and verify after completion."
+}

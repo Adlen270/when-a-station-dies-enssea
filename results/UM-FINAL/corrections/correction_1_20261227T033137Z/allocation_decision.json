@@ -1,0 +1,123 @@
+{
+ "tag": "correction_1_20261227T033137Z",
+ "utc": "2026-12-27T03:38:07Z",
+ "units_now": 34.72,
+ "total_cu": 28.0,
+ "reserve_cu": 7.39,
+ "old_caps": {
+  "C5G": 6.0,
+  "C5R": 6.0,
+  "C6": 10.0,
+  "C7": 6.0
+ },
+ "required_cu": {
+  "C5G": 3.25,
+  "C5R": 8.75,
+  "C6": 3.25,
+  "C7": 2.75
+ },
+ "required_groups": {
+  "C5G": [
+   "g2_matched"
+  ],
+  "C5R": [
+   "screen",
+   "controls",
+   "alt1"
+  ],
+  "C6": [
+   "robustness",
+   "diagnosis"
+  ],
+  "C7": [
+   "validation_test_primary"
+  ]
+ },
+ "setup_allowance_h": {
+  "C5G": 0.15,
+  "C5R": 0.1,
+  "C6": 0.1,
+  "C7": 0.1
+ },
+ "group_upper_seconds": {
+  "C5G": {
+   "g2_matched": 2019.7,
+   "g1_probes": 2137.9,
+   "g3_interventions": 210.5,
+   "g2_adaptive": 254.2,
+   "g4_corruption": 204.2
+  },
+  "C5R": {
+   "screen": 4190.5,
+   "controls": 2960.3,
+   "alt1": 3676.1,
+   "alt2": 3676.1,
+   "alt3": 3676.1,
+   "hybrid": 3676.1,
+   "incremental": 5018.8
+  },
+  "C6": {
+   "robustness": 2683.3,
+   "diagnosis": 750.0,
+   "A3S": 4673.5,
+   "A3T": 3462.3,
+   "A3plus": 7224.6,
+   "seed1": 6364.9
+  },
+  "C7": {
+   "validation_test_primary": 2830.3,
+   "test_descriptive": 768.5,
+   "refit_secondary": 40500.0
+  }
+ },
+ "feasible": true,
+ "allocation": {
+  "C5G": 4.0,
+  "C5R": 9.0,
+  "C6": 9.0,
+  "C7": 6.0
+ },
+ "how": "reviewer proposal (all required groups fit)",
+ "check": {
+  "C5G": {
+   "mandatory_ok": true,
+   "included": [
+    "g2_matched",
+    "g3_interventions",
+    "g2_adaptive",
+    "g4_corruption"
+   ]
+  },
+  "C5R": {
+   "mandatory_ok": true,
+   "included": [
+    "screen",
+    "controls",
+    "alt1"
+   ]
+  },
+  "C6": {
+   "mandatory_ok": true,
+   "included": [
+    "robustness",
+    "diagnosis",
+    "A3S",
+    "A3T"
+   ]
+  },
+  "C7": {
+   "mandatory_ok": true,
+   "included": [
+    "validation_test_primary",
+    "test_descriptive"
+   ]
+  }
+ },
+ "accepted": true,
+ "declared_sha256": "68038ff38bef1186af89985a99a70ea42fece5e17f2a6f0d82256d6c9da6fcdb",
+ "storage": {
+  "free_gb": 5.58,
+  "est_new_gb": 3.45,
+  "min_free_gb": 2.0
+ }
+}

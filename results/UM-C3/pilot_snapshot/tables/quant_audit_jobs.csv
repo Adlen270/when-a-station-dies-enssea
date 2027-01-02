@@ -1,0 +1,16 @@
+model,family,task,fold,seed,max_metric_reldiff,worst_metric,argmax_changed,invalid_outside_mask
+B01,naive,arrivals,F4,0,0.0,"[""wape_reldiff"", 12]",0,0
+B01,naive,departures,F4,0,0.0,"[""wape_reldiff"", 12]",0,0
+B01,naive,status,F4,0,0.010901366022070353,"[""log_loss_reldiff"", 4]",0,0
+B02,naive,arrivals,F4,0,0.0,"[""wape_reldiff"", 12]",0,0
+B02,naive,departures,F4,0,0.0,"[""wape_reldiff"", 12]",0,0
+B02,naive,status,F4,0,0.01089881937076107,"[""log_loss_reldiff"", 12]",0,0
+B03,naive,arrivals,F4,0,0.0,"[""wape_reldiff"", 12]",0,0
+B03,naive,departures,F4,0,0.0,"[""wape_reldiff"", 12]",0,0
+B03,naive,status,F4,0,0.01089796867153355,"[""log_loss_reldiff"", 4]",0,0
+B04,naive,arrivals,F4,0,0.0,"[""wape_reldiff"", 12]",0,0
+B04,naive,departures,F4,0,0.0,"[""wape_reldiff"", 12]",0,0
+B04,naive,status,F4,0,0.010895615656842017,"[""log_loss_reldiff"", 2]",0,0
+B05,naive,arrivals,F4,0,6.478839395954937e-06,"[""poisson_deviance_reldiff"", 12]",0,0
+B05,naive,departures,F4,0,5.15825720683561e-06,"[""poisson_deviance_reldiff"", 12]",0,0
+B05,naive,status,F4,0,6.139356642492268e-07,"[""log_loss_reldiff"", 1]",0,0

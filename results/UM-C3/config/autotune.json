@@ -1,0 +1,650 @@
+{
+ "B09/departures/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.587890625,
+    "peak_alloc_gb": 1.3217897415161133,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 2.265625,
+    "peak_alloc_gb": 1.7421669960021973,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 3.607421875,
+    "peak_alloc_gb": 2.58341121673584,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 6.259765625,
+    "peak_alloc_gb": 4.26663064956665,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 11.599609375,
+    "peak_alloc_gb": 7.6317033767700195,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:21:33Z"
+ },
+ "B09/arrivals/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.810546875,
+    "peak_alloc_gb": 1.546888828277588,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 2.486328125,
+    "peak_alloc_gb": 1.9672660827636719,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 3.830078125,
+    "peak_alloc_gb": 2.8085103034973145,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 6.482421875,
+    "peak_alloc_gb": 4.491729736328125,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 11.8203125,
+    "peak_alloc_gb": 7.856593608856201,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:21:42Z"
+ },
+ "B09/status/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.810546875,
+    "peak_alloc_gb": 1.5469322204589844,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 2.486328125,
+    "peak_alloc_gb": 1.9673452377319336,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 3.830078125,
+    "peak_alloc_gb": 2.8086609840393066,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 6.482421875,
+    "peak_alloc_gb": 4.492023468017578,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 11.822265625,
+    "peak_alloc_gb": 7.857173442840576,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:21:45Z"
+ },
+ "B08/departures/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.18359375,
+    "peak_alloc_gb": 1.1649422645568848,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 1.2265625,
+    "peak_alloc_gb": 1.2024989128112793,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 1.328125,
+    "peak_alloc_gb": 1.2773752212524414,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 1.517578125,
+    "peak_alloc_gb": 1.429518222808838,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 1.884765625,
+    "peak_alloc_gb": 1.735403060913086,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:21:47Z"
+ },
+ "B08/arrivals/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.203125,
+    "peak_alloc_gb": 1.169039249420166,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 1.23046875,
+    "peak_alloc_gb": 1.2087416648864746,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 1.34375,
+    "peak_alloc_gb": 1.2821850776672363,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 1.521484375,
+    "peak_alloc_gb": 1.4352269172668457,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 1.888671875,
+    "peak_alloc_gb": 1.7416419982910156,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:21:48Z"
+ },
+ "B08/status/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.18359375,
+    "peak_alloc_gb": 1.1692957878112793,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 1.24609375,
+    "peak_alloc_gb": 1.2090387344360352,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 1.32421875,
+    "peak_alloc_gb": 1.282738208770752,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 1.515625,
+    "peak_alloc_gb": 1.435349464416504,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 1.88671875,
+    "peak_alloc_gb": 1.7415966987609863,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:21:49Z"
+ },
+ "B10/departures/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.537109375,
+    "peak_alloc_gb": 1.4062576293945312,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 1.89453125,
+    "peak_alloc_gb": 1.6832728385925293,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 2.76171875,
+    "peak_alloc_gb": 2.2363743782043457,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 4.34765625,
+    "peak_alloc_gb": 3.3450264930725098,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 7.515625,
+    "peak_alloc_gb": 5.562286376953125,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:21:52Z"
+ },
+ "B10/arrivals/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.515625,
+    "peak_alloc_gb": 1.3991751670837402,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 1.888671875,
+    "peak_alloc_gb": 1.6767396926879883,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 2.744140625,
+    "peak_alloc_gb": 2.2298412322998047,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 4.341796875,
+    "peak_alloc_gb": 3.3384933471679688,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 7.53125,
+    "peak_alloc_gb": 5.555753231048584,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:21:57Z"
+ },
+ "B10/status/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.515625,
+    "peak_alloc_gb": 1.3992185592651367,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 1.888671875,
+    "peak_alloc_gb": 1.67681884765625,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 2.744140625,
+    "peak_alloc_gb": 2.229991912841797,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 4.341796875,
+    "peak_alloc_gb": 3.338787078857422,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 7.533203125,
+    "peak_alloc_gb": 5.556333065032959,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:22:03Z"
+ },
+ "B12/departures/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.826171875,
+    "peak_alloc_gb": 1.5483379364013672,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 2.50390625,
+    "peak_alloc_gb": 1.9687151908874512,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 3.830078125,
+    "peak_alloc_gb": 2.8099594116210938,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 6.5,
+    "peak_alloc_gb": 4.492858409881592,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 11.837890625,
+    "peak_alloc_gb": 7.858251571655273,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:22:09Z"
+ },
+ "B12/arrivals/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.826171875,
+    "peak_alloc_gb": 1.547032356262207,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 2.501953125,
+    "peak_alloc_gb": 1.967409610748291,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 3.828125,
+    "peak_alloc_gb": 2.8086538314819336,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 6.498046875,
+    "peak_alloc_gb": 4.491552829742432,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 11.8359375,
+    "peak_alloc_gb": 7.856945991516113,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:22:11Z"
+ },
+ "B12/status/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.826171875,
+    "peak_alloc_gb": 1.5470757484436035,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 2.501953125,
+    "peak_alloc_gb": 1.9674887657165527,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 3.828125,
+    "peak_alloc_gb": 2.808804512023926,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 6.498046875,
+    "peak_alloc_gb": 4.491846561431885,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 11.837890625,
+    "peak_alloc_gb": 7.857525825500488,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:22:14Z"
+ },
+ "B12N/departures/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.826171875,
+    "peak_alloc_gb": 1.5477409362792969,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 2.50390625,
+    "peak_alloc_gb": 1.9681181907653809,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 3.828125,
+    "peak_alloc_gb": 2.8093624114990234,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 6.498046875,
+    "peak_alloc_gb": 4.4922614097595215,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 11.837890625,
+    "peak_alloc_gb": 7.857654571533203,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:22:16Z"
+ },
+ "B12N/arrivals/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.826171875,
+    "peak_alloc_gb": 1.5468039512634277,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 2.501953125,
+    "peak_alloc_gb": 1.9671812057495117,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 3.828125,
+    "peak_alloc_gb": 2.8084254264831543,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 6.498046875,
+    "peak_alloc_gb": 4.491324424743652,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 11.8359375,
+    "peak_alloc_gb": 7.856717586517334,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:22:19Z"
+ },
+ "B12N/status/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.826171875,
+    "peak_alloc_gb": 1.5468473434448242,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 2.501953125,
+    "peak_alloc_gb": 1.9672603607177734,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 3.828125,
+    "peak_alloc_gb": 2.8085761070251465,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 6.498046875,
+    "peak_alloc_gb": 4.4916181564331055,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 11.837890625,
+    "peak_alloc_gb": 7.857297420501709,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:22:21Z"
+ },
+ "B11/departures/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 1.591796875,
+    "peak_alloc_gb": 1.4664735794067383,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 2.05078125,
+    "peak_alloc_gb": 1.8045172691345215,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 2.947265625,
+    "peak_alloc_gb": 2.4806318283081055,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 4.71484375,
+    "peak_alloc_gb": 3.835585594177246,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 8.234375,
+    "peak_alloc_gb": 6.5389933586120605,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:22:24Z"
+ },
+ "B11/arrivals/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 2.90625,
+    "peak_alloc_gb": 2.783529758453369,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 3.423828125,
+    "peak_alloc_gb": 3.121757984161377,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 4.169921875,
+    "peak_alloc_gb": 3.7977070808410645,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 5.85546875,
+    "peak_alloc_gb": 5.150343894958496,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 9.47265625,
+    "peak_alloc_gb": 7.856528282165527,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:22:29Z"
+ },
+ "B11/status/cuda": {
+  "micro_batch": 16,
+  "rows": [
+   {
+    "micro_batch": 1,
+    "peak_reserved_gb": 2.90625,
+    "peak_alloc_gb": 2.7835731506347656,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 2,
+    "peak_reserved_gb": 3.423828125,
+    "peak_alloc_gb": 3.1218371391296387,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 4,
+    "peak_reserved_gb": 4.169921875,
+    "peak_alloc_gb": 3.7978577613830566,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 8,
+    "peak_reserved_gb": 5.857421875,
+    "peak_alloc_gb": 5.150637626647949,
+    "status": "ok"
+   },
+   {
+    "micro_batch": 16,
+    "peak_reserved_gb": 9.474609375,
+    "peak_alloc_gb": 7.857108116149902,
+    "status": "ok"
+   }
+  ],
+  "utc": "2026-12-25T01:22:34Z"
+ }
+}

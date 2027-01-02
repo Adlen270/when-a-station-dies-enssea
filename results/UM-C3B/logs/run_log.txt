@@ -1,0 +1,80 @@
+2026-12-25T18:12:33Z preflight: NVIDIA L4; 1200 stations; rows [0, 29184); Drive free 8.9 GB; OOF storage estimate 0.5 GB; xgboost 3.4.1; cupy True
+2026-12-25T18:12:33Z C3B profile: cap 30.0 min (no CU rate given)
+2026-12-25T18:12:48Z C3 audit (/content/drive/MyDrive/UM-C3): 15 job folders {'failed': 15}; B09 done 0/12; B01-B05 F4 {'failed': 15}; B07 {}; B08 {}
+2026-12-25T18:12:49Z     [ok] protected rows absent (T <= DEV_END)
+2026-12-25T18:12:50Z     [ok] base statistics fail closed (NaN without fold view)
+2026-12-25T18:12:51Z     [ok] inputs/features/naive predictions invariant to future rows
+2026-12-25T18:12:51Z     [ok] planted leaky feature is detected by the perturbation test
+2026-12-25T18:12:51Z     [ok] target indexes (flow t+h-1, status t+h) and parity with DeviceContract.batch
+2026-12-25T18:12:51Z     [ok] targets beyond the training end are masked and sanitised
+2026-12-25T18:13:03Z     [ok] fold/inner-local preprocessing, profile and GLM standardisation use rows < fit end only
+2026-12-25T18:13:04Z     [ok] training gradients invariant to inner-holdout outcomes
+2026-12-25T18:13:04Z     [ok] flow-availability channel = time validity; station masking zeroes only that station's flow history
+2026-12-25T18:13:04Z     [ok] flow-availability inputs invariant to future target availability (target masks do change)
+2026-12-25T18:13:04Z     [ok] seasonal anchors: max source offset flow <= -1, status <= 0 for every horizon; guard rejects a violating anchor
+2026-12-25T18:13:04Z     [ok] masked Poisson NLL and cross-entropy equal hand computations (zero-valid horizons excluded)
+2026-12-25T18:13:04Z     [ok] TCN receptive field covers the lookback; patch anchors causal
+2026-12-25T18:13:05Z     [ok] CPU/GPU parity max 4.77e-07
+2026-12-25T18:13:05Z contract checks: 14/14 passed (15.7 s)
+2026-12-25T18:13:13Z boundary checks: 64 fold/task/window/horizon rows passed (8.5 s)
+2026-12-25T18:13:13Z profile B13/arrivals prop=dense ...
+2026-12-25T18:13:18Z     autotune arrivals: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 9.697265625, 'peak_alloc_gb': 7.887899875640869, 'status': 'ok'})
+2026-12-25T18:13:36Z     ok: 23.9 train origins/s, micro-batch 16, peak reserved 14.4 GB
+2026-12-25T18:13:36Z profile B13/departures prop=dense ...
+2026-12-25T18:13:39Z     autotune departures: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 9.697265625, 'peak_alloc_gb': 7.887899875640869, 'status': 'ok'})
+2026-12-25T18:13:52Z     ok: 23.8 train origins/s, micro-batch 16, peak reserved 14.4 GB
+2026-12-25T18:13:52Z profile B14/arrivals prop=dense ...
+2026-12-25T18:13:55Z     autotune arrivals: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 12.6953125, 'peak_alloc_gb': 9.328085899353027, 'status': 'ok'})
+2026-12-25T18:14:10Z     ok: 21.1 train origins/s, micro-batch 16, peak reserved 13.8 GB
+2026-12-25T18:14:10Z profile B14/departures prop=dense ...
+2026-12-25T18:14:13Z     autotune departures: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 12.6953125, 'peak_alloc_gb': 9.328085899353027, 'status': 'ok'})
+2026-12-25T18:14:28Z     ok: 21.0 train origins/s, micro-batch 16, peak reserved 13.8 GB
+2026-12-25T18:14:28Z profile B15/arrivals prop=dense ...
+2026-12-25T18:14:36Z     autotune arrivals: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 4.53125, 'peak_alloc_gb': 4.3557281494140625, 'status': 'ok'})
+2026-12-25T18:14:48Z     ok: 36.4 train origins/s, micro-batch 16, peak reserved 6.1 GB
+2026-12-25T18:14:48Z profile B15/departures prop=dense ...
+2026-12-25T18:14:52Z     autotune departures: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 4.53125, 'peak_alloc_gb': 4.3557281494140625, 'status': 'ok'})
+2026-12-25T18:15:04Z     ok: 36.0 train origins/s, micro-batch 16, peak reserved 6.1 GB
+2026-12-25T18:15:04Z profile B13/arrivals prop=sparse ...
+2026-12-25T18:15:15Z     autotune arrivals: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 9.716796875, 'peak_alloc_gb': 8.082726955413818, 'status': 'ok'})
+2026-12-25T18:16:05Z     ok: 6.0 train origins/s, micro-batch 16, peak reserved 14.9 GB
+2026-12-25T18:16:05Z profile B14/arrivals prop=sparse ...
+2026-12-25T18:16:13Z     autotune arrivals: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 12.6953125, 'peak_alloc_gb': 9.29692029953003, 'status': 'ok'})
+2026-12-25T18:16:51Z     ok: 7.9 train origins/s, micro-batch 16, peak reserved 13.8 GB
+2026-12-25T18:16:51Z profile: 8 rows; 12-job conservative 16.88 GPU-h
+2026-12-25T18:16:52Z report: 0 job folders, 0 figures; archive /content/drive/MyDrive/UM-C3B/UM-C3B_review.zip (4.5 MB)
+2026-12-25T18:38:24Z preflight: NVIDIA L4; 1200 stations; rows [0, 29184); Drive free 8.9 GB; OOF storage estimate 0.2 GB; xgboost 3.4.1; cupy True
+2026-12-25T18:38:26Z boundary checks: already passed for this code/data hash
+2026-12-25T18:39:03Z control B09NR/arrivals/F1: epoch 5 (matched selection False); full MAE h1=0.6564, h2=0.6685, h4=0.6799, h12=0.6948
+2026-12-25T18:39:33Z control B09NR/departures/F1: epoch 5 (matched selection False); full MAE h1=0.6492, h2=0.6620, h4=0.6759, h12=0.6999
+2026-12-25T18:39:33Z diagnostic: 6 jobs; budget 20.0 CU; spent 0.26 CU
+2026-12-25T18:39:33Z job B13/arrivals/F1/s0 (STGCN (fixed geographic graph, Chebyshev K=3)) ...
+2026-12-25T18:51:33Z     inner epoch 1: train 0.42004, holdout 0.23175 (691 s)
+2026-12-25T19:03:27Z     inner epoch 2: train 0.39542, holdout 0.22125 (692 s)
+2026-12-25T19:15:21Z     inner epoch 3: train 0.39047, holdout 0.22554 (692 s)
+2026-12-25T19:16:28Z job B13/arrivals/F1/s0 done in 2214 s (best epoch 2/3); full MAE h1=0.6481, h2=0.6571, h4=0.6731, h12=0.6961
+2026-12-25T19:16:28Z job B13/departures/F1/s0 (STGCN (fixed geographic graph, Chebyshev K=3)) ...
+2026-12-25T19:28:21Z     inner epoch 1: train 0.42862, holdout 0.24234 (691 s)
+2026-12-25T19:40:14Z     inner epoch 2: train 0.40530, holdout 0.23461 (692 s)
+2026-12-25T19:52:08Z     inner epoch 3: train 0.40036, holdout 0.23113 (692 s)
+2026-12-25T19:53:15Z job B13/departures/F1/s0 done in 2207 s (best epoch 3/3); full MAE h1=0.6346, h2=0.6493, h4=0.6628, h12=0.6896
+2026-12-25T19:53:16Z job B14/arrivals/F1/s0 (Graph WaveNet (fixed transition + adaptive adjacency)) ...
+2026-12-25T20:06:58Z     inner epoch 1: train 0.43613, holdout 0.25213 (792 s)
+2026-12-25T20:20:43Z     inner epoch 2: train 0.40618, holdout 0.23423 (794 s)
+2026-12-25T20:34:27Z     inner epoch 3: train 0.40072, holdout 0.23148 (794 s)
+2026-12-25T20:35:57Z job B14/arrivals/F1/s0 done in 2561 s (best epoch 3/3); full MAE h1=0.6566, h2=0.6601, h4=0.6662, h12=0.6906
+2026-12-25T20:35:57Z job B14/departures/F1/s0 (Graph WaveNet (fixed transition + adaptive adjacency)) ...
+2026-12-25T20:49:39Z     inner epoch 1: train 0.44326, holdout 0.25926 (791 s)
+2026-12-25T21:03:22Z     inner epoch 2: train 0.41600, holdout 0.24340 (793 s)
+2026-12-25T21:17:06Z     inner epoch 3: train 0.41035, holdout 0.23882 (794 s)
+2026-12-25T21:18:36Z job B14/departures/F1/s0 done in 2559 s (best epoch 3/3); full MAE h1=0.6500, h2=0.6605, h4=0.6738, h12=0.7037
+2026-12-25T21:18:36Z job B15/arrivals/F1/s0 (AGCRN (node-adaptive parameters, adaptive graph, 1 layer)) ...
+2026-12-25T21:25:40Z     inner epoch 1: train 0.44441, holdout 0.25747 (418 s)
+2026-12-25T21:32:44Z     inner epoch 2: train 0.41025, holdout 0.25336 (418 s)
+2026-12-25T21:39:48Z     inner epoch 3: train 0.40541, holdout 0.24784 (418 s)
+2026-12-25T21:40:22Z job B15/arrivals/F1/s0 done in 1306 s (best epoch 3/3); full MAE h1=0.6894, h2=0.6929, h4=0.7117, h12=0.7232
+2026-12-25T21:40:22Z job B15/departures/F1/s0 (AGCRN (node-adaptive parameters, adaptive graph, 1 layer)) ...
+2026-12-25T21:47:27Z     inner epoch 1: train 0.45350, holdout 0.26618 (418 s)
+2026-12-25T21:54:32Z     inner epoch 2: train 0.42004, holdout 0.26006 (419 s)
+2026-12-25T22:01:36Z     inner epoch 3: train 0.41592, holdout 0.25716 (418 s)
+2026-12-25T22:02:10Z job B15/departures/F1/s0 done in 1307 s (best epoch 3/3); full MAE h1=0.6820, h2=0.6942, h4=0.7130, h12=0.7298

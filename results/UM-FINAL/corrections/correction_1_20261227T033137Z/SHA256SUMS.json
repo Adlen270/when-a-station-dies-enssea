@@ -1,0 +1,23 @@
+{
+ "allocation_decision.json": "6925c50277c04c3560f3a88a3709ee9ace228c1d2189758d00f47faf67881e58",
+ "correction_cell.py": "fe575128f9914e7a0759b3585024bf63fc9e5971b563a6e4a958fdb4adc34759",
+ "graph_reprofile.csv": "55bfe75963438fa878a5336d9a478b105c5cc8973f70aebf5c5537f4114a318a",
+ "original/budget_ledger.json": "2c8d2a298dbf6bade71b719a5a2804ec532cbe1ca3c46dfa226dbb58fb60822e",
+ "original/config/compute_units.json": "714ee7eb87c6788fda9580ce60d7bf2d60a73d96549e080d08f0e7bee57b12eb",
+ "original/config/session_2026-12-27T030319Z_preflight.json": "3d7728dd93d991e9df39af6605b980a667f16a5763f194d5308b5f9994e2fd8f",
+ "original/preflight/PREFLIGHT_REPORT.md": "9ec7b2de8f11f5d2a8a7025cb9a93f440965915f9bdd80bf1a4bd8bcc540ec74",
+ "original/preflight/artifact_inventory.csv": "3a36f258552a5a639fbf3ef3f46c2f664968f888cc4bec4d67cb805475192090",
+ "original/preflight/boundary_checks.csv": "084b8e91b6ef2eedcff92d2a6eaa14f93b0a7f7f46fc1f59115b7b17e1e7ae23",
+ "original/preflight/boundary_checks.json": "5cce6dc7f1a703810dee28d9d6dff6c1dde79eeb4b26ddb19856cadca8dc91f6",
+ "original/preflight/c5_checks.json": "3161f674d3a045f496be2825e42358da46f32955b8ae0dddadf1fe7191dbb75a",
+ "original/preflight/c5_key_identity.csv": "25c2a8203205ab4526f4d485d46870ce18f16d2e6a2e9ea21fad824178084894",
+ "original/preflight/campaign_checks.json": "de2ff72a049768cc0d263d60c59500d3be52e7ae6880d6e8c4c677342bfa5b25",
+ "original/preflight/contract_checks.json": "35c2bff1a4d8d3e3f58377a27d3eb42ddc653934ff13f6abfba0b5fc87e2d963",
+ "original/preflight/declared_schedule.json": "bbcf26079206a80b0b2820772287d92eba79eff8c1a715580bc8afd097143e23",
+ "original/preflight/declared_schedule.sha256": "180fd8e56941d9816202248fd1f8c5cbd6ad4a1ea9aabea4f2d6668dbbad37b8",
+ "original/preflight/preflight_2026-12-27T030319Z.json": "b378a79e3a4e99b2ba07179a3ab5b00f00808f6f9e9050e13d2cc29c414b4818",
+ "original/preflight/schedule.csv": "21c6ba9b2a67930d7d5e5b91485e9e9fa214358f10bc22ce751a064898467766",
+ "original/preflight/schedule_summary.csv": "7f0ab4d863757c6fa4e082e5b121fe79d2111b9b5484afb059e09e274717100d",
+ "original/profile/campaign_profile.json": "193266e272bbe64d2a8bf617aa2622f6db8c42faa0c84a919a6dec0404a8fedb",
+ "original/profile/profile_units.csv": "9f53de83f4b6f60c419614b6c0157f55b4a9baeb10ffca8829aec42e27ca9b41"
+}

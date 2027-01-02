@@ -1,0 +1,22 @@
+{
+ "experiment_id": "UM-C1-D",
+ "question": "Are temporal/spatial mechanisms stable or do they change across identifiable conditions?",
+ "hypotheses": {
+  "H-D1": "short-term residual dependence differs across time-of-day/day-type regimes",
+  "H-D2": "high- and low-activity periods have different temporal signatures",
+  "H-D3": "some stations show structural changes not explained by calendar seasonality or reported closures"
+ },
+ "variables": "flows, discovery residuals, local calendar, reported-closure bit",
+ "population": "training; complete local days (DST-change and partial days excluded) for day regimes and change points",
+ "measurements": "pooled lag-1 residual autocorrelation by regime; k-means day-profile regimes (fit discovery, assign confirmation) vs calendar labels (ARI); CUSUM single-change statistic on deseasonalised log activity share with week-block permutation p-values, BH-FDR",
+ "controls": "calendar-defined regimes; week-block permutation null; closure-fraction change at the detected date",
+ "minimum_effects": {
+  "H-D1": "AM-peak minus night median lag-1 residual ACF |diff| >= 0.05 with CI excluding 0, same sign in confirmation",
+  "H-D2": "high minus low network-anomaly hours |diff| >= 0.05, CI excluding 0, same sign in confirmation",
+  "H-D3": ">= 5% of stations with an FDR-significant, abrupt (step SSE <= 0.8 x linear-trend SSE) level shift >= 0.25 log-share not coincident with a closure-fraction change"
+ },
+ "uncertainty": "station bootstrap for medians; permutation for change points",
+ "acceptance": "candidate only if criteria hold; empirical regimes count as distinct only if ARI with calendar < 0.8 and assignment is stable",
+ "budget": "< 4 min L4",
+ "registered_utc": "2026-12-24T15:41:27Z"
+}

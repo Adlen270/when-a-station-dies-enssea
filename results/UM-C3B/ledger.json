@@ -1,0 +1,147 @@
+{
+ "entries": [
+  {
+   "what": "contract_checks",
+   "seconds": 15.71,
+   "utc": "2026-12-25T18:13:05Z",
+   "session": "2026-12-25T18:12:30Z"
+  },
+  {
+   "what": "profile B13/arrivals/dense",
+   "seconds": 23.08,
+   "utc": "2026-12-25T18:13:36Z",
+   "session": "2026-12-25T18:12:30Z",
+   "kind": "profile"
+  },
+  {
+   "what": "profile B13/departures/dense",
+   "seconds": 15.46,
+   "utc": "2026-12-25T18:13:52Z",
+   "session": "2026-12-25T18:12:30Z",
+   "kind": "profile"
+  },
+  {
+   "what": "profile B14/arrivals/dense",
+   "seconds": 18.27,
+   "utc": "2026-12-25T18:14:10Z",
+   "session": "2026-12-25T18:12:30Z",
+   "kind": "profile"
+  },
+  {
+   "what": "profile B14/departures/dense",
+   "seconds": 18.25,
+   "utc": "2026-12-25T18:14:28Z",
+   "session": "2026-12-25T18:12:30Z",
+   "kind": "profile"
+  },
+  {
+   "what": "profile B15/arrivals/dense",
+   "seconds": 19.54,
+   "utc": "2026-12-25T18:14:48Z",
+   "session": "2026-12-25T18:12:30Z",
+   "kind": "profile"
+  },
+  {
+   "what": "profile B15/departures/dense",
+   "seconds": 16.26,
+   "utc": "2026-12-25T18:15:04Z",
+   "session": "2026-12-25T18:12:30Z",
+   "kind": "profile"
+  },
+  {
+   "what": "profile B13/arrivals/sparse",
+   "seconds": 60.51,
+   "utc": "2026-12-25T18:16:05Z",
+   "session": "2026-12-25T18:12:30Z",
+   "kind": "profile"
+  },
+  {
+   "what": "profile B14/arrivals/sparse",
+   "seconds": 46.05,
+   "utc": "2026-12-25T18:16:51Z",
+   "session": "2026-12-25T18:12:30Z",
+   "kind": "profile"
+  },
+  {
+   "what": "profile overhead (audit, checks, setup)",
+   "seconds": 40.43,
+   "utc": "2026-12-25T18:16:51Z",
+   "session": "2026-12-25T18:12:30Z",
+   "kind": "profile"
+  },
+  {
+   "what": "B09NR/arrivals/F1",
+   "seconds": 34.78,
+   "utc": "2026-12-25T18:39:03Z",
+   "session": "2026-12-25T18:38:21Z",
+   "kind": "control"
+  },
+  {
+   "what": "B09NR/departures/F1",
+   "seconds": 28.21,
+   "utc": "2026-12-25T18:39:33Z",
+   "session": "2026-12-25T18:38:21Z",
+   "kind": "control"
+  },
+  {
+   "what": "B13/arrivals/F1/s0",
+   "seconds": 2214.48,
+   "utc": "2026-12-25T19:16:28Z",
+   "session": "2026-12-25T18:38:21Z",
+   "kind": "job",
+   "model": "B13",
+   "task": "arrivals",
+   "fold": "F1"
+  },
+  {
+   "what": "B13/departures/F1/s0",
+   "seconds": 2207.28,
+   "utc": "2026-12-25T19:53:15Z",
+   "session": "2026-12-25T18:38:21Z",
+   "kind": "job",
+   "model": "B13",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "B14/arrivals/F1/s0",
+   "seconds": 2561.03,
+   "utc": "2026-12-25T20:35:57Z",
+   "session": "2026-12-25T18:38:21Z",
+   "kind": "job",
+   "model": "B14",
+   "task": "arrivals",
+   "fold": "F1"
+  },
+  {
+   "what": "B14/departures/F1/s0",
+   "seconds": 2558.65,
+   "utc": "2026-12-25T21:18:36Z",
+   "session": "2026-12-25T18:38:21Z",
+   "kind": "job",
+   "model": "B14",
+   "task": "departures",
+   "fold": "F1"
+  },
+  {
+   "what": "B15/arrivals/F1/s0",
+   "seconds": 1305.94,
+   "utc": "2026-12-25T21:40:22Z",
+   "session": "2026-12-25T18:38:21Z",
+   "kind": "job",
+   "model": "B15",
+   "task": "arrivals",
+   "fold": "F1"
+  },
+  {
+   "what": "B15/departures/F1/s0",
+   "seconds": 1307.42,
+   "utc": "2026-12-25T22:02:10Z",
+   "session": "2026-12-25T18:38:21Z",
+   "kind": "job",
+   "model": "B15",
+   "task": "departures",
+   "fold": "F1"
+  }
+ ]
+}

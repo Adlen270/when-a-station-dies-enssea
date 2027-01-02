@@ -1,0 +1,12 @@
+{
+ "uid": "g2/adaptive/departures/F1",
+ "key": "5cf04f304e396fe8",
+ "stage": "C5G",
+ "seconds": 18.45,
+ "estimate_s": 21.0,
+ "utc": "2026-12-27T03:44:44Z",
+ "kind": "adaptive",
+ "n_params": 12241,
+ "epochs": 2,
+ "final_train_loss": 0.3910661990004789
+}

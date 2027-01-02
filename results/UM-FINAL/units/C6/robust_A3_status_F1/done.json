@@ -1,0 +1,42 @@
+{
+ "uid": "robust/A3/status/F1",
+ "key": "e3cfa33dbc7f7cfe",
+ "stage": "C6",
+ "seconds": 42.74,
+ "estimate_s": 44.1,
+ "utc": "2026-12-27T06:13:39Z",
+ "model": "A3",
+ "results": {
+  "clean": {
+   "macro_f1": 0.7036124778275076,
+   "log_loss": 0.1589599895920205,
+   "brier": 0.09328574781427462
+  },
+  "network_gap_1h": {
+   "macro_f1": 0.7049284324983655,
+   "log_loss": 0.18228663312991716,
+   "brier": 0.10006524244565
+  },
+  "contiguous_gap_6h": {
+   "macro_f1": 0.6905006499301459,
+   "log_loss": 0.19175344458275367,
+   "brier": 0.10547525970434493
+  },
+  "station_missing20_3h": {
+   "macro_f1": 0.701070844472488,
+   "log_loss": 0.16601393776947065,
+   "brier": 0.09540786005625419
+  },
+  "clustered_missing_3h": {
+   "macro_f1": 0.7022080915598926,
+   "log_loss": 0.16684182763979832,
+   "brier": 0.09560570462324756
+  },
+  "stale_status_2h": {
+   "macro_f1": 0.5725556205919994,
+   "log_loss": 0.27419522562678256,
+   "brier": 0.13808002609240483
+  }
+ },
+ "simulated": true
+}

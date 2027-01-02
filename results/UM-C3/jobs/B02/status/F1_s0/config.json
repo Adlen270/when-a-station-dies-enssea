@@ -1,0 +1,16 @@
+{
+ "name": "Persistence (latest valid bin / current valid status)",
+ "family": "naive",
+ "kind": "persistence",
+ "id": "B02",
+ "version": "UM-C3-baselines-v1",
+ "job": "B02/status/F1/s0",
+ "key": "5052f19dc9c6ef92",
+ "task": "status",
+ "fold": "F1",
+ "seed": 0,
+ "code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "split_hash": "c831b1ae5345fe16",
+ "created_utc": "2026-12-25T01:47:48Z"
+}

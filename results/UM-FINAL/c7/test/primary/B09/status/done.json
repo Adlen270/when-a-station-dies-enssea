@@ -1,0 +1,32 @@
+{
+ "model": "B09",
+ "task": "status",
+ "checkpoint": "/content/drive/MyDrive/UM-C1-001/UM-C3/jobs/B09/status/F4_s0/final_model.pt",
+ "sha256": "d8412f42c3c58d02caccfe9e54289c9f40a926028e43c22c0901548fd6ff7a1b",
+ "role": "comparator",
+ "seconds": 14.0,
+ "tag": "final_test_primary",
+ "period": "TEST",
+ "period_rows": [
+  35040,
+  40896
+ ],
+ "utc": "2026-12-27T08:40:30Z",
+ "numerics": {
+  "cells": 28108800,
+  "nan": 0,
+  "inf": 0,
+  "prob_out_of_range": 0,
+  "max_row_sum_dev": 1.7881393432617188e-07,
+  "min_prob": 5.098352295895836e-13,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "n_cells": 26933018,
+ "eval_key": "8c0fc0c42414df077359a81f21017038fcf003857421f4b73f1ee0b8094371ba",
+ "files": {
+  "metrics.csv": "8b8c9420e3dfea169d12cfb49226deb15657367f2b5fcddcf4db5e552722fd30",
+  "eval_extras.npz": "82b6830795d6be83d4b0ddd7b0f8da442d45a48179dcab69b8533e085557c627",
+  "pred.npz": "73aa44c41c43956b6d157ecfc6f6127def8c64b8a23fc284777e7186197b560c"
+ }
+}

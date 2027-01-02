@@ -1,0 +1,2034 @@
+{
+ "entries": [
+  {
+   "session": "2026-12-27T03:03:19Z",
+   "stage": "C5G",
+   "seconds": 492.81,
+   "utc": "2026-12-27T03:10:15Z"
+  },
+  {
+   "session": "2026-12-27T03:32:33Z",
+   "stage": "C5G",
+   "seconds": 354.59,
+   "utc": "2026-12-27T03:37:42Z"
+  },
+  {
+   "session": "reconciliation-correction_1_20261227T033137Z",
+   "stage": "C5G",
+   "seconds": 36.12,
+   "utc": "2026-12-27T03:37:42Z",
+   "note": "measured balance minus ledger (preflight runtime incl. idle), charged like preflight setup"
+  },
+  {
+   "session": "correction_1_20261227T033137Z",
+   "stage": "C5G",
+   "seconds": 24.84,
+   "utc": "2026-12-27T03:38:07Z"
+  },
+  {
+   "session": "2026-12-27T03:42:27Z",
+   "stage": "C5G",
+   "seconds": 1807.15,
+   "utc": "2026-12-27T04:11:52Z"
+  },
+  {
+   "session": "2026-12-27T03:42:27Z",
+   "stage": "C5R",
+   "seconds": 5467.13,
+   "utc": "2026-12-27T05:42:59Z"
+  },
+  {
+   "session": "2026-12-27T03:42:27Z",
+   "stage": "C6",
+   "seconds": 7914.07,
+   "utc": "2026-12-27T07:54:53Z"
+  },
+  {
+   "session": "2026-12-27T07:54:53Z",
+   "stage": "C7",
+   "seconds": 1483.62,
+   "utc": "2026-12-27T08:19:37Z"
+  },
+  {
+   "session": "2026-12-27T08:31:28Z",
+   "stage": "C7",
+   "seconds": 1616.6,
+   "utc": "2026-12-27T08:57:42Z"
+  }
+ ],
+ "units": [
+  {
+   "stage": "C5G",
+   "uid": "group/C5G/g1_probes",
+   "outcome": "not_declared",
+   "seconds": null,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:42:43Z",
+   "note": "complete group (40 units, 2138 s with margin) not started"
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/departures/F1",
+   "outcome": "done",
+   "seconds": 0.24,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:43:35Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/departures/F1",
+   "outcome": "done",
+   "seconds": 6.56,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:43:41Z",
+   "estimate_s": 10.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/departures/F1",
+   "outcome": "done",
+   "seconds": 7.08,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:43:49Z",
+   "estimate_s": 10.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/departures/F1",
+   "outcome": "done",
+   "seconds": 7.06,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:43:56Z",
+   "estimate_s": 10.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/func/departures/F1",
+   "outcome": "done",
+   "seconds": 7.14,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:44:03Z",
+   "estimate_s": 10.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/departures/F1",
+   "outcome": "done",
+   "seconds": 7.19,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:44:11Z",
+   "estimate_s": 10.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/departures/F1",
+   "outcome": "done",
+   "seconds": 7.15,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:44:18Z",
+   "estimate_s": 10.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/departures/F1",
+   "outcome": "done",
+   "seconds": 6.8,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:44:25Z",
+   "estimate_s": 10.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/adaptive/departures/F1",
+   "outcome": "done",
+   "seconds": 18.45,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:44:44Z",
+   "estimate_s": 21.0
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/departures/F1",
+   "outcome": "done",
+   "seconds": 3.55,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:44:48Z",
+   "estimate_s": 14.1
+  },
+  {
+   "stage": "C5G",
+   "uid": "g4corr/departures/F1",
+   "outcome": "done",
+   "seconds": 8.4,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:44:56Z",
+   "estimate_s": 20.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/departures/F2",
+   "outcome": "done",
+   "seconds": 0.23,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:45:51Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/departures/F2",
+   "outcome": "done",
+   "seconds": 7.58,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:45:59Z",
+   "estimate_s": 11.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/departures/F2",
+   "outcome": "done",
+   "seconds": 8.25,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:46:07Z",
+   "estimate_s": 11.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/departures/F2",
+   "outcome": "done",
+   "seconds": 8.21,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:46:16Z",
+   "estimate_s": 11.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/func/departures/F2",
+   "outcome": "done",
+   "seconds": 8.28,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:46:24Z",
+   "estimate_s": 11.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/departures/F2",
+   "outcome": "done",
+   "seconds": 8.22,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:46:33Z",
+   "estimate_s": 11.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/departures/F2",
+   "outcome": "done",
+   "seconds": 8.14,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:46:41Z",
+   "estimate_s": 11.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/departures/F2",
+   "outcome": "done",
+   "seconds": 7.87,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:46:49Z",
+   "estimate_s": 11.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/adaptive/departures/F2",
+   "outcome": "done",
+   "seconds": 21.28,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:47:11Z",
+   "estimate_s": 23.9
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/departures/F2",
+   "outcome": "done",
+   "seconds": 3.36,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:47:14Z",
+   "estimate_s": 13.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g4corr/departures/F2",
+   "outcome": "done",
+   "seconds": 8.15,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:47:23Z",
+   "estimate_s": 20.0
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/departures/F3",
+   "outcome": "done",
+   "seconds": 0.24,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:48:24Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/departures/F3",
+   "outcome": "done",
+   "seconds": 8.6,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:48:33Z",
+   "estimate_s": 12.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/departures/F3",
+   "outcome": "done",
+   "seconds": 9.38,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:48:42Z",
+   "estimate_s": 12.8
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/departures/F3",
+   "outcome": "done",
+   "seconds": 9.29,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:48:52Z",
+   "estimate_s": 12.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/func/departures/F3",
+   "outcome": "done",
+   "seconds": 9.38,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:49:02Z",
+   "estimate_s": 12.9
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/departures/F3",
+   "outcome": "done",
+   "seconds": 9.45,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:49:11Z",
+   "estimate_s": 12.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/departures/F3",
+   "outcome": "done",
+   "seconds": 9.39,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:49:21Z",
+   "estimate_s": 12.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/departures/F3",
+   "outcome": "done",
+   "seconds": 9.0,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:49:30Z",
+   "estimate_s": 12.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/adaptive/departures/F3",
+   "outcome": "done",
+   "seconds": 24.35,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:49:55Z",
+   "estimate_s": 26.9
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/departures/F3",
+   "outcome": "done",
+   "seconds": 3.56,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:49:59Z",
+   "estimate_s": 14.1
+  },
+  {
+   "stage": "C5G",
+   "uid": "g4corr/departures/F3",
+   "outcome": "done",
+   "seconds": 8.41,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:50:07Z",
+   "estimate_s": 20.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/departures/F4",
+   "outcome": "done",
+   "seconds": 0.23,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:51:15Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/departures/F4",
+   "outcome": "done",
+   "seconds": 9.76,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:51:25Z",
+   "estimate_s": 13.8
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/departures/F4",
+   "outcome": "done",
+   "seconds": 10.52,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:51:35Z",
+   "estimate_s": 14.0
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/departures/F4",
+   "outcome": "done",
+   "seconds": 10.52,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:51:46Z",
+   "estimate_s": 13.8
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/func/departures/F4",
+   "outcome": "done",
+   "seconds": 10.53,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:51:57Z",
+   "estimate_s": 14.1
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/departures/F4",
+   "outcome": "done",
+   "seconds": 10.53,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:52:08Z",
+   "estimate_s": 13.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/departures/F4",
+   "outcome": "done",
+   "seconds": 10.52,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:52:19Z",
+   "estimate_s": 13.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/departures/F4",
+   "outcome": "done",
+   "seconds": 10.19,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:52:29Z",
+   "estimate_s": 13.9
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/adaptive/departures/F4",
+   "outcome": "done",
+   "seconds": 27.19,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:52:56Z",
+   "estimate_s": 29.9
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/departures/F4",
+   "outcome": "done",
+   "seconds": 3.55,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:53:00Z",
+   "estimate_s": 14.1
+  },
+  {
+   "stage": "C5G",
+   "uid": "g4corr/departures/F4",
+   "outcome": "done",
+   "seconds": 8.42,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:53:09Z",
+   "estimate_s": 20.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/arrivals/F1",
+   "outcome": "done",
+   "seconds": 0.23,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:53:56Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/arrivals/F1",
+   "outcome": "done",
+   "seconds": 6.49,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:54:03Z",
+   "estimate_s": 10.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/arrivals/F1",
+   "outcome": "done",
+   "seconds": 7.15,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:54:11Z",
+   "estimate_s": 10.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/arrivals/F1",
+   "outcome": "done",
+   "seconds": 7.22,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:54:18Z",
+   "estimate_s": 10.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/func/arrivals/F1",
+   "outcome": "done",
+   "seconds": 7.13,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:54:25Z",
+   "estimate_s": 10.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/arrivals/F1",
+   "outcome": "done",
+   "seconds": 7.23,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:54:33Z",
+   "estimate_s": 10.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/arrivals/F1",
+   "outcome": "done",
+   "seconds": 7.23,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:54:40Z",
+   "estimate_s": 10.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/arrivals/F1",
+   "outcome": "done",
+   "seconds": 6.83,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:54:48Z",
+   "estimate_s": 10.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/adaptive/arrivals/F1",
+   "outcome": "done",
+   "seconds": 18.3,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:55:06Z",
+   "estimate_s": 21.0
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/arrivals/F1",
+   "outcome": "done",
+   "seconds": 3.5,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:55:10Z",
+   "estimate_s": 14.1
+  },
+  {
+   "stage": "C5G",
+   "uid": "g4corr/arrivals/F1",
+   "outcome": "done",
+   "seconds": 8.45,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:55:19Z",
+   "estimate_s": 20.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/arrivals/F2",
+   "outcome": "done",
+   "seconds": 0.22,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:56:12Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/arrivals/F2",
+   "outcome": "done",
+   "seconds": 7.71,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:56:20Z",
+   "estimate_s": 11.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/arrivals/F2",
+   "outcome": "done",
+   "seconds": 8.4,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:56:29Z",
+   "estimate_s": 11.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/arrivals/F2",
+   "outcome": "done",
+   "seconds": 8.5,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:56:38Z",
+   "estimate_s": 11.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/func/arrivals/F2",
+   "outcome": "done",
+   "seconds": 8.31,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:56:46Z",
+   "estimate_s": 11.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/arrivals/F2",
+   "outcome": "done",
+   "seconds": 8.33,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:56:55Z",
+   "estimate_s": 11.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/arrivals/F2",
+   "outcome": "done",
+   "seconds": 8.45,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:57:04Z",
+   "estimate_s": 11.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/arrivals/F2",
+   "outcome": "done",
+   "seconds": 8.18,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:57:12Z",
+   "estimate_s": 11.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/adaptive/arrivals/F2",
+   "outcome": "done",
+   "seconds": 21.46,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:57:34Z",
+   "estimate_s": 23.9
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/arrivals/F2",
+   "outcome": "done",
+   "seconds": 3.39,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:57:37Z",
+   "estimate_s": 13.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g4corr/arrivals/F2",
+   "outcome": "done",
+   "seconds": 8.12,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:57:46Z",
+   "estimate_s": 20.0
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/arrivals/F3",
+   "outcome": "done",
+   "seconds": 0.23,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:58:46Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/arrivals/F3",
+   "outcome": "done",
+   "seconds": 8.73,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:58:55Z",
+   "estimate_s": 12.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/arrivals/F3",
+   "outcome": "done",
+   "seconds": 9.34,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:59:04Z",
+   "estimate_s": 12.8
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/arrivals/F3",
+   "outcome": "done",
+   "seconds": 9.24,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:59:14Z",
+   "estimate_s": 12.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/func/arrivals/F3",
+   "outcome": "done",
+   "seconds": 9.38,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:59:23Z",
+   "estimate_s": 12.9
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/arrivals/F3",
+   "outcome": "done",
+   "seconds": 9.39,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:59:33Z",
+   "estimate_s": 12.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/arrivals/F3",
+   "outcome": "done",
+   "seconds": 9.43,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:59:43Z",
+   "estimate_s": 12.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/arrivals/F3",
+   "outcome": "done",
+   "seconds": 9.26,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:59:52Z",
+   "estimate_s": 12.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/adaptive/arrivals/F3",
+   "outcome": "done",
+   "seconds": 24.25,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:00:17Z",
+   "estimate_s": 26.9
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/arrivals/F3",
+   "outcome": "done",
+   "seconds": 3.53,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:00:21Z",
+   "estimate_s": 14.1
+  },
+  {
+   "stage": "C5G",
+   "uid": "g4corr/arrivals/F3",
+   "outcome": "done",
+   "seconds": 8.43,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:00:29Z",
+   "estimate_s": 20.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/arrivals/F4",
+   "outcome": "done",
+   "seconds": 0.23,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:01:36Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/arrivals/F4",
+   "outcome": "done",
+   "seconds": 10.04,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:01:46Z",
+   "estimate_s": 13.8
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/arrivals/F4",
+   "outcome": "done",
+   "seconds": 10.64,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:01:57Z",
+   "estimate_s": 14.0
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/arrivals/F4",
+   "outcome": "done",
+   "seconds": 10.77,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:02:08Z",
+   "estimate_s": 13.8
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/func/arrivals/F4",
+   "outcome": "done",
+   "seconds": 10.68,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:02:19Z",
+   "estimate_s": 14.1
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/arrivals/F4",
+   "outcome": "done",
+   "seconds": 10.59,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:02:30Z",
+   "estimate_s": 13.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/arrivals/F4",
+   "outcome": "done",
+   "seconds": 10.53,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:02:41Z",
+   "estimate_s": 13.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/arrivals/F4",
+   "outcome": "done",
+   "seconds": 10.09,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:02:51Z",
+   "estimate_s": 13.9
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/adaptive/arrivals/F4",
+   "outcome": "done",
+   "seconds": 27.33,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:03:19Z",
+   "estimate_s": 29.9
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/arrivals/F4",
+   "outcome": "done",
+   "seconds": 3.58,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:03:23Z",
+   "estimate_s": 14.1
+  },
+  {
+   "stage": "C5G",
+   "uid": "g4corr/arrivals/F4",
+   "outcome": "done",
+   "seconds": 8.48,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:03:31Z",
+   "estimate_s": 20.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/status/F1",
+   "outcome": "done",
+   "seconds": 0.69,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:04:24Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/status/F1",
+   "outcome": "done",
+   "seconds": 6.92,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:04:31Z",
+   "estimate_s": 10.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/status/F1",
+   "outcome": "done",
+   "seconds": 7.53,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:04:39Z",
+   "estimate_s": 10.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/status/F1",
+   "outcome": "done",
+   "seconds": 7.53,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:04:46Z",
+   "estimate_s": 10.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/status/F1",
+   "outcome": "done",
+   "seconds": 7.54,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:04:54Z",
+   "estimate_s": 10.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/status/F1",
+   "outcome": "done",
+   "seconds": 7.47,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:05:02Z",
+   "estimate_s": 10.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/status/F1",
+   "outcome": "done",
+   "seconds": 7.01,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:05:09Z",
+   "estimate_s": 10.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/status/F1",
+   "outcome": "done",
+   "seconds": 6.94,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:05:16Z",
+   "estimate_s": 14.1
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/status/F2",
+   "outcome": "done",
+   "seconds": 0.63,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:06:11Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/status/F2",
+   "outcome": "done",
+   "seconds": 7.85,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:06:19Z",
+   "estimate_s": 11.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/status/F2",
+   "outcome": "done",
+   "seconds": 8.56,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:06:28Z",
+   "estimate_s": 11.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/status/F2",
+   "outcome": "done",
+   "seconds": 8.42,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:06:37Z",
+   "estimate_s": 11.4
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/status/F2",
+   "outcome": "done",
+   "seconds": 8.56,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:06:46Z",
+   "estimate_s": 11.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/status/F2",
+   "outcome": "done",
+   "seconds": 8.49,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:06:54Z",
+   "estimate_s": 11.3
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/status/F2",
+   "outcome": "done",
+   "seconds": 8.11,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:07:03Z",
+   "estimate_s": 11.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/status/F2",
+   "outcome": "done",
+   "seconds": 6.78,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:07:10Z",
+   "estimate_s": 13.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/status/F3",
+   "outcome": "done",
+   "seconds": 0.65,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:08:11Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/status/F3",
+   "outcome": "done",
+   "seconds": 8.92,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:08:20Z",
+   "estimate_s": 12.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/status/F3",
+   "outcome": "done",
+   "seconds": 9.72,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:08:30Z",
+   "estimate_s": 12.8
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/status/F3",
+   "outcome": "done",
+   "seconds": 9.58,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:08:40Z",
+   "estimate_s": 12.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/status/F3",
+   "outcome": "done",
+   "seconds": 9.6,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:08:50Z",
+   "estimate_s": 12.5
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/status/F3",
+   "outcome": "done",
+   "seconds": 9.59,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:09:00Z",
+   "estimate_s": 12.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/status/F3",
+   "outcome": "done",
+   "seconds": 9.19,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:09:09Z",
+   "estimate_s": 12.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/status/F3",
+   "outcome": "done",
+   "seconds": 6.9,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:09:17Z",
+   "estimate_s": 14.1
+  },
+  {
+   "stage": "C5G",
+   "uid": "core/status/F4",
+   "outcome": "done",
+   "seconds": 0.65,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:10:24Z",
+   "estimate_s": 0.6
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/self/status/F4",
+   "outcome": "done",
+   "seconds": 9.99,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:10:35Z",
+   "estimate_s": 13.8
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/geo/status/F4",
+   "outcome": "done",
+   "seconds": 10.84,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:10:46Z",
+   "estimate_s": 14.0
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/od/status/F4",
+   "outcome": "done",
+   "seconds": 10.75,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:10:57Z",
+   "estimate_s": 13.8
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_deg/status/F4",
+   "outcome": "done",
+   "seconds": 10.77,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:11:08Z",
+   "estimate_s": 13.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/random_dist/status/F4",
+   "outcome": "done",
+   "seconds": 10.71,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:11:19Z",
+   "estimate_s": 13.7
+  },
+  {
+   "stage": "C5G",
+   "uid": "g2/network/status/F4",
+   "outcome": "done",
+   "seconds": 10.55,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:11:30Z",
+   "estimate_s": 13.9
+  },
+  {
+   "stage": "C5G",
+   "uid": "g3/status/F4",
+   "outcome": "done",
+   "seconds": 6.98,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:11:37Z",
+   "estimate_s": 14.1
+  },
+  {
+   "stage": "C5R",
+   "uid": "group/C5R/alt1",
+   "outcome": "skipped_budget",
+   "seconds": null,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:11:52Z",
+   "note": "complete group (8 units, 3676 s with margin) not started"
+  },
+  {
+   "stage": "C5R",
+   "uid": "group/C5R/alt2",
+   "outcome": "not_declared",
+   "seconds": null,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:11:52Z",
+   "note": "complete group (8 units, 3676 s with margin) not started"
+  },
+  {
+   "stage": "C5R",
+   "uid": "group/C5R/alt3",
+   "outcome": "not_declared",
+   "seconds": null,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:11:52Z",
+   "note": "complete group (8 units, 3676 s with margin) not started"
+  },
+  {
+   "stage": "C5R",
+   "uid": "group/C5R/hybrid",
+   "outcome": "not_declared",
+   "seconds": null,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:11:52Z",
+   "note": "complete group (8 units, 3676 s with margin) not started"
+  },
+  {
+   "stage": "C5R",
+   "uid": "group/C5R/incremental",
+   "outcome": "not_declared",
+   "seconds": null,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:11:52Z",
+   "note": "complete group (16 units, 5019 s with margin) not started"
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R0/departures",
+   "outcome": "done",
+   "seconds": 66.79,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:12:59Z",
+   "estimate_s": 74.8
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R0/arrivals",
+   "outcome": "done",
+   "seconds": 64.4,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:14:04Z",
+   "estimate_s": 74.8
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R0L/departures",
+   "outcome": "done",
+   "seconds": 125.71,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:16:10Z",
+   "estimate_s": 127.8
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R0L/arrivals",
+   "outcome": "done",
+   "seconds": 125.44,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:18:16Z",
+   "estimate_s": 127.8
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R1/departures",
+   "outcome": "done",
+   "seconds": 204.04,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:21:40Z",
+   "estimate_s": 204.4
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R1/arrivals",
+   "outcome": "done",
+   "seconds": 204.05,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:25:04Z",
+   "estimate_s": 204.4
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R2/departures",
+   "outcome": "done",
+   "seconds": 245.17,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:29:10Z",
+   "estimate_s": 250.7
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R2/arrivals",
+   "outcome": "done",
+   "seconds": 245.15,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:33:15Z",
+   "estimate_s": 250.7
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R2N/departures",
+   "outcome": "done",
+   "seconds": 244.16,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:37:20Z",
+   "estimate_s": 252.3
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R2N/arrivals",
+   "outcome": "done",
+   "seconds": 244.05,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:41:24Z",
+   "estimate_s": 252.3
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R3/departures",
+   "outcome": "done",
+   "seconds": 214.68,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:44:59Z",
+   "estimate_s": 221.6
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R3/arrivals",
+   "outcome": "done",
+   "seconds": 214.76,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:48:34Z",
+   "estimate_s": 221.6
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R4/departures",
+   "outcome": "done",
+   "seconds": 218.14,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:52:13Z",
+   "estimate_s": 225.5
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R4/arrivals",
+   "outcome": "done",
+   "seconds": 218.09,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:55:51Z",
+   "estimate_s": 225.5
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R5/departures",
+   "outcome": "done",
+   "seconds": 70.39,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:57:02Z",
+   "estimate_s": 76.4
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R5/arrivals",
+   "outcome": "done",
+   "seconds": 70.29,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:58:12Z",
+   "estimate_s": 76.4
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R6/departures",
+   "outcome": "done",
+   "seconds": 29.42,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:58:42Z",
+   "estimate_s": 41.1
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R6/arrivals",
+   "outcome": "done",
+   "seconds": 29.34,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T04:59:12Z",
+   "estimate_s": 41.1
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R7/departures",
+   "outcome": "done",
+   "seconds": 94.93,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:00:47Z",
+   "estimate_s": 96.8
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R7/arrivals",
+   "outcome": "done",
+   "seconds": 94.99,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:02:22Z",
+   "estimate_s": 96.8
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R8/departures",
+   "outcome": "done",
+   "seconds": 102.39,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:04:05Z",
+   "estimate_s": 104.9
+  },
+  {
+   "stage": "C5R",
+   "uid": "screen/R8/arrivals",
+   "outcome": "done",
+   "seconds": 102.4,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:05:47Z",
+   "estimate_s": 104.9
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0/departures/F1",
+   "outcome": "done",
+   "seconds": 77.08,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:07:05Z",
+   "estimate_s": 88.2
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0/departures/F2",
+   "outcome": "done",
+   "seconds": 88.6,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:08:34Z",
+   "estimate_s": 101.7
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0/departures/F3",
+   "outcome": "done",
+   "seconds": 100.31,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:10:14Z",
+   "estimate_s": 115.2
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0/departures/F4",
+   "outcome": "done",
+   "seconds": 111.97,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:12:07Z",
+   "estimate_s": 128.8
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0/arrivals/F1",
+   "outcome": "done",
+   "seconds": 76.35,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:13:23Z",
+   "estimate_s": 88.2
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0/arrivals/F2",
+   "outcome": "done",
+   "seconds": 87.85,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:14:51Z",
+   "estimate_s": 101.7
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0/arrivals/F3",
+   "outcome": "done",
+   "seconds": 99.45,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:16:31Z",
+   "estimate_s": 115.2
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0/arrivals/F4",
+   "outcome": "done",
+   "seconds": 111.29,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:18:23Z",
+   "estimate_s": 128.8
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0L/departures/F1",
+   "outcome": "done",
+   "seconds": 149.92,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:20:53Z",
+   "estimate_s": 153.1
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0L/departures/F2",
+   "outcome": "done",
+   "seconds": 172.39,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:23:46Z",
+   "estimate_s": 175.9
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0L/departures/F3",
+   "outcome": "done",
+   "seconds": 195.1,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:27:01Z",
+   "estimate_s": 199.0
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0L/departures/F4",
+   "outcome": "done",
+   "seconds": 218.02,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:30:39Z",
+   "estimate_s": 222.2
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0L/arrivals/F1",
+   "outcome": "done",
+   "seconds": 149.9,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:33:10Z",
+   "estimate_s": 153.1
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0L/arrivals/F2",
+   "outcome": "done",
+   "seconds": 172.38,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:36:02Z",
+   "estimate_s": 175.9
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0L/arrivals/F3",
+   "outcome": "done",
+   "seconds": 194.89,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:39:17Z",
+   "estimate_s": 199.0
+  },
+  {
+   "stage": "C5R",
+   "uid": "rep/R0L/arrivals/F4",
+   "outcome": "done",
+   "seconds": 217.96,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:42:56Z",
+   "estimate_s": 222.2
+  },
+  {
+   "stage": "C6",
+   "uid": "group/C6/A3plus",
+   "outcome": "not_declared",
+   "seconds": null,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:42:59Z",
+   "note": "complete group (8 units, 7225 s with margin) not started"
+  },
+  {
+   "stage": "C6",
+   "uid": "group/C6/seed1",
+   "outcome": "not_declared",
+   "seconds": null,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:42:59Z",
+   "note": "complete group (8 units, 6365 s with margin) not started"
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/departures/F1",
+   "outcome": "done",
+   "seconds": 51.07,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:43:50Z",
+   "estimate_s": 53.7
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/departures/F2",
+   "outcome": "done",
+   "seconds": 49.3,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:44:40Z",
+   "estimate_s": 52.1
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/departures/F3",
+   "outcome": "done",
+   "seconds": 50.96,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:45:31Z",
+   "estimate_s": 53.7
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/departures/F4",
+   "outcome": "done",
+   "seconds": 50.85,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:46:22Z",
+   "estimate_s": 53.7
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/arrivals/F1",
+   "outcome": "done",
+   "seconds": 50.86,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:47:13Z",
+   "estimate_s": 53.7
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/arrivals/F2",
+   "outcome": "done",
+   "seconds": 49.32,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:48:03Z",
+   "estimate_s": 52.1
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/arrivals/F3",
+   "outcome": "done",
+   "seconds": 51.04,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:48:54Z",
+   "estimate_s": 53.7
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/arrivals/F4",
+   "outcome": "done",
+   "seconds": 51.03,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:49:46Z",
+   "estimate_s": 53.7
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/status/F1",
+   "outcome": "done",
+   "seconds": 53.34,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:50:39Z",
+   "estimate_s": 63.8
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/status/F2",
+   "outcome": "done",
+   "seconds": 51.55,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:51:31Z",
+   "estimate_s": 61.9
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/status/F3",
+   "outcome": "done",
+   "seconds": 53.44,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:52:25Z",
+   "estimate_s": 63.8
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A1/status/F4",
+   "outcome": "done",
+   "seconds": 53.36,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:53:19Z",
+   "estimate_s": 63.8
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/departures/F1",
+   "outcome": "done",
+   "seconds": 70.79,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:54:30Z",
+   "estimate_s": 74.3
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/departures/F2",
+   "outcome": "done",
+   "seconds": 68.48,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:55:38Z",
+   "estimate_s": 72.0
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/departures/F3",
+   "outcome": "done",
+   "seconds": 70.72,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:56:49Z",
+   "estimate_s": 74.3
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/departures/F4",
+   "outcome": "done",
+   "seconds": 70.8,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:58:01Z",
+   "estimate_s": 74.3
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/arrivals/F1",
+   "outcome": "done",
+   "seconds": 70.67,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T05:59:12Z",
+   "estimate_s": 74.3
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/arrivals/F2",
+   "outcome": "done",
+   "seconds": 68.42,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:00:20Z",
+   "estimate_s": 72.0
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/arrivals/F3",
+   "outcome": "done",
+   "seconds": 70.8,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:01:31Z",
+   "estimate_s": 74.3
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/arrivals/F4",
+   "outcome": "done",
+   "seconds": 70.86,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:02:43Z",
+   "estimate_s": 74.3
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/status/F1",
+   "outcome": "done",
+   "seconds": 73.22,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:03:56Z",
+   "estimate_s": 88.5
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/status/F2",
+   "outcome": "done",
+   "seconds": 70.89,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:05:07Z",
+   "estimate_s": 85.8
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/status/F3",
+   "outcome": "done",
+   "seconds": 73.27,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:06:21Z",
+   "estimate_s": 88.5
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A2/status/F4",
+   "outcome": "done",
+   "seconds": 73.27,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:07:34Z",
+   "estimate_s": 88.5
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/departures/F1",
+   "outcome": "done",
+   "seconds": 40.23,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:08:15Z",
+   "estimate_s": 44.1
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/departures/F2",
+   "outcome": "done",
+   "seconds": 38.89,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:08:54Z",
+   "estimate_s": 42.8
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/departures/F3",
+   "outcome": "done",
+   "seconds": 40.21,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:09:35Z",
+   "estimate_s": 44.1
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/departures/F4",
+   "outcome": "done",
+   "seconds": 40.24,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:10:15Z",
+   "estimate_s": 44.1
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/arrivals/F1",
+   "outcome": "done",
+   "seconds": 40.28,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:10:56Z",
+   "estimate_s": 44.1
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/arrivals/F2",
+   "outcome": "done",
+   "seconds": 38.83,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:11:35Z",
+   "estimate_s": 42.8
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/arrivals/F3",
+   "outcome": "done",
+   "seconds": 40.2,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:12:15Z",
+   "estimate_s": 44.1
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/arrivals/F4",
+   "outcome": "done",
+   "seconds": 40.21,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:12:56Z",
+   "estimate_s": 44.1
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/status/F1",
+   "outcome": "done",
+   "seconds": 42.74,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:13:39Z",
+   "estimate_s": 44.1
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/status/F2",
+   "outcome": "done",
+   "seconds": 41.32,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:14:21Z",
+   "estimate_s": 42.8
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/status/F3",
+   "outcome": "done",
+   "seconds": 42.8,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:15:04Z",
+   "estimate_s": 44.1
+  },
+  {
+   "stage": "C6",
+   "uid": "robust/A3/status/F4",
+   "outcome": "done",
+   "seconds": 42.72,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:15:47Z",
+   "estimate_s": 44.1
+  },
+  {
+   "stage": "C6",
+   "uid": "status_diagnosis",
+   "outcome": "done",
+   "seconds": 189.09,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:18:56Z",
+   "estimate_s": 600.0
+  },
+  {
+   "stage": "C6",
+   "uid": "job/A3S/departures/F1/s0",
+   "outcome": "done",
+   "seconds": 614.17,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:29:10Z"
+  },
+  {
+   "stage": "C6",
+   "uid": "job/A3S/departures/F2/s0",
+   "outcome": "done",
+   "seconds": 806.27,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:42:37Z"
+  },
+  {
+   "stage": "C6",
+   "uid": "job/A3S/departures/F3/s0",
+   "outcome": "done",
+   "seconds": 919.22,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T06:57:56Z"
+  },
+  {
+   "stage": "C6",
+   "uid": "job/A3S/departures/F4/s0",
+   "outcome": "done",
+   "seconds": 1031.31,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T07:15:07Z"
+  },
+  {
+   "stage": "C6",
+   "uid": "job/A3T/status/F1/s0",
+   "outcome": "done",
+   "seconds": 520.45,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T07:23:48Z"
+  },
+  {
+   "stage": "C6",
+   "uid": "job/A3T/status/F2/s0",
+   "outcome": "done",
+   "seconds": 527.52,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T07:32:35Z"
+  },
+  {
+   "stage": "C6",
+   "uid": "job/A3T/status/F3/s0",
+   "outcome": "done",
+   "seconds": 665.71,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T07:43:41Z"
+  },
+  {
+   "stage": "C6",
+   "uid": "job/A3T/status/F4/s0",
+   "outcome": "done",
+   "seconds": 657.47,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T07:54:38Z"
+  },
+  {
+   "stage": "C6",
+   "uid": "A3+",
+   "outcome": "skipped_design",
+   "seconds": null,
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T07:54:39Z",
+   "note": "no graph or representation component met the pre-registered C5G/C5R support rule"
+  },
+  {
+   "stage": "C7",
+   "uid": "official_validation",
+   "outcome": "done",
+   "seconds": null,
+   "session": "2026-12-27T07:54:53Z",
+   "utc": "2026-12-27T08:19:37Z"
+  }
+ ],
+ "stage_status": {
+  "C5G": {
+   "status": "complete",
+   "note": "",
+   "utc": "2026-12-27T04:11:52Z",
+   "spent_h": 0.7543,
+   "spent_cu": 2.059,
+   "cap_cu": 6.0
+  },
+  "C5R": {
+   "status": "partial_budget_stop",
+   "note": "",
+   "utc": "2026-12-27T05:42:59Z",
+   "spent_h": 1.5186,
+   "spent_cu": 4.146,
+   "cap_cu": 6.0
+  },
+  "C6": {
+   "status": "complete",
+   "note": "",
+   "utc": "2026-12-27T07:54:53Z",
+   "spent_h": 2.1983,
+   "spent_cu": 6.001,
+   "cap_cu": 10.0
+  },
+  "C7": {
+   "status": "final_test_complete",
+   "note": "",
+   "utc": "2026-12-27T08:57:42Z",
+   "spent_h": 0.8612,
+   "spent_cu": 2.351,
+   "cap_cu": 6.0
+  }
+ },
+ "reconciliation": [
+  {
+   "session": "2026-12-27T03:03:19Z",
+   "utc": "2026-12-27T03:10:15Z",
+   "units_before": 35.39,
+   "measured_campaign_cu": 0.0,
+   "ledger_campaign_cu": 0.068
+  },
+  {
+   "session": "2026-12-27T03:32:33Z",
+   "utc": "2026-12-27T03:37:42Z",
+   "units_before": 34.72,
+   "measured_campaign_cu": 0.67,
+   "ledger_campaign_cu": 0.417
+  },
+  {
+   "session": "correction_1_20261227T033137Z",
+   "utc": "2026-12-27T03:37:42Z",
+   "units_now": 34.72,
+   "measured_campaign_cu": 0.67,
+   "ledger_campaign_cu": 0.643,
+   "gap_charged_cu": 0.027
+  },
+  {
+   "session": "2026-12-27T03:42:27Z",
+   "utc": "2026-12-27T03:42:43Z",
+   "units_before": 34.25,
+   "measured_campaign_cu": 1.14,
+   "ledger_campaign_cu": 0.721
+  }
+ ]
+}

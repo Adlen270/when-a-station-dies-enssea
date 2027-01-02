@@ -1,0 +1,21 @@
+task,horizon,metric,ranking_f32,ranking_f16,identical
+departures,1,mae,B05 > B09-pilot40 > B02 > B04 > B03 > B01,B05 > B09-pilot40 > B02 > B04 > B03 > B01,True
+departures,1,rmse,B05 > B09-pilot40 > B02 > B04 > B03 > B01,B05 > B09-pilot40 > B02 > B04 > B03 > B01,True
+departures,2,mae,B05 > B09-pilot40 > B02 > B04 > B03 > B01,B05 > B09-pilot40 > B02 > B04 > B03 > B01,True
+departures,2,rmse,B05 > B09-pilot40 > B02 > B04 > B03 > B01,B05 > B09-pilot40 > B02 > B04 > B03 > B01,True
+departures,4,mae,B05 > B09-pilot40 > B04 > B02 > B03 > B01,B05 > B09-pilot40 > B04 > B02 > B03 > B01,True
+departures,4,rmse,B05 > B09-pilot40 > B04 > B02 > B03 > B01,B05 > B09-pilot40 > B04 > B02 > B03 > B01,True
+departures,12,mae,B05 > B04 > B09-pilot40 > B03 > B01 > B02,B05 > B04 > B09-pilot40 > B03 > B01 > B02,True
+departures,12,rmse,B05 > B09-pilot40 > B04 > B03 > B02 > B01,B05 > B09-pilot40 > B04 > B03 > B02 > B01,True
+arrivals,1,mae,B05 > B09-pilot40 > B02 > B04 > B03 > B01,B05 > B09-pilot40 > B02 > B04 > B03 > B01,True
+arrivals,1,rmse,B05 > B09-pilot40 > B02 > B04 > B03 > B01,B05 > B09-pilot40 > B02 > B04 > B03 > B01,True
+arrivals,2,mae,B05 > B09-pilot40 > B02 > B04 > B03 > B01,B05 > B09-pilot40 > B02 > B04 > B03 > B01,True
+arrivals,2,rmse,B05 > B09-pilot40 > B02 > B04 > B03 > B01,B05 > B09-pilot40 > B02 > B04 > B03 > B01,True
+arrivals,4,mae,B05 > B09-pilot40 > B04 > B02 > B03 > B01,B05 > B09-pilot40 > B04 > B02 > B03 > B01,True
+arrivals,4,rmse,B05 > B09-pilot40 > B04 > B02 > B03 > B01,B05 > B09-pilot40 > B04 > B02 > B03 > B01,True
+arrivals,12,mae,B05 > B04 > B09-pilot40 > B03 > B01 > B02,B05 > B04 > B09-pilot40 > B03 > B01 > B02,True
+arrivals,12,rmse,B05 > B09-pilot40 > B04 > B03 > B02 > B01,B05 > B09-pilot40 > B04 > B03 > B02 > B01,True
+status,1,macro_f1,B02 > B03 > B04 > B05 > B01 > B09-pilot40,B02 > B03 > B04 > B05 > B01 > B09-pilot40,True
+status,2,macro_f1,B02 > B03 > B04 > B05 > B01 > B09-pilot40,B02 > B03 > B04 > B05 > B01 > B09-pilot40,True
+status,4,macro_f1,B02 > B03 > B04 > B05 > B01 > B09-pilot40,B02 > B03 > B04 > B05 > B01 > B09-pilot40,True
+status,12,macro_f1,B02 > B03 > B04 > B05 > B01 > B09-pilot40,B02 > B03 > B04 > B05 > B01 > B09-pilot40,True

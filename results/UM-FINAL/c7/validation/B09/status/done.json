@@ -1,0 +1,31 @@
+{
+ "model": "B09",
+ "task": "status",
+ "checkpoint": "/content/drive/MyDrive/UM-C1-001/UM-C3/jobs/B09/status/F4_s0/final_model.pt",
+ "sha256": "d8412f42c3c58d02caccfe9e54289c9f40a926028e43c22c0901548fd6ff7a1b",
+ "seconds": 13.9,
+ "tag": "official_validation",
+ "period": "VAL",
+ "period_rows": [
+  29184,
+  35040
+ ],
+ "utc": "2026-12-27T08:18:21Z",
+ "numerics": {
+  "cells": 28108800,
+  "nan": 0,
+  "inf": 0,
+  "prob_out_of_range": 0,
+  "max_row_sum_dev": 1.7881393432617188e-07,
+  "min_prob": 9.674971327561233e-13,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "n_cells": 27247698,
+ "eval_key": "d050ea760cbf824b3a868405fc60abe134b95e84f22cd50c687cb9ac33a27f86",
+ "files": {
+  "metrics.csv": "19da03957100328bb87aafe49fb00e28c92d4d8dc45630dabed4f639534baa9c",
+  "eval_extras.npz": "86aa3b3d361658ef5cac6af92351dc7b53892bc6c59043126cfb6cb0a8b08342",
+  "pred.npz": "c52fd9447a31285969db4d2f57884b70cddcb574ab826ff76e7b98660da1a688"
+ }
+}

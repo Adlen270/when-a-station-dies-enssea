@@ -1,0 +1,5 @@
+stage,cap_cu,cap_hours,remaining_hours,upper_hours_included,upper_hours_all,mandatory_ok,included,excluded,est_storage_mb
+C5G,6.0,2.198,1.882,1.04,41.38,False,,g2_matched,136.0
+C5R,6.0,2.198,2.118,1.986,7.469,True,"screen,controls","alt1,alt2,alt3,hybrid,incremental",114.0
+C6,10.0,3.663,3.583,3.214,6.988,True,"robustness,diagnosis,A3S,A3T","A3plus,seed1",2700.0
+C7,6.0,2.198,2.118,1.0,12.25,True,"validation_test_primary,test_descriptive",refit_secondary,450.0

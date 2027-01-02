@@ -1,0 +1,40 @@
+{
+ "model": "A1",
+ "task": "departures",
+ "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A1/departures/F4_s0/final_model.pt",
+ "sha256": "b55aea6e25eadc9c4825ca1f1104db71360c4e22b368b07d37632004ac9d89d3",
+ "job_key": "5eefa36a58e6c5be",
+ "best_epoch": 4,
+ "train_seconds": 1217.69,
+ "fit_end": 26208,
+ "state": {},
+ "role": "descriptive",
+ "seconds": 16.3,
+ "tag": "final_test_descriptive",
+ "period": "TEST",
+ "period_rows": [
+  35040,
+  40896
+ ],
+ "utc": "2026-12-27T08:49:01Z",
+ "numerics": {
+  "cells": 28108800,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 0,
+  "negative": 0,
+  "zero_forecasts_in_mask": 0,
+  "rate_model": true,
+  "min_rate": 0.00025617395294830203,
+  "max_rate": 21.296876907348633,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "n_cells": 27591600,
+ "eval_key": "9d140c9c2119e3386b81a9a033b909730852d8286539c472a418cc4db2b7f562",
+ "files": {
+  "metrics.csv": "a6a23aeba0ad9121176975fa3c37fc5b4907d99057ce7d3a651a52b79c829d22",
+  "eval_extras.npz": "59cce02c6635502291e847c216bb714953b505e18138e0c9232b7eddd59b65d8",
+  "pred.npz": "a1447c1e7426d770fe562ab9707821507ae083a514647cfeeaea0eb387164cf2"
+ }
+}

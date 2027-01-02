@@ -1,0 +1,18 @@
+{
+ "uid": "screen/R2/departures",
+ "key": "402af5372e9d5b1f",
+ "stage": "C5R",
+ "seconds": 245.17,
+ "estimate_s": 250.7,
+ "utc": "2026-12-27T04:29:10Z",
+ "rep": "R2",
+ "task": "departures",
+ "holdout_nll": 0.27092309604358805,
+ "holdout_mae": 0.6743641794486777,
+ "n_params": 22833,
+ "holdout": [
+  16032,
+  17376
+ ],
+ "screen_fold": "F1"
+}

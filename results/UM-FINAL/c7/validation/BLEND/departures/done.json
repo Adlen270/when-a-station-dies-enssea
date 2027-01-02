@@ -1,0 +1,36 @@
+{
+ "definition": "0.5 B05 + 0.5 B09",
+ "tag": "official_validation",
+ "parts": [
+  "c561d6d34f33ff15eed27d60dfe68dba4b811256fb816b64bc7a2ee5537dd236",
+  "1cb6212a097052e911e299266ace961fbad5388113d49b24dcd2df6715361448"
+ ],
+ "model": "BLEND",
+ "task": "departures",
+ "period": "VAL",
+ "period_rows": [
+  29184,
+  35040
+ ],
+ "utc": "2026-12-27T08:18:59Z",
+ "numerics": {
+  "cells": 28108800,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 0,
+  "negative": 0,
+  "zero_forecasts_in_mask": 0,
+  "rate_model": true,
+  "min_rate": 1.2276449524506461e-05,
+  "max_rate": 25.40650177001953,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "n_cells": 28090800,
+ "eval_key": "d090f8408ad6caec9914affd079fd4d69eb4ada4b4a0f176ccd24ee0b29fcaa8",
+ "files": {
+  "metrics.csv": "b1f788cc237d1cc9f593100bb1502b15453cc3d7dec57ff466fe4367246c68dd",
+  "eval_extras.npz": "12888ad5ae3aa66ec105057217a996617c8e2333fb92b19074b84d9284c91e45",
+  "pred.npz": "7723ba4e3f7eecbc65f607274324f7bad63822993b76584d9c6c4f23a2643d05"
+ }
+}

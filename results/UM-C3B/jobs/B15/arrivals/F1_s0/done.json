@@ -1,0 +1,113 @@
+{
+ "job": "B15/arrivals/F1/s0",
+ "key": "26df7be885791cac",
+ "model": "B15",
+ "task": "arrivals",
+ "fold": "F1",
+ "seed": 0,
+ "protocol": "no_refit",
+ "seconds": 1305.94,
+ "train_seconds": 1272.55,
+ "eval_seconds": 31.34,
+ "diag_seconds": 2.06,
+ "utc": "2026-12-25T21:40:22Z",
+ "device": "cuda",
+ "best_epoch": 3,
+ "epochs_inner": 3,
+ "epoch_cap": 3,
+ "patience": 2,
+ "stop_reason": "epoch_cap_still_improving",
+ "best_holdout_loss": 0.2478358826517081,
+ "lr": 0.001,
+ "micro_batch": 16,
+ "effective_batch": 16,
+ "n_params": 146212,
+ "oom_retries": [],
+ "optimizer_updates": 3006,
+ "amp_skipped_steps": 0,
+ "nonfinite_grad_steps": 0,
+ "clipped_steps": 3,
+ "grad_norm_median": [
+  0.10590849816799164,
+  0.09270739555358887,
+  0.0883839875459671
+ ],
+ "grad_norm_max": [
+  0.41755393147468567,
+  4.912766933441162,
+  0.2738649845123291
+ ],
+ "prediction_file": "predictions/B15/F1_arrivals_s0.npz",
+ "targets_file": "targets/F1_arrivals.npz",
+ "n_eval_cells": 14266800,
+ "samples": {
+  "eval": {
+   "h1": 3571200,
+   "h2": 3570000,
+   "h4": 3567600,
+   "h12": 3558000
+  },
+  "inner": {
+   "h1": 19228800,
+   "h2": 19227600,
+   "h4": 19225200,
+   "h12": 19215600,
+   "origins": 16032
+  },
+  "holdout": {
+   "h1": 1612800,
+   "h2": 1611600,
+   "h4": 1609200,
+   "h12": 1599600,
+   "origins": 1344
+  }
+ },
+ "numerics": {
+  "cells": 14284800,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 0,
+  "negative": 0,
+  "zero_forecasts_in_mask": 0,
+  "rate_model": true,
+  "min_rate": 0.0004087357083335519,
+  "max_rate": 19.312501907348633,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "numerical_warnings": [],
+ "full_population": {
+  "h1_mae": 0.689388440860215,
+  "h1_rmse": 1.1916291280086426,
+  "h2_mae": 0.6928773109243698,
+  "h2_rmse": 1.2009268712707097,
+  "h4_mae": 0.7116573466756363,
+  "h4_rmse": 1.2346978501858272,
+  "h12_mae": 0.7231807897695335,
+  "h12_rmse": 1.2915610121977754
+ },
+ "fold_state_inner": "54d2a33b4a8cf792",
+ "diag_origins": [
+  17408,
+  17448,
+  17792,
+  17832,
+  18176,
+  18216,
+  18560,
+  18600,
+  19040,
+  19080,
+  19424,
+  19464,
+  19808,
+  19848,
+  20192,
+  20232
+ ],
+ "host_rss_peak_gb": 4.021,
+ "device_used_peak_gb": 6.109,
+ "host_available_min_gb": 48.453,
+ "peak_alloc_gb": 4.358962059020996,
+ "peak_reserved_gb": 5.859375
+}

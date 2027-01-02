@@ -1,0 +1,12 @@
+{
+ "uid": "g2/od/arrivals/F1",
+ "key": "2ba14a0d5005a2c9",
+ "stage": "C5G",
+ "seconds": 7.22,
+ "estimate_s": 10.3,
+ "utc": "2026-12-27T03:54:18Z",
+ "kind": "od",
+ "n_params": 2641,
+ "epochs": 2,
+ "final_train_loss": 0.3810402169192474
+}

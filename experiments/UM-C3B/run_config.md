@@ -1,0 +1,21 @@
+# UM-C3B run configuration
+
+- Package: `outputs/UM-C3B_upload/UM-C3B_package.zip` (version UM-C3B-package-1; SHA-256 in `outputs/UM-C3B_upload/SHA256SUMS.txt`). Notebook: `UM-C3B_STGNN.ipynb`.
+- Code: `src/stgnn/` (new) on top of the unchanged C3 `src/baselines/` (C3 code hash 28ed78a8cd35b7d2, asserted by the builder and by `tests/test_stgnn.py`).
+- Data: verified UM-C0-003 cache restored from `MyDrive/UM-C1-001` by `src/research/setup.prepare`. Rows [0, 29184) only.
+- Output: `MyDrive/UM-C3B/` (separate from C3). C3 directory read only: auto-detected `MyDrive/UM-C3` or `MyDrive/UM-C1-001/UM-C3`, or `C3_DIR`.
+- Defaults:
+  - `MODE="profile"`;
+  - `RUN=["B13","B14","B15"]`, `TASKS=("arrivals","departures")`, `FOLDS=("F1","F3")`, `SEEDS=(0,)`;
+  - `MAX_EPOCHS=5`, `PATIENCE=2`;
+  - `UNITS_BUDGET=20.0`, `PROFILE_MINUTES=30`, `PROFILE_UNITS=1.5`, `GPU_HOURS_BUDGET=None`;
+  - `UNITS_PER_HOUR` and `UNITS_BEFORE` must be entered; the rate is required for diagnostic mode;
+  - `RESUME=True`, `STGCN_PROP=GWN_PROP="dense"`.
+- Frozen architectures, references, deviations, parameter counts and analytic MACs at 1,200 stations: `experiments/UM-C3B/architectures.json` (written by `experiments/UM-C3B/build_package.py`).
+- Budget gate:
+  - Before each diagnostic job, units spent = max(measured GPU-hours × rate, balance drop since the first C3B session + this session's wall-clock × rate).
+  - The conservative job estimate assumes 5 inner epochs, holdout passes, prediction, evaluation, diagnostics and setup, times a 1.25 margin.
+  - A job starts only if spent + estimate ≤ `UNITS_BUDGET`. Inside a job the cap is checked after every epoch, and the stop is resumable.
+- Local verification commands (CPU, Windows; run each suite separately because of low free RAM):
+  - `.venv/Scripts/python -m pytest tests/test_stgnn.py -q`
+  - `.venv/Scripts/python experiments/UM-C3B/build_package.py`

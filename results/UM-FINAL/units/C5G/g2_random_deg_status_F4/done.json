@@ -1,0 +1,12 @@
+{
+ "uid": "g2/random_deg/status/F4",
+ "key": "c85a366d1bceb1e8",
+ "stage": "C5G",
+ "seconds": 10.77,
+ "estimate_s": 13.7,
+ "utc": "2026-12-27T04:11:08Z",
+ "kind": "random_deg",
+ "n_params": 2739,
+ "epochs": 2,
+ "final_train_loss": 0.134000719221302
+}

@@ -1,0 +1,38 @@
+{
+ "utc": "2026-12-26T15:26:00Z",
+ "code_hash": "f47828f491391f3e",
+ "seconds": 69.6,
+ "capacities": {
+  "standard": {
+   "complete": true,
+   "units_ok": 9,
+   "units_needed": 9,
+   "missing": [],
+   "job_estimates": 36,
+   "jobs_needed": 36,
+   "spent_hours": 0.028,
+   "report_reserve_hours": 0.25,
+   "remaining_hours": 11.722,
+   "upper_margin_hours": 26.479345059680032,
+   "typical_hours": 12.11115334635132,
+   "fits": false
+  },
+  "reduced": {
+   "complete": true,
+   "units_ok": 9,
+   "units_needed": 9,
+   "missing": [],
+   "job_estimates": 36,
+   "jobs_needed": 36,
+   "spent_hours": 0.028,
+   "report_reserve_hours": 0.25,
+   "remaining_hours": 11.722,
+   "upper_margin_hours": 21.504184720359326,
+   "typical_hours": 9.87135071409656,
+   "fits": false
+  }
+ },
+ "recommended_capacity": null,
+ "budget_gpu_hours": 12.0,
+ "units_not_measured": []
+}

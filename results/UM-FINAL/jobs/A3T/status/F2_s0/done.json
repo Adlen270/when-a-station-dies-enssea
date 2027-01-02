@@ -1,0 +1,98 @@
+{
+ "job": "A3T/status/F2/s0",
+ "key": "17f44a816d164314",
+ "model": "A3T",
+ "family": "campaign",
+ "task": "status",
+ "fold": "F2",
+ "seed": 0,
+ "seconds": 526.95,
+ "train_seconds": 446.56,
+ "eval_seconds": 80.39,
+ "utc": "2026-12-27T07:32:35Z",
+ "device": "cuda",
+ "prediction_file": "predictions/A3T/F2_status_s0.npz",
+ "targets_file": "targets/F2_status.npz",
+ "n_eval_cells": 13674942,
+ "samples": {
+  "eval": {
+   "h1": 3423195,
+   "h2": 3422005,
+   "h4": 3419626,
+   "h12": 3410116
+  },
+  "inner": {
+   "h1": 22548115,
+   "h2": 22548115,
+   "h4": 22548115,
+   "h12": 22548115,
+   "origins": 19008
+  },
+  "holdout": {
+   "h1": 1604421,
+   "h2": 1603247,
+   "h4": 1600898,
+   "h12": 1591475,
+   "origins": 1344
+  },
+  "refit": {
+   "h1": 24153709,
+   "h2": 24153709,
+   "h4": 24153709,
+   "h12": 24153709,
+   "origins": 20352
+  }
+ },
+ "numerics": {
+  "cells": 13824000,
+  "nan": 0,
+  "inf": 0,
+  "prob_out_of_range": 0,
+  "max_row_sum_dev": 1.7881393432617188e-07,
+  "min_prob": 1.0335940714694281e-16,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "numerical_warnings": [],
+ "quant_audit": {
+  "dtype": "float16",
+  "max_metric_reldiff": 2.6010795617969317e-05,
+  "worst_metric": [
+   "macro_f1_reldiff",
+   1
+  ],
+  "argmax_changed": 220
+ },
+ "host_rss_peak_gb": 8.414,
+ "device_used_peak_gb": 7.746,
+ "host_available_min_gb": 44.725,
+ "peak_alloc_gb": 6.814624786376953,
+ "peak_reserved_gb": 7.494140625,
+ "stop_reason": "epoch_cap",
+ "epoch_cap": 4,
+ "patience": 2,
+ "best_holdout_loss": 0.14895911910366483,
+ "cap_reached_still_improving": false,
+ "best_epoch": 3,
+ "epochs_inner": 4,
+ "epochs_refit": 3,
+ "micro_batch": 16,
+ "effective_batch": 16,
+ "optimizer_updates": 8568,
+ "n_params": 33990,
+ "capacity": "reduced",
+ "oom_retries": [],
+ "inner_seconds": 249.0,
+ "refit_seconds": 190.5,
+ "predict_seconds": 6.5,
+ "amp_skipped_steps": 0,
+ "fold_state_inner": "9dc0db0c0de0fddc",
+ "fold_state": "6be7484240642e35",
+ "c5_code_hash": "6316f82526e35134",
+ "perf_hash": "84585afbeaf8bceb",
+ "key_identity": {
+  "verified": true,
+  "c3_targets_sha256": "4d05eae6727ea3e17df2d9c06e52cb148b941b9771135759a76195555377c387",
+  "n_cells": 13674942
+ }
+}

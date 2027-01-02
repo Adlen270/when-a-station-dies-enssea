@@ -1,0 +1,12 @@
+{
+ "uid": "g2/geo/arrivals/F4",
+ "key": "b4c3b3452c16bef9",
+ "stage": "C5G",
+ "seconds": 10.64,
+ "estimate_s": 14.0,
+ "utc": "2026-12-27T04:01:57Z",
+ "kind": "geo",
+ "n_params": 2641,
+ "epochs": 2,
+ "final_train_loss": 0.33048255117303066
+}

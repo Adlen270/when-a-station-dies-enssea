@@ -1,0 +1,17 @@
+{
+ "version": "UM-POST-v1",
+ "label": "post-test supplementary analysis",
+ "sessions": [
+  {
+   "start_utc": "2026-12-27T17:24:13Z",
+   "start": 1798391953.3248196,
+   "last": 1798392522.2871068,
+   "rate": 2.73,
+   "balance_at_start": 15.48,
+   "pre_cell_minutes": 5.0
+  }
+ ],
+ "experiments": {},
+ "events": [],
+ "first_balance": 15.48
+}

@@ -1,0 +1,9 @@
+source,reason
+C1 independent investigations,"discovery/confirmation time split, not the F1-F4 folds; no per-fold scores"
+"C3B graph models (B13-B15, B09NR)","F1 only, one seed, <= 3 inner epochs, no refit: no cross-fold stability"
+"C3 B07, B08, B10-B12, B12N",not completed in the C3 run (B08 F1 interrupted); no OOF
+C4-D multi-task pilots / C4.5-E sharing pilots,single F1 inner-window pilots
+"C4-H corruption, C4-C replacement",F1 frozen-checkpoint interventions only
+C4.5-A,not run (skipped_budget)
+C4.5-B / C4.5-D per-fold tables,pooled registered comparisons only; per-fold tables not ingested
+seeds,every comparable result has one seed (0): seed variance cannot be separated from fold variance

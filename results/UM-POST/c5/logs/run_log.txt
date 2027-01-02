@@ -1,0 +1,103 @@
+2026-12-27T17:27:57Z boundary checks: 128 fold/task/window/horizon rows passed (12.4 s)
+2026-12-27T17:28:11Z key identity: 8/8 fold x task evaluation key sets equal the C3 targets
+2026-12-27T17:28:11Z     [ok] protected rows absent (T <= DEV_END)
+2026-12-27T17:28:13Z     [ok] C5 inputs (x, ctx, anchors, profile, R, local anomaly, q, p0) invariant to rows after the origin
+2026-12-27T17:28:13Z     [ok] planted leaky profile cutoff (after the target bin) is detected
+2026-12-27T17:28:14Z     [ok] profile at holdout/evaluation rows frozen at the fit end (inner end / fold end)
+2026-12-27T17:28:16Z     [ok] training gradients invariant to inner-holdout outcomes (A1, A2, A3)
+2026-12-27T17:28:16Z     [ok] real zero demand distinguished from a missing measurement (availability, anomaly, q)
+2026-12-27T17:28:18Z     [ok] masked (corrupted) recent bins never reach any input (k = 4, 12); visible when unmasked
+2026-12-27T17:28:20Z     [ok] micro-batch accumulation equals the single effective-batch gradient (FP32, rel. grad norm <= 1e-4)
+2026-12-27T17:28:20Z     [ok] AMP diagnostic: fp16-autocast loss and gradients finite (relative differences to FP32 recorded, not thresholded)
+2026-12-27T17:28:20Z     [ok] finite outputs for every architecture and task
+2026-12-27T17:28:20Z     [ok] RASP flow mean at initialisation = causal profile anchor (inverse softplus exact)
+2026-12-27T17:28:21Z     [ok] protected rows absent (T <= DEV_END)
+2026-12-27T17:28:22Z     [ok] C5 inputs (x, ctx, anchors, profile, R, local anomaly, q, p0) invariant to rows after the origin
+2026-12-27T17:28:22Z     [ok] planted leaky profile cutoff (after the target bin) is detected
+2026-12-27T17:28:23Z     [ok] profile at holdout/evaluation rows frozen at the fit end (inner end / fold end)
+2026-12-27T17:28:24Z     [ok] training gradients invariant to inner-holdout outcomes (A1, A2, A3)
+2026-12-27T17:28:24Z     [ok] real zero demand distinguished from a missing measurement (availability, anomaly, q)
+2026-12-27T17:28:26Z     [ok] masked (corrupted) recent bins never reach any input (k = 4, 12); visible when unmasked
+2026-12-27T17:28:27Z     [ok] micro-batch accumulation equals the single effective-batch gradient (FP32, rel. grad norm <= 1e-4)
+2026-12-27T17:28:27Z     [ok] AMP diagnostic: fp16-autocast loss and gradients finite (relative differences to FP32 recorded, not thresholded)
+2026-12-27T17:28:27Z     [ok] finite outputs for every architecture and task
+2026-12-27T17:28:27Z     [ok] RASP flow mean at initialisation = causal profile anchor (inverse softplus exact)
+2026-12-27T17:28:28Z C5 checks: 23/23 passed (17.5 s)
+2026-12-27T17:28:41Z     profile banks built in 0.0 s (0.52 GB)
+2026-12-27T17:33:10Z boundary checks: already passed for this code/data hash
+2026-12-27T17:33:23Z key identity: 8/8 fold x task evaluation key sets equal the C3 targets
+2026-12-27T17:33:23Z C5 checks: already passed for this code/data hash
+2026-12-27T17:33:23Z     profile banks built in 0.0 s (0.52 GB)
+2026-12-27T17:48:16Z job A3-direct/departures/F1/s0 (RASP-Net: reliability-aware seasonal profile residual (local core) [A3-direct]) ...
+2026-12-27T17:49:16Z     inner epoch 1: train 0.43476, holdout 0.24194 (50 s)
+2026-12-27T17:50:10Z     inner epoch 2: train 0.41216, holdout 0.25112 (50 s)
+2026-12-27T17:51:03Z     inner epoch 3: train 0.40958, holdout 0.23654 (50 s)
+2026-12-27T17:51:56Z     inner epoch 4: train 0.40739, holdout 0.24825 (50 s)
+2026-12-27T17:52:51Z     refit epoch 1: train 0.42074 (55 s)
+2026-12-27T17:53:46Z     refit epoch 2: train 0.39858 (55 s)
+2026-12-27T17:54:41Z     refit epoch 3: train 0.39607 (55 s)
+2026-12-27T17:55:08Z job A3-direct/departures/F1/s0 done in 411 s; full-population h1 mae=0.6726, h2 mae=0.6872, h4 mae=0.7011, h12 mae=0.7305
+2026-12-27T17:55:08Z job A3-direct/departures/F2/s0 (RASP-Net: reliability-aware seasonal profile residual (local core) [A3-direct]) ...
+2026-12-27T17:56:12Z     inner epoch 1: train 0.40848, holdout 0.33327 (60 s)
+2026-12-27T17:57:15Z     inner epoch 2: train 0.38642, holdout 0.34049 (60 s)
+2026-12-27T17:58:18Z     inner epoch 3: train 0.38342, holdout 0.33381 (60 s)
+2026-12-27T17:59:23Z     refit epoch 1: train 0.40361 (64 s)
+2026-12-27T17:59:49Z job A3-direct/departures/F2/s0 done in 280 s; full-population h1 mae=0.7263, h2 mae=0.7350, h4 mae=0.7434, h12 mae=0.7585
+2026-12-27T17:59:49Z job A3-direct/departures/F3/s0 (RASP-Net: reliability-aware seasonal profile residual (local core) [A3-direct]) ...
+2026-12-27T18:01:02Z     inner epoch 1: train 0.39270, holdout 0.25337 (69 s)
+2026-12-27T18:02:15Z     inner epoch 2: train 0.37181, holdout 0.24583 (69 s)
+2026-12-27T18:03:27Z     inner epoch 3: train 0.36844, holdout 0.24372 (69 s)
+2026-12-27T18:04:39Z     inner epoch 4: train 0.36639, holdout 0.24569 (69 s)
+2026-12-27T18:05:53Z     refit epoch 1: train 0.38407 (74 s)
+2026-12-27T18:07:06Z     refit epoch 2: train 0.36411 (73 s)
+2026-12-27T18:08:19Z     refit epoch 3: train 0.36093 (73 s)
+2026-12-27T18:08:46Z job A3-direct/departures/F3/s0 done in 537 s; full-population h1 mae=0.7210, h2 mae=0.7338, h4 mae=0.7439, h12 mae=0.7615
+2026-12-27T18:08:46Z job A3-direct/departures/F4/s0 (RASP-Net: reliability-aware seasonal profile residual (local core) [A3-direct]) ...
+2026-12-27T18:10:09Z     inner epoch 1: train 0.37648, holdout 0.20265 (78 s)
+2026-12-27T18:11:30Z     inner epoch 2: train 0.35734, holdout 0.19784 (78 s)
+2026-12-27T18:12:51Z     inner epoch 3: train 0.35427, holdout 0.19781 (78 s)
+2026-12-27T18:14:13Z     inner epoch 4: train 0.35232, holdout 0.19551 (78 s)
+2026-12-27T18:15:35Z     refit epoch 1: train 0.36873 (82 s)
+2026-12-27T18:16:57Z     refit epoch 2: train 0.34910 (82 s)
+2026-12-27T18:18:20Z     refit epoch 3: train 0.34567 (82 s)
+2026-12-27T18:19:42Z     refit epoch 4: train 0.34382 (83 s)
+2026-12-27T18:20:09Z     numerical warnings A3-direct/departures/F4/s0: inner epoch 4: 1 optimizer steps skipped by the fp16 GradScaler (overflow) | inner epoch 4: 1 steps with non-finite gradient norm | refit epoch 4: 1 optimizer steps skipped by the fp16 GradScaler (overflow) | refit epoch 4: 1 steps with non-finite gradient norm
+2026-12-27T18:20:09Z job A3-direct/departures/F4/s0 done in 683 s; full-population h1 mae=0.7183, h2 mae=0.7314, h4 mae=0.7417, h12 mae=0.7601
+2026-12-27T18:20:11Z job A3/departures/F1/s1 (RASP-Net: reliability-aware seasonal profile residual (local core)) ...
+2026-12-27T18:21:04Z     inner epoch 1: train 0.42582, holdout 0.26015 (50 s)
+2026-12-27T18:21:58Z     inner epoch 2: train 0.41376, holdout 0.25822 (51 s)
+2026-12-27T18:22:51Z     inner epoch 3: train 0.40971, holdout 0.24501 (51 s)
+2026-12-27T18:23:45Z     inner epoch 4: train 0.40762, holdout 0.25541 (51 s)
+2026-12-27T18:24:39Z     refit epoch 1: train 0.41225 (55 s)
+2026-12-27T18:25:34Z     refit epoch 2: train 0.39974 (55 s)
+2026-12-27T18:26:29Z     refit epoch 3: train 0.39632 (55 s)
+2026-12-27T18:26:54Z job A3/departures/F1/s1 done in 403 s; full-population h1 mae=0.6491, h2 mae=0.6624, h4 mae=0.6755, h12 mae=0.6975
+2026-12-27T18:26:54Z job A3/departures/F2/s1 (RASP-Net: reliability-aware seasonal profile residual (local core)) ...
+2026-12-27T18:27:57Z     inner epoch 1: train 0.39951, holdout 0.34546 (60 s)
+2026-12-27T18:29:00Z     inner epoch 2: train 0.38765, holdout 0.33793 (60 s)
+2026-12-27T18:30:03Z     inner epoch 3: train 0.38360, holdout 0.33548 (60 s)
+2026-12-27T18:31:05Z     inner epoch 4: train 0.38117, holdout 0.33940 (60 s)
+2026-12-27T18:32:10Z     refit epoch 1: train 0.39497 (64 s)
+2026-12-27T18:33:14Z     refit epoch 2: train 0.38359 (64 s)
+2026-12-27T18:34:18Z     refit epoch 3: train 0.37980 (64 s)
+2026-12-27T18:34:42Z job A3/departures/F2/s1 done in 467 s; full-population h1 mae=0.6992, h2 mae=0.7106, h4 mae=0.7210, h12 mae=0.7417
+2026-12-27T18:34:42Z job A3/departures/F3/s1 (RASP-Net: reliability-aware seasonal profile residual (local core)) ...
+2026-12-27T18:35:55Z     inner epoch 1: train 0.38403, holdout 0.25076 (69 s)
+2026-12-27T18:37:06Z     inner epoch 2: train 0.37293, holdout 0.25379 (69 s)
+2026-12-27T18:38:18Z     inner epoch 3: train 0.36912, holdout 0.24740 (69 s)
+2026-12-27T18:39:30Z     inner epoch 4: train 0.36688, holdout 0.24667 (69 s)
+2026-12-27T18:40:44Z     refit epoch 1: train 0.37615 (73 s)
+2026-12-27T18:41:57Z     refit epoch 2: train 0.36512 (73 s)
+2026-12-27T18:43:10Z     refit epoch 3: train 0.36120 (73 s)
+2026-12-27T18:44:23Z     refit epoch 4: train 0.35887 (73 s)
+2026-12-27T18:44:48Z job A3/departures/F3/s1 done in 606 s; full-population h1 mae=0.7142, h2 mae=0.7287, h4 mae=0.7401, h12 mae=0.7569
+2026-12-27T18:44:49Z job A3/departures/F4/s1 (RASP-Net: reliability-aware seasonal profile residual (local core)) ...
+2026-12-27T18:46:10Z     inner epoch 1: train 0.36900, holdout 0.20497 (79 s)
+2026-12-27T18:47:31Z     inner epoch 2: train 0.35824, holdout 0.20421 (78 s)
+2026-12-27T18:48:53Z     inner epoch 3: train 0.35516, holdout 0.19567 (78 s)
+2026-12-27T18:50:14Z     inner epoch 4: train 0.35299, holdout 0.19657 (78 s)
+2026-12-27T18:51:36Z     refit epoch 1: train 0.36128 (82 s)
+2026-12-27T18:52:59Z     refit epoch 2: train 0.35020 (82 s)
+2026-12-27T18:54:21Z     refit epoch 3: train 0.34661 (82 s)
+2026-12-27T18:54:46Z     numerical warnings A3/departures/F4/s1: inner epoch 4: 1 optimizer steps skipped by the fp16 GradScaler (overflow) | inner epoch 4: 1 steps with non-finite gradient norm
+2026-12-27T18:54:46Z job A3/departures/F4/s1 done in 597 s; full-population h1 mae=0.7139, h2 mae=0.7292, h4 mae=0.7382, h12 mae=0.7522

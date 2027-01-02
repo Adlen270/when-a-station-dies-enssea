@@ -1,0 +1,11 @@
+{
+ "results": {
+  "name": "UM-POST_results_preflight_20261227T172842Z.zip",
+  "sha256": "153b4237bd06a58c871f81203528391ea0744f3fd91f7084b00198b8b2c8b19d",
+  "bytes": 10625,
+  "files": 13
+ },
+ "sha256sums": {
+  "name": "UM-POST_SHA256SUMS_preflight_20261227T172842Z.txt"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "name": "MS-ID Mixer: multi-scale identity mixer",
+ "arch": "msid",
+ "d": 16,
+ "width": 32,
+ "blocks": 2,
+ "id": "A2",
+ "version": "UM-C5-architectures-v1",
+ "lookback": 96,
+ "family": "c5",
+ "capacity": "reduced",
+ "train": {
+  "effective_batch": 16,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0,
+  "max_epochs": 4,
+  "patience": 2,
+  "amp": "fp16",
+  "micro_batches": [
+   1,
+   2,
+   4,
+   8,
+   16
+  ],
+  "mem_fraction": 0.8,
+  "optimizer": "Adam"
+ },
+ "job": "A2/departures/F1/s0",
+ "key": "f24a3f5581564ccd",
+ "task": "departures",
+ "fold": "F1",
+ "seed": 0,
+ "code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "split_hash": "c831b1ae5345fe16",
+ "created_utc": "2026-12-26T19:11:40Z"
+}

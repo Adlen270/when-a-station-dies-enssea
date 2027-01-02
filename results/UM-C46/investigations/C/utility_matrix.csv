@@ -1,0 +1,521 @@
+task,subgroup,horizon,added,context,family,mae_rel,mae_rel_ci_lo,mae_rel_ci_hi,rmse_rel,verdict,folds_pos,pass,registered_worse
+departures,all,1,D,R,departures|all|h1|acceptance,0.007533569477451589,0.00683655157266614,0.00820029181216082,0.009172601193749555,inconclusive,4,False,False
+departures,all,1,W,R,departures|all|h1|acceptance,0.004830146250605156,0.0032276577837251313,0.006352987412280239,-0.004638089364429974,inconclusive,1,False,False
+departures,all,1,Wm,R,departures|all|h1|acceptance,0.013487844972738137,0.00967481420604819,0.016769959370784657,-0.0008475189027723195,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,all,1,P,R,departures|all|h1|acceptance,0.03780165861197927,0.03486401110877827,0.04057890740619367,0.02029278197006434,A better,4,True,False
+departures,all,1,W+Wm,R+D,departures|all|h1|acceptance,0.009821570987500942,0.00667939251727375,0.012491448233787986,-0.0038631052131623826,inconclusive,2,False,False
+departures,all,1,D+Wm,R+W,departures|all|h1|acceptance,0.012511434786760275,0.009915755115816632,0.015027038969952297,0.009936931691314427,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,all,1,D+W,R+Wm,departures|all|h1|acceptance,0.003845167021482373,0.002976796075119645,0.00471502127127092,0.006187205832950557,inconclusive,3,False,False
+departures,all,1,D+W+Wm,R+P,departures|all|h1|acceptance,0.001016711847755954,0.0005542191909361443,0.001401808806542866,0.0007516134625687712,inconclusive,2,False,False
+departures,all,1,R,I,departures|all|h1|standalone,0.2007788659227692,0.19757153196904978,0.20404085388330748,0.17417976147522302,A better,4,True,False
+departures,all,1,D,I,departures|all|h1|standalone,0.1068665098709244,0.10174049251684174,0.1122533877554469,0.09910161511724731,A better,4,True,False
+departures,all,1,W,I,departures|all|h1|standalone,0.11712011852857022,0.10688248317761857,0.12666764212615478,0.1149985327542873,A better,4,True,False
+departures,all,1,Wm,I,departures|all|h1|standalone,0.1578579032696756,0.14065851502311433,0.17237476145168967,0.12473106821557783,A better,4,True,False
+departures,all,1,P,I,departures|all|h1|standalone,0.19299146136946457,0.18666255794388303,0.19907877374187496,0.14740752084097286,A better,4,True,False
+departures,all,2,D,R,departures|all|h2|acceptance,0.011312975546370101,0.010131974694024184,0.0124268219126403,0.012357475806249133,A better,4,True,False
+departures,all,2,W,R,departures|all|h2|acceptance,0.00947031021026544,0.007540894073896386,0.011274597005570245,0.0020899311559655553,inconclusive,2,False,False
+departures,all,2,Wm,R,departures|all|h2|acceptance,0.022798618028064304,0.01724388373187375,0.02734575442929213,0.011156698296961023,A better,3,False,False
+departures,all,2,P,R,departures|all|h2|acceptance,0.05151210555496851,0.04743451687087835,0.05537030350076428,0.02916293471497755,A better,4,True,False
+departures,all,2,W+Wm,R+D,departures|all|h2|acceptance,0.016079800920515405,0.011544052985478602,0.01987457215080098,0.004692342375119488,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,all,2,D+Wm,R+W,departures|all|h2|acceptance,0.017910170734793087,0.014518999543225003,0.021278631887109788,0.014933110691317156,A better,3,True,False
+departures,all,2,D+W,R+Wm,departures|all|h2|acceptance,0.004515188092871145,0.003405285509070596,0.0056595023237070476,0.0059009697158112304,inconclusive,4,False,False
+departures,all,2,D+W+Wm,R+P,departures|all|h2|acceptance,0.001227020156466063,0.0007293082898459364,0.001664669785972276,0.0013492324301359342,inconclusive,3,False,False
+departures,all,2,R,I,departures|all|h2|standalone,0.18101058034713574,0.1774409022381009,0.18480460245056085,0.15436735652533057,A better,4,True,False
+departures,all,2,D,I,departures|all|h2|standalone,0.10660381009580636,0.10141840362493121,0.11206192836103526,0.09911942291890703,A better,4,True,False
+departures,all,2,W,I,departures|all|h2|standalone,0.11691486134385626,0.10657720718258344,0.12649198093696526,0.11516950330254991,A better,4,True,False
+departures,all,2,Wm,I,departures|all|h2|standalone,0.15756983834844537,0.14035930239291636,0.1721685958141051,0.12451342365219595,A better,4,True,False
+departures,all,2,P,I,departures|all|h2|standalone,0.19213602450352213,0.18565527400343002,0.1984091701359164,0.14276900707861026,A better,4,True,False
+departures,all,4,D,R,departures|all|h4|acceptance,0.021300232651243162,0.018836961981188893,0.023723712870186008,0.022195312654666666,A better,4,True,False
+departures,all,4,W,R,departures|all|h4|acceptance,0.02118737582527168,0.017612291173412346,0.024431615034376273,0.01765487532344879,A better,3,True,False
+departures,all,4,Wm,R,departures|all|h4|acceptance,0.04235425336315995,0.03248898336096683,0.04995166518170726,0.032162187857428096,A better,3,True,False
+departures,all,4,P,R,departures|all|h4|acceptance,0.08243443424346436,0.07652258915372369,0.08770438600186767,0.06539751867405015,A better,4,True,False
+departures,all,4,W+Wm,R+D,departures|all|h4|acceptance,0.02762960899093294,0.02057272918593962,0.03370327579008429,0.01683248973347431,A better,3,True,False
+departures,all,4,D+Wm,R+W,departures|all|h4|acceptance,0.027741723029194816,0.0222606172864876,0.03278550776797605,0.021376728162839448,A better,3,True,False
+departures,all,4,D+W,R+Wm,departures|all|h4|acceptance,0.006251864220639437,0.004600273420171875,0.007934616565841837,0.006707748009917201,inconclusive,4,False,False
+departures,all,4,D+W+Wm,R+P,departures|all|h4|acceptance,0.001453671157714366,0.0008667353078117251,0.0019628923845902697,0.0016487447475095004,inconclusive,4,False,False
+departures,all,4,R,I,departures|all|h4|standalone,0.14768906114848832,0.1432325233076539,0.15282516841274352,0.11959291794375534,A better,4,True,False
+departures,all,4,D,I,departures|all|h4|standalone,0.10696885058857111,0.10177251331344037,0.11261277296486327,0.09915101098072568,A better,4,True,False
+departures,all,4,W,I,departures|all|h4|standalone,0.11721878697405348,0.10680958340330927,0.12694406844615178,0.11503630638589918,A better,4,True,False
+departures,all,4,Wm,I,departures|all|h4|standalone,0.15798950551733085,0.1408145174617812,0.1726587362985832,0.1247106061470645,A better,4,True,False
+departures,all,4,P,I,departures|all|h4|standalone,0.19315806085657322,0.18696738643027191,0.19930039507242964,0.14747137889888207,A better,4,True,False
+departures,all,12,D,R,departures|all|h12|acceptance,0.06165899689717774,0.055426729912962394,0.06776501070713958,0.05691666361405947,A better,4,True,False
+departures,all,12,W,R,departures|all|h12|acceptance,0.06843241541394714,0.06057583992152265,0.07614415815545891,0.06799890040697293,A better,4,True,False
+departures,all,12,Wm,R,departures|all|h12|acceptance,0.10375145959005488,0.08745002325154294,0.11658400658951554,0.07671121998764649,A better,3,True,False
+departures,all,12,P,R,departures|all|h12|acceptance,0.15478430692997255,0.14642492156479844,0.16155306961684518,0.11134260023261269,A better,4,True,False
+departures,all,12,W+Wm,R+D,departures|all|h12|acceptance,0.0530623584569114,0.04134748370145415,0.06306840540850721,0.027366678511053105,A better,3,False,False
+departures,all,12,D+Wm,R+W,departures|all|h12|acceptance,0.04617718441094674,0.03711752363769327,0.05354979587814168,0.015801292176074275,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,all,12,D+W,R+Wm,departures|all|h12|acceptance,0.008589273646193617,0.006277532019096681,0.011203482803674109,0.006514215522404479,inconclusive,4,False,False
+departures,all,12,D+W+Wm,R+P,departures|all|h12|acceptance,0.0018277400638189393,0.0009989468080358495,0.002619693167620571,0.0017380103563694564,inconclusive,3,False,False
+departures,all,12,R,I,departures|all|h12|standalone,0.061479979860991754,0.05537508065139671,0.06895019920701198,0.045012049198547115,A better,4,True,False
+departures,all,12,D,I,departures|all|h12|standalone,0.10697320443680852,0.10180644939520049,0.11260362364575408,0.0993808754966126,A better,4,True,False
+departures,all,12,W,I,departures|all|h12|standalone,0.11721876971705406,0.10678624249318902,0.12685074173705108,0.11532871876845278,A better,4,True,False
+departures,all,12,Wm,I,departures|all|h12|standalone,0.15786503626685716,0.14069859703793702,0.1726052208019167,0.12392125506948562,A better,4,True,False
+departures,all,12,P,I,departures|all|h12|standalone,0.19302849850220838,0.187164440418939,0.19871321077895968,0.14359879723673363,A better,4,True,False
+departures,active_high,1,D,R,departures|active_high|h1|acceptance,0.01105938624475657,0.010110475636192683,0.011920008894842883,0.010473572268338586,A better,4,True,False
+departures,active_high,1,W,R,departures|active_high|h1|acceptance,0.006856272760950632,0.004506323926941309,0.009135756065957798,-0.006724399442126184,inconclusive,1,False,False
+departures,active_high,1,Wm,R,departures|active_high|h1|acceptance,0.01652475971633931,0.011066239186225815,0.02137645750409763,-0.004529819486529991,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,active_high,1,P,R,departures|active_high|h1|acceptance,0.0522623131617245,0.04799132477221955,0.0561820607028403,0.02116925237204462,A better,4,True,False
+departures,active_high,1,W+Wm,R+D,departures|active_high|h1|acceptance,0.011148683025099622,0.006745663937650672,0.01526535873031649,-0.007797135003667784,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,active_high,1,D+Wm,R+W,departures|active_high|h1|acceptance,0.015333630470129454,0.011518759963633877,0.019161246809263704,0.009419162353667593,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,active_high,1,D+W,R+Wm,departures|active_high|h1|acceptance,0.005653433593527262,0.004303709864028461,0.007004472615775086,0.007255056511784741,inconclusive,3,False,False
+departures,active_high,1,D+W+Wm,R+P,departures|active_high|h1|acceptance,0.0007712893811786621,0.00011048995108145909,0.0013318262337061414,0.0004969879466031171,inconclusive,2,False,False
+departures,active_high,1,R,I,departures|active_high|h1|standalone,0.25539010830700676,0.25123601804826456,0.2598659983789071,0.18976393697803165,A better,4,True,False
+departures,active_high,1,D,I,departures|active_high|h1|standalone,0.14082628801797956,0.13375011018138985,0.14815822550032332,0.11093137252880754,A better,4,True,False
+departures,active_high,1,W,I,departures|active_high|h1|standalone,0.15433575732985397,0.14057655907212094,0.1669459770841701,0.12867952481733916,A better,4,True,False
+departures,active_high,1,Wm,I,departures|active_high|h1|standalone,0.2018043552199967,0.17848576346898176,0.22157203370077141,0.13484764699794305,A better,4,True,False
+departures,active_high,1,P,I,departures|active_high|h1|standalone,0.24818797992733935,0.2395388205181654,0.25639135779943634,0.16170375040183824,A better,4,True,False
+departures,active_high,2,D,R,departures|active_high|h2|acceptance,0.01637727321600559,0.01484088458336976,0.017802624621351945,0.014123232608505336,A better,4,True,False
+departures,active_high,2,W,R,departures|active_high|h2|acceptance,0.01343309944334301,0.010594602110550355,0.0160728320708059,0.0010001517840770766,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,active_high,2,Wm,R,departures|active_high|h2|acceptance,0.029083993903596447,0.02122577330339319,0.035761738970931795,0.009081201410157207,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,active_high,2,P,R,departures|active_high|h2|acceptance,0.0701597513750122,0.06426397896382666,0.07560090377500875,0.03061962516737491,A better,4,True,False
+departures,active_high,2,W+Wm,R+D,departures|active_high|h2|acceptance,0.01944035523809057,0.013069025801914437,0.024879635429157606,0.0018206192960374661,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,active_high,2,D+Wm,R+W,departures|active_high|h2|acceptance,0.022366601787625565,0.017195030624885206,0.027366160607989673,0.014932922279515598,A better,3,True,False
+departures,active_high,2,D+W,R+Wm,departures|active_high|h2|acceptance,0.006607424845267533,0.004903085468092876,0.008370042218077701,0.006899594067955556,inconclusive,4,False,False
+departures,active_high,2,D+W+Wm,R+P,departures|active_high|h2|acceptance,0.0011038168884448549,0.0003855480140124839,0.001740497080745802,0.0011843891298375937,inconclusive,2,False,False
+departures,active_high,2,R,I,departures|active_high|h2|standalone,0.23066400861463573,0.2258671852905395,0.2362054190755545,0.16815954463575694,A better,4,True,False
+departures,active_high,2,D,I,departures|active_high|h2|standalone,0.14050091018993005,0.1333816763873271,0.14788765785736577,0.11094828364942157,A better,4,True,False
+departures,active_high,2,W,I,departures|active_high|h2|standalone,0.1541284902293149,0.14021265689107457,0.16687744481016933,0.12888527224377383,A better,4,True,False
+departures,active_high,2,Wm,I,departures|active_high|h2|standalone,0.20142897071273083,0.17809600894298344,0.2214146944170473,0.1345853563898369,A better,4,True,False
+departures,active_high,2,P,I,departures|active_high|h2|standalone,0.24666933948702136,0.23790449932410065,0.25511578203511215,0.15607686138032373,A better,4,True,False
+departures,active_high,4,D,R,departures|active_high|h4|acceptance,0.029985600801059623,0.02659519196954994,0.033200906521702184,0.025401238856811212,A better,4,True,False
+departures,active_high,4,W,R,departures|active_high|h4|acceptance,0.029315103953780362,0.024458343295508545,0.03363487758465561,0.018800137502576253,A better,3,True,False
+departures,active_high,4,Wm,R,departures|active_high|h4|acceptance,0.05450734648833268,0.04061975477504447,0.06518052649921809,0.03263094523291518,A better,3,True,False
+departures,active_high,4,P,R,departures|active_high|h4|acceptance,0.11135188656469779,0.10297945220531918,0.11870427047108592,0.07208180429427334,A better,4,True,False
+departures,active_high,4,W+Wm,R+D,departures|active_high|h4|acceptance,0.03412907240164818,0.024062576985163547,0.04290284172543424,0.015160462182869613,A better,3,False,False
+departures,active_high,4,D+Wm,R+W,departures|active_high|h4|acceptance,0.03479624401879319,0.027080227540507096,0.04212616129590485,0.021786049746897487,A better,3,True,False
+departures,active_high,4,D+W,R+Wm,departures|active_high|h4|acceptance,0.009078807690093723,0.006571827713304369,0.01164705866157897,0.007800188819866375,inconclusive,4,False,False
+departures,active_high,4,D+W+Wm,R+P,departures|active_high|h4|acceptance,0.001349423017596445,0.0004837188434255022,0.0020935331469066443,0.0014319698332738596,inconclusive,4,False,False
+departures,active_high,4,R,I,departures|active_high|h4|standalone,0.18832142063232507,0.1820190124651397,0.19565243872170976,0.12968246408606257,A better,4,True,False
+departures,active_high,4,D,I,departures|active_high|h4|standalone,0.14095168421840307,0.13375389314924427,0.14847589622030982,0.11098081245265476,A better,4,True,False
+departures,active_high,4,W,I,departures|active_high|h4|standalone,0.15445351564619178,0.14033643105234095,0.16743956662109222,0.12871170849603325,A better,4,True,False
+departures,active_high,4,Wm,I,departures|active_high|h4|standalone,0.2019551661485049,0.17860865699881504,0.22203860004582665,0.13480965771026707,A better,4,True,False
+departures,active_high,4,P,I,departures|active_high|h4|standalone,0.24839270599987742,0.23985601886890157,0.2565824147358126,0.16176001605475307,A better,4,True,False
+departures,active_high,12,D,R,departures|active_high|h12|acceptance,0.0840578268876836,0.07573103237350624,0.0922634991191011,0.06457081206207071,A better,4,True,False
+departures,active_high,12,W,R,departures|active_high|h12|acceptance,0.09223880240178292,0.08163911805681677,0.10243454332739434,0.07573220152222718,A better,4,True,False
+departures,active_high,12,Wm,R,departures|active_high|h12|acceptance,0.1334894746217304,0.11080428302592488,0.1512282881579191,0.08131178603239626,A better,3,True,False
+departures,active_high,12,P,R,departures|active_high|h12|acceptance,0.20181743717984163,0.19044303176858543,0.2109720959122442,0.12124733930646514,A better,4,True,False
+departures,active_high,12,W+Wm,R+D,departures|active_high|h12|acceptance,0.06557086371871751,0.04883456057535402,0.0800239588192876,0.025161449065448375,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,active_high,12,D+Wm,R+W,departures|active_high|h12|acceptance,0.057149549937290926,0.04396102256757454,0.06781942602082827,0.013389370945151559,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,active_high,12,D+W,R+Wm,departures|active_high|h12|acceptance,0.012264676956679203,0.00885334792586709,0.016109615439896623,0.007397264700892356,mixed (MAE and RMSE disagree): no claim,4,False,False
+departures,active_high,12,D+W+Wm,R+P,departures|active_high|h12|acceptance,0.0018518159020662088,0.0006560544901467627,0.002997527747303845,0.0013916634809294508,inconclusive,3,False,False
+departures,active_high,12,R,I,departures|active_high|h12|standalone,0.0775039538354099,0.06897227466286893,0.08783642428259744,0.04767447337252757,A better,4,True,False
+departures,active_high,12,D,I,departures|active_high|h12|standalone,0.1409651863498996,0.13381281600186204,0.14855887841579266,0.11123565550393259,A better,4,True,False
+departures,active_high,12,W,I,departures|active_high|h12|standalone,0.1544852662275886,0.14027527261330153,0.16736124753610176,0.1290431455291427,A better,4,True,False
+departures,active_high,12,Wm,I,departures|active_high|h12|standalone,0.20176129539605325,0.17837668897344144,0.22185692515900002,0.1338473159807404,A better,4,True,False
+departures,active_high,12,P,I,departures|active_high|h12|standalone,0.24778061365404813,0.2396709304743109,0.2556456104043026,0.15705702806540625,A better,4,True,False
+departures,active_low,1,D,R,departures|active_low|h1|acceptance,-0.0022382804698541387,-0.0025642929975090876,-0.0019334134340810549,0.001188264586706191,inconclusive,0,False,False
+departures,active_low,1,W,R,departures|active_low|h1|acceptance,-0.0024862356244698537,-0.0030786192160109803,-0.0019100142485027405,0.0021328563906333332,inconclusive,0,False,False
+departures,active_low,1,Wm,R,departures|active_low|h1|acceptance,0.0010792995199832458,-0.00011027844973084061,0.002137723412541757,0.007307067939473951,inconclusive,3,False,False
+departures,active_low,1,P,R,departures|active_low|h1|acceptance,0.0014481077741640327,0.0007691578522621745,0.0020574276491626795,0.008712465790379723,inconclusive,4,False,False
+departures,active_low,1,W+Wm,R+D,departures|active_low|h1|acceptance,0.0026724413588325863,0.0016698878196463587,0.003582535842898821,0.00663204924310445,inconclusive,3,False,False
+departures,active_low,1,D+Wm,R+W,departures|active_low|h1|acceptance,0.002919120565207266,0.002231097775050818,0.0035481029227203854,0.005691716423672338,inconclusive,3,False,False
+departures,active_low,1,D+W,R+Wm,departures|active_low|h1|acceptance,-0.0006398475448525146,-0.0007885746553833251,-0.0004969473369309652,0.0005090851810890144,inconclusive,0,False,False
+departures,active_low,1,D+W+Wm,R+P,departures|active_low|h1|acceptance,0.0013701868117630188,0.00120060741226601,0.0015433289266077498,0.000970057881333697,inconclusive,3,False,False
+departures,active_low,1,R,I,departures|active_low|h1|standalone,0.05098422643644772,0.04883816103836763,0.05306578630720967,0.037770764298279455,A better,4,True,False
+departures,active_low,1,D,I,departures|active_low|h1|standalone,0.016150204282943253,0.01488743073050777,0.017346439674906455,0.009180253714264138,mixed (MAE and RMSE disagree): no claim,4,False,False
+departures,active_low,1,W,I,departures|active_low|h1|standalone,0.01735697274892523,0.015442209300140322,0.019507674463653164,0.011247223474463807,A better,4,True,False
+departures,active_low,1,Wm,I,departures|active_low|h1|standalone,0.03293308054834597,0.029926455790847534,0.03554245127017303,0.026548232485863306,A better,4,True,False
+departures,active_low,1,P,I,departures|active_low|h1|standalone,0.037467600919505024,0.0368394101245954,0.03803137050141901,0.030880761209416855,A better,4,True,False
+departures,active_low,2,D,R,departures|active_low|h2|acceptance,-0.002333327202708192,-0.0027413479148263213,-0.001955555082523409,0.0015284168998776467,inconclusive,0,False,False
+departures,active_low,2,W,R,departures|active_low|h2|acceptance,-0.002511836432668451,-0.0032610464109889656,-0.0017636916396729884,0.0028603811680723277,inconclusive,0,False,False
+departures,active_low,2,Wm,R,departures|active_low|h2|acceptance,0.002684328047249282,0.0012368837173743978,0.0040045642702433845,0.009291442966451867,inconclusive,3,False,False
+departures,active_low,2,P,R,departures|active_low|h2|acceptance,0.0042860153740118725,0.0036170583102190304,0.004892851551025743,0.011685644252680353,mixed (MAE and RMSE disagree): no claim,4,False,False
+departures,active_low,2,W+Wm,R+D,departures|active_low|h2|acceptance,0.004189682332209142,0.003016193965572698,0.005290691769381265,0.008306484321418037,inconclusive,3,False,False
+departures,active_low,2,D+Wm,R+W,departures|active_low|h2|acceptance,0.004366998276553404,0.0035707509922194365,0.005086889468948763,0.006981794876792855,inconclusive,3,False,False
+departures,active_low,2,D+W,R+Wm,departures|active_low|h2|acceptance,-0.000820399238678208,-0.00101527261484414,-0.0006349459176640249,0.0005357402841231543,inconclusive,0,False,False
+departures,active_low,2,D+W+Wm,R+P,departures|active_low|h2|acceptance,0.0012870756290970788,0.0011226971447015513,0.0014601912905805846,0.0010167367526298103,inconclusive,3,False,False
+departures,active_low,2,R,I,departures|active_low|h2|standalone,0.044639800196014934,0.04256108835438654,0.046728012725821326,0.032136083418347686,A better,4,True,False
+departures,active_low,2,D,I,departures|active_low|h2|standalone,0.015793740010835732,0.014577387948995647,0.016966160411999415,0.009165899877054701,mixed (MAE and RMSE disagree): no claim,4,False,False
+departures,active_low,2,W,I,departures|active_low|h2|standalone,0.016909977136255333,0.015011656930373214,0.019028260856561494,0.01123783503274801,A better,4,True,False
+departures,active_low,2,Wm,I,departures|active_low|h2|standalone,0.03249949168602006,0.029532414924224096,0.035074134537280144,0.026484810121472618,A better,4,True,False
+departures,active_low,2,P,I,departures|active_low|h2|standalone,0.03728397506489204,0.036655698261637185,0.0378600261999633,0.031048061634651,A better,4,True,False
+departures,active_low,4,D,R,departures|active_low|h4|acceptance,-0.0011467956571517897,-0.0017114220589099414,-0.0006146324090309155,0.0021502180623884383,inconclusive,0,False,False
+departures,active_low,4,W,R,departures|active_low|h4|acceptance,-0.0006507914382818697,-0.001718860119656183,0.0004734320282917799,0.00423834949376462,inconclusive,2,False,False
+departures,active_low,4,Wm,R,departures|active_low|h4|acceptance,0.008093539798009506,0.006120795788198985,0.009818489571813957,0.012720454360147439,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,active_low,4,P,R,departures|active_low|h4|acceptance,0.011025882673910388,0.01041159767317162,0.011581920417618427,0.015979420359548968,A better,4,True,False
+departures,active_low,4,W+Wm,R+D,departures|active_low|h4|acceptance,0.008288561463473279,0.006719143037773267,0.009694582764090513,0.011269079554407079,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,active_low,4,D+Wm,R+W,departures|active_low|h4|acceptance,0.007796988317652193,0.006815521275541575,0.008689755540766819,0.009195691699887553,inconclusive,3,False,False
+departures,active_low,4,D+W,R+Wm,departures|active_low|h4|acceptance,-0.0009499572219801746,-0.0012053682036167297,-0.0006934427123323464,0.0006833042183675414,inconclusive,1,False,False
+departures,active_low,4,D+W+Wm,R+P,departures|active_low|h4|acceptance,0.0013390549057700582,0.0011446598651809689,0.0015295429201319993,0.0012104585870880355,inconclusive,3,False,False
+departures,active_low,4,R,I,departures|active_low|h4|standalone,0.035474587966185224,0.033402359571734,0.03755781219949949,0.02525014960262358,A better,4,True,False
+departures,active_low,4,D,I,departures|active_low|h4|standalone,0.016174919072473603,0.014916406908949817,0.01737094180979736,0.009187852705567873,mixed (MAE and RMSE disagree): no claim,4,False,False
+departures,active_low,4,W,I,departures|active_low|h4|standalone,0.017376719584778957,0.015454320701687735,0.019526964688707498,0.011257393176253905,A better,4,True,False
+departures,active_low,4,Wm,I,departures|active_low|h4|standalone,0.032979294793280066,0.029985067244374383,0.03561205644473708,0.02657267317406197,A better,4,True,False
+departures,active_low,4,P,I,departures|active_low|h4|standalone,0.037483382709261735,0.03687431976146723,0.03804064143182697,0.03090764889226041,A better,4,True,False
+departures,active_low,12,D,R,departures|active_low|h12|acceptance,0.005859850024420217,0.0050246492868055185,0.0067105183010321805,0.0038958619447727106,inconclusive,4,False,False
+departures,active_low,12,W,R,departures|active_low|h12|acceptance,0.008697655942295221,0.00687885770266719,0.010475184433587234,0.007772340866832694,inconclusive,4,False,False
+departures,active_low,12,Wm,R,departures|active_low|h12|acceptance,0.023576391359541902,0.02086826424943157,0.025823876500767014,0.02068857538457302,A better,4,True,False
+departures,active_low,12,P,R,departures|active_low|h12|acceptance,0.030893445806151866,0.03025876038994396,0.03141486796645479,0.026709036210166837,A better,4,True,False
+departures,active_low,12,W+Wm,R+D,departures|active_low|h12|acceptance,0.016551495608281966,0.014345697748811044,0.01834714702998982,0.017846565045691817,A better,3,True,False
+departures,active_low,12,D+Wm,R+W,departures|active_low|h12|acceptance,0.013736172914436223,0.012507574170481543,0.01500090378625881,0.014009444548410651,A better,4,True,False
+departures,active_low,12,D+W,R+Wm,departures|active_low|h12|acceptance,-0.0012925076755787544,-0.0016328695309404,-0.0009470896293826508,0.0010051183183854197,inconclusive,1,False,False
+departures,active_low,12,D+W+Wm,R+P,departures|active_low|h12|acceptance,0.0011546632342626277,0.0009134513775518134,0.0013688913106542325,0.001484045020065362,inconclusive,3,False,False
+departures,active_low,12,R,I,departures|active_low|h12|standalone,0.014344163193364777,0.01211388695676037,0.01646976565501556,0.011445769093217317,A better,4,True,False
+departures,active_low,12,D,I,departures|active_low|h12|standalone,0.01600381863521138,0.014806866654607018,0.01720579224833012,0.00924673974474396,mixed (MAE and RMSE disagree): no claim,4,False,False
+departures,active_low,12,W,I,departures|active_low|h12|standalone,0.017111458822597656,0.015228822951594358,0.01931362706144727,0.011312587473543412,A better,4,True,False
+departures,active_low,12,Wm,I,departures|active_low|h12|standalone,0.0326556976200626,0.02970779242089362,0.035354373935318636,0.02656150434436089,A better,4,True,False
+departures,active_low,12,P,I,departures|active_low|h12|standalone,0.03792942841777444,0.03736977975439651,0.03846490867128435,0.03119692282250049,A better,4,True,False
+departures,unusual,1,D,R,departures|unusual|h1|acceptance,0.010543577009986654,0.009193331022343348,0.011941892824793724,0.011806111691784598,A better,3,True,False
+departures,unusual,1,W,R,departures|unusual|h1|acceptance,0.002380072460875942,-0.00131540656554299,0.006205019967566813,-0.017606107019680912,mixed (MAE and RMSE disagree): no claim,0,False,False
+departures,unusual,1,Wm,R,departures|unusual|h1|acceptance,0.007291528409203018,0.0017176030840099683,0.012614523497200606,-0.020842684303336405,mixed (MAE and RMSE disagree): no claim,1,False,False
+departures,unusual,1,P,R,departures|unusual|h1|acceptance,0.05408461189063238,0.049745444899822584,0.05783434435922804,0.02943309833902329,A better,4,True,False
+departures,unusual,1,W+Wm,R+D,departures|unusual|h1|acceptance,0.0035904909339386547,-0.0012130677112916818,0.007875212927611123,-0.021985061932347873,mixed (MAE and RMSE disagree): no claim,0,False,False
+departures,unusual,1,D+Wm,R+W,departures|unusual|h1|acceptance,0.011744090652122873,0.00676583508178745,0.016473538248580995,0.007553723216495078,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,unusual,1,D+W,R+Wm,departures|unusual|h1|acceptance,0.006854663893572169,0.004988377610036839,0.008761158798720312,0.01070026981380752,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,unusual,1,D+W+Wm,R+P,departures|unusual|h1|acceptance,-0.00034452299894759656,-0.0009341733168237574,0.00010903656065677569,-0.0010186055650937523,inconclusive,2,False,False
+departures,unusual,1,R,I,departures|unusual|h1|standalone,0.15564966121891266,0.14942277268331497,0.16138606085525373,0.1546310300152677,A better,4,True,False
+departures,unusual,1,D,I,departures|unusual|h1|standalone,0.08471017517916421,0.07510256904856201,0.09425032253222834,0.0973915804540052,A better,4,True,False
+departures,unusual,1,W,I,departures|unusual|h1|standalone,0.08793742585584165,0.07138769947573065,0.10278962327735953,0.10859933339530697,A better,4,True,False
+departures,unusual,1,Wm,I,departures|unusual|h1|standalone,0.11121342189885959,0.08209955717942118,0.1331077190422645,0.11119883091517731,A better,4,True,False
+departures,unusual,1,P,I,departures|unusual|h1|standalone,0.1352337329432251,0.12177661910322987,0.14675816428968977,0.1269558102000281,A better,4,True,False
+departures,unusual,2,D,R,departures|unusual|h2|acceptance,0.014615800204147903,0.013163947696782441,0.015975691804477984,0.013593900969728243,A better,4,True,False
+departures,unusual,2,W,R,departures|unusual|h2|acceptance,0.006832703885209608,0.0028460800114100417,0.011007724788529944,-0.012667738606743154,mixed (MAE and RMSE disagree): no claim,1,False,False
+departures,unusual,2,Wm,R,departures|unusual|h2|acceptance,0.01627843951570565,0.008405395239787911,0.02322110523324467,-0.011600901974263854,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,unusual,2,P,R,departures|unusual|h2|acceptance,0.06644981465609917,0.060055852440720474,0.07172302522969089,0.031229877951283097,A better,4,True,False
+departures,unusual,2,W+Wm,R+D,departures|unusual|h2|acceptance,0.00942401737343257,0.002813791647682747,0.014957700314847652,-0.014887253024745615,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,unusual,2,D+Wm,R+W,departures|unusual|h2|acceptance,0.0171868064968457,0.011326831990911324,0.022963770468137946,0.01143194549772376,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,unusual,2,D+W,R+Wm,departures|unusual|h2|acceptance,0.007749793044152789,0.005680448740496576,0.009947802003246483,0.01038939935904045,mixed (MAE and RMSE disagree): no claim,4,False,False
+departures,unusual,2,D+W+Wm,R+P,departures|unusual|h2|acceptance,-4.464350350766311e-06,-0.0005890060803552839,0.0004875111786968057,4.165489598022304e-05,inconclusive,2,False,False
+departures,unusual,2,R,I,departures|unusual|h2|standalone,0.1339331258078372,0.12776778667296468,0.14008309517611087,0.1357166891103632,A better,4,True,False
+departures,unusual,2,D,I,departures|unusual|h2|standalone,0.08593786099425454,0.07674182850914861,0.09542156496908155,0.0972634068866569,A better,4,True,False
+departures,unusual,2,W,I,departures|unusual|h2|standalone,0.08918072076799234,0.07270804929077723,0.10415025693561902,0.10828331008308305,A better,4,True,False
+departures,unusual,2,Wm,I,departures|unusual|h2|standalone,0.11222642096726522,0.08303228568402664,0.13406874235421354,0.10907534708820384,A better,4,True,False
+departures,unusual,2,P,I,departures|unusual|h2|standalone,0.13585334129274718,0.12212375796962496,0.14737558475711202,0.11946797765366764,A better,4,True,False
+departures,unusual,4,D,R,departures|unusual|h4|acceptance,0.02518513554397568,0.022025848420363463,0.028097596102119878,0.021954478373776332,A better,4,True,False
+departures,unusual,4,W,R,departures|unusual|h4|acceptance,0.017521780360207663,0.012207302508717826,0.022452474219926414,-9.021738149111996e-05,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,unusual,4,Wm,R,departures|unusual|h4|acceptance,0.03424151852995032,0.021233446440069224,0.04486946990855813,0.004884668528508174,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,unusual,4,P,R,departures|unusual|h4|acceptance,0.09783021332868731,0.08868034418275199,0.10570525271123306,0.062386529024356256,A better,4,True,False
+departures,unusual,4,W+Wm,R+D,departures|unusual|h4|acceptance,0.019524027210032466,0.009270423951407297,0.027029376536427546,-0.005452010260493409,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,unusual,4,D+Wm,R+W,departures|unusual|h4|acceptance,0.027171764817279134,0.019385773502637097,0.03501088116518458,0.016710873924843724,A better,3,False,False
+departures,unusual,4,D+W,R+Wm,departures|unusual|h4|acceptance,0.010329631210925349,0.007751757695568925,0.0130429601867222,0.01179511083280764,A better,4,True,False
+departures,unusual,4,D+W+Wm,R+P,departures|unusual|h4|acceptance,0.00033015979186959513,-0.0002949199065622673,0.000895084160509484,0.000706543654224663,inconclusive,2,False,False
+departures,unusual,4,R,I,departures|unusual|h4|standalone,0.09980827047790261,0.09269796297553744,0.10775205876923502,0.10172750151698431,A better,4,True,False
+departures,unusual,4,D,I,departures|unusual|h4|standalone,0.08996268214250729,0.08117561906978034,0.09907646183233448,0.09681268922655221,A better,4,True,False
+departures,unusual,4,W,I,departures|unusual|h4|standalone,0.09246485142867611,0.07651492437938576,0.10727563012899274,0.10625703938151043,A better,4,True,False
+departures,unusual,4,Wm,I,departures|unusual|h4|standalone,0.11665552344670313,0.08847405306218452,0.13763278360266784,0.10566204556278895,A better,4,True,False
+departures,unusual,4,P,I,departures|unusual|h4|standalone,0.14228035986784174,0.13025137996704364,0.15315710179147943,0.11838962897511178,A better,4,True,False
+departures,unusual,12,D,R,departures|unusual|h12|acceptance,0.07911977920402033,0.07155421009602256,0.08627554530635384,0.059961701481931924,A better,4,True,False
+departures,unusual,12,W,R,departures|unusual|h12|acceptance,0.07558578932420973,0.06711259997959695,0.08283719505514614,0.05629990362925174,A better,4,True,False
+departures,unusual,12,Wm,R,departures|unusual|h12|acceptance,0.10852526518193731,0.09056202646461589,0.12183269021913654,0.052403396632444435,A better,3,True,False
+departures,unusual,12,P,R,departures|unusual|h12|acceptance,0.17673351975570326,0.16552290027301883,0.1856448324657932,0.09575729209870427,A better,4,True,False
+departures,unusual,12,W+Wm,R+D,departures|unusual|h12|acceptance,0.045048240306486236,0.03256333425568377,0.055426644635551074,0.002316415728083334,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,unusual,12,D+Wm,R+W,departures|unusual|h12|acceptance,0.048698973728246456,0.03883950746785453,0.05762569129152343,0.006187683327388432,mixed (MAE and RMSE disagree): no claim,2,False,False
+departures,unusual,12,D+W,R+Wm,departures|unusual|h12|acceptance,0.013548951002470605,0.010246507243246716,0.01714060487657338,0.010274228838069284,A better,4,True,False
+departures,unusual,12,D+W+Wm,R+P,departures|unusual|h12|acceptance,0.0010679639588122081,0.0001474347563799106,0.001947115551255602,0.0024751297369525757,inconclusive,3,False,False
+departures,unusual,12,R,I,departures|unusual|h12|standalone,0.043995162714021575,0.033521473009110535,0.056408615458593804,0.04944156220645447,A better,4,True,False
+departures,unusual,12,D,I,departures|unusual|h12|standalone,0.12302752577663477,0.11583646981309505,0.13090899872948641,0.11107658667867265,A better,4,True,False
+departures,unusual,12,W,I,departures|unusual|h12|standalone,0.1258514844426937,0.11321059715238217,0.13792794468235497,0.120757260110857,A better,4,True,False
+departures,unusual,12,Wm,I,departures|unusual|h12|standalone,0.1612032541822009,0.14150745026517167,0.17816152410787833,0.12507418270724824,A better,4,True,False
+departures,unusual,12,P,I,departures|unusual|h12|standalone,0.19123054678081755,0.18291269715310632,0.19968825874542867,0.1303107897147156,A better,4,True,False
+departures,usual,1,D,R,departures|usual|h1|acceptance,0.005671728795557345,0.004736835219943943,0.006567066698768993,0.006133304389236904,inconclusive,4,False,False
+departures,usual,1,W,R,departures|usual|h1|acceptance,0.006345639818662237,0.005041473407227635,0.007540561960446751,0.010583193330481591,mixed (MAE and RMSE disagree): no claim,4,False,False
+departures,usual,1,Wm,R,departures|usual|h1|acceptance,0.01732057765901427,0.014122553905326395,0.02018330621069916,0.022805427626464366,A better,4,True,False
+departures,usual,1,P,R,departures|usual|h1|acceptance,0.027729835034167184,0.025461135968960172,0.029964039206842503,0.009819169237586628,mixed (MAE and RMSE disagree): no claim,3,False,False
+departures,usual,1,W+Wm,R+D,departures|usual|h1|acceptance,0.013656922278547352,0.011058280191937603,0.016172349968028948,0.017282248711562986,A better,4,True,False
+departures,usual,1,D+Wm,R+W,departures|usual|h1|acceptance,0.012987969874898274,0.010714459393199038,0.015109716989330614,0.012862488682881857,A better,3,True,False
+departures,usual,1,D+W,R+Wm,departures|usual|h1|acceptance,0.001964643821629335,0.001389886690211059,0.002546080862934293,0.000515893350934726,inconclusive,3,False,False
+departures,usual,1,D+W+Wm,R+P,departures|usual|h1|acceptance,0.0018358804967637675,0.0013005957765232373,0.0022808939679075783,0.0027237791653799306,inconclusive,4,False,False
+departures,usual,1,R,I,departures|usual|h1|standalone,0.2263559551324733,0.22372072899340772,0.22895587794814423,0.1951961927293685,A better,4,True,False
+departures,usual,1,D,I,departures|usual|h1|standalone,0.11942366776213766,0.11558152537849554,0.12354566248730096,0.10089890831536076,A better,4,True,False
+departures,usual,1,W,I,departures|usual|h1|standalone,0.13365948231235017,0.125760249697763,0.14098932292689018,0.12176129414927724,A better,4,True,False
+departures,usual,1,Wm,I,departures|usual|h1|standalone,0.18429377930583787,0.17135127363476121,0.19520244677385337,0.13915473785985902,A better,4,True,False
+departures,usual,1,P,I,departures|usual|h1|standalone,0.22572579786402153,0.22163262621908206,0.2296951456833159,0.16940203400713452,A better,4,True,False
+departures,usual,2,D,R,departures|usual|h2|acceptance,0.009308093421266851,0.007971951118533363,0.010604078367403949,0.011030262190874864,mixed (MAE and RMSE disagree): no claim,4,False,False
+departures,usual,2,W,R,departures|usual|h2|acceptance,0.011071391200656665,0.009110419677662915,0.012903392327157771,0.018199114291513854,A better,4,True,False
+departures,usual,2,Wm,R,departures|usual|h2|acceptance,0.026756499752462654,0.022264038183906112,0.030853988502292064,0.03621607119125248,A better,4,True,False
+departures,usual,2,P,R,departures|usual|h2|acceptance,0.042444610586283016,0.03915524716072902,0.0456590832695004,0.026946233823315673,A better,4,True,False
+departures,usual,2,W+Wm,R+D,departures|usual|h2|acceptance,0.02009835201519515,0.0165317002713774,0.023643045558980377,0.026063320630361236,A better,4,True,False
+departures,usual,2,D+Wm,R+W,departures|usual|h2|acceptance,0.018351149654440502,0.015245738749273537,0.021197921467454507,0.018951890898099333,A better,3,True,False
+departures,usual,2,D+W,R+Wm,departures|usual|h2|acceptance,0.0025305777487360484,0.0016759169265767606,0.003371858879388503,0.0006121977678079568,inconclusive,3,False,False
+departures,usual,2,D+W+Wm,R+P,departures|usual|h2|acceptance,0.00195581626083259,0.0013761951520495771,0.002438063118268011,0.0027441852924327574,inconclusive,4,False,False
+departures,usual,2,R,I,departures|usual|h2|standalone,0.20717098200262135,0.20450776361577844,0.20999610954982567,0.17312612165530755,A better,4,True,False
+departures,usual,2,D,I,departures|usual|h2|standalone,0.11808764103736924,0.11427085574321094,0.1222827423317283,0.10094909404525336,A better,4,True,False
+departures,usual,2,W,I,departures|usual|h2|standalone,0.13232640523751873,0.12441893085513177,0.13968183027338857,0.12199678035324739,A better,4,True,False
+departures,usual,2,Wm,I,departures|usual|h2|standalone,0.18276665543917822,0.169618274398241,0.19399343390938625,0.13997164696818984,A better,4,True,False
+departures,usual,2,P,I,departures|usual|h2|standalone,0.22341166617640068,0.21901217619723454,0.22778158275343255,0.16632762411448085,A better,4,True,False
+departures,usual,4,D,R,departures|usual|h4|acceptance,0.019020557270112506,0.016752705456785016,0.021277216873471137,0.022427036159963585,A better,4,True,False
+departures,usual,4,W,R,departures|usual|h4|acceptance,0.02333836079700013,0.019724849252672823,0.02680879366145298,0.035032421351551886,A better,4,True,False
+departures,usual,4,Wm,R,departures|usual|h4|acceptance,0.04711483615855191,0.039151402990589314,0.05387472072346872,0.059147419981323175,A better,4,True,False
+departures,usual,4,P,R,departures|usual|h4|acceptance,0.073400134153347,0.06863642498060375,0.0781038422887664,0.06830308456564556,A better,4,True,False
+departures,usual,4,W+Wm,R+D,departures|usual|h4|acceptance,0.0323561047215776,0.026460883391273973,0.038132304471201035,0.03877760409450426,A better,4,True,False
+departures,usual,4,D+Wm,R+W,departures|usual|h4|acceptance,0.02807816847826004,0.023370426073663447,0.03240749190630798,0.026221142278304303,A better,3,True,False
+departures,usual,4,D+W,R+Wm,departures|usual|h4|acceptance,0.0038266884915530122,0.0025122834954951004,0.005183218332671105,0.0012622100094542906,inconclusive,3,False,False
+departures,usual,4,D+W+Wm,R+P,departures|usual|h4|acceptance,0.0020955696527726964,0.0014246959549951382,0.0026330113920871472,0.0025674867450008344,inconclusive,3,False,False
+departures,usual,4,R,I,departures|usual|h4|standalone,0.1734860677702827,0.17017132195195311,0.17698000968591285,0.1358097135991032,A better,4,True,False
+departures,usual,4,D,I,departures|usual|h4|standalone,0.11613136093708912,0.11207324839065419,0.12052594912660206,0.10123800065353217,A better,4,True,False
+departures,usual,4,W,I,departures|usual|h4|standalone,0.1305556059830149,0.1223339737609359,0.1382042953483483,0.12292666880779025,A better,4,True,False
+departures,usual,4,Wm,I,departures|usual|h4|standalone,0.1802592507376446,0.16621292450651498,0.19196662633150677,0.14202585662832293,A better,4,True,False
+departures,usual,4,P,I,departures|usual|h4|standalone,0.22056972993985507,0.21585306204171303,0.22525754029403391,0.17422504567970606,A better,4,True,False
+departures,usual,12,D,R,departures|usual|h12|acceptance,0.05276259477661768,0.04722464945738896,0.05798881938680478,0.054802029289444394,A better,4,True,False
+departures,usual,12,W,R,departures|usual|h12|acceptance,0.06478771669964721,0.05622118221398717,0.07271382641172845,0.0762330639237102,A better,4,True,False
+departures,usual,12,Wm,R,departures|usual|h12|acceptance,0.10131916913224871,0.08541275074848177,0.1146163437862625,0.09402322613704477,A better,3,True,False
+departures,usual,12,P,R,departures|usual|h12|acceptance,0.14360101513376647,0.13511634140345619,0.15084864643645982,0.1223589648758412,A better,4,True,False
+departures,usual,12,W+Wm,R+D,departures|usual|h12|acceptance,0.05703199507935112,0.045353644289898694,0.06748153474517656,0.04500271510626159,A better,3,True,False
+departures,usual,12,D+Wm,R+W,departures|usual|h12|acceptance,0.0449071487410733,0.036555003117081666,0.051944095854961465,0.022847148492111564,A better,3,False,False
+departures,usual,12,D+W,R+Wm,departures|usual|h12|acceptance,0.006082542867603061,0.004179833553367813,0.00826955337579914,0.0036593412137570346,inconclusive,4,False,False
+departures,usual,12,D+W+Wm,R+P,departures|usual|h12|acceptance,0.0021998751574345927,0.001374285395318117,0.002920722403919176,0.0011934749630409624,inconclusive,3,False,False
+departures,usual,12,R,I,departures|usual|h12|standalone,0.07014494794299872,0.06513979361220354,0.07599618201531227,0.041890703820291725,A better,4,True,False
+departures,usual,12,D,I,departures|usual|h12|standalone,0.09901714857310843,0.09420782757858609,0.1039880125479479,0.09119750428707424,A better,4,True,False
+departures,usual,12,W,I,departures|usual|h12|standalone,0.11294064676443874,0.10364585847317703,0.12168466795263438,0.11150826223618603,A better,4,True,False
+departures,usual,12,Wm,I,departures|usual|h12|standalone,0.15621071232145362,0.13888650652412038,0.17006610953304546,0.12310651765950333,A better,3,True,False
+departures,usual,12,P,I,departures|usual|h12|standalone,0.19391951121042775,0.18805405544090273,0.19963584590860056,0.15312548246378108,A better,4,True,False
+arrivals,all,1,D,R,arrivals|all|h1|acceptance,0.008462540991006094,0.007613641566796785,0.009198553281088328,0.01114311595452932,mixed (MAE and RMSE disagree): no claim,4,False,False
+arrivals,all,1,W,R,arrivals|all|h1|acceptance,0.006087195967341487,0.0043947954718127485,0.007731623907441044,-0.0026586247376813154,inconclusive,1,False,False
+arrivals,all,1,Wm,R,arrivals|all|h1|acceptance,0.016681696861094657,0.012778327200122397,0.020219090012281227,0.005039838221360585,mixed (MAE and RMSE disagree): no claim,3,False,False
+arrivals,all,1,P,R,arrivals|all|h1|acceptance,0.04320868701382112,0.04037340280816506,0.04589164503039588,0.0328134593570927,A better,4,True,False
+arrivals,all,1,W+Wm,R+D,arrivals|all|h1|acceptance,0.01219087101124952,0.00893690677228387,0.0150271621913595,0.0013981778933143927,mixed (MAE and RMSE disagree): no claim,2,False,False
+arrivals,all,1,D+Wm,R+W,arrivals|all|h1|acceptance,0.01455162890606058,0.011762443542394333,0.01735312319167267,0.015144076111754726,A better,3,True,False
+arrivals,all,1,D+W,R+Wm,arrivals|all|h1|acceptance,0.003934178163025317,0.0030220318638578803,0.0049225363931425315,0.007523794274044851,inconclusive,4,False,False
+arrivals,all,1,D+W+Wm,R+P,arrivals|all|h1|acceptance,0.001200296186840581,0.0007037745234928415,0.0016065059838605011,0.0014978912718684402,inconclusive,3,False,False
+arrivals,all,1,R,I,arrivals|all|h1|standalone,0.20544116486822367,0.20229644576341663,0.2086937564800975,0.17633864708534222,A better,4,True,False
+arrivals,all,1,D,I,arrivals|all|h1|standalone,0.11426510028695794,0.10886182784967438,0.11975420327475486,0.10526723363344341,A better,4,True,False
+arrivals,all,1,W,I,arrivals|all|h1|standalone,0.12475675496279337,0.1142935411252506,0.13448626481044582,0.12330769797584987,A better,4,True,False
+arrivals,all,1,Wm,I,arrivals|all|h1|standalone,0.16833931705189367,0.1504690696985376,0.18304003445956604,0.13327167628565953,A better,4,True,False
+arrivals,all,1,P,I,arrivals|all|h1|standalone,0.20185647571220813,0.19586407472101408,0.2076262029205528,0.15801105708800492,A better,4,True,False
+arrivals,all,2,D,R,arrivals|all|h2|acceptance,0.012602605361249769,0.011360548384411907,0.013732784897203382,0.014875143418180312,A better,4,True,False
+arrivals,all,2,W,R,arrivals|all|h2|acceptance,0.011161708671039227,0.008971143863592422,0.013175910884797536,0.005752206738040006,mixed (MAE and RMSE disagree): no claim,3,False,False
+arrivals,all,2,Wm,R,arrivals|all|h2|acceptance,0.02676934286477608,0.020887843730883884,0.03164478253292372,0.018863218391473594,A better,3,True,False
+arrivals,all,2,P,R,arrivals|all|h2|acceptance,0.05851794601252693,0.054427844727075333,0.06223253377148798,0.0479823156825401,A better,4,True,False
+arrivals,all,2,W+Wm,R+D,arrivals|all|h2|acceptance,0.01892378990730182,0.014286620066572048,0.022838036336801877,0.010984159066280764,A better,3,True,False
+arrivals,all,2,D+Wm,R+W,arrivals|all|h2|acceptance,0.02035337599469636,0.016826423316449086,0.024018369423343258,0.020059088830914167,A better,3,True,False
+arrivals,all,2,D+W,R+Wm,arrivals|all|h2|acceptance,0.004642849374407613,0.003524302351454031,0.005814971870071908,0.006964057692696609,inconclusive,4,False,False
+arrivals,all,2,D+W+Wm,R+P,arrivals|all|h2|acceptance,0.0014989251612913834,0.0009418159153242771,0.001949025845354765,0.0021055837839524675,inconclusive,4,False,False
+arrivals,all,2,R,I,arrivals|all|h2|standalone,0.1865044014373001,0.18313681818051517,0.19001349598959433,0.15654931566672564,A better,4,True,False
+arrivals,all,2,D,I,arrivals|all|h2|standalone,0.11408637551158402,0.1085810970587238,0.11961177389962911,0.10580931365009397,A better,4,True,False
+arrivals,all,2,W,I,arrivals|all|h2|standalone,0.1246533131768727,0.11417911529060468,0.1343790326626197,0.12415310133476797,A better,4,True,False
+arrivals,all,2,Wm,I,arrivals|all|h2|standalone,0.16824756453389492,0.15035466853897533,0.18297868498249242,0.13406840736585626,A better,4,True,False
+arrivals,all,2,P,I,arrivals|all|h2|standalone,0.2008056800661743,0.19459848508381586,0.2067761606851824,0.15296114636458563,A better,4,True,False
+arrivals,all,4,D,R,arrivals|all|h4|acceptance,0.023324163243070586,0.02056821281286342,0.025887736921153755,0.025762629657082012,A better,4,True,False
+arrivals,all,4,W,R,arrivals|all|h4|acceptance,0.02349314031072904,0.019689813951563447,0.02691129438391875,0.022453527190105918,A better,4,True,False
+arrivals,all,4,Wm,R,arrivals|all|h4|acceptance,0.04723047080755059,0.03680704387354485,0.055370772978140984,0.04006055235328863,A better,3,True,False
+arrivals,all,4,P,R,arrivals|all|h4|acceptance,0.09034496131081045,0.08440598752055747,0.09565299619421543,0.08273009003458319,A better,4,True,False
+arrivals,all,4,W+Wm,R+D,arrivals|all|h4|acceptance,0.030853998335167655,0.023664277421460884,0.03736416105942758,0.02258983150544224,A better,3,True,False
+arrivals,all,4,D+Wm,R+W,arrivals|all|h4|acceptance,0.030686295007874752,0.024931402673868248,0.0360849416941216,0.025898472567299824,A better,3,True,False
+arrivals,all,4,D+W,R+Wm,arrivals|all|h4|acceptance,0.006536782386497558,0.0048847792955395075,0.008282462822266239,0.008031689253989841,inconclusive,4,False,False
+arrivals,all,4,D+W+Wm,R+P,arrivals|all|h4|acceptance,0.0016660426726685543,0.0010269312309392487,0.002192458949546261,0.0024450764372597905,inconclusive,4,False,False
+arrivals,all,4,R,I,arrivals|all|h4|standalone,0.15270211896048036,0.14848107076225817,0.15766758694597713,0.11839045797391765,A better,4,True,False
+arrivals,all,4,D,I,arrivals|all|h4|standalone,0.1143579085206931,0.10874551096993208,0.12009634693462479,0.10531216962120031,A better,4,True,False
+arrivals,all,4,W,I,arrivals|all|h4|standalone,0.12485626009363486,0.11415466997956471,0.13472412128768974,0.12336293142045,A better,4,True,False
+arrivals,all,4,Wm,I,arrivals|all|h4|standalone,0.16845150029091113,0.15060359054053543,0.1833291256903805,0.13322757742222377,A better,4,True,False
+arrivals,all,4,P,I,arrivals|all|h4|standalone,0.2020098172189593,0.19618913034031496,0.2077772299621212,0.1580630502161814,A better,4,True,False
+arrivals,all,12,D,R,arrivals|all|h12|acceptance,0.06428027404193216,0.057691709838778485,0.07063804345361265,0.0591847998413513,A better,4,True,False
+arrivals,all,12,W,R,arrivals|all|h12|acceptance,0.07153653119968015,0.06333165266191017,0.079298395627775,0.07263340589755327,A better,4,True,False
+arrivals,all,12,Wm,R,arrivals|all|h12|acceptance,0.1103338912444555,0.09318946410714525,0.12396879817945662,0.08603698372596157,A better,3,True,False
+arrivals,all,12,P,R,arrivals|all|h12|acceptance,0.16332429231808868,0.15406790858668115,0.17067124753737267,0.13571429455709252,A better,4,True,False
+arrivals,all,12,W+Wm,R+D,arrivals|all|h12|acceptance,0.05781821093260501,0.04560204482682428,0.06846446984064115,0.036874646653311555,A better,3,True,False
+arrivals,all,12,D+Wm,R+W,arrivals|all|h12|acceptance,0.050454740445549776,0.04052497280333871,0.058391202589270025,0.02290746954959432,A better,3,True,False
+arrivals,all,12,D+W,R+Wm,arrivals|all|h12|acceptance,0.009046116523396703,0.006588735458475687,0.011693859537697446,0.008578075969929358,inconclusive,4,False,False
+arrivals,all,12,D+W+Wm,R+P,arrivals|all|h12|acceptance,0.0017968859270333704,0.0008964372428092842,0.002613481777159396,0.002213561967410893,inconclusive,3,False,False
+arrivals,all,12,R,I,arrivals|all|h12|standalone,0.06644794864752229,0.06012112428665563,0.07405518329006927,0.04284332625898978,A better,4,True,False
+arrivals,all,12,D,I,arrivals|all|h12|standalone,0.11443950331039968,0.1089354269864291,0.12018350470222562,0.1062425563568637,A better,4,True,False
+arrivals,all,12,W,I,arrivals|all|h12|standalone,0.12490413701225979,0.11450275528198242,0.13488416469515066,0.12429204880388062,A better,4,True,False
+arrivals,all,12,Wm,I,arrivals|all|h12|standalone,0.1685188016212116,0.15082093928295867,0.183499874120611,0.13406020486471248,A better,4,True,False
+arrivals,all,12,P,I,arrivals|all|h12|standalone,0.20115750782592579,0.19528300651353067,0.2066266156713549,0.15246969589188883,A better,4,True,False
+arrivals,active_high,1,D,R,arrivals|active_high|h1|acceptance,0.012473595285992192,0.011249810363761171,0.01357606217411865,0.012860499972460223,A better,4,True,False
+arrivals,active_high,1,W,R,arrivals|active_high|h1|acceptance,0.008681907080864248,0.006103883163366319,0.011219493665578688,-0.004377833784571761,inconclusive,1,False,False
+arrivals,active_high,1,Wm,R,arrivals|active_high|h1|acceptance,0.02083069232927786,0.01510745410990025,0.02613203211031587,0.0024607933684839822,mixed (MAE and RMSE disagree): no claim,2,False,False
+arrivals,active_high,1,P,R,arrivals|active_high|h1|acceptance,0.05820655913006312,0.05403827277420943,0.0621301689081206,0.03605505995997796,A better,4,True,False
+arrivals,active_high,1,W+Wm,R+D,arrivals|active_high|h1|acceptance,0.01424271192258114,0.009606381088320815,0.018653118443736794,-0.0015563401456346734,mixed (MAE and RMSE disagree): no claim,2,False,False
+arrivals,active_high,1,D+Wm,R+W,arrivals|active_high|h1|acceptance,0.01801313062977501,0.013709633889978892,0.022351392231211166,0.015633567762672565,A better,3,True,False
+arrivals,active_high,1,D+W,R+Wm,arrivals|active_high|h1|acceptance,0.005829387226787656,0.0043887305685160255,0.007330987345149927,0.008885246526471326,inconclusive,4,False,False
+arrivals,active_high,1,D+W+Wm,R+P,arrivals|active_high|h1|acceptance,0.001080868866781945,0.00034765867236501434,0.0016898935638720767,0.001359541735071335,inconclusive,3,False,False
+arrivals,active_high,1,R,I,arrivals|active_high|h1|standalone,0.2615588551020222,0.2575614026500718,0.2658938621798329,0.19164617718753216,A better,4,True,False
+arrivals,active_high,1,D,I,arrivals|active_high|h1|standalone,0.1503842788988342,0.14311597626863887,0.1575954712076402,0.11753648008150752,A better,4,True,False
+arrivals,active_high,1,W,I,arrivals|active_high|h1|standalone,0.16433646704609559,0.15037754643582155,0.1771685671960773,0.13787780110384967,A better,4,True,False
+arrivals,active_high,1,Wm,I,arrivals|active_high|h1|standalone,0.21543536854670065,0.1913140151517393,0.23510934132369096,0.14413096897883773,A better,4,True,False
+arrivals,active_high,1,P,I,arrivals|active_high|h1|standalone,0.2600958494047437,0.25161503369994576,0.2675764418465872,0.1736357068170245,A better,4,True,False
+arrivals,active_high,2,D,R,arrivals|active_high|h2|acceptance,0.01823315274224387,0.01658249401115997,0.019767289490362137,0.017114182343976256,A better,4,True,False
+arrivals,active_high,2,W,R,arrivals|active_high|h2|acceptance,0.015811239874457372,0.012719953444918098,0.018807077535936058,0.005326870848556879,mixed (MAE and RMSE disagree): no claim,3,False,False
+arrivals,active_high,2,Wm,R,arrivals|active_high|h2|acceptance,0.03430061159881943,0.026114818122980093,0.04137781889779943,0.018155817768220277,A better,3,True,False
+arrivals,active_high,2,P,R,arrivals|active_high|h2|acceptance,0.07855031976523237,0.07265286602878428,0.08393931859314645,0.052935784927064695,A better,4,True,False
+arrivals,active_high,2,W+Wm,R+D,arrivals|active_high|h2|acceptance,0.02303925674178577,0.016578396054254103,0.028742161229678483,0.0092297537895437,mixed (MAE and RMSE disagree): no claim,3,False,False
+arrivals,active_high,2,D+Wm,R+W,arrivals|active_high|h2|acceptance,0.02544338275021276,0.01992932339127121,0.031053323490731963,0.020970814415599774,A better,3,True,False
+arrivals,active_high,2,D+W,R+Wm,arrivals|active_high|h2|acceptance,0.006784429685532405,0.005046686674908894,0.008612936083226901,0.008178648731922495,inconclusive,4,False,False
+arrivals,active_high,2,D+W+Wm,R+P,arrivals|active_high|h2|acceptance,0.0014973407295730784,0.0006741705656123064,0.0021688279797410113,0.002037998050779045,inconclusive,3,False,False
+arrivals,active_high,2,R,I,arrivals|active_high|h2|standalone,0.23786611913262234,0.23325455349765578,0.2428482626303267,0.17006141083413764,A better,4,True,False
+arrivals,active_high,2,D,I,arrivals|active_high|h2|standalone,0.15021627808082091,0.14282469269046957,0.15758124493839895,0.11817738402486115,A better,4,True,False
+arrivals,active_high,2,W,I,arrivals|active_high|h2|standalone,0.16431536059506524,0.15038067342108677,0.17724610888857176,0.13888409957762207,A better,4,True,False
+arrivals,active_high,2,Wm,I,arrivals|active_high|h2|standalone,0.21532339449086335,0.1911528422372849,0.23508066514746653,0.145053820810544,A better,4,True,False
+arrivals,active_high,2,P,I,arrivals|active_high|h2|standalone,0.2584135601695996,0.24979362054368948,0.2661426416249702,0.16747238717092766,A better,4,True,False
+arrivals,active_high,4,D,R,arrivals|active_high|h4|acceptance,0.03290419784439379,0.02922093306727125,0.03629608377494807,0.02950010524370923,A better,4,True,False
+arrivals,active_high,4,W,R,arrivals|active_high|h4|acceptance,0.032655615655109424,0.027337665825569724,0.03741126658146044,0.02436092852782035,A better,4,True,False
+arrivals,active_high,4,Wm,R,arrivals|active_high|h4|acceptance,0.061003434434280454,0.046468423869239835,0.07241655375198783,0.04172698188547207,A better,3,True,False
+arrivals,active_high,4,P,R,arrivals|active_high|h4|acceptance,0.12042458130355137,0.112014174447756,0.12787766620961552,0.09207275986681698,A better,4,True,False
+arrivals,active_high,4,W+Wm,R+D,arrivals|active_high|h4|acceptance,0.03829108583292661,0.028026051238891903,0.047519646806137336,0.021836248495091696,A better,3,True,False
+arrivals,active_high,4,D+Wm,R+W,arrivals|active_high|h4|acceptance,0.038538219853867704,0.030540374623925465,0.046515167997216555,0.02698872395763664,A better,3,True,False
+arrivals,active_high,4,D+W,R+Wm,arrivals|active_high|h4|acceptance,0.009512187910650591,0.007014421694461995,0.012155379847761718,0.009355580356666568,inconclusive,4,False,False
+arrivals,active_high,4,D+W+Wm,R+P,arrivals|active_high|h4|acceptance,0.0016989577790977313,0.000736282249893945,0.0024726551590118686,0.002344825350686429,inconclusive,4,False,False
+arrivals,active_high,4,R,I,arrivals|active_high|h4|standalone,0.19456777053745053,0.18855947046242838,0.20164725911845652,0.1277064024519956,A better,4,True,False
+arrivals,active_high,4,D,I,arrivals|active_high|h4|standalone,0.15049881762266287,0.14301133189461654,0.15802050298650971,0.1175800056355227,A better,4,True,False
+arrivals,active_high,4,W,I,arrivals|active_high|h4|standalone,0.16446008448678173,0.15041025802151045,0.17775953478891832,0.13792835113301213,A better,4,True,False
+arrivals,active_high,4,Wm,I,arrivals|active_high|h4|standalone,0.21556894322815617,0.19146203736332043,0.23544799970082939,0.14406496987392817,A better,4,True,False
+arrivals,active_high,4,P,I,arrivals|active_high|h4|standalone,0.26028760321875594,0.2519550493777335,0.26777987154419336,0.1736768615368062,A better,4,True,False
+arrivals,active_high,12,D,R,arrivals|active_high|h12|acceptance,0.08745681246207179,0.078541144848927,0.09596707482919604,0.06693123175283909,A better,4,True,False
+arrivals,active_high,12,W,R,arrivals|active_high|h12|acceptance,0.09651336799491013,0.0852418567172556,0.1067567321781232,0.08089110050667138,A better,4,True,False
+arrivals,active_high,12,Wm,R,arrivals|active_high|h12|acceptance,0.1423704308555597,0.11869989832862857,0.1610997957382438,0.09182503816998137,A better,3,True,False
+arrivals,active_high,12,P,R,arrivals|active_high|h12|acceptance,0.21324978650105603,0.20122484006377422,0.22300935105244285,0.14914723790132142,A better,4,True,False
+arrivals,active_high,12,W+Wm,R+D,arrivals|active_high|h12|acceptance,0.07238796273774913,0.054927491292187686,0.08765062045689435,0.03618420062968993,A better,3,False,False
+arrivals,active_high,12,D+Wm,R+W,arrivals|active_high|h12|acceptance,0.0630895739948512,0.04864837054829923,0.0746591306075728,0.02154530194260662,A better,3,False,False
+arrivals,active_high,12,D+W,R+Wm,arrivals|active_high|h12|acceptance,0.012993399788805189,0.009427968628464371,0.016855167162602505,0.009765234087207256,mixed (MAE and RMSE disagree): no claim,4,False,False
+arrivals,active_high,12,D+W+Wm,R+P,arrivals|active_high|h12|acceptance,0.001815740593730141,0.000523662449815108,0.0029904909422647126,0.0019074506375115641,inconclusive,3,False,False
+arrivals,active_high,12,R,I,arrivals|active_high|h12|standalone,0.08276056809420074,0.0739026979083256,0.0935792847387935,0.044740905807813446,A better,4,True,False
+arrivals,active_high,12,D,I,arrivals|active_high|h12|standalone,0.1506906928785389,0.14322905284690063,0.1584832387969485,0.11866197879498773,A better,4,True,False
+arrivals,active_high,12,W,I,arrivals|active_high|h12|standalone,0.1646560657828405,0.15069169455744155,0.17782038386360036,0.13901786968907712,A better,4,True,False
+arrivals,active_high,12,Wm,I,arrivals|active_high|h12|standalone,0.2157043164232431,0.1919163132783129,0.23566689079756376,0.145007305656361,A better,4,True,False
+arrivals,active_high,12,P,I,arrivals|active_high|h12|standalone,0.2587799379551558,0.2511816209147711,0.2660326645701898,0.16684696461076043,A better,4,True,False
+arrivals,active_low,1,D,R,arrivals|active_low|h1|acceptance,-0.0022926508107386726,-0.002663355145559343,-0.0019606554479831657,0.0012852179124724081,inconclusive,0,False,False
+arrivals,active_low,1,W,R,arrivals|active_low|h1|acceptance,-0.0022147149172798116,-0.002804695922971908,-0.0016352294003692794,0.002518949035646364,inconclusive,0,False,False
+arrivals,active_low,1,Wm,R,arrivals|active_low|h1|acceptance,0.002631468484939881,0.0013960023025195924,0.0036809691181378724,0.008536796983813153,inconclusive,3,False,False
+arrivals,active_low,1,P,R,arrivals|active_low|h1|acceptance,0.007961794710809664,0.007515764107856522,0.008404694083970687,0.011249602939554628,mixed (MAE and RMSE disagree): no claim,4,False,False
+arrivals,active_low,1,W+Wm,R+D,arrivals|active_low|h1|acceptance,0.004221677241166964,0.0032090470462075955,0.005120145441958507,0.007678818887685755,inconclusive,3,False,False
+arrivals,active_low,1,D+Wm,R+W,arrivals|active_low|h1|acceptance,0.004144241865178116,0.0034309324940021125,0.00476723963054732,0.006451469732391624,inconclusive,3,False,False
+arrivals,active_low,1,D+W,R+Wm,arrivals|active_low|h1|acceptance,-0.0006945910171334602,-0.0008786636006934461,-0.0005284317346952143,0.0004209645496617706,inconclusive,0,False,False
+arrivals,active_low,1,D+W+Wm,R+P,arrivals|active_low|h1|acceptance,0.0012725632632682943,0.001113947096656895,0.0014291820094026234,0.0009864378630745538,inconclusive,3,False,False
+arrivals,active_low,1,R,I,arrivals|active_low|h1|standalone,0.04797789193096561,0.0460073286587946,0.04989768728013597,0.03539452345760072,A better,4,True,False
+arrivals,active_low,1,D,I,arrivals|active_low|h1|standalone,0.017077008684468684,0.01582620907699768,0.018192954251141362,0.009531837670810069,mixed (MAE and RMSE disagree): no claim,4,False,False
+arrivals,active_low,1,W,I,arrivals|active_low|h1|standalone,0.01843126221798482,0.0164816182804733,0.02057458174507876,0.011467846526988078,A better,4,True,False
+arrivals,active_low,1,Wm,I,arrivals|active_low|h1|standalone,0.03449968208299899,0.03143768743780227,0.0371102546090997,0.02788190442469634,A better,4,True,False
+arrivals,active_low,1,P,I,arrivals|active_low|h1|standalone,0.038004363007029834,0.03735620274553218,0.038591702015110474,0.031347664373028945,A better,4,True,False
+arrivals,active_low,2,D,R,arrivals|active_low|h2|acceptance,-0.0021300672137494255,-0.00258040729087893,-0.0017326796252951342,0.001707536669812109,inconclusive,0,False,False
+arrivals,active_low,2,W,R,arrivals|active_low|h2|acceptance,-0.0018506156617262637,-0.0025794731130249567,-0.0011212225464282929,0.003284746584016858,inconclusive,1,False,False
+arrivals,active_low,2,Wm,R,arrivals|active_low|h2|acceptance,0.005056370891928456,0.0035595810982451803,0.0062936879789861405,0.01068890034130207,mixed (MAE and RMSE disagree): no claim,3,False,False
+arrivals,active_low,2,P,R,arrivals|active_low|h2|acceptance,0.010937854902065053,0.010459721345509626,0.011422150347825025,0.014375713181394655,A better,4,True,False
+arrivals,active_low,2,W+Wm,R+D,arrivals|active_low|h2|acceptance,0.006380667289065043,0.00517099354160403,0.007458542396983948,0.009507488448793448,inconclusive,3,False,False
+arrivals,active_low,2,D+Wm,R+W,arrivals|active_low|h2|acceptance,0.006103511732831854,0.005252983449643168,0.006840634376634898,0.007940125449371057,inconclusive,3,False,False
+arrivals,active_low,2,D+W,R+Wm,arrivals|active_low|h2|acceptance,-0.0007962054766145046,-0.0010227746403137642,-0.0005849236807873455,0.000515399445447711,inconclusive,0,False,False
+arrivals,active_low,2,D+W+Wm,R+P,arrivals|active_low|h2|acceptance,0.001283181463282258,0.001132155504059997,0.0014370851101177726,0.0010988044159117058,inconclusive,3,False,False
+arrivals,active_low,2,R,I,arrivals|active_low|h2|standalone,0.04228531139341223,0.04032305135429037,0.044159633277713155,0.030478292191182404,A better,4,True,False
+arrivals,active_low,2,D,I,arrivals|active_low|h2|standalone,0.016942587292413283,0.01569802060032775,0.018052470260764113,0.00954804842207103,mixed (MAE and RMSE disagree): no claim,4,False,False
+arrivals,active_low,2,W,I,arrivals|active_low|h2|standalone,0.018223603294904026,0.016300376704846648,0.02036157107549571,0.011504673350722968,A better,4,True,False
+arrivals,active_low,2,Wm,I,arrivals|active_low|h2|standalone,0.034527085433113745,0.031466598029845264,0.03713913311348254,0.027903961153357595,A better,4,True,False
+arrivals,active_low,2,P,I,arrivals|active_low|h2|standalone,0.0374007608210901,0.03670508658471756,0.038035944513199575,0.031594467836773305,A better,4,True,False
+arrivals,active_low,4,D,R,arrivals|active_low|h4|acceptance,-0.0011461564894632756,-0.0018042824897034888,-0.0005835619427135027,0.0023222571273533122,inconclusive,0,False,False
+arrivals,active_low,4,W,R,arrivals|active_low|h4|acceptance,-0.0001985235751558279,-0.0012797484773502865,0.0008804031071559412,0.0045373311257618015,inconclusive,2,False,False
+arrivals,active_low,4,Wm,R,arrivals|active_low|h4|acceptance,0.01042919222718478,0.00843675353270384,0.012083550578480637,0.014162972714107021,A better,3,True,False
+arrivals,active_low,4,P,R,arrivals|active_low|h4|acceptance,0.01881566199269627,0.018303738852600934,0.019281099017487785,0.01925760183121953,A better,4,True,False
+arrivals,active_low,4,W+Wm,R+D,arrivals|active_low|h4|acceptance,0.010510309743302193,0.008886176551572417,0.01189405251833083,0.012536924538714158,A better,3,True,False
+arrivals,active_low,4,D+Wm,R+W,arrivals|active_low|h4|acceptance,0.009572822857695257,0.008505519403510173,0.010499693446065373,0.010339650998244397,mixed (MAE and RMSE disagree): no claim,3,False,False
+arrivals,active_low,4,D+W,R+Wm,arrivals|active_low|h4|acceptance,-0.0010640901139729803,-0.0013651547521446334,-0.0007713401603742931,0.000676678772587705,inconclusive,1,False,False
+arrivals,active_low,4,D+W+Wm,R+P,arrivals|active_low|h4|acceptance,0.0012468136538518171,0.0010758907188911642,0.0014130632082819134,0.0012571416981614527,inconclusive,4,False,False
+arrivals,active_low,4,R,I,arrivals|active_low|h4|standalone,0.033783736432078805,0.031754370038082985,0.03574747061049907,0.024111983557650044,A better,4,True,False
+arrivals,active_low,4,D,I,arrivals|active_low|h4|standalone,0.01708958106397816,0.01579587352044,0.018233673711644572,0.009531841152660226,mixed (MAE and RMSE disagree): no claim,4,False,False
+arrivals,active_low,4,W,I,arrivals|active_low|h4|standalone,0.018432829454282453,0.016505096225317525,0.020616469245225328,0.011468631732080797,A better,4,True,False
+arrivals,active_low,4,Wm,I,arrivals|active_low|h4|standalone,0.034514958114873144,0.03144665767745799,0.037193216508155734,0.02789360639841259,A better,4,True,False
+arrivals,active_low,4,P,I,arrivals|active_low|h4|standalone,0.03800273434916094,0.037329554045377196,0.038594738333678234,0.03137066537051953,A better,4,True,False
+arrivals,active_low,12,D,R,arrivals|active_low|h12|acceptance,0.006676142350943116,0.0057075146752678585,0.007525173119530761,0.003784255551176716,inconclusive,4,False,False
+arrivals,active_low,12,W,R,arrivals|active_low|h12|acceptance,0.009661716373732837,0.007853628634709666,0.011440315078888347,0.007506698149416256,inconclusive,4,False,False
+arrivals,active_low,12,Wm,R,arrivals|active_low|h12|acceptance,0.025970443797080456,0.023217841375274398,0.028262343163492538,0.021462050557688062,A better,4,True,False
+arrivals,active_low,12,P,R,arrivals|active_low|h12|acceptance,0.03407543789101834,0.03339137924487655,0.03466180524652979,0.028282551310894355,A better,4,True,False
+arrivals,active_low,12,W+Wm,R+D,arrivals|active_low|h12|acceptance,0.017814971211449857,0.015619354419716359,0.019607770018923554,0.01872857128824961,A better,3,True,False
+arrivals,active_low,12,D+Wm,R+W,arrivals|active_low|h12|acceptance,0.01485397681589169,0.01353385990436004,0.016146479842683272,0.015048217415975418,A better,4,True,False
+arrivals,active_low,12,D+W,R+Wm,arrivals|active_low|h12|acceptance,-0.0016408798976322964,-0.0020285357590663117,-0.001254866092071816,0.001001394562605939,inconclusive,1,False,False
+arrivals,active_low,12,D+W+Wm,R+P,arrivals|active_low|h12|acceptance,0.0010936327303568,0.0008761461903590031,0.0012994566137721599,0.0015210250500678234,inconclusive,3,False,False
+arrivals,active_low,12,R,I,arrivals|active_low|h12|standalone,0.01531913689856899,0.01327015652089555,0.01734987245985374,0.01251473276583368,A better,4,True,False
+arrivals,active_low,12,D,I,arrivals|active_low|h12|standalone,0.01689244350221293,0.01561412548347921,0.018087229112558903,0.009646225577489604,mixed (MAE and RMSE disagree): no claim,4,False,False
+arrivals,active_low,12,W,I,arrivals|active_low|h12|standalone,0.018056781835399452,0.016091037764479354,0.020305318432726448,0.01156262876979254,A better,4,True,False
+arrivals,active_low,12,Wm,I,arrivals|active_low|h12|standalone,0.03421110382249458,0.03111744298318335,0.036969836312295494,0.02793646653164758,A better,4,True,False
+arrivals,active_low,12,P,I,arrivals|active_low|h12|standalone,0.037616237652595044,0.03695659716974517,0.03822227380616132,0.031736221959797715,A better,4,True,False
+arrivals,unusual,1,D,R,arrivals|unusual|h1|acceptance,0.011586931626753586,0.010090874970915596,0.013124220098922766,0.01500184729621383,A better,4,True,False
+arrivals,unusual,1,W,R,arrivals|unusual|h1|acceptance,0.003515987653182935,-0.0008529933141563022,0.007683467845964508,-0.015445572530644396,mixed (MAE and RMSE disagree): no claim,1,False,False
+arrivals,unusual,1,Wm,R,arrivals|unusual|h1|acceptance,0.011213959207174627,0.005224906369285075,0.017130644113229898,-0.011474021430624098,mixed (MAE and RMSE disagree): no claim,2,False,False
+arrivals,unusual,1,P,R,arrivals|unusual|h1|acceptance,0.06189750685057527,0.05737138390060338,0.06576790536785336,0.05354369951435572,A better,4,True,False
+arrivals,unusual,1,W+Wm,R+D,arrivals|unusual|h1|acceptance,0.006725512791343514,0.0016075318056408558,0.01135491707510673,-0.01337308194146077,mixed (MAE and RMSE disagree): no claim,2,False,False
+arrivals,unusual,1,D+Wm,R+W,arrivals|unusual|h1|acceptance,0.014770461468200016,0.009253617266063602,0.020051045412084523,0.017012195715730177,A better,3,False,False
+arrivals,unusual,1,D+W,R+Wm,arrivals|unusual|h1|acceptance,0.007100178263464477,0.0051709571891764075,0.009265867385617646,0.013152495701003205,mixed (MAE and RMSE disagree): no claim,4,False,False
+arrivals,unusual,1,D+W+Wm,R+P,arrivals|unusual|h1|acceptance,-4.936012454685938e-05,-0.0005911302420893985,0.00045148941103612204,-0.00012523377625078017,inconclusive,2,False,False
+arrivals,unusual,1,R,I,arrivals|unusual|h1|standalone,0.1583999585345651,0.15249306627170392,0.16400653877353222,0.15307354659544434,A better,4,True,False
+arrivals,unusual,1,D,I,arrivals|unusual|h1|standalone,0.09085144818317087,0.08080355285254893,0.10047912243738784,0.10185213720679857,A better,4,True,False
+arrivals,unusual,1,W,I,arrivals|unusual|h1|standalone,0.09459218010355304,0.07850622001030907,0.1093736942795184,0.11542270863623741,A better,4,True,False
+arrivals,unusual,1,Wm,I,arrivals|unusual|h1|standalone,0.12129307462792317,0.09114512477981676,0.14337092426783868,0.11830468465364329,A better,4,True,False
+arrivals,unusual,1,P,I,arrivals|unusual|h1|standalone,0.14405776761469494,0.13145512159961226,0.15490274577704935,0.13923191229318085,A better,4,True,False
+arrivals,unusual,2,D,R,arrivals|unusual|h2|acceptance,0.016123832240629975,0.014583584032784834,0.017569280800448537,0.017758320164100668,A better,4,True,False
+arrivals,unusual,2,W,R,arrivals|unusual|h2|acceptance,0.008538481217598605,0.0038919394505677963,0.013075057801765247,-0.007709941633087749,inconclusive,1,False,False
+arrivals,unusual,2,Wm,R,arrivals|unusual|h2|acceptance,0.021010615219535695,0.012629987652225175,0.027961568048309782,0.0007345311620664474,mixed (MAE and RMSE disagree): no claim,2,False,False
+arrivals,unusual,2,P,R,arrivals|unusual|h2|acceptance,0.07685691322997035,0.07044784762227319,0.08223928925558222,0.06533489247629715,A better,4,True,False
+arrivals,unusual,2,W+Wm,R+D,arrivals|unusual|h2|acceptance,0.013013100059155961,0.006611177889520884,0.018539021845812464,-0.004386349153997272,mixed (MAE and RMSE disagree): no claim,2,False,False
+arrivals,unusual,2,D+Wm,R+W,arrivals|unusual|h2|acceptance,0.020564217222411144,0.014446175041595939,0.02676452669376809,0.02099791414335749,A better,3,True,False
+arrivals,unusual,2,D+W,R+Wm,arrivals|unusual|h2|acceptance,0.008086396196973197,0.005993725082683733,0.010347366143886321,0.01272468071517781,mixed (MAE and RMSE disagree): no claim,4,False,False
+arrivals,unusual,2,D+W+Wm,R+P,arrivals|unusual|h2|acceptance,0.0003515756155164751,-0.00014038572187702924,0.0008174699494211416,0.0006661746462729061,inconclusive,2,False,False
+arrivals,unusual,2,R,I,arrivals|unusual|h2|standalone,0.13729298946258195,0.13132428867177476,0.14311426138101063,0.13368249365249665,A better,4,True,False
+arrivals,unusual,2,D,I,arrivals|unusual|h2|standalone,0.09231992874210913,0.08263703603920688,0.10178260019809418,0.10224592263189493,A better,4,True,False
+arrivals,unusual,2,W,I,arrivals|unusual|h2|standalone,0.09563489467551001,0.07983873131170957,0.11040810241834571,0.11551606329258347,A better,4,True,False
+arrivals,unusual,2,Wm,I,arrivals|unusual|h2|standalone,0.12201748604437047,0.09241560667393785,0.1439095210171111,0.11742073082471163,A better,4,True,False
+arrivals,unusual,2,P,I,arrivals|unusual|h2|standalone,0.1450880243715994,0.13252323774054997,0.15589785311314824,0.13380081149790218,A better,4,True,False
+arrivals,unusual,4,D,R,arrivals|unusual|h4|acceptance,0.02733233505003281,0.023923746544651143,0.03060286245866843,0.02790525034571014,A better,4,True,False
+arrivals,unusual,4,W,R,arrivals|unusual|h4|acceptance,0.01965520982015861,0.013847505246139794,0.025070639769765223,0.006969062935014615,mixed (MAE and RMSE disagree): no claim,2,False,False
+arrivals,unusual,4,Wm,R,arrivals|unusual|h4|acceptance,0.039353521412251624,0.02604850869066169,0.05038758969042089,0.018114503538358397,mixed (MAE and RMSE disagree): no claim,2,False,False
+arrivals,unusual,4,P,R,arrivals|unusual|h4|acceptance,0.10823458363652207,0.09882971508810946,0.11638846269881946,0.09588094547004766,A better,4,True,False
+arrivals,unusual,4,W+Wm,R+D,arrivals|unusual|h4|acceptance,0.023119086989995184,0.012565333545904273,0.03101603384178891,0.004482707480036003,mixed (MAE and RMSE disagree): no claim,2,False,False
+arrivals,unusual,4,D+Wm,R+W,arrivals|unusual|h4|acceptance,0.030769086438123903,0.022164910678313554,0.039332504224712114,0.025471315013642193,A better,3,True,False
+arrivals,unusual,4,D+W,R+Wm,arrivals|unusual|h4|acceptance,0.010894748723277578,0.008348503164048103,0.01352825956990618,0.01440938201441646,A better,4,True,False
+arrivals,unusual,4,D+W+Wm,R+P,arrivals|unusual|h4|acceptance,0.00043855266184339697,-0.00015271077047555282,0.0009639458452350096,0.0009322987343563437,inconclusive,2,False,False
+arrivals,unusual,4,R,I,arrivals|unusual|h4|standalone,0.10254166886151046,0.09551064002408312,0.11074879788648863,0.09529951037288782,A better,4,True,False
+arrivals,unusual,4,D,I,arrivals|unusual|h4|standalone,0.09574463896448472,0.0867292022830594,0.1049672887617123,0.10147381029227559,A better,4,True,False
+arrivals,unusual,4,W,I,arrivals|unusual|h4|standalone,0.09825789020441729,0.08233727827401031,0.11299042576113959,0.11338097058885056,A better,4,True,False
+arrivals,unusual,4,Wm,I,arrivals|unusual|h4|standalone,0.12535591004135946,0.09730738394066339,0.1463459933633758,0.11388322589893873,A better,4,True,False
+arrivals,unusual,4,P,I,arrivals|unusual|h4|standalone,0.15192883222534131,0.1410137251560434,0.16206723758807165,0.13547771315467724,A better,4,True,False
+arrivals,unusual,12,D,R,arrivals|unusual|h12|acceptance,0.08089552700237787,0.07299776043835059,0.08866087629803801,0.061114794671210386,A better,4,True,False
+arrivals,unusual,12,W,R,arrivals|unusual|h12|acceptance,0.07624637361768549,0.06733790497695866,0.08390355002049121,0.055764382373701106,A better,4,True,False
+arrivals,unusual,12,Wm,R,arrivals|unusual|h12|acceptance,0.10886049649778179,0.089376768117084,0.12317789191963194,0.04812901105973209,A better,3,True,False
+arrivals,unusual,12,P,R,arrivals|unusual|h12|acceptance,0.18399648650160497,0.17271560032747385,0.19316881094548444,0.12203024803699201,A better,4,True,False
+arrivals,unusual,12,W+Wm,R+D,arrivals|unusual|h12|acceptance,0.04441560363842016,0.03130225075119297,0.055295758041727885,-0.000389034939129127,mixed (MAE and RMSE disagree): no claim,3,False,False
+arrivals,unusual,12,D+Wm,R+W,arrivals|unusual|h12|acceptance,0.049224957890270184,0.03850550809002481,0.058413015712521346,0.005279564820205642,mixed (MAE and RMSE disagree): no claim,2,False,False
+arrivals,unusual,12,D+W,R+Wm,arrivals|unusual|h12|acceptance,0.014428280228882815,0.011097548262682326,0.017992142462442597,0.013258650184122736,A better,4,True,False
+arrivals,unusual,12,D+W+Wm,R+P,arrivals|unusual|h12|acceptance,0.00038345253549369995,-0.00048350836057241855,0.00121436891638481,0.001491527894364219,inconclusive,3,False,False
+arrivals,unusual,12,R,I,arrivals|unusual|h12|standalone,0.050399361106810744,0.039872301059700764,0.06287724499790828,0.04722475182210975,A better,4,True,False
+arrivals,unusual,12,D,I,arrivals|unusual|h12|standalone,0.12925903796474875,0.12168376205607652,0.1376922447941247,0.11440584084441073,A better,4,True,False
+arrivals,unusual,12,W,I,arrivals|unusual|h12|standalone,0.13130938887647137,0.11857319766217801,0.14364624915042895,0.12398582938869818,A better,4,True,False
+arrivals,unusual,12,Wm,I,arrivals|unusual|h12|standalone,0.16662724902939852,0.14742305055905316,0.18328603491123988,0.12285187403688465,A better,4,True,False
+arrivals,unusual,12,P,I,arrivals|unusual|h12|standalone,0.1991374871664614,0.1915622606918449,0.20697065534837272,0.1410338114322766,A better,4,True,False
+arrivals,usual,1,D,R,arrivals|usual|h1|acceptance,0.006505675982878071,0.005636393273084239,0.007313811653885272,0.0066018944089001,inconclusive,4,False,False
+arrivals,usual,1,W,R,arrivals|usual|h1|acceptance,0.007697592414257196,0.006241097774800732,0.008996638701100217,0.012667478482628084,mixed (MAE and RMSE disagree): no claim,4,False,False
+arrivals,usual,1,Wm,R,arrivals|usual|h1|acceptance,0.0201062444724467,0.01658283363170788,0.023257918007800815,0.024917730832742065,A better,4,True,False
+arrivals,usual,1,P,R,arrivals|usual|h1|acceptance,0.03150352532138722,0.029501706266448702,0.03335419010706608,0.008871751485166779,mixed (MAE and RMSE disagree): no claim,3,False,False
+arrivals,usual,1,W+Wm,R+D,arrivals|usual|h1|acceptance,0.01559642101167625,0.01273918741761813,0.018349250512816936,0.01884129213750795,A better,4,True,False
+arrivals,usual,1,D+Wm,R+W,arrivals|usual|h1|acceptance,0.014413992356928461,0.012021997716184583,0.016592664247853044,0.012813636304735355,A better,3,True,False
+arrivals,usual,1,D+W,R+Wm,arrivals|usual|h1|acceptance,0.001933257814765039,0.0013442608575700136,0.0025568198452213405,0.0004113165679747587,inconclusive,3,False,False
+arrivals,usual,1,D+W+Wm,R+P,arrivals|usual|h1|acceptance,0.001958416918052846,0.001338425039467061,0.0024603055041112457,0.0032501567197039984,inconclusive,4,False,False
+arrivals,usual,1,R,I,arrivals|usual|h1|standalone,0.23231629431487097,0.22944631392488146,0.23492267617131501,0.2015097946009848,A better,4,True,False
+arrivals,usual,1,D,I,arrivals|usual|h1|standalone,0.12764156275785773,0.12373496322270754,0.13182717924198925,0.10886908879083484,A better,4,True,False
+arrivals,usual,1,W,I,arrivals|usual|h1|standalone,0.14199008967566443,0.13366255228809795,0.1496752690491212,0.1316684585278312,A better,4,True,False
+arrivals,usual,1,Wm,I,arrivals|usual|h1|standalone,0.19521732366920883,0.18148189769514067,0.2067802404735331,0.14927895272998615,A better,4,True,False
+arrivals,usual,1,P,I,arrivals|usual|h1|standalone,0.23487747757495608,0.2308626165024851,0.23879218794281024,0.17820173565921776,A better,4,True,False
+arrivals,usual,2,D,R,arrivals|usual|h2|acceptance,0.010446751351757093,0.009188165037140206,0.011662714751931749,0.011732136023840581,A better,4,True,False
+arrivals,usual,2,W,R,arrivals|usual|h2|acceptance,0.012767766905010917,0.010643485365620474,0.014698761496460998,0.020684295095917158,A better,4,True,False
+arrivals,usual,2,Wm,R,arrivals|usual|h2|acceptance,0.03029509582215232,0.02520970059033069,0.034792630791863836,0.03907756354907308,A better,4,True,False
+arrivals,usual,2,P,R,arrivals|usual|h2|acceptance,0.04729000263938122,0.04428719631360194,0.050255431404486926,0.029362989991343378,A better,4,True,False
+arrivals,usual,2,W+Wm,R+D,arrivals|usual|h2|acceptance,0.02252181992815196,0.01855109469690636,0.02643544883806176,0.027859818854542934,A better,4,True,False
+arrivals,usual,2,D+Wm,R+W,arrivals|usual|h2|acceptance,0.02022373647538578,0.01698721941190138,0.0232322862403241,0.018973252961245184,A better,3,True,False
+arrivals,usual,2,D+W,R+Wm,arrivals|usual|h2|acceptance,0.002514368643979867,0.0016637766674642354,0.003409531379368594,0.00019516262478169228,inconclusive,3,False,False
+arrivals,usual,2,D+W+Wm,R+P,arrivals|usual|h2|acceptance,0.0021795838405124055,0.0014917626194753176,0.0027226299483423095,0.0035671425094240114,inconclusive,4,False,False
+arrivals,usual,2,R,I,arrivals|usual|h2|standalone,0.2139564309533399,0.2112880481272416,0.21659354017541582,0.17959207667407787,A better,4,True,False
+arrivals,usual,2,D,I,arrivals|usual|h2|standalone,0.12622854163113983,0.12217254368734486,0.1305085882123374,0.1093175483092701,A better,4,True,False
+arrivals,usual,2,W,I,arrivals|usual|h2|standalone,0.14084090969650612,0.13252739840548752,0.14857201914677753,0.13270641954909695,A better,4,True,False
+arrivals,usual,2,Wm,I,arrivals|usual|h2|standalone,0.19403649088852273,0.18003611041196246,0.20605196349850624,0.1507105699871971,A better,4,True,False
+arrivals,usual,2,P,I,arrivals|usual|h2|standalone,0.2318871440460701,0.2274674773037276,0.23631295486081894,0.17218102968191865,A better,4,True,False
+arrivals,usual,4,D,R,arrivals|usual|h4|acceptance,0.020963056204415645,0.018596883855696713,0.023256320596241907,0.023678345658701663,A better,4,True,False
+arrivals,usual,4,W,R,arrivals|usual|h4|acceptance,0.025753962733414355,0.02181257880081532,0.029397162500177793,0.0377889582512903,A better,4,True,False
+arrivals,usual,4,Wm,R,arrivals|usual|h4|acceptance,0.05187057147091649,0.04336124816456041,0.05926240277035417,0.06194957002321196,A better,4,True,False
+arrivals,usual,4,P,R,arrivals|usual|h4|acceptance,0.07980666224919171,0.07499898805937762,0.08433514310320461,0.07008852311091418,A better,4,True,False
+arrivals,usual,4,W+Wm,R+D,arrivals|usual|h4|acceptance,0.03538078560294488,0.02909202746364228,0.04161022763521077,0.040414316969782066,A better,4,True,False
+arrivals,usual,4,D+Wm,R+W,arrivals|usual|h4|acceptance,0.030637219485685027,0.025863896450568434,0.03512014657489379,0.02634220468345253,A better,3,True,False
+arrivals,usual,4,D+W,R+Wm,arrivals|usual|h4|acceptance,0.003935729476388316,0.002578849830430568,0.005378841238556423,0.001264482591336037,inconclusive,3,False,False
+arrivals,usual,4,D+W+Wm,R+P,arrivals|usual|h4|acceptance,0.0023667858125593364,0.0016271980385697223,0.0029403820750317487,0.0038412200216234147,inconclusive,3,False,False
+arrivals,usual,4,R,I,arrivals|usual|h4|standalone,0.17970960164885716,0.176835898121039,0.1827557703470646,0.13928033686501284,A better,4,True,False
+arrivals,usual,4,D,I,arrivals|usual|h4|standalone,0.12437969967929584,0.12011885162588397,0.12896042065465907,0.10871288227564752,A better,4,True,False
+arrivals,usual,4,W,I,arrivals|usual|h4|standalone,0.1391774038015706,0.13050630720286246,0.14717501341892122,0.13226641639516637,A better,4,True,False
+arrivals,usual,4,Wm,I,arrivals|usual|h4|standalone,0.19165510801998237,0.17666606622684952,0.20410185631496996,0.1506629485707987,A better,4,True,False
+arrivals,usual,4,P,I,arrivals|usual|h4|standalone,0.22897451415774894,0.22411220036255902,0.23390204805680884,0.17850798744884863,A better,4,True,False
+arrivals,usual,12,D,R,arrivals|usual|h12|acceptance,0.055956416297849886,0.050049660476169024,0.06115337847609919,0.05794100327249947,A better,4,True,False
+arrivals,usual,12,W,R,arrivals|usual|h12|acceptance,0.06917700899572386,0.06012827505938391,0.0773351405632522,0.08368803474505275,A better,4,True,False
+arrivals,usual,12,Wm,R,arrivals|usual|h12|acceptance,0.11107202796144605,0.0942468160366669,0.12493695191888772,0.1113667376182349,A better,4,True,False
+arrivals,usual,12,P,R,arrivals|usual|h12|acceptance,0.15296800077974929,0.14430246015963583,0.16044991171982095,0.14466421943966543,A better,4,True,False
+arrivals,usual,12,W+Wm,R+D,arrivals|usual|h12|acceptance,0.06435523101706928,0.05215380867190977,0.07555317910279012,0.061546407924358414,A better,3,True,False
+arrivals,usual,12,D+Wm,R+W,arrivals|usual|h12|acceptance,0.051066154017291046,0.04218075087727965,0.05837282764253402,0.03517722899087207,A better,3,True,False
+arrivals,usual,12,D+W,R+Wm,arrivals|usual|h12|acceptance,0.006343068767210689,0.004265997993728275,0.008616495969354597,0.005125413540631619,inconclusive,4,False,False
+arrivals,usual,12,D+W+Wm,R+P,arrivals|usual|h12|acceptance,0.0024790443565885353,0.0015262217262895922,0.0033179735795257717,0.0027049600534275395,inconclusive,3,False,False
+arrivals,usual,12,R,I,arrivals|usual|h12|standalone,0.07428568210680922,0.06906977091761027,0.08039028400350144,0.03998260906700968,A better,4,True,False
+arrivals,usual,12,D,I,arrivals|usual|h12|standalone,0.10720200890057668,0.10210086325662356,0.11220416997916773,0.1009325873416723,A better,4,True,False
+arrivals,usual,12,W,I,arrivals|usual|h12|standalone,0.12177597032943241,0.11236728558855812,0.13077899607685772,0.1244928015883321,A better,4,True,False
+arrivals,usual,12,Wm,I,arrivals|usual|h12|standalone,0.16944258915087712,0.15106945397203758,0.1839228010084048,0.14148546517577978,A better,4,True,False
+arrivals,usual,12,P,I,arrivals|usual|h12|standalone,0.20214403598430558,0.1959302763605519,0.2079144667097235,0.16004917534788451,A better,4,True,False

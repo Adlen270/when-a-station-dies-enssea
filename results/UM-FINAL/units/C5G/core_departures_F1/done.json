@@ -1,0 +1,9 @@
+{
+ "uid": "core/departures/F1",
+ "key": "b4fd45715db43b33",
+ "stage": "C5G",
+ "seconds": 0.24,
+ "estimate_s": 0.6,
+ "utc": "2026-12-27T03:43:35Z",
+ "kind": "core"
+}

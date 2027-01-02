@@ -1,0 +1,122 @@
+{
+ "key": {
+  "experiment": "POST-01",
+  "task": "arrivals",
+  "fold": "F2",
+  "ckpt_sha256": "d9b8ec6425c00a64815174cbbac08ae265b467be3e71404aa644cf746b52b162",
+  "scenarios": [
+   "clean",
+   "network_gap_1h",
+   "contiguous_gap_6h"
+  ],
+  "c5_code": "6316f82526e35134",
+  "data": "c79e7e280bdf32ae",
+  "split": "c831b1ae5345fe16",
+  "version": "UM-POST-v1"
+ },
+ "label": "post-test supplementary analysis",
+ "task": "arrivals",
+ "fold": "F2",
+ "results": {
+  "clean/normal": {
+   "mae": 0.7056932512510048,
+   "rmse": 1.2222938127739147,
+   "wape": 0.6642023499575498,
+   "poisson_deviance": 0.9968643952641308
+  },
+  "clean/forced_q1": {
+   "mae": 0.7056932512510048,
+   "rmse": 1.2222938127739147,
+   "wape": 0.6642023499575498,
+   "poisson_deviance": 0.9968643952641308
+  },
+  "network_gap_1h/normal": {
+   "mae": 0.730627422098423,
+   "rmse": 1.3703840019327334,
+   "wape": 0.6876705280104636,
+   "poisson_deviance": 1.1688262523676145
+  },
+  "network_gap_1h/forced_q1": {
+   "mae": 0.7288138235077185,
+   "rmse": 1.364349572562723,
+   "wape": 0.6859635590920415,
+   "poisson_deviance": 1.161345586263581
+  },
+  "contiguous_gap_6h/normal": {
+   "mae": 0.7561866685344805,
+   "rmse": 1.4398712164688083,
+   "wape": 0.7117270306281076,
+   "poisson_deviance": 1.368360971270591
+  },
+  "contiguous_gap_6h/forced_q1": {
+   "mae": 0.7706440014541407,
+   "rmse": 1.479884789387214,
+   "wape": 0.7253343514893091,
+   "poisson_deviance": 1.466369358365385
+  }
+ },
+ "checks": {
+  "clean": {
+   "target_identity": {
+    "verified": true,
+    "c3_targets_sha256": "6c61f690f14b63691b742189a8287a7d2c79ab6c6359a2f16a10347a88a40a4a",
+    "n_cells": 13806000
+   },
+   "origins": 2880,
+   "q_mean": 1.0,
+   "q_min": 1.0,
+   "frac_origins_q_lt_1": 0.0,
+   "max_abs_diff_all": 0.0,
+   "max_abs_diff_q_eq_1": 0.0,
+   "clean_equality_where_q_eq_1": true,
+   "c6_parity_rel": {
+    "mae": 0.0,
+    "rmse": 3.0519252603225237e-14,
+    "poisson_deviance": 4.454860781063368e-16
+   },
+   "c6_parity_ok": true
+  },
+  "network_gap_1h": {
+   "target_identity": {
+    "verified": true,
+    "c3_targets_sha256": "6c61f690f14b63691b742189a8287a7d2c79ab6c6359a2f16a10347a88a40a4a",
+    "n_cells": 13806000
+   },
+   "origins": 2880,
+   "q_mean": 0.75,
+   "q_min": 0.75,
+   "frac_origins_q_lt_1": 1.0,
+   "max_abs_diff_all": 0.3933987617492676,
+   "max_abs_diff_q_eq_1": null,
+   "c6_parity_rel": {
+    "mae": 0.0,
+    "rmse": 2.1550114722135675e-14,
+    "poisson_deviance": 7.598891776267002e-16
+   },
+   "c6_parity_ok": true
+  },
+  "contiguous_gap_6h": {
+   "target_identity": {
+    "verified": true,
+    "c3_targets_sha256": "6c61f690f14b63691b742189a8287a7d2c79ab6c6359a2f16a10347a88a40a4a",
+    "n_cells": 13806000
+   },
+   "origins": 2880,
+   "q_mean": 0.0,
+   "q_min": 0.0,
+   "frac_origins_q_lt_1": 1.0,
+   "max_abs_diff_all": 1.8119664192199707,
+   "max_abs_diff_q_eq_1": null,
+   "c6_parity_rel": {
+    "mae": 2.9363729111406124e-16,
+    "rmse": 1.8196949200367437e-14,
+    "poisson_deviance": 8.11352448611758e-16
+   },
+   "c6_parity_ok": true
+  }
+ },
+ "c6_parity_ok": true,
+ "seconds": 108.3,
+ "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A3/arrivals/F2_s0",
+ "note": "Same frozen checkpoint, same corrupted inputs and clean targets for both arms; only q in the local-route gate changes (model.att = False sets q = 1). Inference only."
+}

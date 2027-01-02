@@ -1,0 +1,875 @@
+{
+ "version": "UM-C2-splits-v1",
+ "grid": "15-min UTC steps from 2024-11-01T00:00Z, end exclusive",
+ "outer": {
+  "train": {
+   "range": [
+    0,
+    29184
+   ],
+   "utc": [
+    "2024-11-01T00:00:00Z",
+    "2025-09-01T00:00:00Z"
+   ]
+  },
+  "validation": {
+   "range": [
+    29184,
+    35040
+   ],
+   "utc": [
+    "2025-09-01T00:00:00Z",
+    "2025-11-01T00:00:00Z"
+   ]
+  },
+  "test": {
+   "range": [
+    35040,
+    40896
+   ],
+   "utc": [
+    "2025-11-01T00:00:00Z",
+    "2026-01-01T00:00:00Z"
+   ]
+  }
+ },
+ "folds": {
+  "F1": {
+   "train": {
+    "range": [
+     0,
+     17376
+    ],
+    "utc": [
+     "2024-11-01T00:00:00Z",
+     "2025-05-01T00:00:00Z"
+    ],
+    "days": 181
+   },
+   "validation": {
+    "range": [
+     17376,
+     20352
+    ],
+    "utc": [
+     "2025-05-01T00:00:00Z",
+     "2025-06-01T00:00:00Z"
+    ],
+    "days": 31
+   }
+  },
+  "F2": {
+   "train": {
+    "range": [
+     0,
+     20352
+    ],
+    "utc": [
+     "2024-11-01T00:00:00Z",
+     "2025-06-01T00:00:00Z"
+    ],
+    "days": 212
+   },
+   "validation": {
+    "range": [
+     20352,
+     23232
+    ],
+    "utc": [
+     "2025-06-01T00:00:00Z",
+     "2025-07-01T00:00:00Z"
+    ],
+    "days": 30
+   }
+  },
+  "F3": {
+   "train": {
+    "range": [
+     0,
+     23232
+    ],
+    "utc": [
+     "2024-11-01T00:00:00Z",
+     "2025-07-01T00:00:00Z"
+    ],
+    "days": 242
+   },
+   "validation": {
+    "range": [
+     23232,
+     26208
+    ],
+    "utc": [
+     "2025-07-01T00:00:00Z",
+     "2025-08-01T00:00:00Z"
+    ],
+    "days": 31
+   }
+  },
+  "F4": {
+   "train": {
+    "range": [
+     0,
+     26208
+    ],
+    "utc": [
+     "2024-11-01T00:00:00Z",
+     "2025-08-01T00:00:00Z"
+    ],
+    "days": 273
+   },
+   "validation": {
+    "range": [
+     26208,
+     29184
+    ],
+    "utc": [
+     "2025-08-01T00:00:00Z",
+     "2025-09-01T00:00:00Z"
+    ],
+    "days": 31
+   }
+  }
+ },
+ "confirmation": {
+  "train": {
+   "range": [
+    0,
+    29184
+   ],
+   "utc": [
+    "2024-11-01T00:00:00Z",
+    "2025-09-01T00:00:00Z"
+   ]
+  },
+  "validation": {
+   "range": [
+    29184,
+    35040
+   ],
+   "utc": [
+    "2025-09-01T00:00:00Z",
+    "2025-11-01T00:00:00Z"
+   ]
+  }
+ },
+ "horizons": [
+  1,
+  2,
+  4,
+  12
+ ],
+ "target_rule": "flow target bin t+h-1, status instant t+h; origin and all target indices inside the period",
+ "purging": [
+  {
+   "fold": "F1",
+   "period": "train",
+   "task": "flow",
+   "h": 1,
+   "origin_first": 0,
+   "origin_last": 17375,
+   "n_origins": 17376,
+   "last_target_index": 17375,
+   "period_end_exclusive": 17376
+  },
+  {
+   "fold": "F1",
+   "period": "train",
+   "task": "flow",
+   "h": 2,
+   "origin_first": 0,
+   "origin_last": 17374,
+   "n_origins": 17375,
+   "last_target_index": 17375,
+   "period_end_exclusive": 17376
+  },
+  {
+   "fold": "F1",
+   "period": "train",
+   "task": "flow",
+   "h": 4,
+   "origin_first": 0,
+   "origin_last": 17372,
+   "n_origins": 17373,
+   "last_target_index": 17375,
+   "period_end_exclusive": 17376
+  },
+  {
+   "fold": "F1",
+   "period": "train",
+   "task": "flow",
+   "h": 12,
+   "origin_first": 0,
+   "origin_last": 17364,
+   "n_origins": 17365,
+   "last_target_index": 17375,
+   "period_end_exclusive": 17376
+  },
+  {
+   "fold": "F1",
+   "period": "train",
+   "task": "status",
+   "h": 1,
+   "origin_first": 0,
+   "origin_last": 17374,
+   "n_origins": 17375,
+   "last_target_index": 17375,
+   "period_end_exclusive": 17376
+  },
+  {
+   "fold": "F1",
+   "period": "train",
+   "task": "status",
+   "h": 2,
+   "origin_first": 0,
+   "origin_last": 17373,
+   "n_origins": 17374,
+   "last_target_index": 17375,
+   "period_end_exclusive": 17376
+  },
+  {
+   "fold": "F1",
+   "period": "train",
+   "task": "status",
+   "h": 4,
+   "origin_first": 0,
+   "origin_last": 17371,
+   "n_origins": 17372,
+   "last_target_index": 17375,
+   "period_end_exclusive": 17376
+  },
+  {
+   "fold": "F1",
+   "period": "train",
+   "task": "status",
+   "h": 12,
+   "origin_first": 0,
+   "origin_last": 17363,
+   "n_origins": 17364,
+   "last_target_index": 17375,
+   "period_end_exclusive": 17376
+  },
+  {
+   "fold": "F1",
+   "period": "validation",
+   "task": "flow",
+   "h": 1,
+   "origin_first": 17376,
+   "origin_last": 20351,
+   "n_origins": 2976,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F1",
+   "period": "validation",
+   "task": "flow",
+   "h": 2,
+   "origin_first": 17376,
+   "origin_last": 20350,
+   "n_origins": 2975,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F1",
+   "period": "validation",
+   "task": "flow",
+   "h": 4,
+   "origin_first": 17376,
+   "origin_last": 20348,
+   "n_origins": 2973,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F1",
+   "period": "validation",
+   "task": "flow",
+   "h": 12,
+   "origin_first": 17376,
+   "origin_last": 20340,
+   "n_origins": 2965,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F1",
+   "period": "validation",
+   "task": "status",
+   "h": 1,
+   "origin_first": 17376,
+   "origin_last": 20350,
+   "n_origins": 2975,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F1",
+   "period": "validation",
+   "task": "status",
+   "h": 2,
+   "origin_first": 17376,
+   "origin_last": 20349,
+   "n_origins": 2974,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F1",
+   "period": "validation",
+   "task": "status",
+   "h": 4,
+   "origin_first": 17376,
+   "origin_last": 20347,
+   "n_origins": 2972,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F1",
+   "period": "validation",
+   "task": "status",
+   "h": 12,
+   "origin_first": 17376,
+   "origin_last": 20339,
+   "n_origins": 2964,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F2",
+   "period": "train",
+   "task": "flow",
+   "h": 1,
+   "origin_first": 0,
+   "origin_last": 20351,
+   "n_origins": 20352,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F2",
+   "period": "train",
+   "task": "flow",
+   "h": 2,
+   "origin_first": 0,
+   "origin_last": 20350,
+   "n_origins": 20351,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F2",
+   "period": "train",
+   "task": "flow",
+   "h": 4,
+   "origin_first": 0,
+   "origin_last": 20348,
+   "n_origins": 20349,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F2",
+   "period": "train",
+   "task": "flow",
+   "h": 12,
+   "origin_first": 0,
+   "origin_last": 20340,
+   "n_origins": 20341,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F2",
+   "period": "train",
+   "task": "status",
+   "h": 1,
+   "origin_first": 0,
+   "origin_last": 20350,
+   "n_origins": 20351,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F2",
+   "period": "train",
+   "task": "status",
+   "h": 2,
+   "origin_first": 0,
+   "origin_last": 20349,
+   "n_origins": 20350,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F2",
+   "period": "train",
+   "task": "status",
+   "h": 4,
+   "origin_first": 0,
+   "origin_last": 20347,
+   "n_origins": 20348,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F2",
+   "period": "train",
+   "task": "status",
+   "h": 12,
+   "origin_first": 0,
+   "origin_last": 20339,
+   "n_origins": 20340,
+   "last_target_index": 20351,
+   "period_end_exclusive": 20352
+  },
+  {
+   "fold": "F2",
+   "period": "validation",
+   "task": "flow",
+   "h": 1,
+   "origin_first": 20352,
+   "origin_last": 23231,
+   "n_origins": 2880,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F2",
+   "period": "validation",
+   "task": "flow",
+   "h": 2,
+   "origin_first": 20352,
+   "origin_last": 23230,
+   "n_origins": 2879,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F2",
+   "period": "validation",
+   "task": "flow",
+   "h": 4,
+   "origin_first": 20352,
+   "origin_last": 23228,
+   "n_origins": 2877,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F2",
+   "period": "validation",
+   "task": "flow",
+   "h": 12,
+   "origin_first": 20352,
+   "origin_last": 23220,
+   "n_origins": 2869,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F2",
+   "period": "validation",
+   "task": "status",
+   "h": 1,
+   "origin_first": 20352,
+   "origin_last": 23230,
+   "n_origins": 2879,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F2",
+   "period": "validation",
+   "task": "status",
+   "h": 2,
+   "origin_first": 20352,
+   "origin_last": 23229,
+   "n_origins": 2878,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F2",
+   "period": "validation",
+   "task": "status",
+   "h": 4,
+   "origin_first": 20352,
+   "origin_last": 23227,
+   "n_origins": 2876,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F2",
+   "period": "validation",
+   "task": "status",
+   "h": 12,
+   "origin_first": 20352,
+   "origin_last": 23219,
+   "n_origins": 2868,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F3",
+   "period": "train",
+   "task": "flow",
+   "h": 1,
+   "origin_first": 0,
+   "origin_last": 23231,
+   "n_origins": 23232,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F3",
+   "period": "train",
+   "task": "flow",
+   "h": 2,
+   "origin_first": 0,
+   "origin_last": 23230,
+   "n_origins": 23231,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F3",
+   "period": "train",
+   "task": "flow",
+   "h": 4,
+   "origin_first": 0,
+   "origin_last": 23228,
+   "n_origins": 23229,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F3",
+   "period": "train",
+   "task": "flow",
+   "h": 12,
+   "origin_first": 0,
+   "origin_last": 23220,
+   "n_origins": 23221,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F3",
+   "period": "train",
+   "task": "status",
+   "h": 1,
+   "origin_first": 0,
+   "origin_last": 23230,
+   "n_origins": 23231,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F3",
+   "period": "train",
+   "task": "status",
+   "h": 2,
+   "origin_first": 0,
+   "origin_last": 23229,
+   "n_origins": 23230,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F3",
+   "period": "train",
+   "task": "status",
+   "h": 4,
+   "origin_first": 0,
+   "origin_last": 23227,
+   "n_origins": 23228,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F3",
+   "period": "train",
+   "task": "status",
+   "h": 12,
+   "origin_first": 0,
+   "origin_last": 23219,
+   "n_origins": 23220,
+   "last_target_index": 23231,
+   "period_end_exclusive": 23232
+  },
+  {
+   "fold": "F3",
+   "period": "validation",
+   "task": "flow",
+   "h": 1,
+   "origin_first": 23232,
+   "origin_last": 26207,
+   "n_origins": 2976,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F3",
+   "period": "validation",
+   "task": "flow",
+   "h": 2,
+   "origin_first": 23232,
+   "origin_last": 26206,
+   "n_origins": 2975,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F3",
+   "period": "validation",
+   "task": "flow",
+   "h": 4,
+   "origin_first": 23232,
+   "origin_last": 26204,
+   "n_origins": 2973,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F3",
+   "period": "validation",
+   "task": "flow",
+   "h": 12,
+   "origin_first": 23232,
+   "origin_last": 26196,
+   "n_origins": 2965,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F3",
+   "period": "validation",
+   "task": "status",
+   "h": 1,
+   "origin_first": 23232,
+   "origin_last": 26206,
+   "n_origins": 2975,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F3",
+   "period": "validation",
+   "task": "status",
+   "h": 2,
+   "origin_first": 23232,
+   "origin_last": 26205,
+   "n_origins": 2974,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F3",
+   "period": "validation",
+   "task": "status",
+   "h": 4,
+   "origin_first": 23232,
+   "origin_last": 26203,
+   "n_origins": 2972,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F3",
+   "period": "validation",
+   "task": "status",
+   "h": 12,
+   "origin_first": 23232,
+   "origin_last": 26195,
+   "n_origins": 2964,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F4",
+   "period": "train",
+   "task": "flow",
+   "h": 1,
+   "origin_first": 0,
+   "origin_last": 26207,
+   "n_origins": 26208,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F4",
+   "period": "train",
+   "task": "flow",
+   "h": 2,
+   "origin_first": 0,
+   "origin_last": 26206,
+   "n_origins": 26207,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F4",
+   "period": "train",
+   "task": "flow",
+   "h": 4,
+   "origin_first": 0,
+   "origin_last": 26204,
+   "n_origins": 26205,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F4",
+   "period": "train",
+   "task": "flow",
+   "h": 12,
+   "origin_first": 0,
+   "origin_last": 26196,
+   "n_origins": 26197,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F4",
+   "period": "train",
+   "task": "status",
+   "h": 1,
+   "origin_first": 0,
+   "origin_last": 26206,
+   "n_origins": 26207,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F4",
+   "period": "train",
+   "task": "status",
+   "h": 2,
+   "origin_first": 0,
+   "origin_last": 26205,
+   "n_origins": 26206,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F4",
+   "period": "train",
+   "task": "status",
+   "h": 4,
+   "origin_first": 0,
+   "origin_last": 26203,
+   "n_origins": 26204,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F4",
+   "period": "train",
+   "task": "status",
+   "h": 12,
+   "origin_first": 0,
+   "origin_last": 26195,
+   "n_origins": 26196,
+   "last_target_index": 26207,
+   "period_end_exclusive": 26208
+  },
+  {
+   "fold": "F4",
+   "period": "validation",
+   "task": "flow",
+   "h": 1,
+   "origin_first": 26208,
+   "origin_last": 29183,
+   "n_origins": 2976,
+   "last_target_index": 29183,
+   "period_end_exclusive": 29184
+  },
+  {
+   "fold": "F4",
+   "period": "validation",
+   "task": "flow",
+   "h": 2,
+   "origin_first": 26208,
+   "origin_last": 29182,
+   "n_origins": 2975,
+   "last_target_index": 29183,
+   "period_end_exclusive": 29184
+  },
+  {
+   "fold": "F4",
+   "period": "validation",
+   "task": "flow",
+   "h": 4,
+   "origin_first": 26208,
+   "origin_last": 29180,
+   "n_origins": 2973,
+   "last_target_index": 29183,
+   "period_end_exclusive": 29184
+  },
+  {
+   "fold": "F4",
+   "period": "validation",
+   "task": "flow",
+   "h": 12,
+   "origin_first": 26208,
+   "origin_last": 29172,
+   "n_origins": 2965,
+   "last_target_index": 29183,
+   "period_end_exclusive": 29184
+  },
+  {
+   "fold": "F4",
+   "period": "validation",
+   "task": "status",
+   "h": 1,
+   "origin_first": 26208,
+   "origin_last": 29182,
+   "n_origins": 2975,
+   "last_target_index": 29183,
+   "period_end_exclusive": 29184
+  },
+  {
+   "fold": "F4",
+   "period": "validation",
+   "task": "status",
+   "h": 2,
+   "origin_first": 26208,
+   "origin_last": 29181,
+   "n_origins": 2974,
+   "last_target_index": 29183,
+   "period_end_exclusive": 29184
+  },
+  {
+   "fold": "F4",
+   "period": "validation",
+   "task": "status",
+   "h": 4,
+   "origin_first": 26208,
+   "origin_last": 29179,
+   "n_origins": 2972,
+   "last_target_index": 29183,
+   "period_end_exclusive": 29184
+  },
+  {
+   "fold": "F4",
+   "period": "validation",
+   "task": "status",
+   "h": 12,
+   "origin_first": 26208,
+   "origin_last": 29171,
+   "n_origins": 2964,
+   "last_target_index": 29183,
+   "period_end_exclusive": 29184
+  }
+ ],
+ "roles": {
+  "F1_F4": "development (baselines, features, components, hyperparameters, early stopping)",
+  "official_validation": "confirmation of a limited number of pre-registered contenders (already partly characterised in C0 audits / trivial smoke tests)",
+  "official_test": "locked; frozen final candidates and pre-registered comparators only"
+ },
+ "sha256_16": "c831b1ae5345fe16"
+}

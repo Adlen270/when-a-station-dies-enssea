@@ -1,0 +1,40 @@
+stage,item,profiled_config,measured,models,epochs,origin_fraction,scenario,gpu_hours
+C3,"temporal GRU L96 (3 heads), 4 folds x 1 seed",gru_L96_G0_heads3,True,1,15,1.0,upper,1.8037278890609738
+C3,"temporal GRU L96 (3 heads), 4 folds x 1 seed",gru_L96_G0_heads3,True,1,8,1.0,typical,0.9619882074991861
+C3,"temporal GRU L96 (3 heads), 4 folds x 1 seed",gru_L96_G0_heads3,True,1,8,0.125,subsampled_1_8,0.12024852593739827
+C3,"patch encoder L672 (multi-resolution proxy), 4 folds x 1 seed",patch16_L672_G0_heads3,True,1,15,1.0,upper,2.3047600626945495
+C3,"patch encoder L672 (multi-resolution proxy), 4 folds x 1 seed",patch16_L672_G0_heads3,True,1,8,1.0,typical,1.2292053667704264
+C3,"patch encoder L672 (multi-resolution proxy), 4 folds x 1 seed",patch16_L672_G0_heads3,True,1,8,0.125,subsampled_1_8,0.1536506708463033
+C3,"single-task references M0 (3 models), 4 folds x 1 seed",gru_L96_G0_head1,True,3,15,1.0,upper,5.46564348936081
+C3,"single-task references M0 (3 models), 4 folds x 1 seed",gru_L96_G0_head1,True,3,8,1.0,typical,2.9150098609924315
+C3,"single-task references M0 (3 models), 4 folds x 1 seed",gru_L96_G0_head1,True,3,8,0.125,subsampled_1_8,0.36437623262405394
+C5,"MTL screening M1 (~2 models) + M2, 4 folds x 1 seed",gru_L96_G0_heads3,True,3,15,1.0,upper,5.4111836671829225
+C5,"MTL screening M1 (~2 models) + M2, 4 folds x 1 seed",gru_L96_G0_heads3,True,3,8,1.0,typical,2.885964622497559
+C5,"MTL screening M1 (~2 models) + M2, 4 folds x 1 seed",gru_L96_G0_heads3,True,3,8,0.125,subsampled_1_8,0.36074557781219485
+C5,"GRAPH screening G1, G2, G3, 2 random controls (1 graph), 4 folds x 1 seed",gru_L96_G1_heads3,True,5,15,1.0,upper,9.051136791706083
+C5,"GRAPH screening G1, G2, G3, 2 random controls (1 graph), 4 folds x 1 seed",gru_L96_G1_heads3,True,5,8,1.0,typical,4.8272729555765785
+C5,"GRAPH screening G1, G2, G3, 2 random controls (1 graph), 4 folds x 1 seed",gru_L96_G1_heads3,True,5,8,0.125,subsampled_1_8,0.6034091194470723
+C5,"GRAPH screening G4 (2 graphs), 4 folds x 1 seed",gru_L96_G4_heads3,True,1,15,1.0,upper,1.9103734731674191
+C5,"GRAPH screening G4 (2 graphs), 4 folds x 1 seed",gru_L96_G4_heads3,True,1,8,1.0,typical,1.0188658523559568
+C5,"GRAPH screening G4 (2 graphs), 4 folds x 1 seed",gru_L96_G4_heads3,True,1,8,0.125,subsampled_1_8,0.1273582315444946
+C5,"REGIME R0, R1, 4 folds x 1 seed",gru_L96_G0_heads3,True,2,15,1.0,upper,3.6074557781219476
+C5,"REGIME R0, R1, 4 folds x 1 seed",gru_L96_G0_heads3,True,2,8,1.0,typical,1.9239764149983722
+C5,"REGIME R0, R1, 4 folds x 1 seed",gru_L96_G0_heads3,True,2,8,0.125,subsampled_1_8,0.24049705187479653
+C5,promoted configs: 6 x 3 seeds x 4 folds,gru_L96_G4_heads3,True,18,15,1.0,upper,34.386722517013546
+C5,promoted configs: 6 x 3 seeds x 4 folds,gru_L96_G4_heads3,True,18,8,1.0,typical,18.339585342407226
+C5,promoted configs: 6 x 3 seeds x 4 folds,gru_L96_G4_heads3,True,18,8,0.125,subsampled_1_8,2.292448167800903
+C6,confirmation: 6 contenders x 3 seeds on official train,gru_L96_G4_heads3,True,18,15,1.0,upper,11.605518849492073
+C6,confirmation: 6 contenders x 3 seeds on official train,gru_L96_G4_heads3,True,18,8,1.0,typical,6.189610053062439
+C6,confirmation: 6 contenders x 3 seeds on official train,gru_L96_G4_heads3,True,18,8,0.125,subsampled_1_8,0.7737012566328049
+C6,final: 3 candidates x 3 seeds on train+validation,gru_L96_G4_heads3,True,9,15,1.0,upper,6.994571966528891
+C6,final: 3 candidates x 3 seeds on train+validation,gru_L96_G4_heads3,True,9,8,1.0,typical,3.7304383821487423
+C6,final: 3 candidates x 3 seeds on train+validation,gru_L96_G4_heads3,True,9,8,0.125,subsampled_1_8,0.4663047977685928
+C6,ablations: 6 x 1 seed on official train,gru_L96_G4_heads3,True,6,15,1.0,upper,3.868506283164024
+C6,ablations: 6 x 1 seed on official train,gru_L96_G4_heads3,True,6,8,1.0,typical,2.063203351020813
+C6,ablations: 6 x 1 seed on official train,gru_L96_G4_heads3,True,6,8,0.125,subsampled_1_8,0.2579004188776016
+C4,residual inference: 3 baselines on fold validation,gru_L96_G0_heads3,True,3,1,,upper,0.015108152747154234
+C4,residual inference: 3 baselines on fold validation,gru_L96_G0_heads3,True,3,1,,typical,0.015108152747154234
+C4,residual inference: 3 baselines on fold validation,gru_L96_G0_heads3,True,3,1,,subsampled_1_8,0.015108152747154234
+C6,robustness inference: 6 models x 13 corruption scenarios on official validation,gru_L96_G4_heads3,True,78,1,,upper,0.18415097522735593
+C6,robustness inference: 6 models x 13 corruption scenarios on official validation,gru_L96_G4_heads3,True,78,1,,typical,0.18415097522735593
+C6,robustness inference: 6 models x 13 corruption scenarios on official validation,gru_L96_G4_heads3,True,78,1,,subsampled_1_8,0.18415097522735593

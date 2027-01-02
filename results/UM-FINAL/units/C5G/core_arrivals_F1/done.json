@@ -1,0 +1,9 @@
+{
+ "uid": "core/arrivals/F1",
+ "key": "49d06c8acdcd3d36",
+ "stage": "C5G",
+ "seconds": 0.23,
+ "estimate_s": 0.6,
+ "utc": "2026-12-27T03:53:56Z",
+ "kind": "core"
+}

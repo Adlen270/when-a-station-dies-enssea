@@ -1,0 +1,112 @@
+{
+ "version": "UM-POST-v1",
+ "label": "post-test supplementary analysis",
+ "sessions": [
+  {
+   "start_utc": "2026-12-27T17:24:13Z",
+   "start": 1798391953.3248196,
+   "last": 1798392522.2871068,
+   "rate": 2.73,
+   "balance_at_start": 15.48,
+   "pre_cell_minutes": 5.0
+  },
+  {
+   "start_utc": "2026-12-27T17:33:01Z",
+   "start": 1798392481.2664316,
+   "last": 1798402998.405656,
+   "rate": 2.73,
+   "balance_at_start": 15.21,
+   "pre_cell_minutes": 5.0
+  }
+ ],
+ "experiments": {
+  "POST-01": {
+   "state": "done"
+  },
+  "POST-02": {
+   "state": "done"
+  },
+  "POST-03": {
+   "state": "done"
+  },
+  "POST-04": {
+   "state": "done"
+  },
+  "POST-05": {
+   "state": "done"
+  }
+ },
+ "events": [
+  {
+   "utc": "2026-12-27T17:33:23Z",
+   "experiment": "POST-01",
+   "state": "running",
+   "note": "",
+   "spent_cu": 0.676
+  },
+  {
+   "utc": "2026-12-27T17:48:15Z",
+   "experiment": "POST-01",
+   "state": "done",
+   "note": "departures/F1; departures/F2; departures/F3; departures/F4; arrivals/F1; arrivals/F2; arrivals/F3; arrivals/F4",
+   "spent_cu": 1.352
+  },
+  {
+   "utc": "2026-12-27T17:48:16Z",
+   "experiment": "POST-02",
+   "state": "running",
+   "note": "",
+   "spent_cu": 1.353
+  },
+  {
+   "utc": "2026-12-27T18:20:10Z",
+   "experiment": "POST-02",
+   "state": "done",
+   "note": "F1:done; F2:done; F3:done; F4:done",
+   "spent_cu": 2.804
+  },
+  {
+   "utc": "2026-12-27T18:20:11Z",
+   "experiment": "POST-03",
+   "state": "running",
+   "note": "",
+   "spent_cu": 2.805
+  },
+  {
+   "utc": "2026-12-27T18:54:46Z",
+   "experiment": "POST-03",
+   "state": "done",
+   "note": "F1:done; F2:done; F3:done; F4:done",
+   "spent_cu": 4.379
+  },
+  {
+   "utc": "2026-12-27T18:54:47Z",
+   "experiment": "POST-04",
+   "state": "running",
+   "note": "",
+   "spent_cu": 4.38
+  },
+  {
+   "utc": "2026-12-27T19:46:18Z",
+   "experiment": "POST-04",
+   "state": "done",
+   "note": "F1:done; F4:done",
+   "spent_cu": 6.724
+  },
+  {
+   "utc": "2026-12-27T19:46:20Z",
+   "experiment": "POST-05",
+   "state": "running",
+   "note": "",
+   "spent_cu": 6.725
+  },
+  {
+   "utc": "2026-12-27T20:23:16Z",
+   "experiment": "POST-05",
+   "state": "done",
+   "note": "F1:done",
+   "spent_cu": 8.405
+  }
+ ],
+ "first_balance": 15.48
+}

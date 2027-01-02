@@ -1,0 +1,24 @@
+{
+ "experiment_id": "UM-C1-C",
+ "question": "Which tasks share information and which contain distinct mechanisms?",
+ "hypotheses": {
+  "H-C1": "arrivals and departures share deseasonalised variation",
+  "H-C2": "inventory/status carries information about future flows not in flow history (demand censoring at empty/full)",
+  "H-C3": "cross-task information depends on horizon",
+  "H-C4": "empty/full transitions behave differently from normal conditions"
+ },
+ "variables": "departure/arrival residuals, bikes and docks at status instants, status class with cls_valid, age, reliability",
+ "population": "training; operational origins for status-conditioned analyses; jointly valid task cells",
+ "measurements": "residual correlations and lead-lag CCF; conditional mean residual by fill bin; plug-in conditional cross-entropy (fit discovery, score confirmation); transition matrices; inventory balance residual between consecutive fresh observations",
+ "controls": "calendar-conditioned residuals (discovery reference; same-block reference for the fill-conditioned contrast); mid-fill (0.3-0.7] reference bin; daytime-only strata; station-activity stratification via per-station clusters",
+ "minimum_effects": {
+  "H-C1": "median hourly residual corr(dep, arr) after network-factor removal >= 0.10, CI > 0, positive in confirmation",
+  "H-C2": "daytime departures at empty minus mid-fill <= -10% of expected departures (CI excludes 0) and arrivals at full likewise",
+  "H-C3": "information gain of fill bin over class differs between h=1 and h=12 (non-overlapping CIs)",
+  "H-C4": "recent net-flow residual adds >= 0.005 bits beyond class and fill (CI > 0)"
+ },
+ "uncertainty": "cluster bootstrap over stations (1,000)",
+ "acceptance": "candidate only if the criterion holds on confirmation (out-of-block) data",
+ "budget": "< 5 min L4",
+ "registered_utc": "2026-12-24T15:41:19Z"
+}

@@ -1,0 +1,12 @@
+{
+ "uid": "g2/func/departures/F4",
+ "key": "dc70988f751aa6a1",
+ "stage": "C5G",
+ "seconds": 10.53,
+ "estimate_s": 14.1,
+ "utc": "2026-12-27T03:51:57Z",
+ "kind": "func",
+ "n_params": 2641,
+ "epochs": 2,
+ "final_train_loss": 0.34053431694669895
+}

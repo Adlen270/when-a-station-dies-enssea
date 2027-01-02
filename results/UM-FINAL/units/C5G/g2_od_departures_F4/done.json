@@ -1,0 +1,12 @@
+{
+ "uid": "g2/od/departures/F4",
+ "key": "806fa488a155c029",
+ "stage": "C5G",
+ "seconds": 10.52,
+ "estimate_s": 13.8,
+ "utc": "2026-12-27T03:51:46Z",
+ "kind": "od",
+ "n_params": 2641,
+ "epochs": 2,
+ "final_train_loss": 0.3406987474089595
+}

@@ -1,0 +1,35 @@
+{
+ "sessions": [
+  {
+   "start_utc": "2026-12-26T00:01:59Z",
+   "seconds": 5320.3,
+   "events": [
+    {
+     "utc": "2026-12-26T00:10:53Z",
+     "kind": "preflight_done",
+     "what": "preflight",
+     "minutes_left": 143.8
+    }
+   ],
+   "units_estimate": 4.035
+  }
+ ],
+ "units": [
+  {
+   "utc": "2026-12-25T23:42:49Z",
+   "units_before": 65.61,
+   "units_after": null,
+   "units_per_hour": 2.73,
+   "note": "session start, MODE=default",
+   "spent": null
+  },
+  {
+   "utc": "2026-12-26T00:01:21Z",
+   "units_before": 65.17,
+   "units_after": null,
+   "units_per_hour": 2.73,
+   "note": "session start, MODE=default",
+   "spent": null
+  }
+ ]
+}

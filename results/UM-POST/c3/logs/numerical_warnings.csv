@@ -1,0 +1,8 @@
+2026-12-27T19:46:18Z,B09/departures/F4/s1,"inner epoch 7: 1 optimizer steps skipped by the fp16 GradScaler (overflow)"
+2026-12-27T19:46:18Z,B09/departures/F4/s1,"inner epoch 7: 1 steps with non-finite gradient norm"
+2026-12-27T19:46:18Z,B09/departures/F4/s1,"inner epoch 8: 1 optimizer steps skipped by the fp16 GradScaler (overflow)"
+2026-12-27T19:46:18Z,B09/departures/F4/s1,"inner epoch 8: 1 steps with non-finite gradient norm"
+2026-12-27T19:46:18Z,B09/departures/F4/s1,"refit epoch 7: 1 optimizer steps skipped by the fp16 GradScaler (overflow)"
+2026-12-27T19:46:18Z,B09/departures/F4/s1,"refit epoch 7: 1 steps with non-finite gradient norm"
+2026-12-27T19:46:18Z,B09/departures/F4/s1,"refit epoch 8: 1 optimizer steps skipped by the fp16 GradScaler (overflow)"
+2026-12-27T19:46:18Z,B09/departures/F4/s1,"refit epoch 8: 1 steps with non-finite gradient norm"

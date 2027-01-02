@@ -1,0 +1,32 @@
+{
+ "model": "B02",
+ "task": "departures",
+ "seconds": 0.2,
+ "tag": "official_validation",
+ "period": "VAL",
+ "period_rows": [
+  29184,
+  35040
+ ],
+ "utc": "2026-12-27T08:08:48Z",
+ "numerics": {
+  "cells": 28108800,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 16573448,
+  "negative": 0,
+  "zero_forecasts_in_mask": 16565747,
+  "rate_model": false,
+  "min_rate": 0.0,
+  "max_rate": 66.0,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "n_cells": 28090800,
+ "eval_key": "246f22f2ec4a76b42b7161baca00feb799bf269584f152c385470df29db96786",
+ "files": {
+  "metrics.csv": "03f4f8172684abc1c49fc4b017ac8fc06a530f223171c74afdbf7212dd5daed9",
+  "eval_extras.npz": "5801397f9f958945fc5b88013cf0107165a54a73c188c915ca8ada0d22a66c03",
+  "pred.npz": "105c8de14b76f7ee77209dd58a6a876ab6ddfa38f51ca223fbbec7752523ea90"
+ }
+}

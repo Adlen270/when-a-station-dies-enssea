@@ -1,0 +1,36 @@
+{
+ "definition": "0.5 B05 + 0.5 B09",
+ "tag": "official_validation",
+ "parts": [
+  "aae2cd35a89b676354b581d050e51ec5ca5e723bc3c2caf2f6baabac205338c3",
+  "478efd1c31d88f7fe5b003bddf59ad196de2bd5e1d5a5999bf40e01f06c837f8"
+ ],
+ "model": "BLEND",
+ "task": "arrivals",
+ "period": "VAL",
+ "period_rows": [
+  29184,
+  35040
+ ],
+ "utc": "2026-12-27T08:19:35Z",
+ "numerics": {
+  "cells": 28108800,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 0,
+  "negative": 0,
+  "zero_forecasts_in_mask": 0,
+  "rate_model": true,
+  "min_rate": 1.7107371604652144e-05,
+  "max_rate": 25.311492919921875,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "n_cells": 28090800,
+ "eval_key": "eef029b1365246f45ca198c51afcab7b3ae1dd175750605adcb1754e4f078dcb",
+ "files": {
+  "metrics.csv": "dcdd6cf0b02f744788bea13332eb66e93eeff00e85f9792055e6334d670ed678",
+  "eval_extras.npz": "bbeaab0ae5fa3c4af022a0f569036cad491c4a2f1ea8cabc12ac6b3a3082fa76",
+  "pred.npz": "7378d7d98a03f724f15b06e5614540dd958e53ed5398bf0ab5d86361f8ba0cdd"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "departures": {
+  "graph_necessity": "practically_equivalent",
+  "beneficial_graphs": [],
+  "vs_self": {
+   "geo": "practically_equivalent",
+   "od": "practically_equivalent",
+   "func": "practically_equivalent",
+   "random_deg": "practically_equivalent",
+   "random_dist": "practically_equivalent",
+   "network": "practically_equivalent",
+   "adaptive": "practically_equivalent",
+   "core": "practically_equivalent"
+  },
+  "subgroup_only_benefits": [],
+  "controls": {
+   "geo": {
+    "self": "practically_equivalent",
+    "random_deg": "practically_equivalent",
+    "random_dist": "practically_equivalent",
+    "network": "practically_equivalent"
+   },
+   "od": {
+    "self": "practically_equivalent",
+    "random_deg": "practically_equivalent",
+    "random_dist": "practically_equivalent",
+    "network": "practically_equivalent"
+   },
+   "func": {
+    "self": "practically_equivalent",
+    "random_deg": "practically_equivalent",
+    "random_dist": "practically_equivalent",
+    "network": "practically_equivalent"
+   },
+   "adaptive": {
+    "self": "practically_equivalent",
+    "random_deg": "practically_equivalent",
+    "random_dist": "practically_equivalent",
+    "network": "practically_equivalent"
+   }
+  },
+  "missing_controls": [],
+  "rule": "beneficial only if a graph-specific branch beats the own-history branch AND both matched random controls AND network pooling (MAE and RMSE / macro-F1); a missing control comparison -> inconclusive; equivalence only by the equivalence criterion",
+  "scope": "frozen RASP-Net core + residual branch, this network and period; not a universal claim about spatial dependence"
+ },
+ "arrivals": {
+  "graph_necessity": "practically_equivalent",
+  "beneficial_graphs": [],
+  "vs_self": {
+   "geo": "practically_equivalent",
+   "od": "practically_equivalent",
+   "func": "practically_equivalent",
+   "random_deg": "practically_equivalent",
+   "random_dist": "practically_equivalent",
+   "network": "practically_equivalent",
+   "adaptive": "practically_equivalent",
+   "core": "practically_equivalent"
+  },
+  "subgroup_only_benefits": [],
+  "controls": {
+   "geo": {
+    "self": "practically_equivalent",
+    "random_deg": "practically_equivalent",
+    "random_dist": "practically_equivalent",
+    "network": "practically_equivalent"
+   },
+   "od": {
+    "self": "practically_equivalent",
+    "random_deg": "practically_equivalent",
+    "random_dist": "practically_equivalent",
+    "network": "practically_equivalent"
+   },
+   "func": {
+    "self": "practically_equivalent",
+    "random_deg": "practically_equivalent",
+    "random_dist": "practically_equivalent",
+    "network": "practically_equivalent"
+   },
+   "adaptive": {
+    "self": "practically_equivalent",
+    "random_deg": "practically_equivalent",
+    "random_dist": "practically_equivalent",
+    "network": "practically_equivalent"
+   }
+  },
+  "missing_controls": [],
+  "rule": "beneficial only if a graph-specific branch beats the own-history branch AND both matched random controls AND network pooling (MAE and RMSE / macro-F1); a missing control comparison -> inconclusive; equivalence only by the equivalence criterion",
+  "scope": "frozen RASP-Net core + residual branch, this network and period; not a universal claim about spatial dependence"
+ },
+ "status": {
+  "graph_necessity": "practically_equivalent",
+  "beneficial_graphs": [],
+  "vs_self": {
+   "geo": "practically_equivalent",
+   "od": "practically_equivalent",
+   "random_deg": "practically_equivalent",
+   "random_dist": "practically_equivalent",
+   "network": "practically_equivalent",
+   "core": "practically_equivalent"
+  },
+  "subgroup_only_benefits": [
+   "geo|activity_high"
+  ],
+  "controls": {
+   "geo": {
+    "self": "practically_equivalent",
+    "random_deg": "practically_equivalent",
+    "random_dist": "practically_equivalent",
+    "network": "practically_equivalent"
+   },
+   "od": {
+    "self": "practically_equivalent",
+    "random_deg": "practically_equivalent",
+    "random_dist": "practically_equivalent",
+    "network": "practically_equivalent"
+   }
+  },
+  "missing_controls": [],
+  "rule": "beneficial only if a graph-specific branch beats the own-history branch AND both matched random controls AND network pooling (MAE and RMSE / macro-F1); a missing control comparison -> inconclusive; equivalence only by the equivalence criterion",
+  "scope": "frozen RASP-Net core + residual branch, this network and period; not a universal claim about spatial dependence"
+ }
+}

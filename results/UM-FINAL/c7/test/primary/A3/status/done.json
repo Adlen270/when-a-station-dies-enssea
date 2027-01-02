@@ -1,0 +1,37 @@
+{
+ "model": "A3",
+ "task": "status",
+ "checkpoint": "/content/drive/MyDrive/UM-C5/jobs/A3/status/F4_s0/final_model.pt",
+ "sha256": "efbd4cbe260d2f5acadfaabe91cbe64fc815093ce73721db550d9fae900e79d5",
+ "job_key": "182e5f3fb0878b4d",
+ "best_epoch": 4,
+ "train_seconds": 763.62,
+ "fit_end": 26208,
+ "state": {},
+ "role": "research_arm_F4_checkpoint",
+ "seconds": 13.0,
+ "tag": "final_test_primary",
+ "period": "TEST",
+ "period_rows": [
+  35040,
+  40896
+ ],
+ "utc": "2026-12-27T08:37:45Z",
+ "numerics": {
+  "cells": 28108800,
+  "nan": 0,
+  "inf": 0,
+  "prob_out_of_range": 0,
+  "max_row_sum_dev": 1.7881393432617188e-07,
+  "min_prob": 2.7099548597980458e-17,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "n_cells": 26933018,
+ "eval_key": "95efd766ec43d86a18411b0cd6715b345d11a3941947a734a224f252b70a54cc",
+ "files": {
+  "metrics.csv": "0605e0a688d2363cad95904a90b5061ccdb696b61ca7faca359e0ebea41e5c9a",
+  "eval_extras.npz": "7a732f11f4ef8e0cc6473e2d1b68d427b27683267cd7e1494a4cb71ed2360e0b",
+  "pred.npz": "c088cea983cae3dc6e740d2d4d7c3d64a4e6c7a0b151bd0659ea0218178394c3"
+ }
+}

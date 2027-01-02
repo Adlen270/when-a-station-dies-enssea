@@ -1,0 +1,24 @@
+{
+ "experiment_id": "UM-C1-A",
+ "question": "Which historical time scales and temporal dependencies carry potentially useful information per task and horizon?",
+ "hypotheses": {
+  "H-A1": "relevant memory (lookback knee) differs across horizons",
+  "H-A2": "stations have heterogeneous temporal dependence (stable groups)",
+  "H-A3": "short-term and periodic (same-slot previous days) information are complementary",
+  "H-A4": "part of raw dependence disappears after removing training-only seasonal reference"
+ },
+ "variables": "departures/arrivals per 15-min bin, flow_time_valid; status reliability for sensitivity",
+ "population": "all 1,200 stations, training rows only; discovery [0,19488) fit, confirmation [19488,29184) out-of-block; linear-information on an activity-stratified 240-station sample (seed 0)",
+ "measurements": "masked ACF/PACF-free YW linear information; periodogram; Morlet CWT (3 documented stations); conditional MI",
+ "controls": "Poisson draws from the discovery seasonal reference (seasonality-preserving null); CMI at a 28-day same-slot shift; identical masks across representations",
+ "minimum_effects": {
+  "H-A1": "median OOS lookback knee differs by >= 2x between h=1 and h=12",
+  "H-A2": "silhouette >= 0.25 and discovery->confirmation cluster consistency >= 0.70",
+  "H-A3": "median OOS R2 gain of seasonal lags over raw16 >= 0.005 with station-bootstrap CI > 0 and positive in discovery",
+  "H-A4": "median seasonal-null share of raw lag-1 ACF >= 0.5"
+ },
+ "uncertainty": "station bootstrap (1,000) for medians; 4 chronological blocks for stability; BH-FDR 5% for per-station tests",
+ "acceptance": "candidate only if magnitude criterion met, control does not explain it, and same direction in discovery and confirmation",
+ "budget": "< 6 min L4",
+ "registered_utc": "2026-12-24T15:38:28Z"
+}

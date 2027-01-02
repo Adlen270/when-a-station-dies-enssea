@@ -1,0 +1,45 @@
+{
+ "n": 1200,
+ "symmetric": true,
+ "nnz_offdiag": 13592,
+ "degree_min": 10,
+ "degree_max": 17,
+ "lambda_max": 1.9999998109337613,
+ "transition_fwd_equals_bwd": true,
+ "weight_quantiles": [
+  3.0684978520870585e-30,
+  1.4845900481175203e-10,
+  3.5561384379434458e-06,
+  0.00031142904481384903,
+  0.01306883106008172,
+  0.18718500286340647,
+  0.9324788451194763
+ ],
+ "fixed_graph": "C0 static distance kNN Gaussian kernel (cache static/adjacency_distance.npy)",
+ "stats": {
+  "n": 1200,
+  "self_weight_mean": 0.0,
+  "density_gt_uniform": 0.004153461217681401,
+  "density_gt_1e3": 0.004866555462885738,
+  "weight_quantiles": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.08060822635889053,
+   0.9324788451194763
+  ],
+  "row_entropy_mean": 0.9445027713414985,
+  "effective_neighbours_median": 2.6311882558502235,
+  "in_strength_cv": 0.9390802071845025,
+  "in_strength_max_over_mean": 7.329807654732301,
+  "symmetry": 0.2620265642692907,
+  "top5_mass": 0.9900106685936909,
+  "top10_mass": 0.9999401856418926,
+  "mass_weighted_distance_km": 0.2315149797528307,
+  "top10_median_distance_km": 0.40317919850349426,
+  "all_pairs_median_distance_km": 6.007116794586182,
+  "mass_on_geographic_edges": 1.0,
+  "top10_overlap_with_geographic": 1.0
+ }
+}

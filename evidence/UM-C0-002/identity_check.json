@@ -1,0 +1,128 @@
+{
+ "experiment_id": "UM-C0-002",
+ "component": "identity_check",
+ "station_month_cross": [
+  {
+   "month": "202411",
+   "status_absent": 0,
+   "zero_trips": 1,
+   "both": 0,
+   "absent_with_trips": 0,
+   "present_zero_trips": 1
+  },
+  {
+   "month": "202412",
+   "status_absent": 0,
+   "zero_trips": 0,
+   "both": 0,
+   "absent_with_trips": 0,
+   "present_zero_trips": 0
+  },
+  {
+   "month": "202501",
+   "status_absent": 0,
+   "zero_trips": 0,
+   "both": 0,
+   "absent_with_trips": 0,
+   "present_zero_trips": 0
+  },
+  {
+   "month": "202502",
+   "status_absent": 0,
+   "zero_trips": 0,
+   "both": 0,
+   "absent_with_trips": 0,
+   "present_zero_trips": 0
+  },
+  {
+   "month": "202503",
+   "status_absent": 0,
+   "zero_trips": 0,
+   "both": 0,
+   "absent_with_trips": 0,
+   "present_zero_trips": 0
+  },
+  {
+   "month": "202504",
+   "status_absent": 0,
+   "zero_trips": 0,
+   "both": 0,
+   "absent_with_trips": 0,
+   "present_zero_trips": 0
+  },
+  {
+   "month": "202505",
+   "status_absent": 0,
+   "zero_trips": 0,
+   "both": 0,
+   "absent_with_trips": 0,
+   "present_zero_trips": 0
+  },
+  {
+   "month": "202506",
+   "status_absent": 0,
+   "zero_trips": 0,
+   "both": 0,
+   "absent_with_trips": 0,
+   "present_zero_trips": 0
+  },
+  {
+   "month": "202507",
+   "status_absent": 0,
+   "zero_trips": 0,
+   "both": 0,
+   "absent_with_trips": 0,
+   "present_zero_trips": 0
+  },
+  {
+   "month": "202508",
+   "status_absent": 0,
+   "zero_trips": 0,
+   "both": 0,
+   "absent_with_trips": 0,
+   "present_zero_trips": 0
+  },
+  {
+   "month": "202509",
+   "status_absent": 14,
+   "zero_trips": 14,
+   "both": 14,
+   "absent_with_trips": 0,
+   "present_zero_trips": 0
+  },
+  {
+   "month": "202510",
+   "status_absent": 15,
+   "zero_trips": 15,
+   "both": 15,
+   "absent_with_trips": 0,
+   "present_zero_trips": 0
+  },
+  {
+   "month": "202511",
+   "status_absent": 25,
+   "zero_trips": 23,
+   "both": 22,
+   "absent_with_trips": 3,
+   "present_zero_trips": 1
+  },
+  {
+   "month": "202512",
+   "status_absent": 20,
+   "zero_trips": 20,
+   "both": 16,
+   "absent_with_trips": 4,
+   "present_zero_trips": 4
+  }
+ ],
+ "stations_with_any_absent_or_zero_month": 48,
+ "reidentification": {
+  "station_months_checked": 79,
+  "status_same_nuid_other_id": 7,
+  "status_same_name_other_id": 6,
+  "status_other_within_75m": 9,
+  "trip_same_name_other_code": 5,
+  "trip_other_code_within_75m": 2
+ },
+ "trip_identity_flags_reviewed": 21
+}

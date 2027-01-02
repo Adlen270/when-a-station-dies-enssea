@@ -1,0 +1,14 @@
+# Campaign records are hashed byte-for-byte (selection seal, inventories): never convert their line endings.
+results/UM-FINAL/** -text
+
+# Supplementary evidence and frozen reference hashes are byte exact.
+results/UM-POST/** -text
+experiments/UM-POST/reference/** -text
+notebooks/UM-POST_Supplementary.ipynb -text
+
+# Windows batch files need their CRLF line endings on every system.
+*.cmd -text
+
+# Exact copies of earlier pages and of the previous applications.
+docs/archive/2026-12-27_559dc98/** -text
+app/previous_versions/streamlit_*/** -text

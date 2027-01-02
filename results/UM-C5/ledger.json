@@ -1,0 +1,23 @@
+{
+ "entries": [
+  {
+   "what": "contract_checks",
+   "seconds": 15.75,
+   "utc": "2026-12-26T15:24:16Z",
+   "session": "2026-12-26T15:23:58Z"
+  },
+  {
+   "what": "c5_checks",
+   "seconds": 16.6,
+   "utc": "2026-12-26T15:24:50Z",
+   "session": "2026-12-26T15:23:58Z"
+  },
+  {
+   "what": "profile",
+   "seconds": 69.61,
+   "utc": "2026-12-26T15:26:00Z",
+   "session": "2026-12-26T15:23:58Z",
+   "kind": "profile"
+  }
+ ]
+}

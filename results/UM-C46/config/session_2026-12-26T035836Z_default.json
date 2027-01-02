@@ -1,0 +1,101 @@
+{
+ "utc": "2026-12-26T03:58:36Z",
+ "mode": "default",
+ "settings": {
+  "units_budget": 3.0,
+  "units_per_hour": 2.73,
+  "units_before": null,
+  "reserve_minutes": 6.0,
+  "folds": [
+   "F1",
+   "F2",
+   "F3",
+   "F4"
+  ],
+  "discovery_fold": "F1",
+  "run": [
+   "A",
+   "B",
+   "C"
+  ],
+  "probe_stride": 3,
+  "probe_iters": 60,
+  "boot": 1000,
+  "seed": 0,
+  "pilot_steps": 300,
+  "pilot_probe_every": 10,
+  "c3_dir": null,
+  "c3b_dir": null,
+  "verify_hashes": true,
+  "stations": null,
+  "graph_k": 10,
+  "occlusion_folds": [
+   "F1",
+   "F3"
+  ],
+  "corruption_folds": [
+   "F1"
+  ],
+  "fit_days": 56,
+  "threshold": 0.01,
+  "infer_stride": 2,
+  "pilot_batch": 8,
+  "resume": true,
+  "estimate_margin": 1.25,
+  "fit_stride": 3,
+  "newton_iters": 12,
+  "ridge": 0.001,
+  "spatial_h": [
+   1,
+   4,
+   12
+  ],
+  "corrupt_frac": 0.1,
+  "corrupt_bins": 12,
+  "gate_fit_cells": 100000,
+  "gate_steps": 100,
+  "gate_lr": 0.05,
+  "gate_ridge": 0.001,
+  "pilot_seeds": [
+   0,
+   1
+  ],
+  "pilot_affinity_every": 50,
+  "pilot_holdout": 96,
+  "pilot_eval_every": 100,
+  "param_tol": 0.05,
+  "local_cache": "/content/c46_local",
+  "load_models": [
+   "B02",
+   "B05",
+   "B09"
+  ],
+  "min_start_minutes": 3.0,
+  "resid_fit_cells": 200000,
+  "resid_windows": [
+   1,
+   4,
+   12
+  ]
+ },
+ "gpu": "NVIDIA L4",
+ "cuda": true,
+ "cache_verification": {
+  "outputs_compared": 22,
+  "manifest_mismatches": [],
+  "recomputed_mismatches": [],
+  "checks_equal": true,
+  "platform_normalisation": {
+   "retro/outage_intervals.csv": "identical",
+   "static/norm_stats.json": "identical",
+   "static/static_features.npy": "identical"
+  },
+  "root_extra": {
+   "selected_stations_1200.csv": "d230505f6002a097",
+   "processed_flows/OD_training_counts.npy": "3e3e7d9c9f906c30"
+  },
+  "seconds": 34.6
+ },
+ "c46_code_hash": "ed4ca33f5b8cd7a5",
+ "package_sha256": "8707eec40b022fd4cbfd7b331f39e8bf5327b16ab5f65638b328c8ecd01f63db"
+}

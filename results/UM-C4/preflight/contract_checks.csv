@@ -1,0 +1,73 @@
+fold,task,check,ok
+F1,departures,origins and targets inside the outer month (no official validation/test),True
+F1,departures,stored targets equal cache targets h=1,True
+F1,departures,stored targets equal cache targets h=2,True
+F1,departures,stored targets equal cache targets h=4,True
+F1,departures,stored targets equal cache targets h=12,True
+F1,departures,full population mask non-empty,True
+F1,arrivals,origins and targets inside the outer month (no official validation/test),True
+F1,arrivals,stored targets equal cache targets h=1,True
+F1,arrivals,stored targets equal cache targets h=2,True
+F1,arrivals,stored targets equal cache targets h=4,True
+F1,arrivals,stored targets equal cache targets h=12,True
+F1,arrivals,full population mask non-empty,True
+F1,status,origins and targets inside the outer month (no official validation/test),True
+F1,status,stored targets equal cache targets h=1,True
+F1,status,stored targets equal cache targets h=2,True
+F1,status,stored targets equal cache targets h=4,True
+F1,status,stored targets equal cache targets h=12,True
+F1,status,full population mask non-empty,True
+F2,departures,origins and targets inside the outer month (no official validation/test),True
+F2,departures,stored targets equal cache targets h=1,True
+F2,departures,stored targets equal cache targets h=2,True
+F2,departures,stored targets equal cache targets h=4,True
+F2,departures,stored targets equal cache targets h=12,True
+F2,departures,full population mask non-empty,True
+F2,arrivals,origins and targets inside the outer month (no official validation/test),True
+F2,arrivals,stored targets equal cache targets h=1,True
+F2,arrivals,stored targets equal cache targets h=2,True
+F2,arrivals,stored targets equal cache targets h=4,True
+F2,arrivals,stored targets equal cache targets h=12,True
+F2,arrivals,full population mask non-empty,True
+F2,status,origins and targets inside the outer month (no official validation/test),True
+F2,status,stored targets equal cache targets h=1,True
+F2,status,stored targets equal cache targets h=2,True
+F2,status,stored targets equal cache targets h=4,True
+F2,status,stored targets equal cache targets h=12,True
+F2,status,full population mask non-empty,True
+F3,departures,origins and targets inside the outer month (no official validation/test),True
+F3,departures,stored targets equal cache targets h=1,True
+F3,departures,stored targets equal cache targets h=2,True
+F3,departures,stored targets equal cache targets h=4,True
+F3,departures,stored targets equal cache targets h=12,True
+F3,departures,full population mask non-empty,True
+F3,arrivals,origins and targets inside the outer month (no official validation/test),True
+F3,arrivals,stored targets equal cache targets h=1,True
+F3,arrivals,stored targets equal cache targets h=2,True
+F3,arrivals,stored targets equal cache targets h=4,True
+F3,arrivals,stored targets equal cache targets h=12,True
+F3,arrivals,full population mask non-empty,True
+F3,status,origins and targets inside the outer month (no official validation/test),True
+F3,status,stored targets equal cache targets h=1,True
+F3,status,stored targets equal cache targets h=2,True
+F3,status,stored targets equal cache targets h=4,True
+F3,status,stored targets equal cache targets h=12,True
+F3,status,full population mask non-empty,True
+F4,departures,origins and targets inside the outer month (no official validation/test),True
+F4,departures,stored targets equal cache targets h=1,True
+F4,departures,stored targets equal cache targets h=2,True
+F4,departures,stored targets equal cache targets h=4,True
+F4,departures,stored targets equal cache targets h=12,True
+F4,departures,full population mask non-empty,True
+F4,arrivals,origins and targets inside the outer month (no official validation/test),True
+F4,arrivals,stored targets equal cache targets h=1,True
+F4,arrivals,stored targets equal cache targets h=2,True
+F4,arrivals,stored targets equal cache targets h=4,True
+F4,arrivals,stored targets equal cache targets h=12,True
+F4,arrivals,full population mask non-empty,True
+F4,status,origins and targets inside the outer month (no official validation/test),True
+F4,status,stored targets equal cache targets h=1,True
+F4,status,stored targets equal cache targets h=2,True
+F4,status,stored targets equal cache targets h=4,True
+F4,status,stored targets equal cache targets h=12,True
+F4,status,full population mask non-empty,True

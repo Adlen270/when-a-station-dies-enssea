@@ -1,0 +1,6 @@
+2026-12-27T18:20:09Z,A3-direct/departures/F4/s0,"inner epoch 4: 1 optimizer steps skipped by the fp16 GradScaler (overflow)"
+2026-12-27T18:20:09Z,A3-direct/departures/F4/s0,"inner epoch 4: 1 steps with non-finite gradient norm"
+2026-12-27T18:20:09Z,A3-direct/departures/F4/s0,"refit epoch 4: 1 optimizer steps skipped by the fp16 GradScaler (overflow)"
+2026-12-27T18:20:09Z,A3-direct/departures/F4/s0,"refit epoch 4: 1 steps with non-finite gradient norm"
+2026-12-27T18:54:46Z,A3/departures/F4/s1,"inner epoch 4: 1 optimizer steps skipped by the fp16 GradScaler (overflow)"
+2026-12-27T18:54:46Z,A3/departures/F4/s1,"inner epoch 4: 1 steps with non-finite gradient norm"

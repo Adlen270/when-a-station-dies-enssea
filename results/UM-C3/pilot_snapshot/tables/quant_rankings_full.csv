@@ -1,0 +1,21 @@
+task,horizon,metric,ranking_f32,ranking_f16,identical,fold
+departures,1,mae,B05 > B02 > B04 > B03 > B01,B05 > B02 > B04 > B03 > B01,True,F4
+departures,1,rmse,B05 > B02 > B04 > B03 > B01,B05 > B02 > B04 > B03 > B01,True,F4
+departures,2,mae,B05 > B02 > B04 > B03 > B01,B05 > B02 > B04 > B03 > B01,True,F4
+departures,2,rmse,B05 > B02 > B04 > B03 > B01,B05 > B02 > B04 > B03 > B01,True,F4
+departures,4,mae,B05 > B04 > B02 > B03 > B01,B05 > B04 > B02 > B03 > B01,True,F4
+departures,4,rmse,B05 > B04 > B02 > B03 > B01,B05 > B04 > B02 > B03 > B01,True,F4
+departures,12,mae,B05 > B04 > B03 > B01 > B02,B05 > B04 > B03 > B01 > B02,True,F4
+departures,12,rmse,B05 > B04 > B03 > B02 > B01,B05 > B04 > B03 > B02 > B01,True,F4
+arrivals,1,mae,B05 > B02 > B04 > B03 > B01,B05 > B02 > B04 > B03 > B01,True,F4
+arrivals,1,rmse,B05 > B02 > B04 > B03 > B01,B05 > B02 > B04 > B03 > B01,True,F4
+arrivals,2,mae,B05 > B02 > B04 > B03 > B01,B05 > B02 > B04 > B03 > B01,True,F4
+arrivals,2,rmse,B05 > B02 > B04 > B03 > B01,B05 > B02 > B04 > B03 > B01,True,F4
+arrivals,4,mae,B05 > B04 > B02 > B03 > B01,B05 > B04 > B02 > B03 > B01,True,F4
+arrivals,4,rmse,B05 > B04 > B02 > B03 > B01,B05 > B04 > B02 > B03 > B01,True,F4
+arrivals,12,mae,B05 > B04 > B03 > B01 > B02,B05 > B04 > B03 > B01 > B02,True,F4
+arrivals,12,rmse,B05 > B04 > B03 > B02 > B01,B05 > B04 > B03 > B02 > B01,True,F4
+status,1,macro_f1,B02 > B03 > B04 > B05 > B01,B02 > B03 > B04 > B05 > B01,True,F4
+status,2,macro_f1,B02 > B03 > B04 > B05 > B01,B02 > B03 > B04 > B05 > B01,True,F4
+status,4,macro_f1,B02 > B03 > B04 > B05 > B01,B02 > B03 > B04 > B05 > B01,True,F4
+status,12,macro_f1,B02 > B03 > B04 > B05 > B01,B02 > B03 > B04 > B05 > B01,True,F4

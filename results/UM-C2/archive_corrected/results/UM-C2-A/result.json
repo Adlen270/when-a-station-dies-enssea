@@ -1,0 +1,256 @@
+{
+ "manifest_sha": "c831b1ae5345fe16",
+ "min_cells_per_population": {
+  "dis_any_affected": 0,
+  "dis_any_neighbor": 10628,
+  "dis_confirmed_affected": 0,
+  "dis_confirmed_neighbor": 536,
+  "dis_reported_affected": 803,
+  "dis_reported_neighbor": 58889,
+  "full": 3410116,
+  "operational": 3410116
+ },
+ "zero_coverage": [
+  {
+   "period": "F1_validation",
+   "task": "status",
+   "horizon": 1,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F1_validation",
+   "task": "status",
+   "horizon": 2,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F1_validation",
+   "task": "status",
+   "horizon": 4,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F1_validation",
+   "task": "status",
+   "horizon": 12,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F1_validation",
+   "task": "status",
+   "horizon": 1,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F1_validation",
+   "task": "status",
+   "horizon": 2,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F1_validation",
+   "task": "status",
+   "horizon": 4,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F1_validation",
+   "task": "status",
+   "horizon": 12,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F2_validation",
+   "task": "status",
+   "horizon": 1,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F2_validation",
+   "task": "status",
+   "horizon": 2,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F2_validation",
+   "task": "status",
+   "horizon": 4,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F2_validation",
+   "task": "status",
+   "horizon": 12,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F2_validation",
+   "task": "status",
+   "horizon": 1,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F2_validation",
+   "task": "status",
+   "horizon": 2,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F2_validation",
+   "task": "status",
+   "horizon": 4,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F2_validation",
+   "task": "status",
+   "horizon": 12,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F3_validation",
+   "task": "status",
+   "horizon": 1,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F3_validation",
+   "task": "status",
+   "horizon": 2,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F3_validation",
+   "task": "status",
+   "horizon": 4,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F3_validation",
+   "task": "status",
+   "horizon": 12,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F3_validation",
+   "task": "status",
+   "horizon": 1,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F3_validation",
+   "task": "status",
+   "horizon": 2,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F3_validation",
+   "task": "status",
+   "horizon": 4,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F3_validation",
+   "task": "status",
+   "horizon": 12,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F4_validation",
+   "task": "status",
+   "horizon": 1,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F4_validation",
+   "task": "status",
+   "horizon": 2,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F4_validation",
+   "task": "status",
+   "horizon": 4,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F4_validation",
+   "task": "status",
+   "horizon": 12,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "F4_validation",
+   "task": "status",
+   "horizon": 1,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F4_validation",
+   "task": "status",
+   "horizon": 2,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F4_validation",
+   "task": "status",
+   "horizon": 4,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "F4_validation",
+   "task": "status",
+   "horizon": 12,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "official_validation",
+   "task": "status",
+   "horizon": 1,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "official_validation",
+   "task": "status",
+   "horizon": 2,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "official_validation",
+   "task": "status",
+   "horizon": 4,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "official_validation",
+   "task": "status",
+   "horizon": 12,
+   "population": "dis_confirmed_affected"
+  },
+  {
+   "period": "official_validation",
+   "task": "status",
+   "horizon": 1,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "official_validation",
+   "task": "status",
+   "horizon": 2,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "official_validation",
+   "task": "status",
+   "horizon": 4,
+   "population": "dis_any_affected"
+  },
+  {
+   "period": "official_validation",
+   "task": "status",
+   "horizon": 12,
+   "population": "dis_any_affected"
+  }
+ ],
+ "arrivals_mask_equals_departures": "by construction: flow masks are per time step (flow_time_valid) and identical for both channels"
+}

@@ -1,0 +1,147 @@
+{
+ "UM-C1-A": {
+  "state": "done",
+  "elapsed_s": 126.8,
+  "figures": [
+   "c1a_01_acf_raw_null_residual",
+   "c1a_02_station_lag_heatmap",
+   "c1a_03_horizon_lag_relevance",
+   "c1a_04_lookback_information",
+   "c1a_05_spectrum",
+   "c1a_06_wavelet_representative",
+   "c1a_07_multiresolution_acf",
+   "c1a_08_memory_groups",
+   "c1a_09_block_stability",
+   "c1a_10_conditional_mi"
+  ],
+  "peak_gpu_gb": 4.25,
+  "findings": {
+   "D-A1": "rejected",
+   "D-A2": "inconclusive",
+   "D-A3": "candidate",
+   "D-A4": "candidate",
+   "D-A5": "rejected"
+  }
+ },
+ "UM-C1-B": {
+  "state": "done",
+  "elapsed_s": 33.6,
+  "figures": [
+   "c1b_01_graph_family_maps",
+   "c1b_02_od_flow_map",
+   "c1b_03_graph_overlap",
+   "c1b_04_distance_dependence",
+   "c1b_05_edge_strength_vs_matched",
+   "c1b_06_regime_graph_stability",
+   "c1b_07_morans_I_by_regime",
+   "c1b_08_lagged_directional",
+   "c1b_09_communities_factor_graph",
+   "c1b_10_interactive_graphs.html"
+  ],
+  "peak_gpu_gb": 1.81,
+  "findings": {
+   "D-B1": "inconclusive",
+   "D-B2": "rejected",
+   "D-B3": "candidate",
+   "D-B4": "rejected",
+   "D-B5": "rejected"
+  }
+ },
+ "UM-C1-E": {
+  "state": "done",
+  "elapsed_s": 9.7,
+  "figures": [
+   "c1e_01_episode_durations",
+   "c1e_02_closure_map",
+   "c1e_03_event_study",
+   "c1e_04_reopening",
+   "c1e_05_distance_decay",
+   "c1e_06_strata",
+   "c1e_07_reliability_cooccurrence",
+   "c1e_08_reliability_trips_OE",
+   "c1e_09_example_event_map"
+  ],
+  "peak_gpu_gb": 3.65,
+  "findings": {
+   "D-E1": "inconclusive",
+   "D-E2": "candidate",
+   "D-E3": "candidate",
+   "D-E4": "candidate"
+  }
+ },
+ "UM-C1-C": {
+  "state": "done",
+  "elapsed_s": 8.6,
+  "figures": [
+   "c1c_01_dep_arr_coupling",
+   "c1c_02_flow_given_inventory",
+   "c1c_03_status_information",
+   "c1c_04_status_transitions",
+   "c1c_05_inventory_balance",
+   "c1c_06_task_groups"
+  ],
+  "peak_gpu_gb": 7.95,
+  "findings": {
+   "D-C1": "candidate",
+   "D-C2": "candidate",
+   "D-C3": "candidate",
+   "D-C4": "rejected",
+   "D-C5": "candidate"
+  }
+ },
+ "UM-C1-D": {
+  "state": "done",
+  "elapsed_s": 7.1,
+  "figures": [
+   "c1d_01_calendar_heatmap",
+   "c1d_02_profiles",
+   "c1d_03_day_regime_timeline",
+   "c1d_04_dependence_by_regime",
+   "c1d_05_change_points",
+   "c1d_06_rolling"
+  ],
+  "peak_gpu_gb": 2.37,
+  "findings": {
+   "D-D1": "rejected",
+   "D-D2": "rejected",
+   "D-D3": "rejected",
+   "D-D4": "rejected"
+  }
+ },
+ "UM-C1-F": {
+  "state": "done",
+  "elapsed_s": 72.1,
+  "figures": [
+   "c1f_01_compression_information",
+   "c1f_02_representation_comparison",
+   "c1f_03_status_event_representations",
+   "c1f_04_profile_embedding"
+  ],
+  "peak_gpu_gb": 8.16,
+  "findings": {
+   "D-F1": "candidate",
+   "D-F2": "rejected",
+   "D-F3": "candidate",
+   "D-F4": "candidate",
+   "D-F5": "inconclusive"
+  }
+ },
+ "UM-C1-G": {
+  "state": "done",
+  "elapsed_s": 6.6,
+  "figures": [
+   "c1g_01_predictability_maps",
+   "c1g_02_status_persistence_entropy",
+   "c1g_03_difficulty_vs_activity_reliability",
+   "c1g_04_difficulty_groups"
+  ],
+  "peak_gpu_gb": 4.13,
+  "findings": {
+   "D-G1": "candidate",
+   "D-G2": "candidate",
+   "D-G3": "candidate",
+   "D-G4": "rejected",
+   "D-G5": "candidate"
+  }
+ }
+}

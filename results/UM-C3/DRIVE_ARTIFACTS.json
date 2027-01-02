@@ -1,0 +1,688 @@
+{
+  "date": "2026-12-25",
+  "scope": "C3 interrupted screening snapshot (validation folds, not official validation or test)",
+  "drive_folder": "private",
+  "note": "Listed in Drive; byte sizes are provider metadata. OOF hashes are job-generated in predictions/MANIFEST.csv; not independently rehashed here. Optimizer checkpoints, target arrays and OOF prediction arrays remain on Drive. The review zip predates full training.",
+  "files": [
+    {
+      "path": "predictions/B09/F4_status_s0.npz",
+      "bytes": 158167489,
+      "modified_time": "2026-12-25T08:07:16.145Z"
+    },
+    {
+      "path": "predictions/B09/F3_status_s0.npz",
+      "bytes": 157455044,
+      "modified_time": "2026-12-25T07:28:03.061Z"
+    },
+    {
+      "path": "predictions/B09/F2_status_s0.npz",
+      "bytes": 152890822,
+      "modified_time": "2026-12-25T06:53:05.240Z"
+    },
+    {
+      "path": "predictions/B09/F1_status_s0.npz",
+      "bytes": 157119279,
+      "modified_time": "2026-12-25T06:24:16.661Z"
+    },
+    {
+      "path": "predictions/B09/F4_arrivals_s0.npz",
+      "bytes": 39267615,
+      "modified_time": "2026-12-25T05:57:59.239Z"
+    },
+    {
+      "path": "predictions/B09/F3_arrivals_s0.npz",
+      "bytes": 39066895,
+      "modified_time": "2026-12-25T05:19:41.459Z"
+    },
+    {
+      "path": "predictions/B09/F2_arrivals_s0.npz",
+      "bytes": 37443976,
+      "modified_time": "2026-12-25T04:50:02.029Z"
+    },
+    {
+      "path": "predictions/B09/F1_arrivals_s0.npz",
+      "bytes": 38499155,
+      "modified_time": "2026-12-25T04:31:25.014Z"
+    },
+    {
+      "path": "predictions/B09/F4_departures_s0.npz",
+      "bytes": 39171106,
+      "modified_time": "2026-12-25T04:12:24.678Z"
+    },
+    {
+      "path": "predictions/B09/F3_departures_s0.npz",
+      "bytes": 39123003,
+      "modified_time": "2026-12-25T03:36:28.630Z"
+    },
+    {
+      "path": "predictions/B09/F2_departures_s0.npz",
+      "bytes": 37588259,
+      "modified_time": "2026-12-25T03:06:44.746Z"
+    },
+    {
+      "path": "predictions/B09/F1_departures_s0.npz",
+      "bytes": 38630753,
+      "modified_time": "2026-12-25T02:48:04.657Z"
+    },
+    {
+      "path": "predictions/B06/F4_status_s0.npz",
+      "bytes": 160151948,
+      "modified_time": "2026-12-25T02:29:00.556Z"
+    },
+    {
+      "path": "predictions/B06/F3_status_s0.npz",
+      "bytes": 160064560,
+      "modified_time": "2026-12-25T02:25:52.552Z"
+    },
+    {
+      "path": "predictions/B06/F2_status_s0.npz",
+      "bytes": 155030653,
+      "modified_time": "2026-12-25T02:22:51.343Z"
+    },
+    {
+      "path": "predictions/B06/F1_status_s0.npz",
+      "bytes": 160199809,
+      "modified_time": "2026-12-25T02:20:07.194Z"
+    },
+    {
+      "path": "predictions/B06/F4_arrivals_s0.npz",
+      "bytes": 51921933,
+      "modified_time": "2026-12-25T02:17:33.770Z"
+    },
+    {
+      "path": "predictions/B06/F3_arrivals_s0.npz",
+      "bytes": 51891812,
+      "modified_time": "2026-12-25T02:15:55.535Z"
+    },
+    {
+      "path": "predictions/B06/F2_arrivals_s0.npz",
+      "bytes": 50252016,
+      "modified_time": "2026-12-25T02:14:23.588Z"
+    },
+    {
+      "path": "predictions/B06/F1_arrivals_s0.npz",
+      "bytes": 51903215,
+      "modified_time": "2026-12-25T02:13:01.044Z"
+    },
+    {
+      "path": "predictions/B06/F4_departures_s0.npz",
+      "bytes": 51932170,
+      "modified_time": "2026-12-25T02:11:56.363Z"
+    },
+    {
+      "path": "predictions/B06/F3_departures_s0.npz",
+      "bytes": 51879529,
+      "modified_time": "2026-12-25T02:10:14.899Z"
+    },
+    {
+      "path": "predictions/B06/F2_departures_s0.npz",
+      "bytes": 50215699,
+      "modified_time": "2026-12-25T02:08:44.711Z"
+    },
+    {
+      "path": "predictions/B06/F1_departures_s0.npz",
+      "bytes": 51903365,
+      "modified_time": "2026-12-25T02:07:25.154Z"
+    },
+    {
+      "path": "predictions/B05/F3_status_s0.npz",
+      "bytes": 105819312,
+      "modified_time": "2026-12-25T02:06:17.101Z"
+    },
+    {
+      "path": "predictions/B05/F2_status_s0.npz",
+      "bytes": 94834122,
+      "modified_time": "2026-12-25T02:05:05.784Z"
+    },
+    {
+      "path": "predictions/B05/F1_status_s0.npz",
+      "bytes": 93103692,
+      "modified_time": "2026-12-25T02:03:57.633Z"
+    },
+    {
+      "path": "predictions/B05/F3_arrivals_s0.npz",
+      "bytes": 16353588,
+      "modified_time": "2026-12-25T02:02:47.622Z"
+    },
+    {
+      "path": "predictions/B05/F2_arrivals_s0.npz",
+      "bytes": 15010265,
+      "modified_time": "2026-12-25T02:02:27.775Z"
+    },
+    {
+      "path": "predictions/B05/F1_arrivals_s0.npz",
+      "bytes": 14859217,
+      "modified_time": "2026-12-25T02:02:08.296Z"
+    },
+    {
+      "path": "predictions/B05/F3_departures_s0.npz",
+      "bytes": 16404046,
+      "modified_time": "2026-12-25T02:01:48.541Z"
+    },
+    {
+      "path": "predictions/B05/F2_departures_s0.npz",
+      "bytes": 15076879,
+      "modified_time": "2026-12-25T02:01:28.670Z"
+    },
+    {
+      "path": "predictions/B05/F1_departures_s0.npz",
+      "bytes": 14902128,
+      "modified_time": "2026-12-25T02:01:09.157Z"
+    },
+    {
+      "path": "predictions/B05/F4_status_s0.npz",
+      "bytes": 107878353,
+      "modified_time": "2026-12-25T01:21:32.624Z"
+    },
+    {
+      "path": "predictions/B05/F4_arrivals_s0.npz",
+      "bytes": 16572520,
+      "modified_time": "2026-12-25T01:20:17.825Z"
+    },
+    {
+      "path": "predictions/B05/F4_departures_s0.npz",
+      "bytes": 16600608,
+      "modified_time": "2026-12-25T01:19:57.797Z"
+    },
+    {
+      "path": "predictions/B04/F3_status_s0.npz",
+      "bytes": 3831272,
+      "modified_time": "2026-12-25T02:00:49.318Z"
+    },
+    {
+      "path": "predictions/B04/F2_status_s0.npz",
+      "bytes": 3538721,
+      "modified_time": "2026-12-25T01:59:47.534Z"
+    },
+    {
+      "path": "predictions/B04/F1_status_s0.npz",
+      "bytes": 3988894,
+      "modified_time": "2026-12-25T01:58:47.839Z"
+    },
+    {
+      "path": "predictions/B04/F3_arrivals_s0.npz",
+      "bytes": 5823102,
+      "modified_time": "2026-12-25T01:57:45.667Z"
+    },
+    {
+      "path": "predictions/B04/F2_arrivals_s0.npz",
+      "bytes": 5491801,
+      "modified_time": "2026-12-25T01:57:26.622Z"
+    },
+    {
+      "path": "predictions/B04/F1_arrivals_s0.npz",
+      "bytes": 5480965,
+      "modified_time": "2026-12-25T01:57:08.255Z"
+    },
+    {
+      "path": "predictions/B04/F3_departures_s0.npz",
+      "bytes": 5839970,
+      "modified_time": "2026-12-25T01:56:49.359Z"
+    },
+    {
+      "path": "predictions/B04/F2_departures_s0.npz",
+      "bytes": 5504620,
+      "modified_time": "2026-12-25T01:56:30.283Z"
+    },
+    {
+      "path": "predictions/B04/F1_departures_s0.npz",
+      "bytes": 5497432,
+      "modified_time": "2026-12-25T01:56:12.250Z"
+    },
+    {
+      "path": "predictions/B04/F4_status_s0.npz",
+      "bytes": 3615236,
+      "modified_time": "2026-12-25T01:19:37.709Z"
+    },
+    {
+      "path": "predictions/B04/F4_arrivals_s0.npz",
+      "bytes": 5875084,
+      "modified_time": "2026-12-25T01:18:31.221Z"
+    },
+    {
+      "path": "predictions/B04/F4_departures_s0.npz",
+      "bytes": 5882024,
+      "modified_time": "2026-12-25T01:18:12.103Z"
+    },
+    {
+      "path": "predictions/B02/F3_status_s0.npz",
+      "bytes": 3454528,
+      "modified_time": "2026-12-25T01:50:54.040Z"
+    },
+    {
+      "path": "predictions/B02/F2_status_s0.npz",
+      "bytes": 3683792,
+      "modified_time": "2026-12-25T01:49:51.609Z"
+    },
+    {
+      "path": "predictions/B02/F1_status_s0.npz",
+      "bytes": 3550200,
+      "modified_time": "2026-12-25T01:48:51.018Z"
+    },
+    {
+      "path": "predictions/B02/F3_arrivals_s0.npz",
+      "bytes": 3879648,
+      "modified_time": "2026-12-25T01:47:47.942Z"
+    },
+    {
+      "path": "predictions/B02/F2_arrivals_s0.npz",
+      "bytes": 3750101,
+      "modified_time": "2026-12-25T01:47:28.252Z"
+    },
+    {
+      "path": "predictions/B02/F1_arrivals_s0.npz",
+      "bytes": 3716413,
+      "modified_time": "2026-12-25T01:47:09.156Z"
+    },
+    {
+      "path": "predictions/B02/F3_departures_s0.npz",
+      "bytes": 3879641,
+      "modified_time": "2026-12-25T01:46:49.607Z"
+    },
+    {
+      "path": "predictions/B02/F2_departures_s0.npz",
+      "bytes": 3744969,
+      "modified_time": "2026-12-25T01:46:29.801Z"
+    },
+    {
+      "path": "predictions/B02/F1_departures_s0.npz",
+      "bytes": 3752010,
+      "modified_time": "2026-12-25T01:46:10.759Z"
+    },
+    {
+      "path": "predictions/B02/F4_status_s0.npz",
+      "bytes": 3564965,
+      "modified_time": "2026-12-25T01:16:08.705Z"
+    },
+    {
+      "path": "predictions/B02/F4_arrivals_s0.npz",
+      "bytes": 3851449,
+      "modified_time": "2026-12-25T01:15:03.420Z"
+    },
+    {
+      "path": "predictions/B02/F4_departures_s0.npz",
+      "bytes": 3853114,
+      "modified_time": "2026-12-25T01:14:45.305Z"
+    },
+    {
+      "path": "predictions/B01/F3_status_s0.npz",
+      "bytes": 340464,
+      "modified_time": "2026-12-25T01:45:51.312Z"
+    },
+    {
+      "path": "predictions/B01/F2_status_s0.npz",
+      "bytes": 329581,
+      "modified_time": "2026-12-25T01:44:44.631Z"
+    },
+    {
+      "path": "predictions/B01/F1_status_s0.npz",
+      "bytes": 340463,
+      "modified_time": "2026-12-25T01:43:40.778Z"
+    },
+    {
+      "path": "predictions/B01/F3_arrivals_s0.npz",
+      "bytes": 63212,
+      "modified_time": "2026-12-25T01:42:24.376Z"
+    },
+    {
+      "path": "predictions/B01/F2_arrivals_s0.npz",
+      "bytes": 61278,
+      "modified_time": "2026-12-25T01:42:04.445Z"
+    },
+    {
+      "path": "predictions/B01/F1_arrivals_s0.npz",
+      "bytes": 63213,
+      "modified_time": "2026-12-25T01:41:45.134Z"
+    },
+    {
+      "path": "predictions/B01/F3_departures_s0.npz",
+      "bytes": 63209,
+      "modified_time": "2026-12-25T01:41:25.490Z"
+    },
+    {
+      "path": "predictions/B01/F2_departures_s0.npz",
+      "bytes": 61281,
+      "modified_time": "2026-12-25T01:41:04.337Z"
+    },
+    {
+      "path": "predictions/B01/F1_departures_s0.npz",
+      "bytes": 63208,
+      "modified_time": "2026-12-25T01:40:44.206Z"
+    },
+    {
+      "path": "predictions/B01/F4_status_s0.npz",
+      "bytes": 340467,
+      "modified_time": "2026-12-25T01:14:27.220Z"
+    },
+    {
+      "path": "predictions/B01/F4_arrivals_s0.npz",
+      "bytes": 63210,
+      "modified_time": "2026-12-25T01:13:22.348Z"
+    },
+    {
+      "path": "predictions/B01/F4_departures_s0.npz",
+      "bytes": 63211,
+      "modified_time": "2026-12-25T01:13:04.687Z"
+    },
+    {
+      "path": "predictions/B03/F3_status_s0.npz",
+      "bytes": 3632589,
+      "modified_time": "2026-12-25T01:55:53.675Z"
+    },
+    {
+      "path": "predictions/B03/F2_status_s0.npz",
+      "bytes": 3831928,
+      "modified_time": "2026-12-25T01:54:51.917Z"
+    },
+    {
+      "path": "predictions/B03/F1_status_s0.npz",
+      "bytes": 3762126,
+      "modified_time": "2026-12-25T01:53:51.787Z"
+    },
+    {
+      "path": "predictions/B03/F3_arrivals_s0.npz",
+      "bytes": 5828542,
+      "modified_time": "2026-12-25T01:52:49.490Z"
+    },
+    {
+      "path": "predictions/B03/F2_arrivals_s0.npz",
+      "bytes": 5594830,
+      "modified_time": "2026-12-25T01:52:29.802Z"
+    },
+    {
+      "path": "predictions/B03/F1_arrivals_s0.npz",
+      "bytes": 5440897,
+      "modified_time": "2026-12-25T01:52:11.242Z"
+    },
+    {
+      "path": "predictions/B03/F3_departures_s0.npz",
+      "bytes": 5843946,
+      "modified_time": "2026-12-25T01:51:52.416Z"
+    },
+    {
+      "path": "predictions/B03/F2_departures_s0.npz",
+      "bytes": 5606434,
+      "modified_time": "2026-12-25T01:51:32.853Z"
+    },
+    {
+      "path": "predictions/B03/F1_departures_s0.npz",
+      "bytes": 5459320,
+      "modified_time": "2026-12-25T01:51:13.717Z"
+    },
+    {
+      "path": "predictions/B03/F4_status_s0.npz",
+      "bytes": 3687459,
+      "modified_time": "2026-12-25T01:17:52.955Z"
+    },
+    {
+      "path": "predictions/B03/F4_arrivals_s0.npz",
+      "bytes": 5847499,
+      "modified_time": "2026-12-25T01:16:46.718Z"
+    },
+    {
+      "path": "predictions/B03/F4_departures_s0.npz",
+      "bytes": 5860481,
+      "modified_time": "2026-12-25T01:16:27.664Z"
+    },
+    {
+      "path": "jobs/B09/departures/F3_s0/ckpt/refit_last.pt",
+      "bytes": 410718,
+      "modified_time": "2026-12-25T03:36:15.857Z"
+    },
+    {
+      "path": "jobs/B09/departures/F3_s0/ckpt/inner_last.pt",
+      "bytes": 411358,
+      "modified_time": "2026-12-25T03:23:28.209Z"
+    },
+    {
+      "path": "jobs/B09/departures/F3_s0/ckpt/inner_best.pt",
+      "bytes": 136411,
+      "modified_time": "2026-12-25T03:19:16.217Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F3_s0/ckpt/refit_last.pt",
+      "bytes": 410718,
+      "modified_time": "2026-12-25T05:19:27.935Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F3_s0/ckpt/inner_last.pt",
+      "bytes": 411358,
+      "modified_time": "2026-12-25T05:06:42.208Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F3_s0/ckpt/inner_best.pt",
+      "bytes": 136411,
+      "modified_time": "2026-12-25T05:02:35.014Z"
+    },
+    {
+      "path": "jobs/B09/departures/F2_s0/ckpt/refit_last.pt",
+      "bytes": 410398,
+      "modified_time": "2026-12-25T03:06:32.595Z"
+    },
+    {
+      "path": "jobs/B09/departures/F2_s0/ckpt/inner_last.pt",
+      "bytes": 410910,
+      "modified_time": "2026-12-25T02:59:04.730Z"
+    },
+    {
+      "path": "jobs/B09/departures/F2_s0/ckpt/inner_best.pt",
+      "bytes": 136411,
+      "modified_time": "2026-12-25T02:55:28.727Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F1_s0/ckpt/refit_last.pt",
+      "bytes": 410590,
+      "modified_time": "2026-12-25T04:31:12.278Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F1_s0/ckpt/inner_last.pt",
+      "bytes": 411102,
+      "modified_time": "2026-12-25T04:23:15.250Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F1_s0/ckpt/inner_best.pt",
+      "bytes": 136411,
+      "modified_time": "2026-12-25T04:20:13.051Z"
+    },
+    {
+      "path": "jobs/B09/departures/F4_s0/ckpt/refit_last.pt",
+      "bytes": 410910,
+      "modified_time": "2026-12-25T04:12:12.009Z"
+    },
+    {
+      "path": "jobs/B09/departures/F4_s0/ckpt/inner_last.pt",
+      "bytes": 411358,
+      "modified_time": "2026-12-25T03:55:22.388Z"
+    },
+    {
+      "path": "jobs/B09/departures/F4_s0/ckpt/inner_best.pt",
+      "bytes": 136411,
+      "modified_time": "2026-12-25T03:53:02.503Z"
+    },
+    {
+      "path": "jobs/B09/status/F1_s0/ckpt/refit_last.pt",
+      "bytes": 423326,
+      "modified_time": "2026-12-25T06:23:01.567Z"
+    },
+    {
+      "path": "jobs/B09/status/F1_s0/ckpt/inner_last.pt",
+      "bytes": 423646,
+      "modified_time": "2026-12-25T06:10:16.799Z"
+    },
+    {
+      "path": "jobs/B09/status/F1_s0/ckpt/inner_best.pt",
+      "bytes": 140507,
+      "modified_time": "2026-12-25T06:10:16.705Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F2_s0/ckpt/refit_last.pt",
+      "bytes": 410398,
+      "modified_time": "2026-12-25T04:49:46.393Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F2_s0/ckpt/inner_last.pt",
+      "bytes": 410910,
+      "modified_time": "2026-12-25T04:42:22.844Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F2_s0/ckpt/inner_best.pt",
+      "bytes": 136411,
+      "modified_time": "2026-12-25T04:38:46.523Z"
+    },
+    {
+      "path": "jobs/B09/status/F3_s0/ckpt/refit_last.pt",
+      "bytes": 423326,
+      "modified_time": "2026-12-25T07:26:47.123Z"
+    },
+    {
+      "path": "jobs/B09/status/F3_s0/ckpt/inner_last.pt",
+      "bytes": 423646,
+      "modified_time": "2026-12-25T07:09:47.025Z"
+    },
+    {
+      "path": "jobs/B09/status/F3_s0/ckpt/inner_best.pt",
+      "bytes": 140507,
+      "modified_time": "2026-12-25T07:09:46.900Z"
+    },
+    {
+      "path": "jobs/B09/status/F4_s0/ckpt/refit_last.pt",
+      "bytes": 423326,
+      "modified_time": "2026-12-25T08:06:02.169Z"
+    },
+    {
+      "path": "jobs/B09/status/F4_s0/ckpt/inner_last.pt",
+      "bytes": 423646,
+      "modified_time": "2026-12-25T07:46:52.743Z"
+    },
+    {
+      "path": "jobs/B09/status/F4_s0/ckpt/inner_best.pt",
+      "bytes": 140507,
+      "modified_time": "2026-12-25T07:46:52.656Z"
+    },
+    {
+      "path": "jobs/B09/status/F2_s0/ckpt/refit_last.pt",
+      "bytes": 423198,
+      "modified_time": "2026-12-25T06:51:52.405Z"
+    },
+    {
+      "path": "jobs/B09/status/F2_s0/ckpt/inner_last.pt",
+      "bytes": 423646,
+      "modified_time": "2026-12-25T06:38:46.826Z"
+    },
+    {
+      "path": "jobs/B09/status/F2_s0/ckpt/inner_best.pt",
+      "bytes": 140507,
+      "modified_time": "2026-12-25T06:37:03.446Z"
+    },
+    {
+      "path": "jobs/B08/departures/F1_s0/ckpt/inner_last.pt",
+      "bytes": 10118759,
+      "modified_time": "2026-12-25T08:09:14.605Z"
+    },
+    {
+      "path": "jobs/B08/departures/F1_s0/ckpt/inner_best.pt",
+      "bytes": 3372897,
+      "modified_time": "2026-12-25T08:08:47.590Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F4_s0/ckpt/refit_last.pt",
+      "bytes": 411038,
+      "modified_time": "2026-12-25T05:57:46.166Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F4_s0/ckpt/inner_best.pt",
+      "bytes": 136411,
+      "modified_time": "2026-12-25T05:38:33.148Z"
+    },
+    {
+      "path": "jobs/B09/arrivals/F4_s0/ckpt/inner_last.pt",
+      "bytes": 411358,
+      "modified_time": "2026-12-25T05:38:33.123Z"
+    },
+    {
+      "path": "jobs/B09/departures/F1_s0/ckpt/refit_last.pt",
+      "bytes": 410590,
+      "modified_time": "2026-12-25T02:47:51.761Z"
+    },
+    {
+      "path": "jobs/B09/departures/F1_s0/ckpt/inner_last.pt",
+      "bytes": 411102,
+      "modified_time": "2026-12-25T02:39:53.959Z"
+    },
+    {
+      "path": "jobs/B09/departures/F1_s0/ckpt/inner_best.pt",
+      "bytes": 136411,
+      "modified_time": "2026-12-25T02:36:51.004Z"
+    },
+    {
+      "path": "targets/F3_status.npz",
+      "bytes": 1300356,
+      "modified_time": "2026-12-25T01:45:50.285Z"
+    },
+    {
+      "path": "targets/F2_status.npz",
+      "bytes": 1309691,
+      "modified_time": "2026-12-25T01:44:43.635Z"
+    },
+    {
+      "path": "targets/F1_status.npz",
+      "bytes": 1341532,
+      "modified_time": "2026-12-25T01:43:39.751Z"
+    },
+    {
+      "path": "targets/F3_arrivals.npz",
+      "bytes": 3076063,
+      "modified_time": "2026-12-25T01:42:24.026Z"
+    },
+    {
+      "path": "targets/F2_arrivals.npz",
+      "bytes": 2950116,
+      "modified_time": "2026-12-25T01:42:04.105Z"
+    },
+    {
+      "path": "targets/F1_arrivals.npz",
+      "bytes": 2874786,
+      "modified_time": "2026-12-25T01:41:44.783Z"
+    },
+    {
+      "path": "targets/F3_departures.npz",
+      "bytes": 3081449,
+      "modified_time": "2026-12-25T01:41:25.136Z"
+    },
+    {
+      "path": "targets/F2_departures.npz",
+      "bytes": 2954727,
+      "modified_time": "2026-12-25T01:41:03.995Z"
+    },
+    {
+      "path": "targets/F1_departures.npz",
+      "bytes": 2882444,
+      "modified_time": "2026-12-25T01:40:43.851Z"
+    },
+    {
+      "path": "targets/F4_status.npz",
+      "bytes": 1356191,
+      "modified_time": "2026-12-25T01:14:25.662Z"
+    },
+    {
+      "path": "targets/F4_arrivals.npz",
+      "bytes": 3063812,
+      "modified_time": "2026-12-25T01:13:22.010Z"
+    },
+    {
+      "path": "targets/F4_departures.npz",
+      "bytes": 3069476,
+      "modified_time": "2026-12-25T01:13:04.347Z"
+    },
+    {
+      "path": "UM-C3_review.zip",
+      "bytes": 12015709,
+      "modified_time": "2026-12-25T01:34:08.536Z"
+    },
+    {
+      "path": "c3_package.zip",
+      "bytes": 4995071,
+      "modified_time": "2026-12-25T00:21:23.390Z"
+    }
+  ]
+}

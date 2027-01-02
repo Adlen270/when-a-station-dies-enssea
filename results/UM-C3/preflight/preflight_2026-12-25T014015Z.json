@@ -1,0 +1,62 @@
+{
+ "utc": "2026-12-25T01:40:15Z",
+ "session": "2026-12-25T01:40:15Z",
+ "device": "cuda",
+ "python": "3.13.18",
+ "torch": "2.14.1+cu130",
+ "cuda": "13.0",
+ "code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "split_hash": "c831b1ae5345fe16",
+ "package_sha256": "21358770a0411db04f6f4a4823085ecad9808d0a1075ce5d91e3bc44e495f392",
+ "settings": {
+  "models": [
+   "B01",
+   "B02",
+   "B03",
+   "B04",
+   "B05",
+   "B06",
+   "B07",
+   "B08",
+   "B09",
+   "B12",
+   "B12N"
+  ],
+  "tasks": [
+   "departures",
+   "arrivals",
+   "status"
+  ],
+  "folds": [
+   "F1",
+   "F2",
+   "F3",
+   "F4"
+  ],
+  "seeds": [
+   0
+  ],
+  "max_epochs": 8,
+  "patience": 2,
+  "budget_gpu_hours": 16,
+  "session_hours": 8,
+  "gate": "upper",
+  "units_per_hour": 2.73,
+  "units_before": 93.44,
+  "oof_dtype": "float32",
+  "quant_audit_dtype": "float16",
+  "typical_inner_epochs": 5,
+  "typical_refit_epochs": 3
+ },
+ "protected_rows_loaded": false,
+ "rows_on_device": 29184,
+ "n_stations": 1200,
+ "gpu": "NVIDIA L4",
+ "vram_gb": 22.0343017578125,
+ "dev_arrays_gb": 0.8759152740240097,
+ "xgboost": "3.4.1",
+ "cupy": true,
+ "drive_free_gb": 11.286243438720703,
+ "oof_storage_estimate_gb": 6.651020050048828
+}

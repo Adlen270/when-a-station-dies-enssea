@@ -1,0 +1,36 @@
+strategy,criterion,value,threshold_met,note
+S1,promoted non-baseline units with an evaluable outcome,160,True,
+S1,independent clusters (family x task),15,True,
+S1,"preservation P(favourable | promoted), inconclusive = not preserved",0.7125,False,"Wilson [0.638, 0.777], cluster [0.427, 0.927]; decisive-only precision 0.991"
+S1,false-promotion proportion (fails the registered criterion),0.2875,False,decisive-only 0.009
+S1,false-rejection proportion,0.22448979591836735,True,
+S1,median relative selection regret (non-baseline sets),0.0,True,
+S1,worst relative selection regret (non-baseline sets),0.0124661247319731,True,
+S1,consistency across tasks (>= 5 promoted),arrivals: 0.73/0.27; departures: 0.69/0.31,False,
+S1,consistency across evidence classes (>= 5 promoted),architectural_ablation: 0.00/1.00 (n=2); proxy_probe: 0.68/0.32 (n=134); stacking: 0.96/0.04 (n=24),False,classes with < 5 promoted units carry no evidence about screening
+S1,robust to leaving out any family,1/8,False,
+S1,"baseline-ranking comparisons (reported separately, not decisive)","preservation 0.993, false rejection 0.196, promoted 153",,
+S2,promoted non-baseline units with an evaluable outcome,112,True,
+S2,independent clusters (family x task),15,True,
+S2,"preservation P(favourable | promoted), inconclusive = not preserved",0.9821428571428571,True,"Wilson [0.937, 0.995], cluster [0.962, 1.000]; decisive-only precision 1.000"
+S2,false-promotion proportion (fails the registered criterion),0.017857142857142856,True,decisive-only 0.000
+S2,false-rejection proportion,0.36046511627906974,False,
+S2,median relative selection regret (non-baseline sets),0.0,True,
+S2,worst relative selection regret (non-baseline sets),0.0039056649483784,True,
+S2,consistency across tasks (>= 5 promoted),arrivals: 0.98/0.02; departures: 0.98/0.02,True,
+S2,consistency across evidence classes (>= 5 promoted),architectural_ablation: nan/nan (n=0); proxy_probe: 0.98/0.02 (n=99); stacking: 1.00/0.00 (n=13),True,classes with < 5 promoted units carry no evidence about screening
+S2,robust to leaving out any family,8/8,True,
+S2,"baseline-ranking comparisons (reported separately, not decisive)","preservation 0.967, false rejection 0.028, promoted 182",,
+S3,promoted non-baseline units with an evaluable outcome,121,True,
+S3,independent clusters (family x task),15,True,
+S3,"preservation P(favourable | promoted), inconclusive = not preserved",0.9834710743801653,True,"Wilson [0.942, 0.995], cluster [0.975, 1.000]; decisive-only precision 1.000"
+S3,false-promotion proportion (fails the registered criterion),0.01652892561983471,True,decisive-only 0.000
+S3,false-rejection proportion,0.2958579881656805,False,
+S3,median relative selection regret (non-baseline sets),0.0,True,
+S3,worst relative selection regret (non-baseline sets),0.0006465943579463,True,
+S3,consistency across tasks (>= 5 promoted),arrivals: 0.98/0.02; departures: 0.98/0.02,True,
+S3,consistency across evidence classes (>= 5 promoted),architectural_ablation: nan/nan (n=0); proxy_probe: 0.98/0.02 (n=108); stacking: 1.00/0.00 (n=13),True,classes with < 5 promoted units carry no evidence about screening
+S3,robust to leaving out any family,8/8,True,
+S3,"baseline-ranking comparisons (reported separately, not decisive)","preservation 0.978, false rejection 0.017, promoted 181",,
+S1 vs S2 (F3-F4),S1 not materially worse than S2 on identical non-baseline units and folds,preservation S1 0.869 vs S2 0.982; false promotion S1 0.131 vs S2 0.018; units 312,False,
+RECOMMENDATION,decision ladder (registered),Full four-fold evaluation without preliminary promotion for principal candidates (screening not shown reliable or evidence insufficient); single- or two-fold runs only as non-decisive diagnostics,,S1 not acceptable; S2 not acceptable; S3 not acceptable. architectural-branch ablations (graph / residual propagation): 2 promoted of 56 on F1 -> no evidence that screening is reliable for this class. retrospective development-fold screening reliability; not a prospective guarantee for unseen architectures

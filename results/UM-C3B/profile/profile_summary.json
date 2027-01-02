@@ -1,0 +1,26 @@
+{
+ "utc": "2026-12-25T18:16:51Z",
+ "recommended_schedule": null,
+ "c3b_code_hash": "61b29299a4ca0988",
+ "c3_code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "split_hash": "c831b1ae5345fe16",
+ "profiling_stop": null,
+ "units_per_hour": null,
+ "units_spent_c3b": null,
+ "units_budget": 20.0,
+ "units_remaining": null,
+ "conservative_gpu_h_12_jobs": 16.88433348991166,
+ "best_case_gpu_h_12_jobs": 8.439669525492096,
+ "conservative_units_12_jobs": null,
+ "options": [],
+ "storage": {
+  "predictions_gb": 0.8514404296875,
+  "targets_gb": 0.127716064453125,
+  "adjacency_gb": 0.04291534423828125,
+  "representations_gb": 0.06866455078125,
+  "checkpoints_gb": 0.6000000000000001,
+  "total_upper_gb": 1.6907363891601563,
+  "drive_free_gb": 8.900184631347656
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "job": "B15/departures/F1/s0",
+ "key": "b51aa4f742cf31c7",
+ "model": "B15",
+ "task": "departures",
+ "fold": "F1",
+ "seed": 0,
+ "protocol": "no_refit",
+ "seconds": 1307.42,
+ "train_seconds": 1273.97,
+ "eval_seconds": 31.38,
+ "diag_seconds": 2.07,
+ "utc": "2026-12-25T22:02:10Z",
+ "device": "cuda",
+ "best_epoch": 3,
+ "epochs_inner": 3,
+ "epoch_cap": 3,
+ "patience": 2,
+ "stop_reason": "epoch_cap_still_improving",
+ "best_holdout_loss": 0.2571554141459419,
+ "lr": 0.001,
+ "micro_batch": 16,
+ "effective_batch": 16,
+ "n_params": 146212,
+ "oom_retries": [],
+ "optimizer_updates": 3006,
+ "amp_skipped_steps": 2,
+ "nonfinite_grad_steps": 2,
+ "clipped_steps": 2,
+ "grad_norm_median": [
+  0.10590440034866333,
+  0.09038963913917542,
+  0.08806565403938293
+ ],
+ "grad_norm_max": [
+  0.41280555725097656,
+  0.363092303276062,
+  3.227940082550049
+ ],
+ "prediction_file": "predictions/B15/F1_departures_s0.npz",
+ "targets_file": "targets/F1_departures.npz",
+ "n_eval_cells": 14266800,
+ "samples": {
+  "eval": {
+   "h1": 3571200,
+   "h2": 3570000,
+   "h4": 3567600,
+   "h12": 3558000
+  },
+  "inner": {
+   "h1": 19228800,
+   "h2": 19227600,
+   "h4": 19225200,
+   "h12": 19215600,
+   "origins": 16032
+  },
+  "holdout": {
+   "h1": 1612800,
+   "h2": 1611600,
+   "h4": 1609200,
+   "h12": 1599600,
+   "origins": 1344
+  }
+ },
+ "numerics": {
+  "cells": 14284800,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 0,
+  "negative": 0,
+  "zero_forecasts_in_mask": 0,
+  "rate_model": true,
+  "min_rate": 0.0003416873514652252,
+  "max_rate": 17.609376907348633,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "numerical_warnings": [
+  "inner epoch 3: 2 optimizer steps skipped by the fp16 GradScaler (overflow)",
+  "inner epoch 3: 2 steps with non-finite gradient norm"
+ ],
+ "full_population": {
+  "h1_mae": 0.6819609655017921,
+  "h1_rmse": 1.1785632765063532,
+  "h2_mae": 0.6941897759103641,
+  "h2_rmse": 1.1979750071045132,
+  "h4_mae": 0.7130101468774527,
+  "h4_rmse": 1.2301924305986751,
+  "h12_mae": 0.7298125351320967,
+  "h12_rmse": 1.2946960160710907
+ },
+ "fold_state_inner": "54d2a33b4a8cf792",
+ "diag_origins": [
+  17408,
+  17448,
+  17792,
+  17832,
+  18176,
+  18216,
+  18560,
+  18600,
+  19040,
+  19080,
+  19424,
+  19464,
+  19808,
+  19848,
+  20192,
+  20232
+ ],
+ "host_rss_peak_gb": 4.035,
+ "device_used_peak_gb": 6.109,
+ "host_available_min_gb": 48.433,
+ "peak_alloc_gb": 4.358962059020996,
+ "peak_reserved_gb": 5.859375
+}

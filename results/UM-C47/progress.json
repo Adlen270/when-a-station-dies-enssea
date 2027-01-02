@@ -1,0 +1,62 @@
+{
+ "INV": {
+  "status": "done",
+  "seconds": 7.3,
+  "figures": [],
+  "utc": "2026-12-26T07:23:51Z"
+ },
+ "A": {
+  "status": "done",
+  "seconds": 9.6,
+  "figures": [
+   "figures/A_fold_rank_correlation",
+   "figures/A_ranking_reversals",
+   "figures/A_C3_bump_and_matrix"
+  ],
+  "utc": "2026-12-26T07:24:01Z"
+ },
+ "B": {
+  "status": "done",
+  "seconds": 8.6,
+  "figures": [
+   "figures/B_F1_vs_subsequent_gain",
+   "figures/B_trajectories_and_attenuation",
+   "figures/B_sign_agreement",
+   "figures/B_forest_key_modifications"
+  ],
+  "utc": "2026-12-26T07:24:09Z"
+ },
+ "C": {
+  "status": "done",
+  "seconds": 33.8,
+  "figures": [
+   "figures/C_confusion",
+   "figures/C_threshold_sensitivity",
+   "figures/C_task_reliability"
+  ],
+  "utc": "2026-12-26T07:24:43Z"
+ },
+ "D": {
+  "status": "done",
+  "seconds": 1.7,
+  "figures": [],
+  "utc": "2026-12-26T07:24:45Z"
+ },
+ "E": {
+  "status": "done",
+  "seconds": 4.1,
+  "figures": [
+   "figures/D_regret_optimism",
+   "figures/E_strategy_comparison"
+  ],
+  "utc": "2026-12-26T07:24:49Z"
+ },
+ "F": {
+  "status": "done",
+  "seconds": 1.6,
+  "figures": [
+   "figures/F_heterogeneity"
+  ],
+  "utc": "2026-12-26T07:24:50Z"
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "job": "B09/departures/F1/s1",
+ "key": "0a2b483d58fd515d",
+ "model": "B09",
+ "family": "neural",
+ "task": "departures",
+ "fold": "F1",
+ "seed": 1,
+ "seconds": 773.09,
+ "train_seconds": 754.41,
+ "eval_seconds": 18.68,
+ "utc": "2026-12-27T19:07:43Z",
+ "device": "cuda",
+ "prediction_file": "predictions/B09/F1_departures_s1.npz",
+ "targets_file": "targets/F1_departures.npz",
+ "n_eval_cells": 14266800,
+ "samples": {
+  "eval": {
+   "h1": 3571200,
+   "h2": 3570000,
+   "h4": 3567600,
+   "h12": 3558000
+  },
+  "inner": {
+   "h1": 19228800,
+   "h2": 19227600,
+   "h4": 19225200,
+   "h12": 19215600,
+   "origins": 16032
+  },
+  "holdout": {
+   "h1": 1612800,
+   "h2": 1611600,
+   "h4": 1609200,
+   "h12": 1599600,
+   "origins": 1344
+  },
+  "refit": {
+   "h1": 20841600,
+   "h2": 20840400,
+   "h4": 20838000,
+   "h12": 20828400,
+   "origins": 17376
+  }
+ },
+ "numerics": {
+  "cells": 14284800,
+  "nan": 0,
+  "inf": 0,
+  "nonpositive": 0,
+  "negative": 0,
+  "zero_forecasts_in_mask": 0,
+  "rate_model": true,
+  "min_rate": 0.000252218364039436,
+  "max_rate": 18.890626907348633,
+  "invalid_in_mask": 0,
+  "invalid_outside_mask": 0
+ },
+ "numerical_warnings": [],
+ "quant_audit": {
+  "dtype": "float16",
+  "max_metric_reldiff": 1.735828237792192e-06,
+  "worst_metric": [
+   "rmse_reldiff",
+   12
+  ],
+  "argmax_changed": 0
+ },
+ "host_rss_peak_gb": 5.289,
+ "device_used_peak_gb": 19.123,
+ "host_available_min_gb": 46.985,
+ "peak_alloc_gb": 9.520029067993164,
+ "peak_reserved_gb": 18.87109375,
+ "stop_reason": "early_stop_patience",
+ "epoch_cap": 8,
+ "patience": 2,
+ "best_holdout_loss": 0.255334673736052,
+ "cap_reached_still_improving": false,
+ "last_epoch_rel_holdout_gain": -0.0489988169755951,
+ "amp_skipped_steps": 0,
+ "clipped_steps": 0,
+ "fold_state_inner": "54d2a33b4a8cf792",
+ "fold_state": "3163624c33580088",
+ "best_epoch": 3,
+ "epochs_inner": 5,
+ "epochs_refit": 3,
+ "micro_batch": 16,
+ "effective_batch": 16,
+ "optimizer_updates": 8268,
+ "origin_exposure": 132288,
+ "n_params": 33284,
+ "oom_retries": [],
+ "inner_seconds": 442.7,
+ "refit_seconds": 287.6
+}

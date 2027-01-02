@@ -1,0 +1,4 @@
+config,hidden,params,rel_to_reference,matched,params_counted
+independent,"{'encD': 64, 'encA': 64, 'encS': 64}",100884,0.0,True,100884
+full_shared,{'encX': 102},100644,-0.0023789699060307035,True,100644
+flow_shared,"{'encF': 77, 'encS': 77}",100710,-0.0017247531818722628,True,100710

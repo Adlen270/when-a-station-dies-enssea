@@ -1,0 +1,19 @@
+{
+ "departures": {
+  "R0L": "practically_equivalent",
+  "R1": "meaningfully_harmful",
+  "R3": "inconclusive",
+  "R7": "not_evaluated (0/4 folds)",
+  "incremental": "not_evaluated (0/4 folds)"
+ },
+ "arrivals": {
+  "R0L": "practically_equivalent",
+  "R1": "meaningfully_harmful",
+  "R3": "inconclusive",
+  "R7": "not_evaluated (0/4 folds)",
+  "incremental": "not_evaluated (0/4 folds)"
+ },
+ "supported_representations": [],
+ "interpretation": "promotion used the F1 inner holdout; F1-F4 comparisons of promoted representations are selection-conditioned / exploratory, not independent confirmation (controls R0/R0L are registered)",
+ "incremental_supported": false
+}

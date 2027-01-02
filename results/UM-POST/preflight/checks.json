@@ -1,0 +1,179 @@
+{
+ "label": "post-test supplementary analysis",
+ "version": "UM-POST-v1",
+ "mode": "preflight",
+ "package_sha256": "cd671ea173cdec15a5ef82d8f3442f6ab83b538276eb27fe81b56daeaee8ad57",
+ "torch": "2.14.1+cu130",
+ "gpu": "NVIDIA L4",
+ "drive_mount": {
+  "proc_mounts_ro": true,
+  "mounted_readonly_by_notebook": true,
+  "options": [
+   "ro",
+   "nosuid",
+   "nodev",
+   "relatime",
+   "user_id=0",
+   "group_id=0"
+  ]
+ },
+ "code_hashes": {
+  "got": {
+   "C3": "28ed78a8cd35b7d2",
+   "C5": "6316f82526e35134",
+   "C3B": "61b29299a4ca0988"
+  },
+  "expected": {
+   "C3": "28ed78a8cd35b7d2",
+   "C5": "6316f82526e35134",
+   "C3B": "61b29299a4ca0988"
+  },
+  "ok": true
+ },
+ "reference": {
+  "files": 38,
+  "mismatched": [],
+  "ok": true
+ },
+ "roots": {
+  "C5": "/content/drive/MyDrive/UM-C5",
+  "C3": "/content/drive/MyDrive/UM-C1-001/UM-C3",
+  "C3B": "/content/drive/MyDrive/UM-C3B"
+ },
+ "preflight": {
+  "folds": {
+   "F1": {
+    "train": [
+     0,
+     17376
+    ],
+    "validation": [
+     17376,
+     20352
+    ]
+   },
+   "F2": {
+    "train": [
+     0,
+     20352
+    ],
+    "validation": [
+     20352,
+     23232
+    ]
+   },
+   "F3": {
+    "train": [
+     0,
+     23232
+    ],
+    "validation": [
+     23232,
+     26208
+    ]
+   },
+   "F4": {
+    "train": [
+     0,
+     26208
+    ],
+    "validation": [
+     26208,
+     29184
+    ]
+   }
+  },
+  "fold_boundaries_ok": true,
+  "boundary_checks": true,
+  "c3_key_identity": {
+   "verified": 8,
+   "total": 8
+  },
+  "c5_checks": true,
+  "data_identity": {
+   "run": "c79e7e280bdf32ae",
+   "reference": "c79e7e280bdf32ae",
+   "ok": true,
+   "split_ok": true
+  },
+  "key_parity": {
+   "got": {
+    "A3/departures/F1/s0": "96f7b21cdc9eb5d2",
+    "B09/departures/F1/s0": "b8a8b4bc0723bf22",
+    "B13/departures/F1/s0": "730d4ff75a5baf59"
+   },
+   "expected": {
+    "A3/departures/F1/s0": "96f7b21cdc9eb5d2",
+    "B09/departures/F1/s0": "b8a8b4bc0723bf22",
+    "B13/departures/F1/s0": "730d4ff75a5baf59"
+   },
+   "ok": true
+  },
+  "a3_checkpoints": {
+   "departures/F1": "ok",
+   "departures/F2": "ok",
+   "departures/F3": "ok",
+   "departures/F4": "ok",
+   "arrivals/F1": "ok",
+   "arrivals/F2": "ok",
+   "arrivals/F3": "ok",
+   "arrivals/F4": "ok"
+  },
+  "q_intervention": {
+   "clean": {
+    "q": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "max_diff_q_eq_1": 0.0,
+    "max_diff_q_lt_1": null
+   },
+   "contiguous_gap_6h": {
+    "q": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_diff_q_eq_1": null,
+    "max_diff_q_lt_1": 1.85419499874115
+   },
+   "ok": true
+  },
+  "stgcn_diagonal_support": {
+   "n_params_B13": 1247940,
+   "n_params_B13S": 1247940,
+   "same_tensors": true,
+   "node_layer_norms": 3,
+   "ks": 3,
+   "chebyshev_terms_x_minus_x_x": true,
+   "expected_params_n1200": 1247940,
+   "ok": true
+  },
+  "failures": [],
+  "ok": true
+ },
+ "drive_unchanged": {
+  "watched": [
+   "/content/drive/MyDrive/UM-C5/jobs/A3",
+   "/content/drive/MyDrive/UM-C5/config",
+   "/content/drive/MyDrive/UM-C1-001/UM-C3/jobs/B09",
+   "/content/drive/MyDrive/UM-C1-001/UM-C3/targets",
+   "/content/drive/MyDrive/UM-C1-001/UM-C3/config",
+   "/content/drive/MyDrive/UM-C3B/jobs"
+  ],
+  "files": 385,
+  "changed": [],
+  "ok": true
+ }
+}

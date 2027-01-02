@@ -1,0 +1,641 @@
+strategy,family,cls,cluster,task,horizon,metric,n_candidates,selected,oracle,selected_eval,oracle_eval,regret,rel_regret,selection_correct,control,optimism,ranking_spearman
+S1,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,1,mae,7,B06,B09,0.7534670051711685,0.7345724886276629,0.0188945165435056,0.025721786258024123,False,B02,-0.00989485608468682,0.9642857142857145
+S1,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,2,mae,7,B09,B09,0.746685720140499,0.746685720140499,0.0,0.0,True,B02,-0.03693333672152441,0.9642857142857145
+S1,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,4,mae,7,B09,B09,0.7542659822223652,0.7542659822223652,0.0,0.0,True,B02,-0.03968781988269801,0.9642857142857145
+S1,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,12,mae,7,B05,B05,0.7665338793251986,0.7665338793251986,0.0,0.0,True,B02,-0.02709685265454881,1.0
+S1,C3_baselines,baseline_ranking,C3_baselines|departures,departures,1,mae,7,B09,B09,0.728851200859202,0.728851200859202,0.0,0.0,True,B02,-0.03816066695869705,1.0
+S1,C3_baselines,baseline_ranking,C3_baselines|departures,departures,2,mae,7,B09,B09,0.7434903240935545,0.7434903240935545,0.0,0.0,True,B02,-0.03765218934783687,0.9642857142857145
+S1,C3_baselines,baseline_ranking,C3_baselines|departures,departures,4,mae,7,B09,B09,0.754728017211231,0.754728017211231,0.0,0.0,True,B02,-0.03558546432445542,0.9642857142857145
+S1,C3_baselines,baseline_ranking,C3_baselines|departures,departures,12,mae,7,B05,B05,0.7756807760162542,0.7756807760162542,0.0,0.0,True,B02,-0.02794065183294986,1.0
+S1,C3_baselines,baseline_ranking,C3_baselines|status,status,1,macro_f1,7,B09,B09,0.822412658590221,0.822412658590221,0.0,0.0,True,B02,0.007609083996482869,0.9642857142857145
+S1,C3_baselines,baseline_ranking,C3_baselines|status,status,2,macro_f1,7,B02,B02,0.749599589615189,0.749599589615189,0.0,0.0,True,B02,,1.0
+S1,C3_baselines,baseline_ranking,C3_baselines|status,status,4,macro_f1,7,B02,B02,0.6798565001231669,0.6798565001231669,0.0,0.0,True,B02,,1.0
+S1,C3_baselines,baseline_ranking,C3_baselines|status,status,12,macro_f1,7,B02,B02,0.546395049487466,0.546395049487466,0.0,0.0,True,B02,,1.0
+S1,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,1,mae,4,q_n,q_n,0.8094355136118303,0.8094355136118303,0.0,0.0,True,independent,0.0031584758346780337,1.0
+S1,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,2,mae,4,q_n,q_n,0.8163156261239497,0.8163156261239497,0.0,0.0,True,independent,0.0025838304877232607,1.0
+S1,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,4,mae,4,q_n,q_n,0.8224356968972503,0.8224356968972503,0.0,0.0,True,independent,0.0028167779933539858,1.0
+S1,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,12,mae,4,q_n,q_n,0.8315567449533228,0.8315567449533228,0.0,0.0,True,independent,0.0026070274382912935,1.0
+S1,C45_representation,proxy_probe,C45_representation|departures,departures,1,mae,4,q_n,q_n,0.8145572637671059,0.8145572637671059,0.0,0.0,True,independent,0.003228182434910724,1.0
+S1,C45_representation,proxy_probe,C45_representation|departures,departures,2,mae,4,q_n,q_n,0.8223855564112863,0.8223855564112863,0.0,0.0,True,independent,0.0036084784559829476,1.0
+S1,C45_representation,proxy_probe,C45_representation|departures,departures,4,mae,4,q_n,q_n,0.8292843621438212,0.8292843621438212,0.0,0.0,True,independent,0.003118350386494162,1.0
+S1,C45_representation,proxy_probe,C45_representation|departures,departures,12,mae,4,q_n,q_n,0.8400899648834103,0.8400899648834103,0.0,0.0,True,independent,0.002944921385542928,1.0
+S1,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8125312931619805,0.8125312931619805,0.0,0.0,True,I,-0.012998372442467043,0.9230769230769231
+S1,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8172352290883512,0.8172352290883512,0.0,0.0,True,I,-0.01550190202233484,0.9370629370629372
+S1,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8221404946631397,0.8221404946631397,0.0,0.0,True,I,-0.018285437785531794,0.9230769230769231
+S1,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,12,mae,12,R+P,R+P+D+W+Wm,0.8336507267195065,0.8311590784181412,0.002491648301365279,0.0029977995380948913,False,I,-0.021380756606726864,0.965034965034965
+S1,C46_temporal,proxy_probe,C46_temporal|departures,departures,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.820211195202061,0.820211195202061,0.0,0.0,True,I,-0.011780341526736321,0.9370629370629372
+S1,C46_temporal,proxy_probe,C46_temporal|departures,departures,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.827008816199708,0.827008816199708,0.0,0.0,True,I,-0.014374517741191972,0.9160839160839163
+S1,C46_temporal,proxy_probe,C46_temporal|departures,departures,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8325222207756292,0.8325222207756292,0.0,0.0,True,I,-0.01721507890772564,0.9230769230769231
+S1,C46_temporal,proxy_probe,C46_temporal|departures,departures,12,mae,12,R+P,R+P+D+W+Wm,0.8449172660172616,0.8425363776717459,0.0023808883455156415,0.0028258582164665193,False,I,-0.0210380875975833,0.9230769230769231
+S1,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,1,mae,8,resid,func,0.7239217559496561,0.7238703370094299,5.141894022619997e-05,7.103335721509215e-05,False,own,0.004434537504458564,0.9761904761904763
+S1,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,2,mae,8,resid,func,0.7358763813972473,0.7358156641324362,6.071726481116091e-05,8.251695060440122e-05,False,own,0.004947995773854328,0.9523809523809524
+S1,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,4,mae,8,resid,func,0.7472700079282125,0.7472000122070312,6.999572118127073e-05,9.367735551090514e-05,False,own,0.0049164781867627625,0.9523809523809524
+S1,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,12,mae,8,resid,func,0.769329845905304,0.7691678603490194,0.00016198555628454958,0.00021059844623649073,False,own,0.0045178777524582355,0.7857142857142858
+S1,C4_graph,architectural_ablation,C4_graph|departures,departures,1,mae,8,resid,func,0.7216003934542338,0.7215772867202759,2.3106733957889425e-05,3.2022535053610826e-05,False,own,0.004271654266497244,0.9523809523809524
+S1,C4_graph,architectural_ablation,C4_graph|departures,departures,2,mae,8,resid,func,0.7375994920730591,0.7375234365463257,7.605552673339844e-05,0.00010312286086737964,False,own,0.004555110411932386,0.880952380952381
+S1,C4_graph,architectural_ablation,C4_graph|departures,departures,4,mae,8,resid,func,0.7509371638298035,0.7507644494374593,0.0001727143923441199,0.00023005137293532365,False,own,0.004775205376859593,0.9047619047619048
+S1,C4_graph,architectural_ablation,C4_graph|departures,departures,12,mae,8,resid,func,0.7755948901176453,0.7754214604695638,0.00017342964808142458,0.00022365856108290142,False,own,0.004199128872760235,0.9523809523809524
+S1,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.983321101662483,0.983321101662483,0.0,0.0,True,B09,0.013266683659059253,1.0
+S1,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.980183248631076,0.980183248631076,0.0,0.0,True,B09,0.011229716027531977,1.0
+S1,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9794970990387242,0.9794970990387242,0.0,0.0,True,B09,0.012937891708371119,1.0
+S1,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.9689095606505567,0.9689095606505567,0.0,0.0,True,B09,0.011663646860606502,1.0
+S1,C4_regime_gating,stacking,C4_regime_gating|departures,departures,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9866864228809037,0.9866864228809037,0.0,0.0,True,B09,0.010067484717730224,1.0
+S1,C4_regime_gating,stacking,C4_regime_gating|departures,departures,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9856378922594061,0.9856378922594061,0.0,0.0,True,B09,0.008784900186634359,1.0
+S1,C4_regime_gating,stacking,C4_regime_gating|departures,departures,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9862565102631766,0.9862565102631766,0.0,0.0,True,B09,0.008606664438185474,1.0
+S1,C4_regime_gating,stacking,C4_regime_gating|departures,departures,12,mae,3,calendar x demand_anom,calendar,0.975874324180063,0.9753987538697187,0.00047557031034428654,0.0004875650173403924,False,B09,0.0014457027713856707,0.5
+S1,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,1,mae,7,+all,+all,0.795634945233663,0.795634945233663,0.0,0.0,True,base,0.013435673776686391,1.0
+S1,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,2,mae,7,+all,+all,0.8018015225728353,0.8018015225728353,0.0,0.0,True,base,0.011720220795413225,1.0
+S1,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,4,mae,7,+all,+all,0.808703621228536,0.808703621228536,0.0,0.0,True,base,0.00968641513980717,1.0
+S1,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,12,mae,7,+all,+all,0.8284993966420492,0.8284993966420492,0.0,0.0,True,base,0.006673580087157627,0.8214285714285715
+S1,C4_representation,proxy_probe,C4_representation|departures,departures,1,mae,7,+all,+all,0.8028269410133362,0.8028269410133362,0.0,0.0,True,base,0.0138046423050074,1.0
+S1,C4_representation,proxy_probe,C4_representation|departures,departures,2,mae,7,+all,+all,0.8106188575426737,0.8106188575426737,0.0,0.0,True,base,0.011810423408174626,1.0
+S1,C4_representation,proxy_probe,C4_representation|departures,departures,4,mae,7,+all,+all,0.8185621897379557,0.8185621897379557,0.0,0.0,True,base,0.010907556657774646,1.0
+S1,C4_representation,proxy_probe,C4_representation|departures,departures,12,mae,7,+all,+all,0.8396326899528503,0.8396326899528503,0.0,0.0,True,base,0.008487512026613946,0.6785714285714287
+S1,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,1,mae,6,anchors,anchors,0.723986824353536,0.723986824353536,0.0,0.0,True,base,0.017632537807293274,0.8285714285714287
+S1,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,2,mae,6,anchors,anchors,0.7349612315495809,0.7349612315495809,0.0,0.0,True,base,0.015203362030694213,0.5428571428571429
+S1,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,4,mae,6,anchors,anchors,0.7445684472719828,0.7445684472719828,0.0,0.0,True,base,0.010261414455449019,0.6571428571428573
+S1,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,12,mae,6,deseason,anchors,0.7707815368970236,0.7612911860148112,0.009490350882212395,0.012466124731973132,False,base,0.028215242304573153,0.14285714285714288
+S1,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,1,mae,6,anchors,anchors,0.7220116058985392,0.7220116058985392,0.0,0.0,True,base,0.022562697946336127,0.48571428571428577
+S1,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,2,mae,6,anchors,anchors,0.7375904122988383,0.7375904122988383,0.0,0.0,True,base,0.020205725702374118,0.8285714285714287
+S1,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,4,mae,6,anchors,anchors,0.7493791580200195,0.7493791580200195,0.0,0.0,True,base,0.011034690937218813,0.7142857142857143
+S1,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,12,mae,6,deseason,anchors,0.7766245404879252,0.770068367322286,0.0065561731656391675,0.008513754679258632,False,base,0.022176069918759075,0.7142857142857143
+S1,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,1,log_loss,5,inventory+netflow,inventory+netflow,0.10465434441963826,0.10465434441963826,0.0,0.0,True,base,0.0012486041485414712,0.9999999999999999
+S1,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,2,log_loss,5,inventory+netflow,inventory+netflow,0.1345103283723195,0.1345103283723195,0.0,0.0,True,base,0.00031539064227593646,0.9999999999999999
+S1,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,4,log_loss,5,inventory+netflow,inventory+netflow,0.1650438606739044,0.1650438606739044,0.0,0.0,True,base,-0.0004154084470298655,0.9999999999999999
+S1,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,12,log_loss,5,multires_flow,multires_flow,0.21504254142443335,0.21504254142443335,0.0,0.0,True,base,-0.0010342318174012214,0.9999999999999999
+S2,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,1,mae,7,B09,B09,0.7454227679649813,0.7454227679649813,0.0,0.0,True,B02,-0.005417262537707718,1.0
+S2,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,2,mae,7,B09,B09,0.7569804241019844,0.7569804241019844,0.0,0.0,True,B02,-0.008019111152872932,0.9642857142857145
+S2,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,4,mae,7,B09,B09,0.7628030655526066,0.7628030655526066,0.0,0.0,True,B02,-0.013087898998327685,0.8928571428571429
+S2,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,12,mae,7,B05,B05,0.7680448539049982,0.7680448539049982,0.0,0.0,True,B02,-0.02319175845181537,1.0
+S2,C3_baselines,baseline_ranking,C3_baselines|departures,departures,1,mae,7,B09,B09,0.7351436397008853,0.7351436397008853,0.0,0.0,True,B02,-0.01789889487212093,1.0
+S2,C3_baselines,baseline_ranking,C3_baselines|departures,departures,2,mae,7,B09,B09,0.7504252381500446,0.7504252381500446,0.0,0.0,True,B02,-0.01568325559958103,0.9642857142857145
+S2,C3_baselines,baseline_ranking,C3_baselines|departures,departures,4,mae,7,B09,B09,0.760805253746913,0.760805253746913,0.0,0.0,True,B02,-0.016654297977020865,0.9642857142857145
+S2,C3_baselines,baseline_ranking,C3_baselines|departures,departures,12,mae,7,B05,B05,0.7770154656712671,0.7770154656712671,0.0,0.0,True,B02,-0.02338867487469337,1.0
+S2,C3_baselines,baseline_ranking,C3_baselines|status,status,1,macro_f1,7,B09,B09,0.8168379229182124,0.8168379229182124,0.0,0.0,True,B02,0.003874602765744901,1.0
+S2,C3_baselines,baseline_ranking,C3_baselines|status,status,2,macro_f1,7,B09,B02,0.741261460642015,0.7431475942876925,0.001886133645677468,0.0025380337098249352,False,B02,0.004019493247383873,0.9642857142857145
+S2,C3_baselines,baseline_ranking,C3_baselines|status,status,4,macro_f1,7,B02,B02,0.6725947327090015,0.6725947327090015,0.0,0.0,True,B02,,1.0
+S2,C3_baselines,baseline_ranking,C3_baselines|status,status,12,macro_f1,7,B02,B02,0.5381996169594685,0.5381996169594685,0.0,0.0,True,B02,,1.0
+S2,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,1,mae,4,q_n,q_n,0.8168503194781428,0.8168503194781428,0.0,0.0,True,independent,0.00373841567581747,1.0
+S2,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,2,mae,4,q_n,q_n,0.823486790049386,0.823486790049386,0.0,0.0,True,independent,0.002629741135749155,1.0
+S2,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,4,mae,4,q_n,q_n,0.8298089177833973,0.8298089177833973,0.0,0.0,True,independent,0.0031810040771593534,1.0
+S2,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,12,mae,4,q_n,q_n,0.8383999189859657,0.8383999189859657,0.0,0.0,True,independent,0.002458796165140082,1.0
+S2,C45_representation,proxy_probe,C45_representation|departures,departures,1,mae,4,q_n,q_n,0.8209478551390836,0.8209478551390836,0.0,0.0,True,independent,0.0006686362375781943,1.0
+S2,C45_representation,proxy_probe,C45_representation|departures,departures,2,mae,4,q_n,q_n,0.828667220034492,0.828667220034492,0.0,0.0,True,independent,0.001404721706946119,1.0
+S2,C45_representation,proxy_probe,C45_representation|departures,departures,4,mae,4,q_n,q_n,0.8356905842317577,0.8356905842317577,0.0,0.0,True,independent,0.0005452862347650076,1.0
+S2,C45_representation,proxy_probe,C45_representation|departures,departures,12,mae,4,q_n,q_n,0.8462060603665846,0.8462060603665846,0.0,0.0,True,independent,0.0009135651809503795,1.0
+S2,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8187977765983846,0.8187977765983846,0.0,0.0,True,I,-0.01715419517474659,0.9930069930069931
+S2,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8235784380168922,0.8235784380168922,0.0,0.0,True,I,-0.018297798994872883,0.9860139860139862
+S2,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.828634059257901,0.828634059257901,0.0,0.0,True,I,-0.0196124998309459,0.9440559440559443
+S2,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,12,mae,12,R+P,R+P+D+W+Wm,0.8405962380505334,0.8373259235405923,0.0032703145099410857,0.0039056649483784262,False,I,-0.02012659321157395,0.9720279720279721
+S2,C46_temporal,proxy_probe,C46_temporal|departures,departures,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.826701361265393,0.826701361265393,0.0,0.0,True,I,-0.015131750522669962,1.0
+S2,C46_temporal,proxy_probe,C46_temporal|departures,departures,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8332773814910183,0.8332773814910183,0.0,0.0,True,I,-0.01645935573297666,0.9790209790209792
+S2,C46_temporal,proxy_probe,C46_temporal|departures,departures,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8392216497220252,0.8392216497220252,0.0,0.0,True,I,-0.017715742794448236,0.9440559440559443
+S2,C46_temporal,proxy_probe,C46_temporal|departures,departures,12,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8488751341525461,0.8488751341525461,0.0,0.0,True,I,-0.021523123775111952,0.9720279720279721
+S2,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,1,mae,8,resid,func,0.7276221513748169,0.7273454368114471,0.000276714563369751,0.0003804444894613189,False,own,0.0027930297731974113,0.8571428571428572
+S2,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,2,mae,8,resid,func,0.7391993701457977,0.7389919757843018,0.00020739436149597168,0.0002806449437774495,False,own,0.0024711834053869957,0.8571428571428572
+S2,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,4,mae,8,resid,func,0.7500383257865906,0.7499151527881622,0.00012317299842834473,0.0001642492460252219,False,own,0.0019284534993586526,0.9523809523809524
+S2,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,12,mae,8,resid,func,0.771824449300766,0.7717350125312805,8.943676948547363e-05,0.00011589051686552646,False,own,0.0021168026356257266,0.7142857142857144
+S2,C4_graph,architectural_ablation,C4_graph|departures,departures,1,mae,8,resid,func,0.7227450609207153,0.7227039039134979,4.1157007217407227e-05,5.69486438284598e-05,False,own,0.002763099829341467,0.9285714285714287
+S2,C4_graph,architectural_ablation,C4_graph|departures,departures,2,mae,8,resid,func,0.7396876215934753,0.739630401134491,5.7220458984375e-05,7.736358442893466e-05,False,own,0.0026588464095728603,0.9285714285714287
+S2,C4_graph,architectural_ablation,C4_graph|departures,departures,4,mae,8,resid,func,0.7524271011352539,0.7522954046726227,0.00013169646263122559,0.00017505950696127952,False,own,0.002148964448772983,0.9523809523809524
+S2,C4_graph,architectural_ablation,C4_graph|departures,departures,12,mae,8,func,func,0.7772829234600067,0.7772829234600067,0.0,0.0,True,own,0.0022110342362616064,0.7619047619047621
+S2,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9784862331359582,0.9784862331359582,0.0,0.0,True,B09,-0.003036395223519839,1.0
+S2,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9755815423475206,0.9755815423475206,0.0,0.0,True,B09,-0.003588554553344836,1.0
+S2,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9762271232646643,0.9762271232646643,0.0,0.0,True,B09,-7.100569393403422e-05,1.0
+S2,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.9654903981136349,0.9654903981136349,0.0,0.0,True,B09,-0.0010065016435403251,1.0
+S2,C4_regime_gating,stacking,C4_regime_gating|departures,departures,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9837521870511502,0.9837521870511502,0.0,0.0,True,B09,-0.0008347293006416567,1.0
+S2,C4_regime_gating,stacking,C4_regime_gating|departures,departures,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9827294372310355,0.9827294372310355,0.0,0.0,True,B09,-0.0014244599634242183,1.0
+S2,C4_regime_gating,stacking,C4_regime_gating|departures,departures,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9835659558462684,0.9835659558462684,0.0,0.0,True,B09,-0.0010777766147238577,1.0
+S2,C4_regime_gating,stacking,C4_regime_gating|departures,departures,12,mae,3,calendar,calendar x demand_anom,0.9743476864125161,0.973336924364328,0.001010762048188174,0.001038450327822802,False,B09,-0.002655104281860665,0.5
+S2,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,1,mae,7,+all,+all,0.8040366768836975,0.8040366768836975,0.0,0.0,True,base,0.009106505569759546,1.0
+S2,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,2,mae,7,+all,+all,0.8096894919872284,0.8096894919872284,0.0,0.0,True,base,0.006660984368100434,1.0
+S2,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,4,mae,7,+all,+all,0.8156603574752808,0.8156603574752808,0.0,0.0,True,base,0.003386850740420666,1.0
+S2,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,12,mae,7,+all,+all,0.8335286676883698,0.8335286676883698,0.0,0.0,True,base,-0.0030175611830752166,0.7500000000000002
+S2,C4_representation,proxy_probe,C4_representation|departures,departures,1,mae,7,+all,+all,0.8117842376232147,0.8117842376232147,0.0,0.0,True,base,0.00976423841922816,1.0
+S2,C4_representation,proxy_probe,C4_representation|departures,departures,2,mae,7,+all,+all,0.8186473250389099,0.8186473250389099,0.0,0.0,True,base,0.006643059250125732,1.0
+S2,C4_representation,proxy_probe,C4_representation|departures,departures,4,mae,7,+all,+all,0.8256764709949493,0.8256764709949493,0.0,0.0,True,base,0.0035574521788996408,1.0
+S2,C4_representation,proxy_probe,C4_representation|departures,departures,12,mae,7,+all,+all,0.8448361158370972,0.8448361158370972,0.0,0.0,True,base,-0.0022591719825716845,0.7500000000000002
+S2,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,1,mae,6,anchors,anchors,0.7263989150524139,0.7263989150524139,0.0,0.0,True,base,-0.014998264772152256,0.48571428571428577
+S2,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,2,mae,6,anchors,anchors,0.7371701002120972,0.7371701002120972,0.0,0.0,True,base,-0.014788292297308972,0.4285714285714286
+S2,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,4,mae,6,anchors,anchors,0.7467840611934662,0.7467840611934662,0.0,0.0,True,base,-0.012244668867109723,0.48571428571428577
+S2,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,12,mae,6,anchors,anchors,0.7624194622039795,0.7624194622039795,0.0,0.0,True,base,-0.0062815339530925204,0.6
+S2,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,1,mae,6,anchors,anchors,0.7227838337421417,0.7227838337421417,0.0,0.0,True,base,-0.004645264171429389,0.48571428571428577
+S2,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,2,mae,6,anchors,anchors,0.7394929528236389,0.7394929528236389,0.0,0.0,True,base,-0.0042115179486497765,0.7714285714285715
+S2,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,4,mae,6,anchors,anchors,0.7514407336711884,0.7514407336711884,0.0,0.0,True,base,-0.005733511013786128,0.8285714285714287
+S2,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,12,mae,6,anchors,anchors,0.772036075592041,0.772036075592041,0.0,0.0,True,base,-0.0007390988454728572,0.942857142857143
+S2,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,1,log_loss,5,inventory+netflow,inventory+netflow,0.1043748781085014,0.1043748781085014,0.0,0.0,True,base,0.0010237941652368808,0.9999999999999999
+S2,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,2,log_loss,5,inventory+netflow,inventory+netflow,0.13350076973438257,0.13350076973438257,0.0,0.0,True,base,0.00046354981566111824,0.9999999999999999
+S2,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,4,log_loss,5,inventory+netflow,multires_flow,0.1630668193101883,0.16302782297134394,3.899633884435483e-05,0.00023920051273216948,False,base,0.00034469343025978665,0.8999999999999998
+S2,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,12,log_loss,5,multires_flow,multires_flow,0.21037950366735453,0.21037950366735453,0.0,0.0,True,base,4.6537705788091306e-05,0.9999999999999999
+S3,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,1,mae,7,B09,B09,0.7460852373267435,0.7460852373267435,0.0,0.0,True,B02,-0.0063563699044203725,1.0
+S3,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,2,mae,7,B09,B09,0.7616519763825284,0.7616519763825284,0.0,0.0,True,B02,-0.0016848714220166483,0.9642857142857145
+S3,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,4,mae,7,B09,B09,0.7704231549775862,0.7704231549775862,0.0,0.0,True,B02,0.0016079337416496087,1.0
+S3,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,12,mae,7,B05,B05,0.773847671286076,0.773847671286076,0.0,0.0,True,B02,-0.008543022141136336,1.0
+S3,C3_baselines,baseline_ranking,C3_baselines|departures,departures,1,mae,7,B09,B09,0.7287916654225206,0.7287916654225206,0.0,0.0,True,B02,-0.024919209765945194,1.0
+S3,C3_baselines,baseline_ranking,C3_baselines|departures,departures,2,mae,7,B09,B09,0.7464071884760132,0.7464071884760132,0.0,0.0,True,B02,-0.01848046444446752,1.0
+S3,C3_baselines,baseline_ranking,C3_baselines|departures,departures,4,mae,7,B09,B09,0.7592949722223606,0.7592949722223606,0.0,0.0,True,B02,-0.013788520031925877,1.0
+S3,C3_baselines,baseline_ranking,C3_baselines|departures,departures,12,mae,7,B05,B05,0.7822884421726752,0.7822884421726752,0.0,0.0,True,B02,-0.008252204210486336,1.0
+S3,C3_baselines,baseline_ranking,C3_baselines|status,status,1,macro_f1,7,B09,B09,0.8151109490038603,0.8151109490038603,0.0,0.0,True,B02,0.0021494978955860153,1.0
+S3,C3_baselines,baseline_ranking,C3_baselines|status,status,2,macro_f1,7,B09,B02,0.7369027881580843,0.7407948650003494,0.003892076842265113,0.005253919844953673,False,B02,0.006365788157976084,0.9642857142857145
+S3,C3_baselines,baseline_ranking,C3_baselines|status,status,4,macro_f1,7,B02,B02,0.6704143313188952,0.6704143313188952,0.0,0.0,True,B02,,1.0
+S3,C3_baselines,baseline_ranking,C3_baselines|status,status,12,macro_f1,7,B02,B02,0.5378630663687459,0.5378630663687459,0.0,0.0,True,B02,,1.0
+S3,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,1,mae,4,q_n,q_n,0.8216486457586443,0.8216486457586443,0.0,0.0,True,independent,0.0037588274013394245,1.0
+S3,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,2,mae,4,q_n,q_n,0.8282565267389354,0.8282565267389354,0.0,0.0,True,independent,0.0025768866895429813,1.0
+S3,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,4,mae,4,q_n,q_n,0.8345795062022253,0.8345795062022253,0.0,0.0,True,independent,0.003142080423985799,1.0
+S3,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,12,mae,4,q_n,q_n,0.8415946855982237,0.8415946855982237,0.0,0.0,True,independent,0.0015998049135675595,1.0
+S3,C45_representation,proxy_probe,C45_representation|departures,departures,1,mae,4,q_n,q_n,0.8242896391209369,0.8242896391209369,0.0,0.0,True,independent,-0.0015030342280403456,1.0
+S3,C45_representation,proxy_probe,C45_representation|departures,departures,2,mae,4,q_n,q_n,0.8319078913921861,0.8319078913921861,0.0,0.0,True,independent,-0.00045388811515688354,1.0
+S3,C45_representation,proxy_probe,C45_representation|departures,departures,4,mae,4,q_n,q_n,0.8389746287793256,0.8389746287793256,0.0,0.0,True,independent,-0.0011159424340173281,1.0
+S3,C45_representation,proxy_probe,C45_representation|departures,departures,12,mae,4,q_n,q_n,0.8484569677638529,0.8484569677638529,0.0,0.0,True,independent,0.00037961526493911213,1.0
+S3,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8229663050172168,0.8229663050172168,0.0,0.0,True,I,-0.022609328810998808,1.0
+S3,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8277397724447005,0.8277397724447005,0.0,0.0,True,I,-0.023506597069813173,0.9790209790209792
+S3,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8325998011733098,0.8325998011733098,0.0,0.0,True,I,-0.024686477691076875,0.9510489510489512
+S3,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,12,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8403921616703895,0.8403921616703895,0.0,0.0,True,I,-0.02811489524655525,0.9860139860139862
+S3,C46_temporal,proxy_probe,C46_temporal|departures,departures,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8312799813901951,0.8312799813901951,0.0,0.0,True,I,-0.020393328397398464,1.0
+S3,C46_temporal,proxy_probe,C46_temporal|departures,departures,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8372248153122868,0.8372248153122868,0.0,0.0,True,I,-0.021790559344956717,0.9720279720279721
+S3,C46_temporal,proxy_probe,C46_temporal|departures,departures,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8430580886234547,0.8430580886234547,0.0,0.0,True,I,-0.023263650909802064,0.9580419580419581
+S3,C46_temporal,proxy_probe,C46_temporal|departures,departures,12,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8513424993598286,0.8513424993598286,0.0,0.0,True,I,-0.027280184198926277,0.9860139860139862
+S3,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,1,mae,8,resid,func,0.7288954854011536,0.7286094427108765,0.0002860426902770996,0.0003925871303737767,False,own,0.0036593386877153532,0.880952380952381
+S3,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,2,mae,8,resid,func,0.7413983345031738,0.7410522699356079,0.00034606456756591797,0.0004669907665163599,False,own,0.003764206669327189,0.880952380952381
+S3,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,4,mae,8,resid,func,0.7529101967811584,0.7526426911354065,0.0002675056457519531,0.0003554218341619778,False,own,0.003472374430717125,0.9285714285714287
+S3,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,12,mae,8,resid,func,0.7800151705741882,0.7796604633331299,0.0003547072410583496,0.00045495091484046675,False,own,0.0030228253847567896,0.6190476190476191
+S3,C4_graph,architectural_ablation,C4_graph|departures,departures,1,mae,8,resid,geo,0.7234887480735779,0.7231923341751099,0.0002964138984680176,0.0004098686953120351,False,own,0.0038555932448463507,0.880952380952381
+S3,C4_graph,architectural_ablation,C4_graph|departures,departures,2,mae,8,resid,func,0.740645706653595,0.7403302788734436,0.0003154277801513672,0.00042606359506374894,False,own,0.004209320220068584,0.9047619047619048
+S3,C4_graph,architectural_ablation,C4_graph|departures,departures,4,mae,8,resid,func,0.7543554306030273,0.7538679838180542,0.00048744678497314453,0.0006465943579463505,False,own,0.004241432853520619,0.7619047619047621
+S3,C4_graph,architectural_ablation,C4_graph|departures,departures,12,mae,8,func,func,0.7809782028198242,0.7809782028198242,0.0,0.0,True,own,0.0028933801593344797,0.7619047619047621
+S3,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9802385083921596,0.9802385083921596,0.0,0.0,True,B09,0.00031210352592203616,1.0
+S3,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9752001796868806,0.9752001796868806,0.0,0.0,True,B09,-0.0029008532497499795,1.0
+S3,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9730846811758636,0.9730846811758636,0.0,0.0,True,B09,-0.004237259914357083,1.0
+S3,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.9563066092977027,0.9563066092977027,0.0,0.0,True,B09,-0.012916052850269866,1.0
+S3,C4_regime_gating,stacking,C4_regime_gating|departures,departures,1,mae,3,calendar x demand_anom,calendar,0.9893397711411198,0.9891654920802276,0.0001742790608921796,0.00017618797085780714,False,B09,0.006893625919531798,0.5
+S3,C4_regime_gating,stacking,C4_regime_gating|departures,departures,2,mae,3,calendar x demand_anom,calendar,0.9870265639689114,0.9869532174367572,7.334653215418374e-05,7.431611839178558e-05,False,B09,0.0047798623415518104,0.5
+S3,C4_regime_gating,stacking,C4_regime_gating|departures,departures,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9869367327509573,0.9869367327509573,0.0,0.0,True,B09,0.003775851463102664,1.0
+S3,C4_regime_gating,stacking,C4_regime_gating|departures,departures,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.972993749028103,0.972993749028103,0.0,0.0,True,B09,-0.0033588659454849568,1.0
+S3,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,1,mae,7,+all,+all,0.8109292387962341,0.8109292387962341,0.0,0.0,True,base,0.002448776150317092,1.0
+S3,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,2,mae,7,+all,+all,0.8147153854370117,0.8147153854370117,0.0,0.0,True,base,-0.0022116288380935184,1.0
+S3,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,4,mae,7,+all,+all,0.8183131814002991,0.8183131814002991,0.0,0.0,True,base,-0.008156396049040615,0.9642857142857145
+S3,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,12,mae,7,+all,+all,0.8345469236373901,0.8345469236373901,0.0,0.0,True,base,-0.015231727001478047,0.8928571428571429
+S3,C4_representation,proxy_probe,C4_representation|departures,departures,1,mae,7,+all,+all,0.8196828961372375,0.8196828961372375,0.0,0.0,True,base,0.005038340712642336,1.0
+S3,C4_representation,proxy_probe,C4_representation|departures,departures,2,mae,7,+all,+all,0.8240149617195129,0.8240149617195129,0.0,0.0,True,base,-0.0005438639977853946,1.0
+S3,C4_representation,proxy_probe,C4_representation|departures,departures,4,mae,7,+all,+all,0.8286124467849731,0.8286124467849731,0.0,0.0,True,base,-0.0069430078434847275,0.9642857142857145
+S3,C4_representation,proxy_probe,C4_representation|departures,departures,12,mae,7,+all,+all,0.8452036380767822,0.8452036380767822,0.0,0.0,True,base,-0.014918874358702598,0.8571428571428573
+S3,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,1,mae,6,anchors,anchors,0.7258532047271729,0.7258532047271729,0.0,0.0,True,base,-0.011934922454047106,0.942857142857143
+S3,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,2,mae,6,anchors,anchors,0.7372429370880127,0.7372429370880127,0.0,0.0,True,base,-0.0176076859281244,0.48571428571428577
+S3,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,4,mae,6,anchors,anchors,0.7470948696136475,0.7470948696136475,0.0,0.0,True,base,-0.020569872853531304,0.6571428571428573
+S3,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,12,mae,6,anchors,anchors,0.7647242546081543,0.7647242546081543,0.0,0.0,True,base,-0.01690111753847293,0.6571428571428573
+S3,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,1,mae,6,anchors,anchors,0.7223672270774841,0.7223672270774841,0.0,0.0,True,base,0.007689774768199809,0.6571428571428573
+S3,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,2,mae,6,anchors,anchors,0.7389401197433472,0.7389401197433472,0.0,0.0,True,base,0.00337778676700801,0.942857142857143
+S3,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,4,mae,6,anchors,anchors,0.7513176798820496,0.7513176798820496,0.0,0.0,True,base,-0.001328491760551883,1.0
+S3,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,12,mae,6,anchors,anchors,0.7743549942970276,0.7743549942970276,0.0,0.0,True,base,0.0020626057858397183,0.942857142857143
+S3,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,1,log_loss,5,inventory+netflow,inventory+netflow,0.1087375283241272,0.1087375283241272,0.0,0.0,True,base,-0.0024564587132472606,0.9999999999999999
+S3,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,2,log_loss,5,inventory+netflow,inventory+netflow,0.1385999023914337,0.1385999023914337,0.0,0.0,True,base,-0.0008089436774294614,0.9999999999999999
+S3,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,4,log_loss,5,inventory+netflow,multires_flow,0.1686486303806305,0.1686149984598159,3.363192081459743e-05,0.0001994598411873339,False,base,-0.0006620808902593857,0.7999999999999999
+S3,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,12,log_loss,5,multires_flow,multires_flow,0.2162185162305832,0.2162185162305832,0.0,0.0,True,base,-0.0001122264163090983,0.8999999999999998
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,1,mae,7,B06,B09,0.7606198930259626,0.7454227679649813,0.015197125060981254,0.020387256351814556,False,B02,-0.008586873110165455,0.9642857142857145
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,2,mae,7,B09,B09,0.7569804241019844,0.7569804241019844,0.0,0.0,True,B02,-0.03222877046130873,0.9642857142857145
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,4,mae,7,B09,B09,0.7628030655526066,0.7628030655526066,0.0,0.0,True,B02,-0.036780220821861664,0.8928571428571429
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,12,mae,7,B05,B05,0.7680448539049982,0.7680448539049982,0.0,0.0,True,B02,-0.031908123792916354,1.0
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,1,mae,7,B09,B09,0.7351436397008853,0.7351436397008853,0.0,0.0,True,B02,-0.037894359990503834,1.0
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,2,mae,7,B09,B09,0.7504252381500446,0.7504252381500446,0.0,0.0,True,B02,-0.03645759144099084,0.9642857142857145
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,4,mae,7,B09,B09,0.760805253746913,0.760805253746913,0.0,0.0,True,B02,-0.035341032314952975,0.9642857142857145
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,12,mae,7,B05,B05,0.7770154656712671,0.7770154656712671,0.0,0.0,True,B02,-0.032664410388909104,1.0
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|status,status,1,macro_f1,7,B09,B09,0.8168379229182124,0.8168379229182124,0.0,0.0,True,B02,0.007653009350874847,0.9642857142857145
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|status,status,2,macro_f1,7,B02,B02,0.7431475942876925,0.7431475942876925,0.0,0.0,True,B02,,1.0
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|status,status,4,macro_f1,7,B02,B02,0.6725947327090015,0.6725947327090015,0.0,0.0,True,B02,,1.0
+S1@F3F4,C3_baselines,baseline_ranking,C3_baselines|status,status,12,macro_f1,7,B02,B02,0.5381996169594685,0.5381996169594685,0.0,0.0,True,B02,,1.0
+S1@F3F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,1,mae,4,q_n,q_n,0.8168503194781428,0.8168503194781428,0.0,0.0,True,independent,0.004211594338033588,1.0
+S1@F3F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,2,mae,4,q_n,q_n,0.823486790049386,0.823486790049386,0.0,0.0,True,independent,0.0032392567098012115,1.0
+S1@F3F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,4,mae,4,q_n,q_n,0.8298089177833973,0.8298089177833973,0.0,0.0,True,independent,0.0036822997015758855,1.0
+S1@F3F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,12,mae,4,q_n,q_n,0.8383999189859657,0.8383999189859657,0.0,0.0,True,independent,0.00317498443302518,1.0
+S1@F3F4,C45_representation,proxy_probe,C45_representation|departures,departures,1,mae,4,q_n,q_n,0.8209478551390836,0.8209478551390836,0.0,0.0,True,independent,0.0027910356299924825,1.0
+S1@F3F4,C45_representation,proxy_probe,C45_representation|departures,departures,2,mae,4,q_n,q_n,0.828667220034492,0.828667220034492,0.0,0.0,True,independent,0.003434969624876558,1.0
+S1@F3F4,C45_representation,proxy_probe,C45_representation|departures,departures,4,mae,4,q_n,q_n,0.8356905842317577,0.8356905842317577,0.0,0.0,True,independent,0.002647322448050617,1.0
+S1@F3F4,C45_representation,proxy_probe,C45_representation|departures,departures,12,mae,4,q_n,q_n,0.8462060603665846,0.8462060603665846,0.0,0.0,True,independent,0.002690862029070335,1.0
+S1@F3F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8187977765983846,0.8187977765983846,0.0,0.0,True,I,-0.018129127666322714,0.9230769230769231
+S1@F3F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8235784380168922,0.8235784380168922,0.0,0.0,True,I,-0.020595301629833224,0.9090909090909092
+S1@F3F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.828634059257901,0.828634059257901,0.0,0.0,True,I,-0.0233573036094622,0.9160839160839163
+S1@F3F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,12,mae,12,R+P,R+P+D+W+Wm,0.8405962380505334,0.8373259235405923,0.0032703145099410857,0.0039056649483784262,False,I,-0.025981237318416783,0.9720279720279721
+S1@F3F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.826701361265393,0.826701361265393,0.0,0.0,True,I,-0.016239540304772954,0.9370629370629372
+S1@F3F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8332773814910183,0.8332773814910183,0.0,0.0,True,I,-0.018865894247478088,0.9090909090909092
+S1@F3F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8392216497220252,0.8392216497220252,0.0,0.0,True,I,-0.02164251941871914,0.9160839160839163
+S1@F3F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,12,mae,12,R+P,R+P+D+W+Wm,0.8518619339139959,0.8488751341525461,0.0029867997614497765,0.003518538406041986,False,I,-0.025091800087914312,0.9230769230769231
+S1@F3F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,1,mae,8,resid,func,0.7276221513748169,0.7273454368114471,0.000276714563369751,0.0003804444894613189,False,own,0.004758526424468869,0.8571428571428572
+S1@F3F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,2,mae,8,resid,func,0.7391993701457977,0.7389919757843018,0.00020739436149597168,0.0002806449437774495,False,own,0.004994752564068182,0.8571428571428572
+S1@F3F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,4,mae,8,resid,func,0.7500383257865906,0.7499151527881622,0.00012317299842834473,0.0001642492460252219,False,own,0.0047036873772569295,0.9523809523809524
+S1@F3F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,12,mae,8,resid,func,0.771824449300766,0.7717350125312805,8.943676948547363e-05,0.00011589051686552646,False,own,0.004486590492954097,0.7142857142857144
+S1@F3F4,C4_graph,architectural_ablation,C4_graph|departures,departures,1,mae,8,resid,func,0.7227450609207153,0.7227039039134979,4.1157007217407227e-05,5.69486438284598e-05,False,own,0.004625598387869397,0.9285714285714287
+S1@F3F4,C4_graph,architectural_ablation,C4_graph|departures,departures,2,mae,8,resid,func,0.7396876215934753,0.739630401134491,5.7220458984375e-05,7.736358442893466e-05,False,own,0.004790121053479846,0.8571428571428572
+S1@F3F4,C4_graph,architectural_ablation,C4_graph|departures,departures,4,mae,8,resid,func,0.7524271011352539,0.7522954046726227,0.00013169646263122559,0.00017505950696127952,False,own,0.004708527812689889,0.880952380952381
+S1@F3F4,C4_graph,architectural_ablation,C4_graph|departures,departures,12,mae,8,resid,func,0.7773039638996124,0.7772829234600067,2.104043960571289e-05,2.706921633123396e-05,False,own,0.004212982772840652,0.7380952380952381
+S1@F3F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9784862331359582,0.9784862331359582,0.0,0.0,True,B09,0.008431815132534437,1.0
+S1@F3F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9755815423475206,0.9755815423475206,0.0,0.0,True,B09,0.006628009743976593,1.0
+S1@F3F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9762271232646643,0.9762271232646643,0.0,0.0,True,B09,0.009667915934311266,1.0
+S1@F3F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.9654903981136349,0.9654903981136349,0.0,0.0,True,B09,0.008244484323684742,1.0
+S1@F3F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9837521870511502,0.9837521870511502,0.0,0.0,True,B09,0.007133248887976729,1.0
+S1@F3F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9827294372310355,0.9827294372310355,0.0,0.0,True,B09,0.005876445158263688,1.0
+S1@F3F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9835659558462684,0.9835659558462684,0.0,0.0,True,B09,0.005916110021277232,1.0
+S1@F3F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.973336924364328,0.973336924364328,0.0,0.0,True,B09,-0.0010916970443494156,1.0
+S1@F3F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,1,mae,7,+all,+all,0.8040366768836975,0.8040366768836975,0.0,0.0,True,base,0.014689156646156443,1.0
+S1@F3F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,2,mae,7,+all,+all,0.8096894919872284,0.8096894919872284,0.0,0.0,True,base,0.012189269008658132,1.0
+S1@F3F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,4,mae,7,+all,+all,0.8156603574752808,0.8156603574752808,0.0,0.0,True,base,0.009045215285049285,1.0
+S1@F3F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,12,mae,7,+all,+all,0.8335286676883698,0.8335286676883698,0.0,0.0,True,base,0.003631053623900083,0.7857142857142859
+S1@F3F4,C4_representation,proxy_probe,C4_representation|departures,departures,1,mae,7,+all,+all,0.8117842376232147,0.8117842376232147,0.0,0.0,True,base,0.015291868464141989,1.0
+S1@F3F4,C4_representation,proxy_probe,C4_representation|departures,departures,2,mae,7,+all,+all,0.8186473250389099,0.8186473250389099,0.0,0.0,True,base,0.012251598936766347,1.0
+S1@F3F4,C4_representation,proxy_probe,C4_representation|departures,departures,4,mae,7,+all,+all,0.8256764709949493,0.8256764709949493,0.0,0.0,True,base,0.010063712573816774,1.0
+S1@F3F4,C4_representation,proxy_probe,C4_representation|departures,departures,12,mae,7,+all,+all,0.8448361158370972,0.8448361158370972,0.0,0.0,True,base,0.005388774106675799,0.7142857142857144
+S1@F3F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,1,mae,6,anchors,anchors,0.7263989150524139,0.7263989150524139,0.0,0.0,True,base,0.00619868341292619,1.0
+S1@F3F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,2,mae,6,anchors,anchors,0.7371701002120972,0.7371701002120972,0.0,0.0,True,base,0.004433447667280606,0.6
+S1@F3F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,4,mae,6,anchors,anchors,0.7467840611934662,0.7467840611934662,0.0,0.0,True,base,0.0018695662319332326,0.6
+S1@F3F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,12,mae,6,deseason,anchors,0.7736129760742188,0.7624194622039795,0.011193513870239258,0.014681568906808046,False,base,0.02420754110397549,0.48571428571428577
+S1@F3F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,1,mae,6,anchors,anchors,0.7227838337421417,0.7227838337421417,0.0,0.0,True,base,0.0149438889481773,0.7142857142857143
+S1@F3F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,2,mae,6,anchors,anchors,0.7394929528236389,0.7394929528236389,0.0,0.0,True,base,0.0133672804221333,0.7142857142857143
+S1@F3F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,4,mae,6,anchors,anchors,0.7514407336711884,0.7514407336711884,0.0,0.0,True,base,0.0056352486631776125,0.8285714285714287
+S1@F3F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,12,mae,6,deseason,anchors,0.7784166932106018,0.772036075592041,0.006380617618560791,0.00826466252068308,False,base,0.018775252965256645,0.7142857142857143
+S1@F3F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,1,log_loss,5,inventory+netflow,inventory+netflow,0.1043748781085014,0.1043748781085014,0.0,0.0,True,base,0.0014540822813847725,0.9999999999999999
+S1@F3F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,2,log_loss,5,inventory+netflow,inventory+netflow,0.13350076973438257,0.13350076973438257,0.0,0.0,True,base,0.00047012871978765504,0.9999999999999999
+S1@F3F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,4,log_loss,5,inventory+netflow,multires_flow,0.1630668193101883,0.16302782297134394,3.899633884435483e-05,0.00023920051273216948,False,base,-0.00013915700895007852,0.8999999999999998
+S1@F3F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,12,log_loss,5,multires_flow,multires_flow,0.21037950366735453,0.21037950366735453,0.0,0.0,True,base,-0.0007533770535765425,0.9999999999999999
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,1,mae,7,B06,B09,0.7600707645511953,0.7460852373267435,0.013985527224451788,0.018745213716548734,False,B02,-0.012079784622990641,0.9642857142857145
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,2,mae,7,B09,B09,0.7616519763825284,0.7616519763825284,0.0,0.0,True,B02,-0.02964131281363322,0.9642857142857145
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,4,mae,7,B09,B09,0.7704231549775862,0.7704231549775862,0.0,0.0,True,B02,-0.02934017776350492,0.9642857142857145
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,12,mae,7,B05,B05,0.773847671286076,0.773847671286076,0.0,0.0,True,B02,-0.027167058753373885,1.0
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,1,mae,7,B09,B09,0.7287916654225206,0.7287916654225206,0.0,0.0,True,B02,-0.04773280295896537,1.0
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,2,mae,7,B09,B09,0.7464071884760132,0.7464071884760132,0.0,0.0,True,B02,-0.042609874054248986,1.0
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,4,mae,7,B09,B09,0.7592949722223606,0.7592949722223606,0.0,0.0,True,B02,-0.03757437005290315,0.9642857142857145
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,12,mae,7,B05,B05,0.7822884421726752,0.7822884421726752,0.0,0.0,True,B02,-0.02762164795686156,1.0
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|status,status,1,macro_f1,7,B09,B09,0.8151109490038603,0.8151109490038603,0.0,0.0,True,B02,0.007251227100616684,0.9642857142857145
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|status,status,2,macro_f1,7,B02,B02,0.7407948650003494,0.7407948650003494,0.0,0.0,True,B02,,1.0
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|status,status,4,macro_f1,7,B02,B02,0.6704143313188952,0.6704143313188952,0.0,0.0,True,B02,,1.0
+S1@F4,C3_baselines,baseline_ranking,C3_baselines|status,status,12,macro_f1,7,B02,B02,0.5378630663687459,0.5378630663687459,0.0,0.0,True,B02,,1.0
+S1@F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,1,mae,4,q_n,q_n,0.8216486457586443,0.8216486457586443,0.0,0.0,True,independent,0.005193112996503234,1.0
+S1@F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,2,mae,4,q_n,q_n,0.8282565267389354,0.8282565267389354,0.0,0.0,True,independent,0.003879672049762438,1.0
+S1@F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,4,mae,4,q_n,q_n,0.8345795062022253,0.8345795062022253,0.0,0.0,True,independent,0.004475555463490798,1.0
+S1@F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,12,mae,4,q_n,q_n,0.8415946855982237,0.8415946855982237,0.0,0.0,True,independent,0.003175244711848327,1.0
+S1@F4,C45_representation,proxy_probe,C45_representation|departures,departures,1,mae,4,q_n,q_n,0.8242896391209369,0.8242896391209369,0.0,0.0,True,independent,0.001359882024667994,1.0
+S1@F4,C45_representation,proxy_probe,C45_representation|departures,departures,2,mae,4,q_n,q_n,0.8319078913921861,0.8319078913921861,0.0,0.0,True,independent,0.0024245529831141742,1.0
+S1@F4,C45_representation,proxy_probe,C45_representation|departures,departures,4,mae,4,q_n,q_n,0.8389746287793256,0.8389746287793256,0.0,0.0,True,independent,0.0015609803464989242,1.0
+S1@F4,C45_representation,proxy_probe,C45_representation|departures,departures,12,mae,4,q_n,q_n,0.8484569677638529,0.8484569677638529,0.0,0.0,True,independent,0.0025323756161705164,1.0
+S1@F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8229663050172168,0.8229663050172168,0.0,0.0,True,I,-0.026558576821575558,0.9370629370629372
+S1@F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8277397724447005,0.8277397724447005,0.0,0.0,True,I,-0.02913879283556242,0.9370629370629372
+S1@F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8325998011733098,0.8325998011733098,0.0,0.0,True,I,-0.03214236257359618,0.8951048951048951
+S1@F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,12,mae,12,R+P,R+P+D+W+Wm,0.8443024826328416,0.8403921616703895,0.00391032096245203,0.004652971720583108,False,I,-0.034908666313009346,0.9720279720279721
+S1@F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8312799813901951,0.8312799813901951,0.0,0.0,True,I,-0.024006391426780904,0.9370629370629372
+S1@F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8372248153122868,0.8372248153122868,0.0,0.0,True,I,-0.027027512586224267,0.9580419580419581
+S1@F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8430580886234547,0.8430580886234547,0.0,0.0,True,I,-0.030286718961628017,0.9090909090909092
+S1@F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,12,mae,12,R+P,R+P+D+W+Wm,0.8550038962221823,0.8513424993598286,0.003661396862353672,0.0043007330952077195,False,I,-0.03430382021894415,0.9440559440559443
+S1@F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,1,mae,8,resid,func,0.7288954854011536,0.7286094427108765,0.0002860426902770996,0.0003925871303737767,False,own,0.0061192326407182775,0.880952380952381
+S1@F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,2,mae,8,resid,func,0.7413983345031738,0.7410522699356079,0.00034606456756591797,0.0004669907665163599,False,own,0.006588739884011203,0.880952380952381
+S1@F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,4,mae,8,resid,func,0.7529101967811584,0.7526426911354065,0.0002675056457519531,0.0003554218341619778,False,own,0.006344165352476351,0.9285714285714287
+S1@F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,12,mae,8,resid,func,0.7800151705741882,0.7796604633331299,0.0003547072410583496,0.00045495091484046675,False,own,0.005694692233969581,0.6190476190476191
+S1@F4,C4_graph,architectural_ablation,C4_graph|departures,departures,1,mae,8,resid,geo,0.7234887480735779,0.7231923341751099,0.0002964138984680176,0.0004098686953120351,False,own,0.0061463985324749825,0.880952380952381
+S1@F4,C4_graph,architectural_ablation,C4_graph|departures,departures,2,mae,8,resid,func,0.740645706653595,0.7403302788734436,0.0003154277801513672,0.00042606359506374894,False,own,0.0066253744342600045,0.7857142857142858
+S1@F4,C4_graph,architectural_ablation,C4_graph|departures,departures,4,mae,8,resid,func,0.7543554306030273,0.7538679838180542,0.00048744678497314453,0.0006465943579463505,False,own,0.00681497444021489,0.6904761904761906
+S1@F4,C4_graph,architectural_ablation,C4_graph|departures,departures,12,mae,8,resid,func,0.7811232209205627,0.7809782028198242,0.0001450181007385254,0.00018568776979295776,False,own,0.005441755366810649,0.6904761904761906
+S1@F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9802385083921596,0.9802385083921596,0.0,0.0,True,B09,0.010184090388735911,1.0
+S1@F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9752001796868806,0.9752001796868806,0.0,0.0,True,B09,0.006246647083336554,1.0
+S1@F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9730846811758636,0.9730846811758636,0.0,0.0,True,B09,0.006525473845510499,1.0
+S1@F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.9563066092977027,0.9563066092977027,0.0,0.0,True,B09,-0.0009393044922474392,1.0
+S1@F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,1,mae,3,calendar x demand_anom,calendar,0.9893397711411198,0.9891654920802276,0.0001742790608921796,0.00017618797085780714,False,B09,0.01272083297794635,0.5
+S1@F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,2,mae,3,calendar x demand_anom,calendar,0.9870265639689114,0.9869532174367572,7.334653215418374e-05,7.431611839178558e-05,False,B09,0.010173571896139655,0.5
+S1@F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9869367327509573,0.9869367327509573,0.0,0.0,True,B09,0.009286886925966131,1.0
+S1@F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.972993749028103,0.972993749028103,0.0,0.0,True,B09,-0.0014348723805743813,1.0
+S1@F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,1,mae,7,+all,+all,0.8109292387962341,0.8109292387962341,0.0,0.0,True,base,0.012074941972222378,1.0
+S1@F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,2,mae,7,+all,+all,0.8147153854370117,0.8147153854370117,0.0,0.0,True,base,0.00731479721743334,1.0
+S1@F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,4,mae,7,+all,+all,0.8183131814002991,0.8183131814002991,0.0,0.0,True,base,0.0013627299434719395,0.9642857142857145
+S1@F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,12,mae,7,+all,+all,0.8345469236373901,0.8345469236373901,0.0,0.0,True,base,-0.006175058784457857,0.9642857142857145
+S1@F4,C4_representation,proxy_probe,C4_representation|departures,departures,1,mae,7,+all,+all,0.8196828961372375,0.8196828961372375,0.0,0.0,True,base,0.014278462543245538,1.0
+S1@F4,C4_representation,proxy_probe,C4_representation|departures,departures,2,mae,7,+all,+all,0.8240149617195129,0.8240149617195129,0.0,0.0,True,base,0.008621915511041425,1.0
+S1@F4,C4_representation,proxy_probe,C4_representation|departures,departures,4,mae,7,+all,+all,0.8286124467849731,0.8286124467849731,0.0,0.0,True,base,0.00319820326127581,0.9642857142857145
+S1@F4,C4_representation,proxy_probe,C4_representation|departures,departures,12,mae,7,+all,+all,0.8452036380767822,0.8452036380767822,0.0,0.0,True,base,-0.004555486489200764,0.9285714285714288
+S1@F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,1,mae,6,anchors,anchors,0.7258532047271729,0.7258532047271729,0.0,0.0,True,base,0.004601938068177283,1.0
+S1@F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,2,mae,6,anchors,anchors,0.7372429370880127,0.7372429370880127,0.0,0.0,True,base,-0.0014438458443785385,0.7714285714285715
+S1@F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,4,mae,6,anchors,anchors,0.7470948696136475,0.7470948696136475,0.0,0.0,True,base,-0.007410092650555377,0.8285714285714287
+S1@F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,12,mae,6,deseason,anchors,0.7803924679756165,0.7647242546081543,0.015668213367462158,0.020488709849396068,False,base,0.020216991360452883,0.5428571428571429
+S1@F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,1,mae,6,anchors,anchors,0.7223672270774841,0.7223672270774841,0.0,0.0,True,base,0.022941397558972797,0.6
+S1@F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,2,mae,6,anchors,anchors,0.7389401197433472,0.7389401197433472,0.0,0.0,True,base,0.01793141090026394,0.6571428571428573
+S1@F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,4,mae,6,anchors,anchors,0.7513176798820496,0.7513176798820496,0.0,0.0,True,base,0.0074377743603106505,0.7714285714285715
+S1@F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,12,mae,6,deseason,anchors,0.780754804611206,0.7743549942970276,0.006399810314178467,0.008264698182760894,False,base,0.020688951173533403,0.7142857142857143
+S1@F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,1,log_loss,5,inventory+netflow,inventory+netflow,0.1087375283241272,0.1087375283241272,0.0,0.0,True,base,-0.0008648176994424791,0.9999999999999999
+S1@F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,2,log_loss,5,inventory+netflow,inventory+netflow,0.1385999023914337,0.1385999023914337,0.0,0.0,True,base,-0.00036145276846979253,0.9999999999999999
+S1@F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,4,log_loss,5,inventory+netflow,multires_flow,0.1686486303806305,0.1686149984598159,3.363192081459743e-05,0.0001994598411873339,False,base,-0.000805044174424708,0.8999999999999998
+S1@F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,12,log_loss,5,multires_flow,multires_flow,0.2162185162305832,0.2162185162305832,0.0,0.0,True,base,-0.0008610835005521877,0.8999999999999998
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,1,mae,7,B09,B09,0.7460852373267435,0.7460852373267435,0.0,0.0,True,B02,-0.007519669999206696,1.0
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,2,mae,7,B09,B09,0.7616519763825284,0.7616519763825284,0.0,0.0,True,B02,-0.00543165350519742,0.9642857142857145
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,4,mae,7,B09,B09,0.7704231549775862,0.7704231549775862,0.0,0.0,True,B02,-0.005647855939970942,0.9642857142857145
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,12,mae,7,B05,B05,0.773847671286076,0.773847671286076,0.0,0.0,True,B02,-0.0184506934122729,1.0
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,1,mae,7,B09,B09,0.7287916654225206,0.7287916654225206,0.0,0.0,True,B02,-0.027737337840582466,1.0
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,2,mae,7,B09,B09,0.7464071884760132,0.7464071884760132,0.0,0.0,True,B02,-0.02183553821283918,1.0
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,4,mae,7,B09,B09,0.7592949722223606,0.7592949722223606,0.0,0.0,True,B02,-0.01888763571497104,0.9642857142857145
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,12,mae,7,B05,B05,0.7822884421726752,0.7822884421726752,0.0,0.0,True,B02,-0.01834591244264583,1.0
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|status,status,1,macro_f1,7,B09,B09,0.8151109490038603,0.8151109490038603,0.0,0.0,True,B02,0.003472820515486738,1.0
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|status,status,2,macro_f1,7,B09,B02,0.7369027881580843,0.7407948650003494,0.003892076842265113,0.005253919844953673,False,B02,0.00673537938251261,0.9642857142857145
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|status,status,4,macro_f1,7,B02,B02,0.6704143313188952,0.6704143313188952,0.0,0.0,True,B02,,1.0
+S2@F4,C3_baselines,baseline_ranking,C3_baselines|status,status,12,macro_f1,7,B02,B02,0.5378630663687459,0.5378630663687459,0.0,0.0,True,B02,,1.0
+S2@F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,1,mae,4,q_n,q_n,0.8216486457586443,0.8216486457586443,0.0,0.0,True,independent,0.004719934334287116,1.0
+S2@F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,2,mae,4,q_n,q_n,0.8282565267389354,0.8282565267389354,0.0,0.0,True,independent,0.0032701564757103814,1.0
+S2@F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,4,mae,4,q_n,q_n,0.8345795062022253,0.8345795062022253,0.0,0.0,True,independent,0.003974259839074266,1.0
+S2@F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,12,mae,4,q_n,q_n,0.8415946855982237,0.8415946855982237,0.0,0.0,True,independent,0.002459056443963229,1.0
+S2@F4,C45_representation,proxy_probe,C45_representation|departures,departures,1,mae,4,q_n,q_n,0.8242896391209369,0.8242896391209369,0.0,0.0,True,independent,-0.0007625173677462942,1.0
+S2@F4,C45_representation,proxy_probe,C45_representation|departures,departures,2,mae,4,q_n,q_n,0.8319078913921861,0.8319078913921861,0.0,0.0,True,independent,0.0003943050651837353,1.0
+S2@F4,C45_representation,proxy_probe,C45_representation|departures,departures,4,mae,4,q_n,q_n,0.8389746287793256,0.8389746287793256,0.0,0.0,True,independent,-0.0005410558667866853,1.0
+S2@F4,C45_representation,proxy_probe,C45_representation|departures,departures,12,mae,4,q_n,q_n,0.8484569677638529,0.8484569677638529,0.0,0.0,True,independent,0.0007550787680505608,1.0
+S2@F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8229663050172168,0.8229663050172168,0.0,0.0,True,I,-0.025583644329999433,1.0
+S2@F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8277397724447005,0.8277397724447005,0.0,0.0,True,I,-0.02684129020060208,0.9790209790209792
+S2@F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8325998011733098,0.8325998011733098,0.0,0.0,True,I,-0.02839755879507988,0.9300699300699302
+S2@F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,12,mae,12,R+P,R+P+D+W+Wm,0.8443024826328416,0.8403921616703895,0.00391032096245203,0.004652971720583108,False,I,-0.029054022206166513,0.9720279720279721
+S2@F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8312799813901951,0.8312799813901951,0.0,0.0,True,I,-0.022898601644677913,1.0
+S2@F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8372248153122868,0.8372248153122868,0.0,0.0,True,I,-0.02462097407172284,0.9790209790209792
+S2@F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8430580886234547,0.8430580886234547,0.0,0.0,True,I,-0.026359942337357112,0.9440559440559443
+S2@F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,12,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8513424993598286,0.8513424993598286,0.0,0.0,True,I,-0.03130441818779023,0.9790209790209792
+S2@F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,1,mae,8,resid,func,0.7288954854011536,0.7286094427108765,0.0002860426902770996,0.0003925871303737767,False,own,0.00415373598944682,0.880952380952381
+S2@F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,2,mae,8,resid,func,0.7413983345031738,0.7410522699356079,0.00034606456756591797,0.0004669907665163599,False,own,0.004065170725330017,0.880952380952381
+S2@F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,4,mae,8,resid,func,0.7529101967811584,0.7526426911354065,0.0002675056457519531,0.0003554218341619778,False,own,0.0035689314745780743,0.9285714285714287
+S2@F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,12,mae,8,resid,func,0.7800151705741882,0.7796604633331299,0.0003547072410583496,0.00045495091484046675,False,own,0.00332490437664121,0.6190476190476191
+S2@F4,C4_graph,architectural_ablation,C4_graph|departures,departures,1,mae,8,resid,geo,0.7234887480735779,0.7231923341751099,0.0002964138984680176,0.0004098686953120351,False,own,0.004283899973947052,0.880952380952381
+S2@F4,C4_graph,architectural_ablation,C4_graph|departures,departures,2,mae,8,resid,func,0.740645706653595,0.7403302788734436,0.0003154277801513672,0.00042606359506374894,False,own,0.004494099790353019,0.9047619047619048
+S2@F4,C4_graph,architectural_ablation,C4_graph|departures,departures,4,mae,8,resid,func,0.7543554306030273,0.7538679838180542,0.00048744678497314453,0.0006465943579463505,False,own,0.004255411076297984,0.7619047619047621
+S2@F4,C4_graph,architectural_ablation,C4_graph|departures,departures,12,mae,8,func,func,0.7809782028198242,0.7809782028198242,0.0,0.0,True,own,0.003281248936335378,0.7619047619047621
+S2@F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9802385083921596,0.9802385083921596,0.0,0.0,True,B09,-0.0012841199673183645,1.0
+S2@F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9752001796868806,0.9752001796868806,0.0,0.0,True,B09,-0.003969917213984875,1.0
+S2@F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9730846811758636,0.9730846811758636,0.0,0.0,True,B09,-0.003213447782734802,1.0
+S2@F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.9563066092977027,0.9563066092977027,0.0,0.0,True,B09,-0.010190290459472506,1.0
+S2@F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,1,mae,3,calendar x demand_anom,calendar,0.9893397711411198,0.9891654920802276,0.0001742790608921796,0.00017618797085780714,False,B09,0.004752854789327965,0.5
+S2@F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,2,mae,3,calendar x demand_anom,calendar,0.9870265639689114,0.9869532174367572,7.334653215418374e-05,7.431611839178558e-05,False,B09,0.0028726667744517487,0.5
+S2@F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9869367327509573,0.9869367327509573,0.0,0.0,True,B09,0.0022930002899650415,1.0
+S2@F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,12,mae,3,calendar,calendar x demand_anom,0.9730746924001531,0.972993749028103,8.094337205011293e-05,8.319002268099365e-05,False,B09,-0.003928098294223692,0.5
+S2@F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,1,mae,7,+all,+all,0.8109292387962341,0.8109292387962341,0.0,0.0,True,base,0.006492290895825481,1.0
+S2@F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,2,mae,7,+all,+all,0.8147153854370117,0.8147153854370117,0.0,0.0,True,base,0.0017865125768756415,1.0
+S2@F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,4,mae,7,+all,+all,0.8183131814002991,0.8183131814002991,0.0,0.0,True,base,-0.0042956346011566796,0.9642857142857145
+S2@F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,12,mae,7,+all,+all,0.8345469236373901,0.8345469236373901,0.0,0.0,True,base,-0.012823673591433157,0.8928571428571429
+S2@F4,C4_representation,proxy_probe,C4_representation|departures,departures,1,mae,7,+all,+all,0.8196828961372375,0.8196828961372375,0.0,0.0,True,base,0.00875083249833171,1.0
+S2@F4,C4_representation,proxy_probe,C4_representation|departures,departures,2,mae,7,+all,+all,0.8240149617195129,0.8240149617195129,0.0,0.0,True,base,0.00301337582440081,1.0
+S2@F4,C4_representation,proxy_probe,C4_representation|departures,departures,4,mae,7,+all,+all,0.8286124467849731,0.8286124467849731,0.0,0.0,True,base,-0.0033080571336413234,0.9642857142857145
+S2@F4,C4_representation,proxy_probe,C4_representation|departures,departures,12,mae,7,+all,+all,0.8452036380767822,0.8452036380767822,0.0,0.0,True,base,-0.012203432578448248,0.8928571428571429
+S2@F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,1,mae,6,anchors,anchors,0.7258532047271729,0.7258532047271729,0.0,0.0,True,base,-0.016595010116901163,0.48571428571428577
+S2@F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,2,mae,6,anchors,anchors,0.7372429370880127,0.7372429370880127,0.0,0.0,True,base,-0.020665585808968115,0.48571428571428577
+S2@F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,4,mae,6,anchors,anchors,0.7470948696136475,0.7470948696136475,0.0,0.0,True,base,-0.02152432774959833,0.6571428571428573
+S2@F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,12,mae,6,anchors,anchors,0.7647242546081543,0.7647242546081543,0.0,0.0,True,base,-0.015740148352850595,0.6571428571428573
+S2@F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,1,mae,6,anchors,anchors,0.7223672270774841,0.7223672270774841,0.0,0.0,True,base,0.0033522444393661085,0.6
+S2@F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,2,mae,6,anchors,anchors,0.7389401197433472,0.7389401197433472,0.0,0.0,True,base,0.0003526125294808658,0.942857142857143
+S2@F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,4,mae,6,anchors,anchors,0.7513176798820496,0.7513176798820496,0.0,0.0,True,base,-0.00393098531665309,0.942857142857143
+S2@F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,12,mae,6,anchors,anchors,0.7743549942970276,0.7743549942970276,0.0,0.0,True,base,0.0011588779717541034,0.942857142857143
+S2@F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,1,log_loss,5,inventory+netflow,inventory+netflow,0.1087375283241272,0.1087375283241272,0.0,0.0,True,base,-0.0012951058155903708,0.9999999999999999
+S2@F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,2,log_loss,5,inventory+netflow,inventory+netflow,0.1385999023914337,0.1385999023914337,0.0,0.0,True,base,-0.0003680316725963293,0.9999999999999999
+S2@F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,4,log_loss,5,inventory+netflow,multires_flow,0.1686486303806305,0.1686149984598159,3.363192081459743e-05,0.0001994598411873339,False,base,-0.0003211937352148428,0.8999999999999998
+S2@F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,12,log_loss,5,multires_flow,multires_flow,0.2162185162305832,0.2162185162305832,0.0,0.0,True,base,-6.116874118755394e-05,0.8999999999999998
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,1,mae,7,B06,B09,0.7534670051711685,0.7345724886276629,0.0188945165435056,0.025721786258024123,False,B02,-0.00989485608468682,0.9642857142857145
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,2,mae,7,B09,B09,0.746685720140499,0.746685720140499,0.0,0.0,True,B02,-0.03693333672152441,0.9642857142857145
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,4,mae,7,B09,B09,0.7542659822223652,0.7542659822223652,0.0,0.0,True,B02,-0.03968781988269801,0.9642857142857145
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,12,mae,7,B05,B05,0.7665338793251986,0.7665338793251986,0.0,0.0,True,B02,-0.02709685265454881,1.0
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|departures,departures,1,mae,7,B09,B09,0.728851200859202,0.728851200859202,0.0,0.0,True,B02,-0.03816066695869705,1.0
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|departures,departures,2,mae,7,B09,B09,0.7434903240935545,0.7434903240935545,0.0,0.0,True,B02,-0.03765218934783687,0.9642857142857145
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|departures,departures,4,mae,7,B09,B09,0.754728017211231,0.754728017211231,0.0,0.0,True,B02,-0.03558546432445542,0.9642857142857145
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|departures,departures,12,mae,7,B05,B05,0.7756807760162542,0.7756807760162542,0.0,0.0,True,B02,-0.02794065183294986,1.0
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|status,status,1,macro_f1,7,B09,B09,0.822412658590221,0.822412658590221,0.0,0.0,True,B02,0.007609083996482869,0.9642857142857145
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|status,status,2,macro_f1,7,B02,B02,0.749599589615189,0.749599589615189,0.0,0.0,True,B02,,1.0
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|status,status,4,macro_f1,7,B02,B02,0.6798565001231669,0.6798565001231669,0.0,0.0,True,B02,,1.0
+LOFO_F1,C3_baselines,baseline_ranking,C3_baselines|status,status,12,macro_f1,7,B02,B02,0.546395049487466,0.546395049487466,0.0,0.0,True,B02,,1.0
+LOFO_F1,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,1,mae,4,q_n,q_n,0.8094355136118303,0.8094355136118303,0.0,0.0,True,independent,0.0031584758346780337,1.0
+LOFO_F1,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,2,mae,4,q_n,q_n,0.8163156261239497,0.8163156261239497,0.0,0.0,True,independent,0.0025838304877232607,1.0
+LOFO_F1,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,4,mae,4,q_n,q_n,0.8224356968972503,0.8224356968972503,0.0,0.0,True,independent,0.0028167779933539858,1.0
+LOFO_F1,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,12,mae,4,q_n,q_n,0.8315567449533228,0.8315567449533228,0.0,0.0,True,independent,0.0026070274382912935,1.0
+LOFO_F1,C45_representation,proxy_probe,C45_representation|departures,departures,1,mae,4,q_n,q_n,0.8145572637671059,0.8145572637671059,0.0,0.0,True,independent,0.003228182434910724,1.0
+LOFO_F1,C45_representation,proxy_probe,C45_representation|departures,departures,2,mae,4,q_n,q_n,0.8223855564112863,0.8223855564112863,0.0,0.0,True,independent,0.0036084784559829476,1.0
+LOFO_F1,C45_representation,proxy_probe,C45_representation|departures,departures,4,mae,4,q_n,q_n,0.8292843621438212,0.8292843621438212,0.0,0.0,True,independent,0.003118350386494162,1.0
+LOFO_F1,C45_representation,proxy_probe,C45_representation|departures,departures,12,mae,4,q_n,q_n,0.8400899648834103,0.8400899648834103,0.0,0.0,True,independent,0.002944921385542928,1.0
+LOFO_F1,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8125312931619805,0.8125312931619805,0.0,0.0,True,I,-0.012998372442467043,0.9230769230769231
+LOFO_F1,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8172352290883512,0.8172352290883512,0.0,0.0,True,I,-0.01550190202233484,0.9370629370629372
+LOFO_F1,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8221404946631397,0.8221404946631397,0.0,0.0,True,I,-0.018285437785531794,0.9230769230769231
+LOFO_F1,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,12,mae,12,R+P,R+P+D+W+Wm,0.8336507267195065,0.8311590784181412,0.002491648301365279,0.0029977995380948913,False,I,-0.021380756606726864,0.965034965034965
+LOFO_F1,C46_temporal,proxy_probe,C46_temporal|departures,departures,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.820211195202061,0.820211195202061,0.0,0.0,True,I,-0.011780341526736321,0.9370629370629372
+LOFO_F1,C46_temporal,proxy_probe,C46_temporal|departures,departures,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.827008816199708,0.827008816199708,0.0,0.0,True,I,-0.014374517741191972,0.9160839160839163
+LOFO_F1,C46_temporal,proxy_probe,C46_temporal|departures,departures,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8325222207756292,0.8325222207756292,0.0,0.0,True,I,-0.01721507890772564,0.9230769230769231
+LOFO_F1,C46_temporal,proxy_probe,C46_temporal|departures,departures,12,mae,12,R+P,R+P+D+W+Wm,0.8449172660172616,0.8425363776717459,0.0023808883455156415,0.0028258582164665193,False,I,-0.0210380875975833,0.9230769230769231
+LOFO_F1,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,1,mae,8,resid,func,0.7239217559496561,0.7238703370094299,5.141894022619997e-05,7.103335721509215e-05,False,own,0.004434537504458564,0.9761904761904763
+LOFO_F1,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,2,mae,8,resid,func,0.7358763813972473,0.7358156641324362,6.071726481116091e-05,8.251695060440122e-05,False,own,0.004947995773854328,0.9523809523809524
+LOFO_F1,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,4,mae,8,resid,func,0.7472700079282125,0.7472000122070312,6.999572118127073e-05,9.367735551090514e-05,False,own,0.0049164781867627625,0.9523809523809524
+LOFO_F1,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,12,mae,8,resid,func,0.769329845905304,0.7691678603490194,0.00016198555628454958,0.00021059844623649073,False,own,0.0045178777524582355,0.7857142857142858
+LOFO_F1,C4_graph,architectural_ablation,C4_graph|departures,departures,1,mae,8,resid,func,0.7216003934542338,0.7215772867202759,2.3106733957889425e-05,3.2022535053610826e-05,False,own,0.004271654266497244,0.9523809523809524
+LOFO_F1,C4_graph,architectural_ablation,C4_graph|departures,departures,2,mae,8,resid,func,0.7375994920730591,0.7375234365463257,7.605552673339844e-05,0.00010312286086737964,False,own,0.004555110411932386,0.880952380952381
+LOFO_F1,C4_graph,architectural_ablation,C4_graph|departures,departures,4,mae,8,resid,func,0.7509371638298035,0.7507644494374593,0.0001727143923441199,0.00023005137293532365,False,own,0.004775205376859593,0.9047619047619048
+LOFO_F1,C4_graph,architectural_ablation,C4_graph|departures,departures,12,mae,8,resid,func,0.7755948901176453,0.7754214604695638,0.00017342964808142458,0.00022365856108290142,False,own,0.004199128872760235,0.9523809523809524
+LOFO_F1,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.983321101662483,0.983321101662483,0.0,0.0,True,B09,0.013266683659059253,1.0
+LOFO_F1,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.980183248631076,0.980183248631076,0.0,0.0,True,B09,0.011229716027531977,1.0
+LOFO_F1,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9794970990387242,0.9794970990387242,0.0,0.0,True,B09,0.012937891708371119,1.0
+LOFO_F1,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.9689095606505567,0.9689095606505567,0.0,0.0,True,B09,0.011663646860606502,1.0
+LOFO_F1,C4_regime_gating,stacking,C4_regime_gating|departures,departures,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9866864228809037,0.9866864228809037,0.0,0.0,True,B09,0.010067484717730224,1.0
+LOFO_F1,C4_regime_gating,stacking,C4_regime_gating|departures,departures,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9856378922594061,0.9856378922594061,0.0,0.0,True,B09,0.008784900186634359,1.0
+LOFO_F1,C4_regime_gating,stacking,C4_regime_gating|departures,departures,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9862565102631766,0.9862565102631766,0.0,0.0,True,B09,0.008606664438185474,1.0
+LOFO_F1,C4_regime_gating,stacking,C4_regime_gating|departures,departures,12,mae,3,calendar x demand_anom,calendar,0.975874324180063,0.9753987538697187,0.00047557031034428654,0.0004875650173403924,False,B09,0.0014457027713856707,0.5
+LOFO_F1,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,1,mae,7,+all,+all,0.795634945233663,0.795634945233663,0.0,0.0,True,base,0.013435673776686391,1.0
+LOFO_F1,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,2,mae,7,+all,+all,0.8018015225728353,0.8018015225728353,0.0,0.0,True,base,0.011720220795413225,1.0
+LOFO_F1,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,4,mae,7,+all,+all,0.808703621228536,0.808703621228536,0.0,0.0,True,base,0.00968641513980717,1.0
+LOFO_F1,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,12,mae,7,+all,+all,0.8284993966420492,0.8284993966420492,0.0,0.0,True,base,0.006673580087157627,0.8214285714285715
+LOFO_F1,C4_representation,proxy_probe,C4_representation|departures,departures,1,mae,7,+all,+all,0.8028269410133362,0.8028269410133362,0.0,0.0,True,base,0.0138046423050074,1.0
+LOFO_F1,C4_representation,proxy_probe,C4_representation|departures,departures,2,mae,7,+all,+all,0.8106188575426737,0.8106188575426737,0.0,0.0,True,base,0.011810423408174626,1.0
+LOFO_F1,C4_representation,proxy_probe,C4_representation|departures,departures,4,mae,7,+all,+all,0.8185621897379557,0.8185621897379557,0.0,0.0,True,base,0.010907556657774646,1.0
+LOFO_F1,C4_representation,proxy_probe,C4_representation|departures,departures,12,mae,7,+all,+all,0.8396326899528503,0.8396326899528503,0.0,0.0,True,base,0.008487512026613946,0.6785714285714287
+LOFO_F1,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,1,mae,6,anchors,anchors,0.723986824353536,0.723986824353536,0.0,0.0,True,base,0.017632537807293274,0.8285714285714287
+LOFO_F1,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,2,mae,6,anchors,anchors,0.7349612315495809,0.7349612315495809,0.0,0.0,True,base,0.015203362030694213,0.5428571428571429
+LOFO_F1,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,4,mae,6,anchors,anchors,0.7445684472719828,0.7445684472719828,0.0,0.0,True,base,0.010261414455449019,0.6571428571428573
+LOFO_F1,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,12,mae,6,deseason,anchors,0.7707815368970236,0.7612911860148112,0.009490350882212395,0.012466124731973132,False,base,0.028215242304573153,0.14285714285714288
+LOFO_F1,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,1,mae,6,anchors,anchors,0.7220116058985392,0.7220116058985392,0.0,0.0,True,base,0.022562697946336127,0.48571428571428577
+LOFO_F1,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,2,mae,6,anchors,anchors,0.7375904122988383,0.7375904122988383,0.0,0.0,True,base,0.020205725702374118,0.8285714285714287
+LOFO_F1,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,4,mae,6,anchors,anchors,0.7493791580200195,0.7493791580200195,0.0,0.0,True,base,0.011034690937218813,0.7142857142857143
+LOFO_F1,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,12,mae,6,deseason,anchors,0.7766245404879252,0.770068367322286,0.0065561731656391675,0.008513754679258632,False,base,0.022176069918759075,0.7142857142857143
+LOFO_F1,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,1,log_loss,5,inventory+netflow,inventory+netflow,0.10465434441963826,0.10465434441963826,0.0,0.0,True,base,0.0012486041485414712,0.9999999999999999
+LOFO_F1,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,2,log_loss,5,inventory+netflow,inventory+netflow,0.1345103283723195,0.1345103283723195,0.0,0.0,True,base,0.00031539064227593646,0.9999999999999999
+LOFO_F1,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,4,log_loss,5,inventory+netflow,inventory+netflow,0.1650438606739044,0.1650438606739044,0.0,0.0,True,base,-0.0004154084470298655,0.9999999999999999
+LOFO_F1,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,12,log_loss,5,multires_flow,multires_flow,0.21504254142443335,0.21504254142443335,0.0,0.0,True,base,-0.0010342318174012214,0.9999999999999999
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,1,mae,7,B09,B09,0.7250901660132523,0.7250901660132523,0.0,0.0,True,B02,0.026419477385447726,1.0
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,2,mae,7,B09,B09,0.7368604381901328,0.7368604381901328,0.0,0.0,True,B02,0.024553545175768465,0.9642857142857145
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,4,mae,7,B09,B09,0.743867100644742,0.743867100644742,0.0,0.0,True,B02,0.020329930013604947,1.0
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,12,mae,7,B05,B05,0.7479366651833528,0.7479366651833528,0.0,0.0,True,B02,-0.005305035742023678,1.0
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|departures,departures,1,mae,7,B09,B09,0.7169294490125437,0.7169294490125437,0.0,0.0,True,B02,0.012442740588517881,1.0
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|departures,departures,2,mae,7,B09,B09,0.7312232524827754,0.7312232524827754,0.0,0.0,True,B02,0.014885810639672592,0.9642857142857145
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|departures,departures,4,mae,7,B09,B09,0.7408236180188962,0.7408236180188962,0.0,0.0,True,B02,0.011566282287761326,1.0
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|departures,departures,12,mae,7,B09,B05,0.7662074108798491,0.7561114121945914,0.010095998685257679,0.013352527845009421,False,B02,0.0074699261953247165,0.9642857142857145
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|status,status,1,macro_f1,7,B09,B09,0.8226685984340188,0.8226685984340188,0.0,0.0,True,B02,-0.0027000283646047216,1.0
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|status,status,2,macro_f1,7,B09,B02,0.7466326777267801,0.7477873901633121,0.0011547124365319794,0.001544172115926958,False,B02,0.0048956663778580555,0.9642857142857145
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|status,status,4,macro_f1,7,B02,B02,0.6782413982201551,0.6782413982201551,0.0,0.0,True,B02,,1.0
+LOFO_F2,C3_baselines,baseline_ranking,C3_baselines|status,status,12,macro_f1,7,B02,B02,0.5445714200178412,0.5445714200178412,0.0,0.0,True,B02,,1.0
+LOFO_F2,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,1,mae,4,q_n,q_n,0.7900638992898475,0.7900638992898475,0.0,0.0,True,independent,0.001972032746070131,1.0
+LOFO_F2,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,2,mae,4,q_n,q_n,0.7970225534998183,0.7970225534998183,0.0,0.0,True,independent,0.0010340010954994943,1.0
+LOFO_F2,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,4,mae,4,q_n,q_n,0.8030738331493691,0.8030738331493691,0.0,0.0,True,independent,0.0015508423572422351,1.0
+LOFO_F2,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,12,mae,4,q_n,q_n,0.8121828422126731,0.8121828422126731,0.0,0.0,True,independent,0.0007777089832064874,1.0
+LOFO_F2,C45_representation,proxy_probe,C45_representation|departures,departures,1,mae,4,q_n,q_n,0.7938266667374594,0.7938266667374594,0.0,0.0,True,independent,-0.0022324015797316257,1.0
+LOFO_F2,C45_representation,proxy_probe,C45_representation|departures,departures,2,mae,4,q_n,q_n,0.8016480398314813,0.8016480398314813,0.0,0.0,True,independent,-0.0016111869632191916,1.0
+LOFO_F2,C45_representation,proxy_probe,C45_representation|departures,departures,4,mae,4,q_n,q_n,0.8083804614684598,0.8083804614684598,0.0,0.0,True,independent,-0.0022937568918219567,1.0
+LOFO_F2,C45_representation,proxy_probe,C45_representation|departures,departures,12,mae,4,q_n,q_n,0.8192820493436426,0.8192820493436426,0.0,0.0,True,independent,-0.0016310781289826702,1.0
+LOFO_F2,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7926540562177045,0.7926540562177045,0.0,0.0,True,I,-0.010671547261669967,0.9930069930069931
+LOFO_F2,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7981584291698538,0.7981584291698538,0.0,0.0,True,I,-0.009794580960367338,1.0
+LOFO_F2,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.803718945457475,0.803718945457475,0.0,0.0,True,I,-0.008886799420405572,0.9720279720279721
+LOFO_F2,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,12,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8145490874689238,0.8145490874689238,0.0,0.0,True,I,-0.007317546700651739,0.9720279720279721
+LOFO_F2,C46_temporal,proxy_probe,C46_temporal|departures,departures,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7996487520359821,0.7996487520359821,0.0,0.0,True,I,-0.009103119784751895,1.0
+LOFO_F2,C46_temporal,proxy_probe,C46_temporal|departures,departures,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8070314285595029,0.8070314285595029,0.0,0.0,True,I,-0.008386301500936028,0.9930069930069931
+LOFO_F2,C46_temporal,proxy_probe,C46_temporal|departures,departures,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8133566657658233,0.8133566657658233,0.0,0.0,True,I,-0.007349520710627999,0.9720279720279721
+LOFO_F2,C46_temporal,proxy_probe,C46_temporal|departures,departures,12,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8252049512760409,0.8252049512760409,0.0,0.0,True,I,-0.005583463448827708,0.9860139860139862
+LOFO_F2,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,1,mae,8,resid,func,0.7043927709261576,0.7043384114901224,5.435943603515625e-05,7.717800867931023e-05,False,own,-0.0005050988103979994,0.9523809523809524
+LOFO_F2,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,2,mae,8,resid,resid,0.7161020835240682,0.7161020835240682,0.0,0.0,True,own,-0.001421383418197899,0.9761904761904763
+LOFO_F2,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,4,mae,8,resid,resid,0.7279219428698221,0.7279219428698221,0.0,0.0,True,own,-0.0021208342412840616,1.0
+LOFO_F2,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,12,mae,8,func,resid,0.7512732346852621,0.7511976559956869,7.557868957519531e-05,0.000100610923066604,False,own,-0.001010923703892465,0.8571428571428572
+LOFO_F2,C4_graph,architectural_ablation,C4_graph|departures,departures,1,mae,8,resid,resid,0.6997235616048177,0.6997235616048177,0.0,0.0,True,own,-0.0003805837472980033,0.9761904761904763
+LOFO_F2,C4_graph,architectural_ablation,C4_graph|departures,departures,2,mae,8,func,resid,0.7161591847737631,0.7159031828244528,0.00025600194931030273,0.00035759297549187906,False,own,-0.0002775219795689513,0.9523809523809524
+LOFO_F2,C4_graph,architectural_ablation,C4_graph|departures,departures,4,mae,8,func,resid,0.7294802069664001,0.7293785214424133,0.0001016855239868164,0.0001394139270590583,False,own,-0.0011981522630995752,0.880952380952381
+LOFO_F2,C4_graph,architectural_ablation,C4_graph|departures,departures,12,mae,8,func,resid,0.7557157079378763,0.7556648651758829,5.08427619934082e-05,6.72821568613944e-05,False,own,-0.0006006355193123253,0.880952380952381
+LOFO_F2,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,1,mae,3,calendar,calendar x demand_anom,0.9782041597437314,0.9756756280917799,0.002528531651951549,0.002591569963571638,False,B09,-0.014093235246056324,0.5
+LOFO_F2,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,2,mae,3,calendar,calendar x demand_anom,0.9755758251667315,0.9733722057661951,0.002203619400536372,0.002263902120362869,False,B09,-0.01365650007238195,0.5
+LOFO_F2,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.973004484619894,0.973004484619894,0.0,0.0,True,B09,-0.013032565966949794,1.0
+LOFO_F2,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,12,mae,3,calendar,calendar x demand_anom,0.965640168334307,0.9627422366724065,0.0028979316619004436,0.0030100805298796983,False,B09,-0.008651528960224253,0.5
+LOFO_F2,C4_regime_gating,stacking,C4_regime_gating|departures,departures,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9813744374218247,0.9813744374218247,0.0,0.0,True,B09,-0.011180457118585507,1.0
+LOFO_F2,C4_regime_gating,stacking,C4_regime_gating|departures,departures,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9807706221782809,0.9807706221782809,0.0,0.0,True,B09,-0.010684180137866539,1.0
+LOFO_F2,C4_regime_gating,stacking,C4_regime_gating|departures,departures,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9815939191725094,0.9815939191725094,0.0,0.0,True,B09,-0.01004369992448384,1.0
+LOFO_F2,C4_regime_gating,stacking,C4_regime_gating|departures,departures,12,mae,3,calendar,calendar x demand_anom,0.975066688476554,0.9737008233791111,0.0013658650974428532,0.0014027564367284637,False,B09,-0.0024342003075698004,0.5
+LOFO_F2,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,1,mae,7,+all,+all,0.7784969011942545,0.7784969011942545,0.0,0.0,True,base,-0.0007940494232838852,1.0
+LOFO_F2,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,2,mae,7,+all,+all,0.7846948107083639,0.7846948107083639,0.0,0.0,True,base,-0.002404473757647456,1.0
+LOFO_F2,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,4,mae,7,+all,+all,0.7912251551946005,0.7912251551946005,0.0,0.0,True,base,-0.004807454052797151,0.9642857142857145
+LOFO_F2,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,12,mae,7,+all,+all,0.8100371956825256,0.8100371956825256,0.0,0.0,True,base,-0.010442215407463224,0.8214285714285715
+LOFO_F2,C4_representation,proxy_probe,C4_representation|departures,departures,1,mae,7,+all,+all,0.7852172255516052,0.7852172255516052,0.0,0.0,True,base,-0.000257823205652874,1.0
+LOFO_F2,C4_representation,proxy_probe,C4_representation|departures,departures,2,mae,7,+all,+all,0.7928815881411234,0.7928815881411234,0.0,0.0,True,base,-0.002503841352196119,1.0
+LOFO_F2,C4_representation,proxy_probe,C4_representation|departures,departures,4,mae,7,+all,+all,0.8000603318214417,0.8000603318214417,0.0,0.0,True,base,-0.005743728728240777,1.0
+LOFO_F2,C4_representation,proxy_probe,C4_representation|departures,departures,12,mae,7,+all,+all,0.8200518091519674,0.8200518091519674,0.0,0.0,True,base,-0.011168312797261373,0.6071428571428572
+LOFO_F2,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,1,mae,6,base,anchors,0.7250901858011881,0.7051710486412048,0.01991913715998328,0.028247241854817345,False,base,,-0.3714285714285715
+LOFO_F2,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,2,mae,6,base,anchors,0.7368604143460592,0.7165471911430359,0.020313223203023312,0.028348758398759003,False,base,,-0.3714285714285715
+LOFO_F2,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,4,mae,6,base,anchors,0.7438671191533407,0.7278057932853699,0.01606132586797082,0.022068147871520498,False,base,,-0.3714285714285715
+LOFO_F2,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,12,mae,6,anchors,anchors,0.7472883065541586,0.7472883065541586,0.0,0.0,True,base,-0.020616390611727525,0.028571428571428574
+LOFO_F2,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,1,mae,6,base,anchors,0.7169294555981954,0.7014861106872559,0.015443344910939572,0.02201518273228462,False,base,,-0.4285714285714286
+LOFO_F2,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,2,mae,6,base,anchors,0.7312232057253519,0.717483639717102,0.013739566008249882,0.019149657563853693,False,base,,-0.028571428571428574
+LOFO_F2,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,4,mae,6,base,anchors,0.7408236463864645,0.7303885420163473,0.010435104370117188,0.014287059242892166,False,base,,0.08571428571428573
+LOFO_F2,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,12,mae,6,anchors,anchors,0.7539041837056478,0.7539041837056478,0.0,0.0,True,base,-0.012187643799722566,0.2571428571428572
+LOFO_F2,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,1,log_loss,5,inventory+netflow,inventory+netflow,0.10304461171229677,0.10304461171229677,0.0,0.0,True,base,0.00014026404903721762,0.8999999999999998
+LOFO_F2,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,2,log_loss,5,inventory+netflow,inventory+netflow,0.13285274803638455,0.13285274803638455,0.0,0.0,True,base,0.00030198068803142467,0.8999999999999998
+LOFO_F2,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,4,log_loss,5,inventory+netflow,multires_flow,0.16281188031037647,0.16278763115406034,2.424915631613067e-05,0.0001489619091095536,False,base,0.0008551680548088269,0.3
+LOFO_F2,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,12,log_loss,5,multires_flow,multires_flow,0.21147603789965305,0.21147603789965305,0.0,0.0,True,base,0.0010607193037561098,0.9999999999999999
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,1,mae,7,B09,B09,0.7142421035048785,0.7142421035048785,0.0,0.0,True,B02,0.0006378558164525372,1.0
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,2,mae,7,B09,B09,0.727921080178028,0.727921080178028,0.0,0.0,True,B02,0.008698644426455682,0.9642857142857145
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,4,mae,7,B09,B09,0.7376916486450357,0.7376916486450357,0.0,0.0,True,B02,0.018537577624019447,0.9642857142857145
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,12,mae,7,B05,B05,0.7481616796270351,0.7481616796270351,0.0,0.0,True,B02,0.0213895244559279,1.0
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|departures,departures,1,mae,7,B09,B09,0.7082986906782773,0.7082986906782773,0.0,0.0,True,B02,-0.00184949933533482,1.0
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|departures,departures,2,mae,7,B09,B09,0.7227256372818407,0.7227256372818407,0.0,0.0,True,B02,0.0017655967332958211,0.9642857142857145
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|departures,departures,4,mae,7,B09,B09,0.7340200634505287,0.7340200634505287,0.0,0.0,True,B02,0.007728425868705785,0.9642857142857145
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|departures,departures,12,mae,7,B05,B05,0.7563254878757433,0.7563254878757433,0.0,0.0,True,B02,0.021914919029740465,1.0
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|status,status,1,macro_f1,7,B09,B09,0.8277466282474423,0.8277466282474423,0.0,0.0,True,B02,-0.003363177663922112,1.0
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|status,status,2,macro_f1,7,B02,B02,0.7535914731645691,0.7535914731645691,0.0,0.0,True,B02,,1.0
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|status,status,4,macro_f1,7,B02,B02,0.6848236094115481,0.6848236094115481,0.0,0.0,True,B02,,1.0
+LOFO_F3,C3_baselines,baseline_ranking,C3_baselines|status,status,12,macro_f1,7,B02,B02,0.5525380096945,0.5525380096945,0.0,0.0,True,B02,,1.0
+LOFO_F3,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,1,mae,4,q_n,q_n,0.7839747640160052,0.7839747640160052,0.0,0.0,True,independent,-0.001085518117131389,1.0
+LOFO_F3,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,2,mae,4,q_n,q_n,0.7911708368439087,0.7911708368439087,0.0,0.0,True,independent,-0.0008315891905981074,1.0
+LOFO_F3,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,4,mae,4,q_n,q_n,0.797017215600444,0.797017215600444,0.0,0.0,True,independent,-0.000981185998527139,1.0
+LOFO_F3,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,12,mae,4,q_n,q_n,0.8061301720594608,0.8061301720594608,0.0,0.0,True,independent,-0.0015948344509056334,1.0
+LOFO_F3,C45_representation,proxy_probe,C45_representation|departures,departures,1,mae,4,q_n,q_n,0.7882673157463059,0.7882673157463059,0.0,0.0,True,independent,-0.002384479992925819,1.0
+LOFO_F3,C45_representation,proxy_probe,C45_representation|departures,departures,2,mae,4,q_n,q_n,0.7961645590137633,0.7961645590137633,0.0,0.0,True,independent,-0.0022863607820465537,1.0
+LOFO_F3,C45_representation,proxy_probe,C45_representation|departures,departures,4,mae,4,q_n,q_n,0.8027836797811402,0.8027836797811402,0.0,0.0,True,independent,-0.0018332074148840506,1.0
+LOFO_F3,C45_representation,proxy_probe,C45_representation|departures,departures,12,mae,4,q_n,q_n,0.8136306925097122,0.8136306925097122,0.0,0.0,True,independent,-0.0008077488902476443,1.0
+LOFO_F3,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7875080147443777,0.7875080147443777,0.0,0.0,True,I,-0.0007654105294839508,0.9930069930069931
+LOFO_F3,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7929410158097139,0.7929410158097139,0.0,0.0,True,I,-0.00019138543224891946,0.9860139860139862
+LOFO_F3,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7982905854178162,0.7982905854178162,0.0,0.0,True,I,0.0003105291194430426,0.9720279720279721
+LOFO_F3,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,12,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8091669701328086,0.8091669701328086,0.0,0.0,True,I,0.0018711115963602476,0.9930069930069931
+LOFO_F3,C46_temporal,proxy_probe,C46_temporal|departures,departures,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7944073317839484,0.7944073317839484,0.0,0.0,True,I,-0.0011173580151107587,0.9930069930069931
+LOFO_F3,C46_temporal,proxy_probe,C46_temporal|departures,departures,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.801807602665276,0.801807602665276,0.0,0.0,True,I,-0.0008023108553705804,0.9930069930069931
+LOFO_F3,C46_temporal,proxy_probe,C46_temporal|departures,departures,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.807668536195394,0.807668536195394,0.0,0.0,True,I,-0.0006848656091713312,0.9720279720279721
+LOFO_F3,C46_temporal,proxy_probe,C46_temporal|departures,departures,12,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8194393735977692,0.8194393735977692,0.0,0.0,True,I,0.00018727821433262015,0.9930069930069931
+LOFO_F3,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,1,mae,8,func,resid,0.701284646987915,0.7011168201764425,0.00016782681147253786,0.00023937068209303937,False,own,0.0006076138115020174,0.9047619047619048
+LOFO_F3,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,2,mae,8,func,resid,0.7136979103088379,0.7135120828946432,0.00018582741419470583,0.0002604404587527427,False,own,0.0008827202264673857,0.880952380952381
+LOFO_F3,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,4,mae,8,resid,resid,0.7261109153429667,0.7261109153429667,0.0,0.0,True,own,0.0009498395027365044,0.9523809523809524
+LOFO_F3,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,12,mae,8,resid,func,0.7514332930246989,0.7513478994369507,8.539358774817263e-05,0.00011365385836862705,False,own,0.00026215448194471516,0.6190476190476191
+LOFO_F3,C4_graph,architectural_ablation,C4_graph|departures,departures,1,mae,8,resid,resid,0.698826789855957,0.698826789855957,0.0,0.0,True,own,0.00023037610995959874,0.9523809523809524
+LOFO_F3,C4_graph,architectural_ablation,C4_graph|departures,departures,2,mae,8,resid,resid,0.714134414990743,0.714134414990743,0.0,0.0,True,own,0.0007234492261531085,0.9761904761904763
+LOFO_F3,C4_graph,architectural_ablation,C4_graph|departures,departures,4,mae,8,resid,func,0.7285313606262207,0.728473444779714,5.791584650671755e-05,7.95030305109213e-05,False,own,0.0014240061724700168,0.880952380952381
+LOFO_F3,C4_graph,architectural_ablation,C4_graph|departures,departures,12,mae,8,resid,func,0.7552288770675659,0.7550860047340393,0.00014287233352661133,0.0001892133248806997,False,own,0.0003173036593486895,0.5952380952380953
+LOFO_F3,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.981094588370372,0.981094588370372,0.0,0.0,True,B09,0.004360630490615303,1.0
+LOFO_F3,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9778467911628704,0.9778467911628704,0.0,0.0,True,B09,0.0018838861547098018,1.0
+LOFO_F3,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9752269796976867,0.9752269796976867,0.0,0.0,True,B09,-0.004142585655778408,1.0
+LOFO_F3,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.9631001362706844,0.9631001362706844,0.0,0.0,True,B09,-0.011574050658882618,1.0
+LOFO_F3,C4_regime_gating,stacking,C4_regime_gating|departures,departures,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9861712012815679,0.9861712012815679,0.0,0.0,True,B09,0.008006598320387304,1.0
+LOFO_F3,C4_regime_gating,stacking,C4_regime_gating|departures,departures,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9851114527859436,0.9851114527859436,0.0,0.0,True,B09,0.0066791422927841015,1.0
+LOFO_F3,C4_regime_gating,stacking,C4_regime_gating|departures,departures,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9854080658909806,0.9854080658909806,0.0,0.0,True,B09,0.00521288694940103,1.0
+LOFO_F3,C4_regime_gating,stacking,C4_regime_gating|departures,departures,12,mae,3,calendar x demand_anom,calendar,0.9761238314161046,0.9756934245963023,0.0004304068198023314,0.00044112915896754584,False,B09,0.002443731715551678,0.5
+LOFO_F3,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,1,mae,7,+all,+all,0.7723926901817322,0.7723926901817322,0.0,0.0,True,base,-0.009519201671842899,1.0
+LOFO_F3,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,2,mae,7,+all,+all,0.7784821391105652,0.7784821391105652,0.0,0.0,True,base,-0.011025799325487869,1.0
+LOFO_F3,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,4,mae,7,+all,+all,0.7851526935895284,0.7851526935895284,0.0,0.0,True,base,-0.012743724386527544,1.0
+LOFO_F3,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,12,mae,7,+all,+all,0.8053473432858785,0.8053473432858785,0.0,0.0,True,base,-0.011483587091502764,0.7500000000000002
+LOFO_F3,C4_representation,proxy_probe,C4_representation|departures,departures,1,mae,7,+all,+all,0.7788928151130676,0.7788928151130676,0.0,0.0,True,base,-0.0077488029204200795,1.0
+LOFO_F3,C4_representation,proxy_probe,C4_representation|departures,departures,2,mae,7,+all,+all,0.786642332871755,0.786642332871755,0.0,0.0,True,base,-0.009299318971998795,1.0
+LOFO_F3,C4_representation,proxy_probe,C4_representation|departures,departures,4,mae,7,+all,+all,0.7939247091611227,0.7939247091611227,0.0,0.0,True,base,-0.011726833403746618,1.0
+LOFO_F3,C4_representation,proxy_probe,C4_representation|departures,departures,12,mae,7,+all,+all,0.8149708906809489,0.8149708906809489,0.0,0.0,True,base,-0.012154418915793738,0.6785714285714287
+LOFO_F3,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,1,mae,6,anchors,anchors,0.7025770545005798,0.7025770545005798,0.0,0.0,True,base,0.007620207352164909,0.8285714285714287
+LOFO_F3,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,2,mae,6,anchors,anchors,0.7143626014391581,0.7143626014391581,0.0,0.0,True,base,0.0016300062549641017,0.6
+LOFO_F3,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,4,mae,6,anchors,anchors,0.7256937821706136,0.7256937821706136,0.0,0.0,True,base,-0.004715499580756578,0.6
+LOFO_F3,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,12,mae,6,anchors,anchors,0.7469282944997152,0.7469282944997152,0.0,0.0,True,base,-0.008852398957401522,0.6571428571428573
+LOFO_F3,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,1,mae,6,anchors,anchors,0.7005750139554342,0.7005750139554342,0.0,0.0,True,base,0.013655366639687902,0.5428571428571429
+LOFO_F3,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,2,mae,6,anchors,anchors,0.7153968214988708,0.7153968214988708,0.0,0.0,True,base,0.008848409722960323,0.48571428571428577
+LOFO_F3,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,4,mae,6,anchors,anchors,0.7282859484354655,0.7282859484354655,0.0,0.0,True,base,0.006173608688635816,0.7142857142857143
+LOFO_F3,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,12,mae,6,anchors,anchors,0.7527094483375549,0.7527094483375549,0.0,0.0,True,base,0.0030382666379826905,0.8285714285714287
+LOFO_F3,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,1,log_loss,5,inventory+netflow,inventory+netflow,0.10477829476197557,0.10477829476197557,0.0,0.0,True,base,-0.00400569284326875,0.7
+LOFO_F3,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,2,log_loss,5,inventory+netflow,inventory+netflow,0.13556201756000516,0.13556201756000516,0.0,0.0,True,base,-0.0014881936454494758,0.7
+LOFO_F3,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,4,log_loss,5,multires_flow,inventory+netflow,0.16670554379622138,0.16664952536423996,5.6018431981413874e-05,0.0003361451636839431,False,base,-0.0005500653745144516,0.7999999999999999
+LOFO_F3,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,12,log_loss,5,multires_flow,multires_flow,0.21808541317780808,0.21808541317780808,0.0,0.0,True,base,-0.00018063469330922063,0.9999999999999999
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,1,mae,7,B09,B09,0.7137956567610821,0.7137956567610821,0.0,0.0,True,B02,0.0063563699044203725,1.0
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,2,mae,7,B09,B09,0.7247728486603887,0.7247728486603887,0.0,0.0,True,B02,0.0016848714220166483,0.9642857142857145
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,4,mae,7,B09,B09,0.7325563146632914,0.7325563146632914,0.0,0.0,True,B02,-0.0016079337416496087,1.0
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|arrivals,arrivals,12,mae,7,B05,B05,0.7442509276018286,0.7442509276018286,0.0,0.0,True,B02,0.008543022141136336,1.0
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,1,mae,7,B09,B09,0.7125793689963058,0.7125793689963058,0.0,0.0,True,B02,0.024919209765945194,1.0
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,2,mae,7,B09,B09,0.7254334632599229,0.7254334632599229,0.0,0.0,True,B02,0.01848046444446752,1.0
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,4,mae,7,B09,B09,0.7350378730328689,0.7350378730328689,0.0,0.0,True,B02,0.013788520031925877,1.0
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|departures,departures,12,mae,7,B05,B05,0.7527718169298006,0.7527718169298006,0.0,0.0,True,B02,0.008252204210486336,1.0
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|status,status,1,macro_f1,7,B09,B09,0.8288631380669241,0.8288631380669241,0.0,0.0,True,B02,-0.0021494978955860153,1.0
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|status,status,2,macro_f1,7,B02,B09,0.7551515052106238,0.7559911342407987,0.000839629030174871,0.0011106334348987643,False,B02,,0.9642857142857145
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|status,status,4,macro_f1,7,B02,B02,0.6863621028675425,0.6863621028675425,0.0,0.0,True,B02,,1.0
+LOFO_F4,C3_baselines,baseline_ranking,C3_baselines|status,status,12,macro_f1,7,B02,B02,0.5529555869495798,0.5529555869495798,0.0,0.0,True,B02,,1.0
+LOFO_F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,1,mae,4,q_n,q_n,0.7807411093487108,0.7807411093487108,0.0,0.0,True,independent,-0.0037588274013394245,1.0
+LOFO_F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,2,mae,4,q_n,q_n,0.7879564373306208,0.7879564373306208,0.0,0.0,True,independent,-0.0025768866895429813,1.0
+LOFO_F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,4,mae,4,q_n,q_n,0.7938022185769428,0.7938022185769428,0.0,0.0,True,independent,-0.003142080423985799,1.0
+LOFO_F4,C45_representation,proxy_probe,C45_representation|arrivals,arrivals,12,mae,4,q_n,q_n,0.8039770903444148,0.8039770903444148,0.0,0.0,True,independent,-0.0015998049135675595,1.0
+LOFO_F4,C45_representation,proxy_probe,C45_representation|departures,departures,1,mae,4,q_n,q_n,0.7860152439324483,0.7860152439324483,0.0,0.0,True,independent,0.0015030342280403456,1.0
+LOFO_F4,C45_representation,proxy_probe,C45_representation|departures,departures,2,mae,4,q_n,q_n,0.7939806203368712,0.7939806203368712,0.0,0.0,True,independent,0.00045388811515688354,1.0
+LOFO_F4,C45_representation,proxy_probe,C45_representation|departures,departures,4,mae,4,q_n,q_n,0.8005704950503413,0.8005704950503413,0.0,0.0,True,independent,0.0011159424340173281,1.0
+LOFO_F4,C45_representation,proxy_probe,C45_representation|departures,departures,12,mae,4,q_n,q_n,0.812113715482118,0.812113715482118,0.0,0.0,True,independent,-0.00037961526493911213,1.0
+LOFO_F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7846987890708169,0.7846987890708169,0.0,0.0,True,I,0.022609328810998808,1.0
+LOFO_F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7901366280143284,0.7901366280143284,0.0,0.0,True,I,0.023506597069813173,0.9790209790209792
+LOFO_F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7956179909001895,0.7956179909001895,0.0,0.0,True,I,0.024686477691076875,0.9510489510489512
+LOFO_F4,C46_temporal,proxy_probe,C46_temporal|arrivals,arrivals,12,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.80710050893157,0.80710050893157,0.0,0.0,True,I,0.02811489524655525,0.9860139860139862
+LOFO_F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,1,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7913217399607123,0.7913217399607123,0.0,0.0,True,I,0.020393328397398464,1.0
+LOFO_F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,2,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.7991473658053204,0.7991473658053204,0.0,0.0,True,I,0.021790559344956717,0.9720279720279721
+LOFO_F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,4,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8050830816212242,0.8050830816212242,0.0,0.0,True,I,0.023263650909802064,0.9580419580419581
+LOFO_F4,C46_temporal,proxy_probe,C46_temporal|departures,departures,12,mae,12,R+P+D+W+Wm,R+P+D+W+Wm,0.8177765169459695,0.8177765169459695,0.0,0.0,True,I,0.027280184198926277,0.9860139860139862
+LOFO_F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,1,mae,8,func,resid,0.7004419763882955,0.7002679308255514,0.00017404556274414062,0.00024854138692165576,False,own,-0.0030218594779550688,0.880952380952381
+LOFO_F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,2,mae,8,func,resid,0.7123243808746338,0.7120461066563925,0.0002782742182413367,0.0003908092687256581,False,own,-0.002911513222904033,0.880952380952381
+LOFO_F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,4,mae,8,func,resid,0.7244443496068319,0.7241963346799215,0.0002480149269104004,0.00034246918278040917,False,own,-0.0027780700126137474,0.9285714285714287
+LOFO_F4,C4_graph,architectural_ablation,C4_graph|arrivals,arrivals,12,mae,8,func,resid,0.7460642655690511,0.7459728121757507,9.145339330041136e-05,0.00012259614802002328,False,own,-0.0024462458809018503,0.6190476190476191
+LOFO_F4,C4_graph,architectural_ablation,C4_graph|departures,departures,1,mae,8,geo,resid,0.6991485357284546,0.6983309984207153,0.0008175373077392578,0.001170701729678518,False,own,-0.002285234782299924,0.880952380952381
+LOFO_F4,C4_graph,architectural_ablation,C4_graph|departures,departures,2,mae,8,func,resid,0.7138189276059469,0.71349569161733,0.00032323598861694336,0.0004530314512260642,False,own,-0.003335274246399145,0.9047619047619048
+LOFO_F4,C4_graph,architectural_ablation,C4_graph|departures,departures,4,mae,8,func,resid,0.7274250586827596,0.7272458076477051,0.00017925103505456175,0.00024647929650409913,False,own,-0.003351762436448932,0.7619047619047621
+LOFO_F4,C4_graph,architectural_ablation,C4_graph|departures,departures,12,mae,8,func,func,0.7526224851608276,0.7526224851608276,0.0,0.0,True,own,-0.0028933801593344797,0.7619047619047621
+LOFO_F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,1,mae,3,calendar x demand_anom,calendar x demand_anom,0.9799264048662376,0.9799264048662376,0.0,0.0,True,B09,-0.00031210352592203616,1.0
+LOFO_F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,2,mae,3,calendar x demand_anom,calendar x demand_anom,0.9781010329366305,0.9781010329366305,0.0,0.0,True,B09,0.0029008532497499795,1.0
+LOFO_F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9773219410902206,0.9773219410902206,0.0,0.0,True,B09,0.004237259914357083,1.0
+LOFO_F4,C4_regime_gating,stacking,C4_regime_gating|arrivals,arrivals,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.9692226621479726,0.9692226621479726,0.0,0.0,True,B09,0.012916052850269866,1.0
+LOFO_F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,1,mae,3,calendar,calendar x demand_anom,0.9837222563506028,0.982446145221588,0.001276111129014823,0.001298912042376633,False,B09,-0.005443235729624796,0.5
+LOFO_F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,2,mae,3,calendar,calendar x demand_anom,0.984021232297478,0.9822467016273596,0.001774530670118346,0.0018066038472599113,False,B09,-0.0029319851392792806,0.5
+LOFO_F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,4,mae,3,calendar x demand_anom,calendar x demand_anom,0.9831608812878546,0.9831608812878546,0.0,0.0,True,B09,-0.003775851463102664,1.0
+LOFO_F4,C4_regime_gating,stacking,C4_regime_gating|departures,departures,12,mae,3,calendar x demand_anom,calendar x demand_anom,0.9763526149735879,0.9763526149735879,0.0,0.0,True,B09,0.0033588659454849568,1.0
+LOFO_F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,1,mae,7,+all,+all,0.7677976489067078,0.7677976489067078,0.0,0.0,True,base,-0.002448776150317092,1.0
+LOFO_F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,2,mae,7,+all,+all,0.7751315434773763,0.7751315434773763,0.0,0.0,True,base,0.0022116288380935184,1.0
+LOFO_F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,4,mae,7,+all,+all,0.7833841443061829,0.7833841443061829,0.0,0.0,True,base,0.008156396049040615,0.9642857142857145
+LOFO_F4,C4_representation,proxy_probe,C4_representation|arrivals,arrivals,12,mae,7,+all,+all,0.8046685059865316,0.8046685059865316,0.0,0.0,True,base,0.015231727001478047,0.8928571428571429
+LOFO_F4,C4_representation,proxy_probe,C4_representation|departures,departures,1,mae,7,+all,+all,0.7736270427703857,0.7736270427703857,0.0,0.0,True,base,-0.005038340712642336,1.0
+LOFO_F4,C4_representation,proxy_probe,C4_representation|departures,departures,2,mae,7,+all,+all,0.7830639084180196,0.7830639084180196,0.0,0.0,True,base,0.0005438639977853946,1.0
+LOFO_F4,C4_representation,proxy_probe,C4_representation|departures,departures,4,mae,7,+all,+all,0.7919673919677734,0.7919673919677734,0.0,0.0,True,base,0.0069430078434847275,0.9642857142857145
+LOFO_F4,C4_representation,proxy_probe,C4_representation|departures,departures,12,mae,7,+all,+all,0.8147258758544922,0.8147258758544922,0.0,0.0,True,base,0.014918874358702598,0.8571428571428573
+LOFO_F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,1,mae,6,anchors,anchors,0.7029408613840739,0.7029408613840739,0.0,0.0,True,base,0.011934922454047106,0.942857142857143
+LOFO_F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,2,mae,6,anchors,anchors,0.7143140435218811,0.7143140435218811,0.0,0.0,True,base,0.0176076859281244,0.48571428571428577
+LOFO_F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,4,mae,6,anchors,anchors,0.7254865765571594,0.7254865765571594,0.0,0.0,True,base,0.020569872853531304,0.6571428571428573
+LOFO_F4,C4_residual_correction,proxy_probe,C4_residual_correction|arrivals,arrivals,12,mae,6,anchors,anchors,0.7453917662302653,0.7453917662302653,0.0,0.0,True,base,0.01690111753847293,0.6571428571428573
+LOFO_F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,1,mae,6,anchors,anchors,0.7008527517318726,0.7008527517318726,0.0,0.0,True,base,-0.007689774768199809,0.6571428571428573
+LOFO_F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,2,mae,6,anchors,anchors,0.715765376885732,0.715765376885732,0.0,0.0,True,base,-0.00337778676700801,0.942857142857143
+LOFO_F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,4,mae,6,anchors,anchors,0.7283679842948914,0.7283679842948914,0.0,0.0,True,base,0.001328491760551883,1.0
+LOFO_F4,C4_residual_correction,proxy_probe,C4_residual_correction|departures,departures,12,mae,6,anchors,anchors,0.7511635025342306,0.7511635025342306,0.0,0.0,True,base,-0.0020626057858397183,0.942857142857143
+LOFO_F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,1,log_loss,5,inventory+netflow,inventory+netflow,0.10186986128489171,0.10186986128489171,0.0,0.0,True,base,0.0024564587132472606,0.9999999999999999
+LOFO_F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,2,log_loss,5,inventory+netflow,inventory+netflow,0.13216259578863776,0.13216259578863776,0.0,0.0,True,base,0.0008089436774294614,0.9999999999999999
+LOFO_F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,4,log_loss,5,multires_flow,inventory+netflow,0.16298076013724008,0.16292831798394516,5.244215329491819e-05,0.0003218725507255639,False,base,0.0011825640286669329,0.7999999999999999
+LOFO_F4,C4_status_usefulness,proxy_probe,C4_status_usefulness|status,status,12,log_loss,5,multires_flow,multires_flow,0.21419273813565565,0.21419273813565565,0.0,0.0,True,base,0.0001122264163090983,0.8999999999999998

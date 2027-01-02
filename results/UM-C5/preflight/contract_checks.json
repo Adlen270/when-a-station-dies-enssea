@@ -1,0 +1,156 @@
+{
+ "utc": "2026-12-26T15:24:16Z",
+ "code_hash": "28ed78a8cd35b7d2",
+ "data_hash": "c79e7e280bdf32ae",
+ "stations": [
+  6,
+  19,
+  86,
+  100,
+  121,
+  139,
+  143,
+  247,
+  276,
+  308,
+  350,
+  377,
+  387,
+  400,
+  407,
+  410,
+  427,
+  441,
+  448,
+  454,
+  491,
+  515,
+  525,
+  555,
+  589,
+  600,
+  620,
+  625,
+  632,
+  639,
+  643,
+  662,
+  700,
+  723,
+  730,
+  782,
+  829,
+  881,
+  884,
+  900,
+  907,
+  908,
+  921,
+  932,
+  950,
+  956,
+  958,
+  960,
+  984,
+  1030,
+  1075,
+  1079,
+  1083,
+  1088,
+  1089,
+  1092,
+  1097,
+  1100,
+  1119,
+  1141,
+  1177,
+  1178,
+  1185,
+  1186
+ ],
+ "checks": [
+  {
+   "check": "protected rows absent (T <= DEV_END)",
+   "passed": true,
+   "detail": "29184"
+  },
+  {
+   "check": "base statistics fail closed (NaN without fold view)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/features/naive predictions invariant to future rows",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "planted leaky feature is detected by the perturbation test",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "target indexes (flow t+h-1, status t+h) and parity with DeviceContract.batch",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "targets beyond the training end are masked and sanitised",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "fold/inner-local preprocessing, profile and GLM standardisation use rows < fit end only",
+   "passed": true,
+   "detail": "{'state': True, 'profile': True, 'standardiser': True}"
+  },
+  {
+   "check": "training gradients invariant to inner-holdout outcomes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "flow-availability channel = time validity; station masking zeroes only that station's flow history",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "flow-availability inputs invariant to future target availability (target masks do change)",
+   "passed": true,
+   "detail": "{'inputs_invariant': True, 'target_mask_changed': True}"
+  },
+  {
+   "check": "seasonal anchors: max source offset flow <= -1, status <= 0 for every horizon; guard rejects a violating anchor",
+   "passed": true,
+   "detail": "{1: (-1, 0), 2: (-1, 0), 4: (-1, 0), 12: (-1, 0)}"
+  },
+  {
+   "check": "masked Poisson NLL and cross-entropy equal hand computations (zero-valid horizons excluded)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "TCN receptive field covers the lookback; patch anchors causal",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "CPU/GPU parity of C3 inputs, features, targets and naive predictions (max abs diff <= 1e-5)",
+   "passed": true,
+   "detail": "{\"neural_departures\": 4.76837158203125e-07, \"tab_departures\": 4.76837158203125e-07, \"naive_departures\": 0.0, \"neural_arrivals\": 4.76837158203125e-07, \"tab_arrivals\": 4.76837158203125e-07, \"naive_arrivals\": 0.0, \"neural_status\": 4.76837158203125e-07, \"tab_status\": 4.76837158203125e-07, \"naive_status\": 0.0}"
+  }
+ ],
+ "parity": {
+  "neural_departures": 4.76837158203125e-07,
+  "tab_departures": 4.76837158203125e-07,
+  "naive_departures": 0.0,
+  "neural_arrivals": 4.76837158203125e-07,
+  "tab_arrivals": 4.76837158203125e-07,
+  "naive_arrivals": 0.0,
+  "neural_status": 4.76837158203125e-07,
+  "tab_status": 4.76837158203125e-07,
+  "naive_status": 0.0
+ },
+ "all_passed": true,
+ "seconds": 15.7
+}

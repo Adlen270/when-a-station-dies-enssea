@@ -1,0 +1,60 @@
+2026-12-26T15:24:00Z preflight: NVIDIA L4; 1200 stations; rows [0, 29184); Drive free 8.4 GB; OOF storage estimate 3.8 GB; xgboost 3.4.1; cupy True
+2026-12-26T15:24:01Z     [ok] protected rows absent (T <= DEV_END)
+2026-12-26T15:24:01Z     [ok] base statistics fail closed (NaN without fold view)
+2026-12-26T15:24:02Z     [ok] inputs/features/naive predictions invariant to future rows
+2026-12-26T15:24:02Z     [ok] planted leaky feature is detected by the perturbation test
+2026-12-26T15:24:02Z     [ok] target indexes (flow t+h-1, status t+h) and parity with DeviceContract.batch
+2026-12-26T15:24:03Z     [ok] targets beyond the training end are masked and sanitised
+2026-12-26T15:24:14Z     [ok] fold/inner-local preprocessing, profile and GLM standardisation use rows < fit end only
+2026-12-26T15:24:15Z     [ok] training gradients invariant to inner-holdout outcomes
+2026-12-26T15:24:15Z     [ok] flow-availability channel = time validity; station masking zeroes only that station's flow history
+2026-12-26T15:24:15Z     [ok] flow-availability inputs invariant to future target availability (target masks do change)
+2026-12-26T15:24:15Z     [ok] seasonal anchors: max source offset flow <= -1, status <= 0 for every horizon; guard rejects a violating anchor
+2026-12-26T15:24:15Z     [ok] masked Poisson NLL and cross-entropy equal hand computations (zero-valid horizons excluded)
+2026-12-26T15:24:15Z     [ok] TCN receptive field covers the lookback; patch anchors causal
+2026-12-26T15:24:16Z     [ok] CPU/GPU parity max 4.77e-07
+2026-12-26T15:24:16Z contract checks: 14/14 passed (15.7 s)
+2026-12-26T15:24:34Z boundary checks: 192 fold/task/window/horizon rows passed (17.6 s)
+2026-12-26T15:24:34Z     [ok] protected rows absent (T <= DEV_END)
+2026-12-26T15:24:36Z     [ok] C5 inputs (x, ctx, anchors, profile, R, local anomaly, q, p0) invariant to rows after the origin
+2026-12-26T15:24:36Z     [ok] planted leaky profile cutoff (after the target bin) is detected
+2026-12-26T15:24:37Z     [ok] profile at holdout/evaluation rows frozen at the fit end (inner end / fold end)
+2026-12-26T15:24:38Z     [ok] training gradients invariant to inner-holdout outcomes (A1, A2, A3)
+2026-12-26T15:24:38Z     [ok] real zero demand distinguished from a missing measurement (availability, anomaly, q)
+2026-12-26T15:24:40Z     [ok] masked (corrupted) recent bins never reach any input (k = 4, 12); visible when unmasked
+2026-12-26T15:24:42Z     [ok] micro-batch accumulation equals the single effective-batch gradient (FP32, rel. grad norm <= 1e-4)
+2026-12-26T15:24:42Z     [ok] AMP diagnostic: fp16-autocast loss and gradients finite (relative differences to FP32 recorded, not thresholded)
+2026-12-26T15:24:42Z     [ok] finite outputs for every architecture and task
+2026-12-26T15:24:42Z     [ok] RASP flow mean at initialisation = causal profile anchor (inverse softplus exact)
+2026-12-26T15:24:43Z     [ok] protected rows absent (T <= DEV_END)
+2026-12-26T15:24:44Z     [ok] C5 inputs (x, ctx, anchors, profile, R, local anomaly, q, p0) invariant to rows after the origin
+2026-12-26T15:24:44Z     [ok] planted leaky profile cutoff (after the target bin) is detected
+2026-12-26T15:24:45Z     [ok] profile at holdout/evaluation rows frozen at the fit end (inner end / fold end)
+2026-12-26T15:24:46Z     [ok] training gradients invariant to inner-holdout outcomes (A1, A2, A3)
+2026-12-26T15:24:46Z     [ok] real zero demand distinguished from a missing measurement (availability, anomaly, q)
+2026-12-26T15:24:48Z     [ok] masked (corrupted) recent bins never reach any input (k = 4, 12); visible when unmasked
+2026-12-26T15:24:49Z     [ok] micro-batch accumulation equals the single effective-batch gradient (FP32, rel. grad norm <= 1e-4)
+2026-12-26T15:24:49Z     [ok] AMP diagnostic: fp16-autocast loss and gradients finite (relative differences to FP32 recorded, not thresholded)
+2026-12-26T15:24:50Z     [ok] finite outputs for every architecture and task
+2026-12-26T15:24:50Z     [ok] RASP flow mean at initialisation = causal profile anchor (inverse softplus exact)
+2026-12-26T15:24:50Z C5 checks: 23/23 passed (16.6 s)
+2026-12-26T15:24:51Z     profile banks built in 0.0 s (1.57 GB)
+2026-12-26T15:24:52Z     autotune departures: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 13.236328125, 'peak_alloc_gb': 9.221900939941406, 'status': 'ok'})
+2026-12-26T15:25:02Z     autotune arrivals: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 13.236328125, 'peak_alloc_gb': 9.221900939941406, 'status': 'ok'})
+2026-12-26T15:25:06Z     autotune status: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 13.23828125, 'peak_alloc_gb': 9.223333358764648, 'status': 'ok'})
+2026-12-26T15:25:10Z     autotune departures: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 4.546875, 'peak_alloc_gb': 4.439262390136719, 'status': 'ok'})
+2026-12-26T15:25:15Z     autotune arrivals: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 4.546875, 'peak_alloc_gb': 4.439262390136719, 'status': 'ok'})
+2026-12-26T15:25:20Z     autotune status: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 4.55078125, 'peak_alloc_gb': 4.441188812255859, 'status': 'ok'})
+2026-12-26T15:25:25Z     autotune departures: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 3.30078125, 'peak_alloc_gb': 3.0704288482666016, 'status': 'ok'})
+2026-12-26T15:25:27Z     autotune arrivals: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 3.30078125, 'peak_alloc_gb': 3.0704288482666016, 'status': 'ok'})
+2026-12-26T15:25:30Z     autotune status: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 3.302734375, 'peak_alloc_gb': 3.071075439453125, 'status': 'ok'})
+2026-12-26T15:25:32Z     autotune departures: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 8.38671875, 'peak_alloc_gb': 6.244271755218506, 'status': 'ok'})
+2026-12-26T15:25:35Z     autotune arrivals: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 8.38671875, 'peak_alloc_gb': 6.244271755218506, 'status': 'ok'})
+2026-12-26T15:25:39Z     autotune status: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 8.388671875, 'peak_alloc_gb': 6.245703220367432, 'status': 'ok'})
+2026-12-26T15:25:42Z     autotune departures: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 3.72265625, 'peak_alloc_gb': 3.676438808441162, 'status': 'ok'})
+2026-12-26T15:25:46Z     autotune arrivals: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 3.72265625, 'peak_alloc_gb': 3.676438808441162, 'status': 'ok'})
+2026-12-26T15:25:50Z     autotune status: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 3.720703125, 'peak_alloc_gb': 3.676778793334961, 'status': 'ok'})
+2026-12-26T15:25:54Z     autotune departures: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 3.30078125, 'peak_alloc_gb': 3.0702342987060547, 'status': 'ok'})
+2026-12-26T15:25:56Z     autotune arrivals: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 3.30078125, 'peak_alloc_gb': 3.0702342987060547, 'status': 'ok'})
+2026-12-26T15:25:58Z     autotune status: micro-batch 16 ({'micro_batch': 16, 'peak_reserved_gb': 3.302734375, 'peak_alloc_gb': 3.0708799362182617, 'status': 'ok'})
+2026-12-26T15:26:00Z profile: standard complete=True fits=False; reduced complete=True fits=False; recommended capacity None

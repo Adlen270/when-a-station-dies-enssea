@@ -1,0 +1,5 @@
+task,fold,compatible,reasons
+arrivals,F1,False,C3 B09 job not completed; ckpt/inner_best.pt missing; config.json missing
+arrivals,F3,False,C3 B09 job not completed; ckpt/inner_best.pt missing; config.json missing
+departures,F1,False,C3 B09 job not completed; ckpt/inner_best.pt missing; config.json missing
+departures,F3,False,C3 B09 job not completed; ckpt/inner_best.pt missing; config.json missing

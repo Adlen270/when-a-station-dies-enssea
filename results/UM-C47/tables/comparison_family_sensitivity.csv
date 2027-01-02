@@ -1,0 +1,37 @@
+rule,view,units,promoted,precision,false_promotion_prop,false_rejection_prop,n_clusters
+0.01,all units,564.0,301.0,0.9900332225913622,0.009966777408637873,0.1130952380952381,18
+0.01,family=C3_baselines,252.0,186.0,0.989247311827957,0.010752688172043012,0.026455026455026454,3
+0.01,family=C45_representation,24.0,0.0,,,,2
+0.01,family=C46_temporal,104.0,51.0,1.0,0.0,0.35443037974683544,2
+0.01,family=C4_ensembles,8.0,7.0,1.0,0.0,0.0,2
+0.01,family=C4_graph,56.0,0.0,,,,2
+0.01,family=C4_regime_gating,16.0,16.0,1.0,0.0,0.0,2
+0.01,family=C4_representation,48.0,35.0,1.0,0.0,0.125,2
+0.01,family=C4_residual_correction,40.0,6.0,0.8333333333333334,0.16666666666666666,0.0,2
+0.01,family=C4_status_usefulness,16.0,0.0,,,,1
+0.01,equal family weights,,,0.9704301075268816,0.029569892473118278,0.08431423436697698,18
+0.01,leave-one-family-out range,,,0.988-0.993,0.007-0.012,0.039-0.224,18
+decision,all units,564.0,267.0,0.9962546816479401,0.003745318352059925,0.20833333333333334,18
+decision,family=C3_baselines,252.0,152.0,1.0,0.0,0.19576719576719576,3
+decision,family=C45_representation,24.0,0.0,,,,2
+decision,family=C46_temporal,104.0,51.0,1.0,0.0,0.35443037974683544,2
+decision,family=C4_ensembles,8.0,7.0,1.0,0.0,0.0,2
+decision,family=C4_graph,56.0,0.0,,,,2
+decision,family=C4_regime_gating,16.0,16.0,1.0,0.0,0.0,2
+decision,family=C4_representation,48.0,35.0,1.0,0.0,0.125,2
+decision,family=C4_residual_correction,40.0,6.0,0.8333333333333334,0.16666666666666666,0.0,2
+decision,family=C4_status_usefulness,16.0,0.0,,,,1
+decision,equal family weights,,,0.9722222222222223,0.027777777777777776,0.11253292925233853,18
+decision,leave-one-family-out range,,,0.991-1.000,0.000-0.009,0.163-0.224,18
+registered,all units,564.0,216.0,0.9953703703703703,0.004629629629629629,0.16342412451361868,18
+registered,family=C3_baselines,252.0,152.0,1.0,0.0,0.19576719576719576,3
+registered,family=C45_representation,24.0,0.0,,,,2
+registered,family=C46_temporal,104.0,0.0,,,,2
+registered,family=C4_ensembles,8.0,7.0,1.0,0.0,0.0,2
+registered,family=C4_graph,56.0,0.0,,,,2
+registered,family=C4_regime_gating,16.0,16.0,1.0,0.0,0.0,2
+registered,family=C4_representation,48.0,35.0,1.0,0.0,0.125,2
+registered,family=C4_residual_correction,40.0,6.0,0.8333333333333334,0.16666666666666666,0.0,2
+registered,family=C4_status_usefulness,16.0,0.0,,,,1
+registered,equal family weights,,,0.9666666666666668,0.03333333333333333,0.06415343915343916,18
+registered,leave-one-family-out range,,,0.984-1.000,0.000-0.016,0.074-0.174,18

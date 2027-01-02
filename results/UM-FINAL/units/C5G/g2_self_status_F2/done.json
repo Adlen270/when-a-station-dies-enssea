@@ -1,0 +1,12 @@
+{
+ "uid": "g2/self/status/F2",
+ "key": "1aa666a3a4dc0bd2",
+ "stage": "C5G",
+ "seconds": 7.85,
+ "estimate_s": 11.4,
+ "utc": "2026-12-27T04:06:19Z",
+ "kind": "self",
+ "n_params": 2739,
+ "epochs": 2,
+ "final_train_loss": 0.13086700832482967
+}
